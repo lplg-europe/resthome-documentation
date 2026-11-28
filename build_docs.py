@@ -20,6 +20,9 @@ import sys
 import shutil
 import subprocess
 import pathlib
+import re
+from html import escape
+from urllib.parse import urljoin
 
 ROOT = pathlib.Path(__file__).resolve().parent
 
@@ -82,18 +85,139 @@ def _is_redirect(rel):
     return 'http-equiv="refresh"' in html[:600]
 
 
+OG_LOCALE = {"fr": "fr_BE", "nl": "nl_BE", "en": "en_GB"}
+IMG_RE = re.compile(r'<img[^>]+src="((?:\.\./)*_images/[^"]+)"[^>]*>')
+ALT_RE = re.compile(r'alt="([^"]*)"')
+
+
+def _git_dates():
+    """{repo path: last commit date (YYYY-MM-DD)} from one `git log` pass.
+    Empty when git history is missing (shallow clone): lastmod is then left out."""
+    try:
+        out = subprocess.run(["git", "-c", "core.quotepath=off", "log", "--format=%x00%cs", "--name-only"],
+                             cwd=ROOT, capture_output=True, text=True, encoding="utf-8").stdout
+    except OSError:
+        return {}
+    dates, current = {}, None
+    for line in out.splitlines():
+        if line.startswith("\x00"):
+            current = line[1:]
+        elif line and current:
+            dates.setdefault(line, current)        # newest commit comes first
+    return dates
+
+
+def _page_html(lang, rel):
+    root = dict(BUILDS)[lang]
+    return (root / rel / "index.html") if rel else (root / "index.html")
+
+
+def _page_url(lang, rel):
+    return BASE + VERSION + "/" + LANG_PREFIX[lang] + (rel + "/" if rel else "")
+
+
+def _page_images(html, url):
+    """[(absolute image URL, alt)] of the screenshots inside the article."""
+    body = html.split('<article', 1)[-1].split('</article>', 1)[0]
+    seen, out = set(), []
+    for m in IMG_RE.finditer(body):
+        src = urljoin(url, m.group(1))
+        if src not in seen:
+            seen.add(src)
+            alt = ALT_RE.search(m.group(0))
+            out.append((src, alt.group(1) if alt else ""))
+    return out
+
+
+def _lastmod(lang, rel, images, dates, by_name):
+    """Newest of: the page source, its translation catalogue, its screenshots."""
+    doc = rel or "index"
+    srcs = [f"content/{doc}.md", f"content/{doc}/index.md"]
+    if lang in ("fr", "nl"):
+        srcs += [f"locale/{lang}/LC_MESSAGES/{doc}.po", f"locale/{lang}/LC_MESSAGES/{doc}/index.po"]
+    found = [dates[f] for f in srcs if f in dates]
+    found += [by_name[n] for n in (src.rsplit("/", 1)[-1] for src, _ in images) if n in by_name]
+    return max(found) if found else None
+
+
 def build_sitemap():
-    # Moved pages stay reachable but never go in the sitemap: they are noindex,
-    # and Search Console flags every submitted noindex URL as an error.
-    urls = [BASE + VERSION + "/" + (rel + "/" if rel else "") for rel in _pages(VOUT) if not _is_redirect(rel)]
+    """One sitemap for the 3 languages, with <lastmod> and the screenshots of each page
+    (image sitemap), so search engines re-crawl what changed and index the images.
+    Moved pages stay reachable but never go in the sitemap: they are noindex,
+    and Search Console flags every submitted noindex URL as an error."""
+    dates = _git_dates()
+    by_name = {}
+    for path, d in dates.items():
+        if path.startswith("content/assets/"):
+            name = path.rsplit("/", 1)[-1]
+            by_name[name] = max(d, by_name.get(name, d))
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
-             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    lines += [f"  <url><loc>{u}</loc></url>" for u in urls]
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+             'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
+    n_url = n_img = 0
+    for lang, root in BUILDS:
+        others = {p.rstrip("/") for p in LANG_PREFIX.values() if p}
+        for rel in _pages(root):
+            if lang == "fr" and rel.split("/")[0] in others:
+                continue
+            html = _page_html(lang, rel).read_text(encoding="utf-8", errors="ignore")
+            if 'http-equiv="refresh"' in html[:600]:
+                continue
+            url = _page_url(lang, rel)
+            images = _page_images(html, url)
+            entry = [f"  <url><loc>{escape(url)}</loc>"]
+            mod = _lastmod(lang, rel, images, dates, by_name)
+            if mod:
+                entry.append(f"<lastmod>{mod}</lastmod>")
+            for src, _alt in images:
+                entry.append(f"<image:image><image:loc>{escape(src)}</image:loc></image:image>")
+            entry.append("</url>")
+            lines.append("".join(entry))
+            n_url += 1
+            n_img += len(images)
     lines.append("</urlset>\n")
     (OUT / "sitemap.xml").write_text("\n".join(lines), encoding="utf-8")
     for extra in VOUT.rglob("sitemap.xml"):       # sitemaps par-langue du thème
         extra.unlink(missing_ok=True)
-    print(f"Sitemap : {len(urls)} URLs (version {VERSION}, 3 langues).")
+    print(f"Sitemap : {n_url} URLs, {n_img} images, lastmod {'oui' if dates else 'non (pas d historique git)'}.")
+
+
+def add_social_meta():
+    """Open Graph / Twitter tags on every page: title, description, canonical URL and
+    a preview image (the page's first screenshot, else the WideCare card of the
+    language). Shared links and AI answers citing a page then show a real preview."""
+    n = 0
+    for lang, root in BUILDS:
+        others = {p.rstrip("/") for p in LANG_PREFIX.values() if p}
+        card = BASE + VERSION + "/" + LANG_PREFIX[lang] + f"_static/og/og-{lang}.png"
+        for rel in _pages(root):
+            if lang == "fr" and rel.split("/")[0] in others:
+                continue
+            path = _page_html(lang, rel)
+            html = path.read_text(encoding="utf-8")
+            if 'http-equiv="refresh"' in html[:600] or 'property="og:title"' in html:
+                continue
+            url = _page_url(lang, rel)
+            title = re.search(r"<title>(.*?)</title>", html, re.S)
+            desc = re.search(r'<meta name="description" content="([^"]*)"', html)
+            images = _page_images(html, url)
+            image, alt = images[0] if images else (card, "WideCare")
+            tags = {
+                "og:type": "article" if rel else "website",
+                "og:site_name": "WideCare",
+                "og:locale": OG_LOCALE[lang],
+                "og:title": title.group(1).strip() if title else "WideCare",
+                "og:description": desc.group(1) if desc else "",
+                "og:url": url,
+                "og:image": image,
+                "og:image:alt": alt,
+            }
+            meta = "".join(f'<meta property="{k}" content="{v}">' for k, v in tags.items() if v)
+            meta += ('<meta name="twitter:card" content="summary_large_image">'
+                     f'<meta name="twitter:image" content="{image}">')
+            path.write_text(html.replace("</head>", meta + "</head>", 1), encoding="utf-8")
+            n += 1
+    print(f"Balises d'aperçu (Open Graph) : {n} pages.")
 
 
 def fix_search_assets():
@@ -148,11 +272,12 @@ def main():
         run(SPHINX + ["-b", "dirhtml", "-c", ".", "-D", f"language={lang}",
                       "-D", f"html_baseurl={BASE}{VERSION}/{LANG_PREFIX[lang]}",
                       "content", str(out)])
-    # llms-full.txt régénéré depuis le SITE FR construit (jamais désynchronisé),
+    # Fichiers IA (llms*.txt, 3 langues) régénérés depuis le SITE construit,
     # AVANT copy_publish qui le recopie à la racine du site.
-    run([sys.executable, str(ROOT / "docs-ops" / "gen-llms-full.py")])
+    run([sys.executable, str(ROOT / "docs-ops" / "gen-llms.py")])
     copy_publish()
     build_sitemap()
+    add_social_meta()
     fix_search_assets()
     versionless_redirects()
     print(f"\nSite construit : {OUT}  (version {VERSION} — fr racine, /nl, /en)")

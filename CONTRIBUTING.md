@@ -14,8 +14,8 @@ relit **une seule langue** ; FR et NL sont générés.
 
 > La source unique, c'est `content/` (anglais, MyST) + les catalogues de
 > traduction `locale/{fr,nl}/LC_MESSAGES/`. L'ancien arbre MkDocs `docs/` a été
-> retiré. `_publish/llms-full.txt` est régénéré automatiquement au build depuis
-> le site FR construit (ne pas l'éditer à la main).
+> retiré. Les fichiers IA `_publish/llms*.txt` (3 langues) sont régénérés au build depuis
+> le site construit par `docs-ops/gen-llms.py` (ne pas les éditer à la main).
 
 ## Structure d'une page
 

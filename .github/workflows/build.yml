@@ -27,6 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0              # full history: <lastmod> of each page in the sitemap
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -50,3 +52,10 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      # Tell Bing & co (IndexNow) which pages this push changed, once they are live.
+      # Never fails the deployment: the pages are already published.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 docs-ops/submit-indexnow.py --since "${{ github.event.before }}"
+        continue-on-error: true

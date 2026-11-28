@@ -7,9 +7,9 @@ l'ancre du titre. Une page entière serait trop grosse pour être montrée, un
 découpage à taille fixe couperait au milieu d'un tableau et ne saurait pas
 vers quoi renvoyer.
 
-Source = le SITE CONSTRUIT (comme gen-llms-full.py), donc le texte réellement
+Source = le SITE CONSTRUIT (comme gen-llms.py), donc le texte réellement
 publié, traductions comprises. Les pages sont trouvées en parcourant le site :
-aucune liste à tenir à jour ici — celle de gen-llms-full.py a déjà pris trois
+aucune liste à tenir à jour ici — celle de l’ancien gen-llms-full.py avait pris trois
 sections de retard.
 
 Sortie : _publish/doc-index/<lang>.json, repris par le module Odoo.
