@@ -101,8 +101,6 @@ On the 1st of each month, WideCare creates the previous month's period if it
 does not exist yet and, as long as it has no eFact batch, gives the eHealth
 managers a to-do **eFact: bill …** on it.
 
-![Billing periods dashboard, one card per month with the eFact status](../../assets/screenshots/efact/01-tableau-de-bord.webp)
-
 On each card:
 
 - the **status** of the period (Invoiced, Generated…);
@@ -115,7 +113,7 @@ On each card:
   batches behind it;
 - shortcuts: **View Invoices**, **eFact** (the batches), **eFact Cockpit**.
 
-<!-- screenshot to update: the period card now shows "eFact: sent (date)" and the to send / awaiting / to correct / to reconcile badges, no deadline -->
+![Alt text: Billing periods cards for September, October and November, with the insurability button, the to send and to correct badges and the eFact shortcut](../../assets/screenshots/efact/periodes-cartes-mois.webp)
 
 ## 2. Generate the period (Draft → Generated)
 
@@ -195,6 +193,8 @@ concerned:
 - **N service(s) of this month** … **claimed by the envoi of a later period** —
   this month's services that left later, with their own service dates.
 
+![Alt text: Billing period with its blue waiting-list banners, each with a See them link](../../assets/screenshots/efact/attente-bandeaux-periode.webp)
+
 These banners are information, not tasks. The work is on the waiting list:
 see [Services on hold (eFact waiting list)](efact-attente.md).
 
@@ -235,6 +235,8 @@ toward the 5 % error rate that sinks the whole envoi.
   accepted** on the waiting list).
 - **Hold all back** and **Claim all anyway** tick or untick everything at once.
 - **Confirm and generate** applies your choices and builds the batches.
+
+![Alt text: Services at risk of refusal window with the Hold back toggles, the agreement request status, Hold all back and Confirm and generate](../../assets/screenshots/efact/efact-prestations-risque-refus.webp)
 
 Residents whose insurability (MDA) is not confirmed are held back on their own
 at generation (**Awaiting insurability (MDA)**), and released at a later
@@ -284,6 +286,8 @@ Opening it lists one row per problem, with the resident concerned (or *"(whole
 batch)"*), a **Severity**, the reject the insurer would return, and a **What to
 do** column.
 
+![Alt text: Pre-send checks list of a batch with one problem per row, its severity badge and what to do](../../assets/screenshots/efact/efact-controles-liste.webp)
+
 | Severity | Meaning |
 |---|---|
 | **Blocking** | The send is refused, whatever the environment. |
@@ -294,6 +298,8 @@ do** column.
 The batch also shows a **Chance of passing without a reject**. A blocking check
 puts it at 0. Otherwise it starts from how your real envois to that insurer
 fared, and drops for each warning; the detail below it shows every term.
+
+![Alt text: Ready eFact batch with its Checks button and its Chance of passing without a reject](../../assets/screenshots/efact/efact-controles-chance.webp)
 
 :::{admonition} A refused send is the feature working
 :class: important
@@ -361,6 +367,8 @@ delaying everyone and sending a file you know will be rejected:
   **Refresh** to update it, then regenerate the message once the queue is
   empty.
 
+![Alt text: Draft eFact batch blocked by a not-insured resident, with the Hold back what blocks the envoi and Put non-insured on the waiting list buttons](../../assets/screenshots/efact/efact-retenir-bloquant.webp)
+
 The held services leave with a later envoi, with their own dates, once the
 insurer has answered — see [Services on hold (eFact waiting list)](efact-attente.md).
 
@@ -383,6 +391,8 @@ to OA** window asks when:
   before** time. Several insurers only process during office hours: the batch
   then leaves on its own at the first run of the queue after that time (the
   queue runs every 2 minutes).
+
+![Alt text: Send to OA window with Send now, Schedule the send and the Do not send before time](../../assets/screenshots/efact/efact-envoyer-oa.webp)
 
 A queued batch shows **Cancel scheduled send** to take it out of the queue. The
 list's filters **In send queue** and **Scheduled for later** find them. To send
