@@ -91,7 +91,13 @@ back:
 - **Credit notes right away**: closing the stay creates the credit notes for
   the days given back, one per invoice that billed them.
 
+![Settings, Billing: the Accommodation billed ahead, at departure setting set to On the monthly invoice](../assets/screenshots/facturation/depart-reglage.webp)
+
 The **End Stay** window offers the same choice for one departure only.
+
+![The End Stay window with the departure date and the choice of how the accommodation billed ahead comes back](../assets/screenshots/facturation/depart-fenetre-fin-sejour.webp)
+
+![The resident's details in the departure month: the Prepaid Accommodation Refund line, with the days given back at minus the daily price](../assets/screenshots/facturation/depart-ligne-remboursement.webp)
 
 :::{admonition} When the month can no longer take the refund
 :class: note

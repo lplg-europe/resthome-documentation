@@ -47,7 +47,7 @@ certificate and credentials are set elsewhere. See
 [eHealth and eFact settings](../belgique/reglages-ehealth.md).
 :::
 
-## Automatic Invoicing
+## Billing periods
 
 This block decides whether open periods keep themselves up to date on their
 own, and how a departure gives back the accommodation billed in advance. The
@@ -58,6 +58,8 @@ invoice).
 |---|---|---|
 | **Automatic billing refresh** | Keeps every open period up to date as soon as the data behind it changes: supplement, absence, end of stay, room change, payer change, mid-month admission. | **On** — recommended. |
 | **Accommodation billed ahead, at departure** | How the days billed in advance after a departure come back: **On the monthly invoice** (a refund line on the departure month's invoice) or **Credit notes right away**. The End Stay window can choose otherwise for one departure. See [Departure and death](../facturation/depart-deces.md). | **On the monthly invoice** (default): one document for the departure month. |
+
+![The two settings of the block: Automatic billing refresh and Accommodation billed ahead, at departure](../assets/screenshots/facturation/depart-reglage.webp)
 
 :::{admonition} Automatic refresh and the Refresh button
 :class: tip

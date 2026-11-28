@@ -133,6 +133,10 @@ When the month's total is below zero, the statement becomes a **credit note at
 note for their share. On the debtor's PDF, the **Resident Invoice** page shows
 the month as it reads: days given back are negative amounts.
 
+![The resident's statement at 0.00 € with its Debtors' Credit Notes section, one credit note line per debtor](../assets/screenshots/facturation/partage-decompte-note-credit.webp)
+
+![A debtor's credit note for their share, with the Amounts given back note and the statement it relates to](../assets/screenshots/facturation/partage-note-credit-debiteur.webp)
+
 ## Rounding
 
 An agreed **fixed amount** is invoiced to the cent; what remains falls on the

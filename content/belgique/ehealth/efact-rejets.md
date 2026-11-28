@@ -93,6 +93,9 @@ list groups each thread under its original batch and shows every resend right
 below it; on a batch, the **Follow-ups** button opens its resends and corrections.
 :::
 
+![Batch rejected as a whole with its Follow-ups button, which opens its resends and corrections](../../assets/screenshots/efact/rejet-suivis.webp)
+
+
 On each refused line, a **code** and a **rejection reason** in plain language
 point to the cause.
 
@@ -127,9 +130,15 @@ invoice. The waiting list itself is described in [Electronic invoicing
 On the batch, **Put refused services on the waiting list** confirms the hand-over
 and closes the batch.
 
+![Partially rejected batch with the Put refused services on the waiting list button and the total rejected](../../assets/screenshots/efact/rejet-partiel-liste-attente.webp)
+
+
 ## Global rejection: retransmit, release or waive
 
 A batch refused as a whole leaves you with three paths, and WideCare tracks them.
+
+![Batch rejected as a whole with the Retransmit, Waive and Release the services buttons and the 920099 response](../../assets/screenshots/efact/rejet-global-trois-chemins.webp)
+
 
 ### Retransmit
 
@@ -171,6 +180,9 @@ is fixed, on your side or the insurer's. When the rejection was only about the
 amount and every refused line now carries a different amount, the check only
 informs you.
 :::
+
+![Resend blocked by the unresolved-reject check, with its link to the rejected batch and the Reject cause resolved box](../../assets/screenshots/efact/rejet-renvoi-cause-resolue.webp)
+
 
 ### Release the services
 

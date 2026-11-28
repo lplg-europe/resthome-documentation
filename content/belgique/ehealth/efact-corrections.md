@@ -77,6 +77,9 @@ waiting list, marked **To correct**. The next sending to their insurer carries t
 pair: first the credit note, which annuls what the insurer accepted and
 **references the original invoice**, then the corrected re-invoice.
 
+![Create Credit Note window listing the services of the sending, with Re-invoice the credited services and Put on the waiting list to credit](../../assets/screenshots/efact/correction-note-credit.webp)
+
+
 ### From the eFact lines
 
 When three services out of forty are wrong, start from the lines instead. In
@@ -117,6 +120,9 @@ refused lines need attention. On a refused line, the pencil **Correct & re-bill*
 
 Enter the right values, add a short note on what you corrected, and click
 **Record the correction**.
+
+![Correct and re-invoice window with the amount originally billed, the insurer's rejection, the corrected dates and amount, and Record the correction](../../assets/screenshots/efact/correction-ligne-refusee.webp)
+
 
 WideCare then:
 

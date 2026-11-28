@@ -59,6 +59,9 @@ year**. As soon as you add residents, WideCare shows, for each of them:
 - the days of **this trip**;
 - the **total**, highlighted in red if it goes beyond 14.
 
+![Collective holiday record with its dates, the day count, the quota check per resident in red beyond 14 days, and Communicate to OAs](../../assets/screenshots/efact/vacances-collectives-fiche.webp)
+
+
 :::{admonition} A warning, not a block
 :class: tip
 

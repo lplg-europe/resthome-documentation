@@ -64,7 +64,7 @@ too.
   which keeps past months at their price — see
   [Changing the price](changement-prix.md).
 
-<!-- screenshot to add: the Price tab of a contract, with rent and charges, the deposit group and the price changes -->
+![The Price tab of a contract: rent and charges with their products, and the Deposit group with Invoice the deposit and Deposit expected](../assets/screenshots/residences-services/contrat-prix-garantie.webp)
 
 ### The deposit
 
@@ -92,9 +92,13 @@ back:
    confirmation. Match the payment to the resident
    with it: **Returned on** follows.
 
+![The Deposit group once the deposit is invoiced: Return the deposit, the deposit entry and Deposit received](../assets/screenshots/residences-services/contrat-garantie-restituer.webp)
+
 The **Invoices** smart button of the contract lists both entries. The deposit
 journal is chosen in **Settings → Serviced living**, block **Invoicing**,
 **Deposit journal**: a miscellaneous journal with a default account.
+
+![Settings of Serviced living, Invoicing block: choosing the Deposit journal](../assets/screenshots/residences-services/reglage-journal-garanties.webp)
 
 :::{admonition} When the deposit cannot be invoiced
 :class: note
@@ -123,6 +127,8 @@ If it cannot be created (no price yet, no income account on a product…),
 WideCare shows **First invoice not created** with the reason, and writes it on
 the contract. Fix the cause, then click **Invoice the month of entry** on the
 contract.
+
+![The Invoice the month of entry button at the top of a running contract whose month of entry is not invoiced yet](../assets/screenshots/residences-services/contrat-facturer-mois-entree.webp)
 
 Nothing is invoiced ahead for a month before the first billing period: that
 month was billed elsewhere.

@@ -165,6 +165,9 @@ still owes, not only its own slice:
 - **Collected (thread)** — what the settlements paid;
 - **Outstanding (thread)** — what is still expected.
 
+![Batch Amounts group with Billed (thread), Collected (thread), Outstanding (thread) and the write-off button](../../assets/screenshots/efact/paiement-fil-montants.webp)
+
+
 Sometimes the balance will never come in because it was **never owed** — days
 billed before a hospitalisation or a leave was recorded, typically. Click **This
 balance is not due — write it off**: the assistant shows what was **Claimed from
@@ -173,6 +176,9 @@ the OA**, what was **Collected** and what is **Still to recover**. Enter the
 OA is cancelled: the thread simply stops reporting a debt that does not exist, and
 the batch shows the amount **Written off (not due)** with its **Write-off
 reason**.
+
+![Write-off window with what was claimed, collected and still to recover, the amount not due, the reason and Write off](../../assets/screenshots/efact/paiement-classer-solde.webp)
+
 
 A **Status** box shows in a badge what the batch is waiting for: *Awaiting OA
 response*, *Awaiting settlement (920900)*, *Complete* or *Rejected*. When a
@@ -243,7 +249,7 @@ are any), the **Services on hold** and the **OA retrievals**.
 
 Three stacks answer the payment question directly.
 
-![eFact Cockpit with the action stacks (To send, Awaiting OA, To correct, To reconcile, OA payments overdue) and the "Rejects by cause" table](../../assets/screenshots/ehealth/11-efact-cockpit.webp)
+![eFact Cockpit with its top buttons and the action stacks, with Send all, View settlements and the rejects by cause](../../assets/screenshots/efact/paiement-cockpit.webp)
 
 - **To reconcile** — the batches with an **accepted amount** whose **Paid** box
   is not ticked yet (settled, closed, or the accepted part of a partial reject).

@@ -83,14 +83,22 @@ most **5 years** of history, and a standard MDA doesn't go beyond the current mo
 ## Individual check
 
 1. On the resident's record, click **Verify Insurability** (shown once the
-   NISS or the **Insurance Member Code** is filled in) — or create an **MDA
-   request** in **eHealth → Insurability → MDA Requests** (resident, NISS
-   pre-filled, period = the current month by default).
-2. In the **Check Insurability** window, check the period and click **Check**
-   (on a request: **Send (Sync)**). Sending is **immediate** and the response
-   comes back right away.
-3. Review the summary and the insurability periods; **View MDA request** opens
+   NISS or the **Insurance Member Code** is filled in). The check runs at
+   once, for the current month, insurability only: there is nothing to fill in.
+2. Review the summary and the insurability periods; **View MDA request** opens
    the full request.
+3. To ask for more (hospitalisation, pharmacy, DMG, palliative status) or
+   another period, click **New check**: the full **Check Insurability** window
+   opens for the same resident; choose and click **Check**. An **MDA request**
+   created in **eHealth → Insurability → MDA Requests** is sent with
+   **Send (Sync)**.
+
+![Resident record with the Verify Insurability button and the insurability banner](../../assets/screenshots/efact/mda-verifier-assurabilite.webp)
+
+![Check Insurability window with the insurer's answer, View MDA request and New check](../../assets/screenshots/efact/mda-reponse-resume.webp)
+
+![Full Check Insurability window opened by New check: identification, period mode, data to request from the OA and Check](../../assets/screenshots/efact/mda-fenetre-verifier.webp)
+
 
 ![Completed MDA request, Insurability tab: three coverage periods with their CT1/CT2 codes and the health insurance fund code](../../assets/screenshots/ehealth/21-mda-reponse.webp)
 
@@ -103,6 +111,10 @@ beneficiaries, for instance. Enter it in **Insurance Member Code** and click
 national unions one after the other. The NISS the fund answers with is written on
 the record — unless another record already carries it, in which case the thread
 says so and nothing is written.
+
+
+![Health Insurance group of a resident without NISS, with the Insurance Member Code filled in and no fund chosen](../../assets/screenshots/efact/mda-code-affilie.webp)
+
 :::
 
 :::{admonition} One MDA per resident and per period

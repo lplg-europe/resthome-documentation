@@ -75,6 +75,8 @@ The invoice goes to, in this order:
 The **Default Payer** field next to it does not change who receives the
 invoice: fill in the **Billing Contact**.
 
+![The resident's contact, Invoicing tab: the Billing Contact and the Default Payer in the Default Payer group](../assets/screenshots/facturation/type-facture-contact-facturation.webp)
+
 ### The first invoice of an admission
 
 For a resident billed in advance, the month of admission cannot wait for the

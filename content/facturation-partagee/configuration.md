@@ -78,7 +78,7 @@ With fixed amounts, they are invoiced first and the **Variable** debtor takes
 what is left. When the resident's share is smaller than the fixed amounts, each
 is invoiced pro rata and the variable debtor gets nothing.
 
-<!-- screenshot to update: the contact's Invoicing tab with the Split Billing Partners list -->
+![The Split Billing Partners list on the resident's contact: one line per debtor with its Invoice % and empty participation dates](../assets/screenshots/facturation/partage-debiteurs-contact.webp)
 
 :::{admonition} Percentages balance themselves
 :class: tip
@@ -140,6 +140,8 @@ and so who gets the money back if a month is later given back.
 2. On the debtor's line, fill in **Participation End**: their last day.
 3. Save.
 
+![Filling in the Participation End of the debtor who stops paying, on their line of the Split Billing Partners list](../assets/screenshots/facturation/partage-retirer-debiteur.webp)
+
 With percentages, the other debtors take over the freed share from the next
 day. A line that also covers earlier days keeps its share for them: it ends on
 the same day, and a copy of it takes the new share from the next day. For
@@ -151,6 +153,8 @@ example, with a son and a daughter at 50 % each, a **Participation End** on
 | Son | 50 | | 30/11 |
 | Daughter | 50 | | 30/11 |
 | Son | 100 | 01/12 | |
+
+![After saving: both lines end on 30 November and a copy of the remaining debtor's line takes 100 % from 1 December](../assets/screenshots/facturation/partage-debiteur-retire.webp)
 
 With fixed amounts, nothing is rebalanced: adjust the shares yourself, with
 dates, so that each stretch of days still has its variable debtor.

@@ -2060,9 +2060,13 @@ Pour configurer son compte :
 3. Dans **Prestations**, choisissez les suppléments ponctuels qu’elle donne (coupe de cheveux, pédicure…).
 4. Enregistrez.
 
+![Le bloc Maison de repos de l'utilisateur avec Prestataire coché et les Prestations qu'il peut enregistrer](../../_images/supplements-prestataire-utilisateur.fr.webp)
+
 Un prestataire ne voit que ses propres prestations et le nom et la chambre des habitants : ni le catalogue de la maison, ni ce qu’un collègue a enregistré, ni les factures. Une prestation déjà couverte par une convention active de l’habitant est refusée, comme au bureau.
 
 Dans la liste **Suppléments ponctuels**, le filtre **Enregistré dans l’app terrain** retrouve ces lignes, et **Enregistré par** les regroupe par prestataire.
+
+![Suppléments ponctuels filtrés sur Enregistré dans l'app terrain et groupés par Enregistré par, un groupe par prestataire](../../_images/supplements-enregistres-terrain.fr.webp)
 
 ## Suppléments ponctuels et récurrents
 
@@ -2287,7 +2291,13 @@ Le réglage **Hébergement facturé d’avance, au départ** (Paramètres → Fa
 - **Sur la facture du mois** (par défaut) : rien n’est créé au départ. Le mois du départ montre une ligne **Remboursement d’hébergement prépayé** dans le détail de l’habitant (quantité = les jours, au prix journalier facturé en négatif), à côté des suppléments du mois. Un seul document pour le mois : s’il passe sous zéro, il devient une **note de crédit**.
 - **Notes de crédit tout de suite** : la clôture du séjour crée les notes de crédit pour les jours rendus, une par facture qui les a facturés.
 
+![Réglages, Facturation : le réglage Hébergement facturé d'avance, au départ sur Sur la facture du mois](../../_images/depart-reglage.fr.webp)
+
 La fenêtre **Terminer le séjour** propose le même choix pour un seul départ.
+
+![La fenêtre de fin de séjour avec la date de départ et le choix de la façon dont l'hébergement facturé d'avance est rendu](../../_images/depart-fenetre-fin-sejour.fr.webp)
+
+![Le détail de l'habitant dans le mois du départ : la ligne Remboursement d'hébergement prépayé, avec les jours rendus à moins le prix du jour](../../_images/depart-ligne-remboursement.fr.webp)
 
 Quand le mois ne peut plus recevoir le remboursement
 
@@ -2510,6 +2520,8 @@ Tant que les pourcentages n’atteignent pas 100, une ligne rouge **Reste à ré
 
 Avec des montants fixes, ceux-ci sont facturés d’abord et le débiteur **Variable** prend ce qui reste. Quand la part habitant est inférieure aux montants fixes, chacun est facturé au prorata et le débiteur variable ne reçoit rien.
 
+![La liste des débiteurs du partage sur le contact de l'habitant : une ligne par débiteur avec son % de facture et des dates de participation vides](../../_images/partage-debiteurs-contact.fr.webp)
+
 Les pourcentages s’équilibrent seuls
 
 À l’enregistrement, les lignes laissées à zéro se partagent le reste ; sinon la dernière ligne non touchée absorbe la différence. Supprimer la ligne d’un débiteur jamais facturé libère sa part vers la dernière. Les montants fixes ne sont jamais rééquilibrés automatiquement.
@@ -2544,6 +2556,8 @@ Un débiteur qui arrête de payer garde sa ligne : elle dit quels mois il a pay�
 2. Sur la ligne du débiteur, remplissez **Fin de participation** : son dernier jour.
 3. Enregistrez.
 
+![Remplir la Fin de participation du débiteur qui arrête de payer, sur sa ligne de la liste des débiteurs du partage](../../_images/partage-retirer-debiteur.fr.webp)
+
 Avec des pourcentages, les autres débiteurs reprennent la part libérée dès le lendemain. Une ligne qui couvre aussi des jours antérieurs garde sa part pour ceux-ci : elle se termine le même jour, et une copie prend la nouvelle part dès le lendemain. Par exemple, avec un fils et une fille à 50 % chacun, une **Fin de participation** au 30 novembre pour la fille donne :
 
 | Débiteur | Invoice % | Début de participation | Fin de participation |
@@ -2551,6 +2565,8 @@ Avec des pourcentages, les autres débiteurs reprennent la part libérée dès l
 | Fils | 50 |  | 30/11 |
 | Fille | 50 |  | 30/11 |
 | Fils | 100 | 01/12 |  |
+
+![Après l'enregistrement : les deux lignes s'arrêtent au 30 novembre et une copie de la ligne du débiteur restant prend 100 % dès le 1er décembre](../../_images/partage-debiteur-retire.fr.webp)
 
 Avec des montants fixes, rien n’est rééquilibré : ajustez les parts vous-même, avec des dates, pour que chaque tranche de jours garde son débiteur variable.
 
@@ -2633,6 +2649,10 @@ Un débiteur retiré du partage (avec une **Fin de participation**) qui a payé 
 ### Un mois qui ne fait que rendre
 
 Quand le total du mois est sous zéro, le décompte devient une **note de crédit à 0,00 €**. Ses déductions sont sous une section **Notes de crédit des débiteurs**, une ligne **Note de crédit — débiteur (x %)** par débiteur, et chaque débiteur reçoit une note de crédit pour sa part. Sur le PDF du débiteur, la page **Facture du résident** montre le mois tel qu’il se lit : les jours rendus sont des montants négatifs.
+
+![Le décompte de l'habitant à 0,00 € avec sa section Notes de crédit des débiteurs, une ligne de note de crédit par débiteur](../../_images/partage-decompte-note-credit.fr.webp)
+
+![La note de crédit d'un débiteur pour sa part, avec la note Montants rendus et le décompte auquel elle se rapporte](../../_images/partage-note-credit-debiteur.fr.webp)
 
 ## Les arrondis
 
@@ -5072,15 +5092,23 @@ WideCare applique aussi des règles de période automatiques : la fin doit être
 
 ## Contrôle individuel
 
-1. Sur la fiche de l’habitant, cliquez sur **Vérifier Assurabilité** (affiché dès que le NISS ou le **Code affilié mutuelle** est rempli) — ou créez une **Demande MDA** dans **eHealth → Assurabilité → Requêtes MDA** (habitant, NISS pré-rempli, période = le mois en cours par défaut).
-2. Dans la fenêtre **Vérifier Assurabilité**, contrôlez la période et cliquez sur **Vérifier** (sur une requête : **Envoyer (Sync)**). L’envoi est **immédiat** et la réponse revient tout de suite.
-3. Consultez le résumé et les périodes d’assurabilité ; **Voir requête MDA** ouvre la requête complète.
+1. Sur la fiche de l’habitant, cliquez sur **Vérifier Assurabilité** (affiché dès que le NISS ou le **Code affilié mutuelle** est rempli). La vérification part tout de suite, pour le mois en cours, assurabilité seule : il n’y a rien à remplir.
+2. Consultez le résumé et les périodes d’assurabilité ; **Voir requête MDA** ouvre la requête complète.
+3. Pour demander davantage (hospitalisation, pharmacie, DMG, statut palliatif) ou une autre période, cliquez sur **Nouvelle vérification** : la fenêtre complète **Vérifier l’assurabilité** s’ouvre pour le même habitant ; choisissez puis cliquez sur **Vérifier**. Une **Demande MDA** créée dans **eHealth → Assurabilité → Requêtes MDA** part avec **Envoyer (Sync)**.
+
+![Fiche de l'habitant avec le bouton Vérifier Assurabilité et le bandeau d'assurabilité](../../../_images/mda-verifier-assurabilite.fr.webp)
+
+![Fenêtre Vérifier l'assurabilité avec la réponse de l'organisme assureur, Voir la demande MDA et Nouvelle vérification](../../../_images/mda-reponse-resume.fr.webp)
+
+![Fenêtre complète Vérifier l'assurabilité ouverte par Nouvelle vérification : identification, mode de période, données à demander à l'OA et Vérifier](../../../_images/mda-fenetre-verifier.fr.webp)
 
 ![Demande MDA aboutie, onglet Assurabilité : trois périodes de couverture avec leurs codes CT1/CT2 et le code de la mutuelle](../../../_images/21-mda-reponse.webp)
 
 Sans le NISS
 
 Une mutuelle ne communique parfois que le numéro d’inscription — pour des bénéficiaires de test, par exemple. Saisissez-le dans **Code affilié mutuelle** et cliquez sur **Vérifier Assurabilité** : quand aucune mutuelle n’est choisie sur la fiche, WideCare interroge les unions nationales l’une après l’autre. Le NISS renvoyé par la mutuelle est écrit sur la fiche — sauf si une autre fiche le porte déjà, auquel cas le fil le signale et rien n’est écrit.
+
+![Groupe Mutuelle d'un habitant sans NISS, avec le Code affilié mutuelle rempli et aucune mutuelle choisie](../../../_images/mda-code-affilie.fr.webp)
 
 Un seul MDA par habitant et par période
 
@@ -5296,16 +5324,16 @@ Le fil conducteur, dans l’ordre que la période propose elle-même : **Génér
 
 Le 1er de chaque mois, WideCare crée la période du mois précédent si elle n’existe pas encore et, tant qu’elle n’a aucun lot eFact, donne aux gestionnaires eHealth une tâche **eFact : facturer …** sur cette période.
 
-![Tableau de bord des périodes de facturation, une carte par mois avec le statut eFact](../../../_images/01-tableau-de-bord.webp)
-
 Sur chaque carte :
 
 - le **statut** de la période (Facturée, Générée…) ;
 - **Factures** (nombre de factures) et **Total** ;
 - **Part habitant** (la part à charge de l’habitant) ;
-- l’état **eFact** : **eFact : envoyé** avec la date du dernier envoi, ou **eFact : rien à envoyer** ;
+- une fois qu’il ne reste rien à envoyer ni à corriger, l’état **eFact** : **eFact : envoyé** avec la date du dernier envoi, ou **eFact : rien à envoyer** ;
 - des badges pour ce qui reste : **à envoyer**, **en attente** (la réponse de l’OA), **à corriger** (rejeté, à renvoyer) et **à pointer** — chacun ouvre les lots qui se trouvent derrière ;
 - des raccourcis : **Voir les factures**, **eFact** (les lots), **Cockpit eFact**.
+
+![Cartes des périodes de facturation de septembre, octobre et novembre, avec le bouton d'assurabilité, les badges à envoyer et à corriger et le raccourci eFact](../../../_images/periodes-cartes-mois.fr.webp)
 
 ## 2. Générer la période (Brouillon → Générée)
 
@@ -5358,6 +5386,8 @@ Des bandeaux bleus en haut de la période montrent ce qui passe d’un mois à l
 - **N prestation(s) prête(s)** — des prestations libérées que **Générer eFact** réclame dans l’envoi de ce mois.
 - **N prestation(s) de ce mois** … **réclamées par l’envoi d’une période ultérieure** — les prestations de ce mois qui sont parties plus tard, avec leurs propres dates de prestation.
 
+![Période de facturation avec ses bandeaux bleus de la liste d'attente, chacun avec un lien Les voir](../../../_images/attente-bandeaux-periode.fr.webp)
+
 Ces bandeaux sont une information, pas une tâche. Le travail se fait sur la liste d’attente : voir [Prestations en attente (liste d’attente eFact)](../efact-attente/).
 
 **Vérifier MDA** — une fois la période générée, le bouton **Vérifier MDA** envoie aux mutuelles une requête d’assurabilité par habitant de la période, en un lot groupé. C’est l’étape suivante tant qu’un habitant facturé à une mutuelle n’a pas de requête ; l’étape est franchie dès que toutes les requêtes sont **envoyées**, sans attendre les réponses. **Réessayer les MDA échoués** renvoie les requêtes tombées en erreur. Un habitant sans couverture valide ne peut pas être facturé en tiers payant.
@@ -5376,6 +5406,8 @@ Quand des prestations sont facturées sous une admission que l’organisme assur
 - Laissée cochée (**Retenir**), la prestation attend sur la liste d’attente et part dans un envoi ultérieur avec ses propres dates de prestation. Décochée, elle est réclamée tout de suite et votre décision est enregistrée avec votre nom et la date (filtre **Risque assumé** sur la liste d’attente).
 - **Tout retenir** et **Tout réclamer quand même** cochent ou décochent tout d’un coup.
 - **Confirmer et générer** applique vos choix et constitue les lots.
+
+![Fenêtre Prestations à risque de refus avec les interrupteurs Retenir, l'état de la demande d'accord, Tout retenir et Confirmer et générer](../../../_images/efact-prestations-risque-refus.fr.webp)
 
 Les habitants dont l’assurabilité (MDA) n’est pas confirmée sont retenus d’office à la génération (**En attente d’assurabilité (MDA)**), puis libérés lors d’une génération ultérieure une fois que la MDA confirme la couverture.
 
@@ -5406,6 +5438,8 @@ Avant qu’un lot ne parte, WideCare le passe au crible de tout ce qu’il peut 
 
 En l’ouvrant, une ligne par problème s’affiche, avec l’habitant concerné (ou *« (tout le lot) »*), une **Sévérité**, le rejet que renverrait l’organisme assureur, et une colonne **Que faire**.
 
+![Liste des contrôles avant envoi d'un envoi, un problème par ligne, avec son badge de gravité et ce qu'il faut faire](../../../_images/efact-controles-liste.fr.webp)
+
 | Sévérité | Signification |
 | --- | --- |
 | **Bloquant** | L’envoi est refusé, quel que soit l’environnement. |
@@ -5414,6 +5448,8 @@ En l’ouvrant, une ligne par problème s’affiche, avec l’habitant concerné
 | **Information** | Ni faux ni risqué : une décision déjà prise (prestations exclues, notes de crédit écartées), affichée pour qu’elle ne soit pas oubliée. |
 
 Le lot affiche aussi une **Chance de passer sans rejet**. Un contrôle bloquant la met à 0. Sinon, elle part de la façon dont vos vrais envois à cet organisme assureur se sont passés, et baisse pour chaque avertissement ; le détail en dessous montre chaque terme.
+
+![Envoi eFact prêt avec son bouton Contrôles et sa Chance de passer sans rejet](../../../_images/efact-controles-chance.fr.webp)
 
 Un envoi refusé, c’est la fonction qui marche
 
@@ -5462,6 +5498,8 @@ Le bouton **Envoyer** reste masqué tant que la couverture n’est pas **OK**. Q
 - **Mettre les non assurés sur la liste d’attente** — le geste plus étroit : seulement les prestations pour lesquelles la MDA a répondu *« non assuré »*.
 - **Refaire la MDA** (gestionnaires eHealth) — interroge à nouveau les organismes assureurs pour les habitants qui en ont besoin. Les demandes sont mises en file et envoyées une à une : un bandeau **Rafraîchissement de l’assurabilité en cours** compte les habitants encore en file. Cliquez sur **Actualiser** pour le mettre à jour, puis régénérez le message une fois la file vide.
 
+![Envoi eFact brouillon bloqué par un habitant non assuré, avec les boutons Retenir ce qui bloque l'envoi et Mettre les non-assurés en liste d'attente](../../../_images/efact-retenir-bloquant.fr.webp)
+
 Les prestations retenues partent avec un envoi ultérieur, avec leurs propres dates, une fois que l’organisme assureur a répondu — voir [Prestations en attente (liste d’attente eFact)](../efact-attente/).
 
 Les lots retenus d’avant la liste d’attente
@@ -5474,6 +5512,8 @@ Une fois un lot **Prêt** et ses contrôles propres, cliquez sur **Envoyer**. La
 
 - **Envoyer maintenant** — transmet tout de suite.
 - **Programmer l’envoi** — place le lot dans la file d’envoi avec une heure **Ne pas envoyer avant**. Plusieurs organismes assureurs ne traitent qu’aux heures de bureau : le lot part alors seul au premier passage de la file après cette heure (la file tourne toutes les 2 minutes).
+
+![Fenêtre Envoyer à l'OA avec Envoyer maintenant, Planifier l'envoi et l'heure Ne pas envoyer avant](../../../_images/efact-envoyer-oa.fr.webp)
 
 Un lot en file affiche **Annuler l’envoi programmé** pour le retirer de la file. Les filtres **En file d’envoi** et **Programmés pour plus tard** de la liste les retrouvent. Pour envoyer plusieurs lots d’un coup, sélectionnez-les dans la liste **Envois eFact** et cliquez sur **Générer + envoyer (groupé)** : le message de chaque lot en brouillon est généré, puis la même fenêtre demande maintenant ou plus tard. Depuis le **Cockpit eFact**, **Tout envoyer** fait de même pour chaque lot encore à envoyer.
 
@@ -5578,6 +5618,8 @@ La liste s’ouvre sur le filtre **Fils actifs**, qui replie les fils déjà rem
 
 Rien n’est supprimé. Passez au filtre **Remplacés / classés sans suite** pour les voir. La liste regroupe chaque fil sous son envoi d’origine et montre chaque renvoi juste en dessous ; sur un envoi, le bouton **Suivis** ouvre ses renvois et ses corrections.
 
+![Envoi rejeté en bloc avec son bouton Suivis, qui ouvre ses renvois et ses corrections](../../../_images/rejet-suivis.fr.webp)
+
 Sur chaque ligne refusée, un **code** et un **motif de rejet** en clair pointent la cause.
 
 ![Liste des lignes de lot eFact montrant les lignes rejetées avec leur code et leur motif de rejet](../../../_images/13-efact-lignes-rejetees.webp)
@@ -5603,9 +5645,13 @@ Quand le décompte ne refuse que certaines lignes, il n’y a **pas de second fi
 
 Sur l’envoi, **Mettre les services refusés en attente** confirme la remise et clôture l’envoi.
 
+![Envoi rejeté en partie avec le bouton Mettre les prestations refusées en liste d'attente et le total rejeté](../../../_images/rejet-partiel-liste-attente.fr.webp)
+
 ## Rejet global : retransmettre, libérer ou classer sans suite
 
 Un envoi refusé en entier vous laisse trois voies, et WideCare en garde la trace.
+
+![Envoi rejeté en bloc avec les boutons Retransmettre, Classer sans suite et Libérer les prestations, et la réponse 920099](../../../_images/rejet-global-trois-chemins.fr.webp)
 
 ### Retransmettre
 
@@ -5624,6 +5670,8 @@ Si la facturation a été **corrigée** depuis l’envoi — un séjour clôtur�
 Cochez « Cause du rejet résolue » avant l’envoi
 
 Renvoyer des lignes inchangées à un organisme assureur inchangé reproduit le même rejet et consomme un numéro d’envoi. Les contrôles avant envoi d’un renvoi affichent donc **Réintroduction de rejets non résolus** et **bloquent l’envoi** tant que vous n’avez pas coché **Cause du rejet résolue** sur l’envoi — une fois établi que la cause est corrigée, de votre côté ou de celui de l’organisme assureur. Quand le rejet ne portait que sur le montant et que chaque ligne refusée porte désormais un autre montant, le contrôle vous informe seulement.
+
+![Renvoi bloqué par le contrôle du rejet non résolu, avec son lien vers l'envoi rejeté et la case Cause du rejet résolue](../../../_images/rejet-renvoi-cause-resolue.fr.webp)
 
 ### Libérer les prestations
 
@@ -5762,7 +5810,11 @@ Un envoi n’est souvent qu’un maillon d’une chaîne : l’original, un renv
 - **Encaissé (fil)** — ce que les décomptes ont payé ;
 - **Restant dû (fil)** — ce qui est encore attendu.
 
+![Groupe Montants d'un envoi avec Facturé (fil), Encaissé (fil), Restant dû (fil) et le bouton pour classer le solde](../../../_images/paiement-fil-montants.fr.webp)
+
 Parfois le solde ne rentrera jamais parce qu’il n’a **jamais été dû** — typiquement, des jours facturés avant qu’une hospitalisation ou un congé soit encodé. Cliquez sur **Ce solde n’est pas dû — le classer sans suite** : l’assistant montre ce qui a été **Réclamé à l’OA**, ce qui a été **Encaissé** et ce qui reste **Encore à récupérer**. Saisissez le **Montant non dû** et un **Motif**, puis cliquez sur **Classer sans suite**. Rien de ce qui a été envoyé à l’OA n’est annulé : le fil cesse simplement d’annoncer une dette qui n’existe pas, et l’envoi affiche le montant **Classé sans suite (non dû)** avec son **Motif du classement**.
+
+![Fenêtre Classer sans suite avec ce qui a été réclamé, encaissé et reste à récupérer, le montant non dû, le motif et Classer sans suite](../../../_images/paiement-classer-solde.fr.webp)
 
 Un encart **Status** indique en un badge ce que le lot attend : *Awaiting OA response* (en attente de réponse), *Awaiting settlement (920900)* (en attente du décompte), *Complete* (terminé) ou *Rejected* (à corriger). Quand un lot est **settled**, le bouton **Close** (clôturer) permet de le classer définitivement.
 
@@ -5800,7 +5852,7 @@ Au-dessus des piles, des boutons ouvrent les **Lignes rejetées**, les envois **
 
 Trois piles répondent directement à la question du paiement.
 
-![Cockpit eFact avec les piles d'actions (À envoyer, En attente OA, À corriger, À pointer, Paiements OA en retard) et le tableau « Rejets par cause »](../../../_images/11-efact-cockpit.webp)
+![Cockpit eFact avec ses boutons du haut et ses piles d'actions, avec Tout envoyer, Voir les décomptes et les rejets par cause](../../../_images/paiement-cockpit.fr.webp)
 
 - **À pointer** — les envois avec un **montant accepté** dont la case **Payé** n’est pas encore cochée (décomptés, clôturés, ou la partie acceptée d’un rejet partiel). Le montant total attendu est affiché ; le bouton **Pointer les paiements** ouvre la liste. Un envoi quitte cette pile quand il devient **Payé** : de lui-même quand le décompte porte une vraie référence de paiement et un montant positif, sinon avec **Marquer payé**.
 - **Paiements OA en retard** — les envois **acceptés mais toujours impayés** dont l”**échéance de paiement OA est dépassée**. Voir la relance ci-dessous.
@@ -7656,7 +7708,7 @@ En Belgique
 
 L’onglet s’appelle **Facturation MR/MRS** et contient d’autres réglages : le **Journal INAMI**, l”**Agrément Cc** de l’établissement pour le forfait coma, et l”**Assigné de l’activité Katz** utilisé après une longue hospitalisation. Le certificat et les identifiants eHealth se règlent ailleurs. Voir [Réglages belges](../../belgique/reglages/) et [Réglages eHealth et eFact](../../belgique/reglages-ehealth/).
 
-## Facturation automatique
+## Périodes de facturation
 
 Ce bloc décide si les périodes ouvertes se tiennent à jour d’elles-mêmes, et comment un départ rend l’hébergement facturé d’avance. Les factures elles-mêmes sont toujours produites par le cycle mensuel (générer → facturer).
 
@@ -7664,6 +7716,8 @@ Ce bloc décide si les périodes ouvertes se tiennent à jour d’elles-mêmes, 
 | --- | --- | --- |
 | **Actualisation automatique de la facturation** | Maintient à jour chaque période ouverte dès que les données sous-jacentes changent : supplément, absence, fin de séjour, changement de chambre, changement de payeur, admission en cours de mois. | **Activé** — recommandé. |
 | **Hébergement facturé d’avance, au départ** | Comment reviennent les jours facturés d’avance après un départ : **Sur la facture du mois** (une ligne de remboursement sur la facture du mois du départ) ou **Notes de crédit tout de suite**. La fenêtre Terminer le séjour peut choisir autrement pour un seul départ. Voir [Départ et décès](../../facturation/depart-deces/). | **Sur la facture du mois** (par défaut) : un seul document pour le mois du départ. |
+
+![Les deux réglages du bloc : Actualisation automatique de la facturation et Hébergement facturé d'avance, au départ](../../_images/depart-reglage.fr.webp)
 
 L’actualisation automatique et le bouton Actualiser
 

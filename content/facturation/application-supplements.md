@@ -137,6 +137,8 @@ To set up their account:
    pedicure…).
 4. Save.
 
+![The user's Nursing Home block with Service Provider ticked and the Services they may record](../assets/screenshots/facturation/supplements-prestataire-utilisateur.webp)
+
 A service provider sees only their own services and the residents' names and
 rooms: not the catalog of the house, not what a colleague recorded, not the
 invoices. A service already covered by an active convention of the resident is
@@ -144,6 +146,8 @@ refused, as at the desk.
 
 In the **One-time supplements** list, the **Recorded in the field app** filter
 finds these lines, and **Recorded by** groups them by provider.
+
+![One-time supplements filtered on Recorded in the field app and grouped by Recorded by, one group per provider](../assets/screenshots/facturation/supplements-enregistres-terrain.webp)
 
 ## One-time and recurring supplements
 

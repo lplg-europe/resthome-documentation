@@ -39,6 +39,10 @@ list.
 - **eHealth → eFact → To Handle → Services on hold** — the whole list.
 - On the billing period, the blue banners (**N service(s) held back**…) and their
   **See them** link — see [Electronic invoicing (eFact)](efact.md).
+
+
+![Billing period with its blue waiting-list banners, each with a See them link](../../assets/screenshots/efact/attente-bandeaux-periode.webp)
+
 - On an envoi, the **Held back** and **On hold** buttons.
 - On the billing dashboard, the **Services on hold** figure of the **Insurer
   billing** card.
@@ -46,6 +50,9 @@ list.
 The list is grouped by approval and by status. Red rows are **To correct**,
 green rows are **Ready for the next envoi**, grey rows are already carried by
 an envoi or abandoned.
+
+![Services on hold list grouped by approval and status, with the hold reason, the status badges and the tick that releases a service](../../assets/screenshots/efact/attente-liste.webp)
+
 
 ## Why a service is on hold
 
@@ -89,6 +96,9 @@ accepted** and **Abandoned**.
    when the amount or the days change.
 5. Click **Ready for the next envoi**. A credit note and its re-invoice are
    released together.
+
+![Service refused by the insurer with What is blocking it, its hold reason, the Corrected claim block and Ready for the next envoi](../../assets/screenshots/efact/attente-liberer-service.webp)
+
 
 The next **Generate eFact** puts the service in the envoi of the month being
 generated, with its own service dates. On the period, the banner **N service(s)
@@ -139,6 +149,9 @@ service out of it:
    (**Awaiting an OA agreement**, **Data to check before claiming**, **Should
    not be claimed**, **Other reason**) and add a **Detail** for the next person.
 3. Click **Remove and hold**.
+
+![Remove services from the envoi window with the reason, the detail and Remove and hold](../../assets/screenshots/efact/attente-retirer-envoi.webp)
+
 
 The service goes to the waiting list as **Removed from the envoi**. On the
 envoi, the **Removed** button lists the services taken out; each row has a
