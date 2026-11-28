@@ -1677,7 +1677,7 @@ Le forfait de soins est le forfait de dépendance INAMI, fixé à partir de l’
 - [L’application Suppléments](application-supplements/) — saisir les suppléments habitant par habitant ou pour plusieurs à la fois.
 - [Refacturer une facture fournisseur](refacturation-fournisseur/) — répercuter la facture d’un fournisseur sur les habitants.
 - [Absences et hospitalisations](absences/) — règles de déduction d’absence et leur effet sur le mois.
-- [Départ et décès](depart-deces/) — arrêt de la facturation, note de crédit de l’hébergement prépayé.
+- [Départ et décès](depart-deces/) — arrêt de la facturation, restitution de l’hébergement facturé d’avance.
 - [Indexation des prix](indexation-des-prix/) — augmenter les prix à partir d’une date.
 - [Argent de poche](../argent-de-poche/) — l’argent détenu pour un habitant.
 - [Pont comptable](pont-comptable/) — envoyer les factures vers une comptabilité tenue ailleurs.
@@ -1729,6 +1729,10 @@ Sur la période, l”**état** est en haut (Brouillon → Généré → Facturé
 
 La période passe à l’état **Généré**.
 
+Les enveloppes de suppléments du mois
+
+Le 1er de chaque mois, WideCare ouvre l”[enveloppe de suppléments](../supplements/) du mois de chaque habitant admis, pour que les suppléments puissent être saisis dès le premier jour. Une enveloppe manquante s’ouvre avec **Créer les enveloppes suppléments (SO) manquantes** dans le menu engrenage de la période ; les habitants qui en ont déjà une sont ignorés.
+
 Un habitant sans séjour actif
 
 Si certains habitants n’ont aucun séjour actif couvrant le mois, la génération s’arrête et une fenêtre **Séjour actif manquant** les liste. Cliquez sur **Séjour ouvert** ou **Créer un séjour** sur une ligne pour corriger, puis cliquez à nouveau sur **Générer**. Vous pouvez aussi retirer ces habitants de la sélection.
@@ -1761,7 +1765,11 @@ Une ligne jaune
 
 Une ligne jaune signifie que le type de facture de l’habitant pour ce mois a changé après la construction des lignes. Ouvrez-la et cliquez sur **Appliquer le type de facture** : d’ici là, la période refuse de créer ses factures. Voir [Type de facture : anticipative ou à période échue](../type-de-facture/).
 
-Une erreur coûte moins cher à corriger maintenant : corrigez la source (séjour, absence, supplément), puis lancez **Actualiser** depuis le menu engrenage de la période. Avec l’actualisation automatique de la facturation activée, la plupart des changements atteignent la période d’eux-mêmes.
+Une erreur coûte moins cher à corriger maintenant : corrigez la source (séjour, absence, supplément), puis lancez **Actualiser** depuis le menu engrenage de la période. Pour un seul habitant, **Actualiser** se trouve aussi dans le menu engrenage (**Action**) de son détail **Facturation résident** : il refait uniquement ses lignes et sa facture brouillon. Avec l’actualisation automatique de la facturation activée, la plupart des changements atteignent la période d’eux-mêmes.
+
+Le mois d’un départ
+
+Pour un habitant facturé d’avance parti en cours de mois, la période peut montrer une ligne **Remboursement d’hébergement prépayé** : les jours déjà facturés après le départ, rendus. Voir [Départ et décès](../depart-deces/).
 
 En Belgique
 
@@ -1900,7 +1908,7 @@ Quand plus aucune facture n’est en brouillon, cliquez sur **Clôturer la péri
 
 En Belgique
 
-Avant la clôture, les lots eFact constitués à l’étape 3 — un par union de mutualités — sont envoyés au plus tard le **20 du mois suivant**, puis suivis — accusés de réception, décomptes, lignes rejetées à corriger et reliquats — dans le **Cockpit eFact**. Voir [Facturer un mois en Belgique](../../belgique/facturation/).
+Avant la clôture, les lots eFact constitués à l’étape 3 — un par union de mutualités — sont envoyés dès que le mois est facturé, puis suivis — accusés de réception, décomptes, prestations refusées remises sur la liste d’attente — dans le **Cockpit eFact**. Voir [Facturer un mois en Belgique](../../belgique/facturation/).
 
 ## Check-list express
 
@@ -2041,6 +2049,21 @@ Un supplément déjà couvert par une convention est ignoré
 
 Si l’un des habitants sélectionnés a déjà ce produit dans une **convention active**, la ligne n’est **pas** ajoutée pour lui (elle serait de toute façon écartée à la facturation) — les autres habitants la reçoivent normalement. Pour une saisie sur un seul habitant, WideCare bloque carrément l’ajout et vous invite à passer par la convention.
 
+## Les prestataires dans l’app terrain
+
+Une coiffeuse, un pédicure ou une manucure peut enregistrer elle-même les prestations qu’elle donne, sur un téléphone ou une tablette, dans l”[app WideCare](../../soins-mobile/). Chaque prestation est un supplément ponctuel sur l’enveloppe ouverte de l’habitant, exactement comme s’il était saisi au bureau.
+
+Pour configurer son compte :
+
+1. Ouvrez l’utilisateur dans **Paramètres → Utilisateurs et sociétés → Utilisateurs**.
+2. Dans le bloc **Maison de repos**, cochez **Prestataire**.
+3. Dans **Prestations**, choisissez les suppléments ponctuels qu’elle donne (coupe de cheveux, pédicure…).
+4. Enregistrez.
+
+Un prestataire ne voit que ses propres prestations et le nom et la chambre des habitants : ni le catalogue de la maison, ni ce qu’un collègue a enregistré, ni les factures. Une prestation déjà couverte par une convention active de l’habitant est refusée, comme au bureau.
+
+Dans la liste **Suppléments ponctuels**, le filtre **Enregistré dans l’app terrain** retrouve ces lignes, et **Enregistré par** les regroupe par prestataire.
+
 ## Suppléments ponctuels et récurrents
 
 L’application distingue les deux natures de suppléments déjà présentées dans [Les suppléments](../supplements/).
@@ -2094,7 +2117,7 @@ La barre de recherche filtre le catalogue par type de supplément.
 
 En Belgique
 
-Le catalogue comporte un champ **Code AVIQ** — le pseudo-code de déclaration du supplément. Selon sa catégorie de produit, un supplément est soit déclaré à la mutuelle dans l’eFact (enregistrement ET50), soit facturé uniquement sur la facture de l’habitant. Voir [Facturer un mois en Belgique](../../belgique/facturation/).
+Le catalogue comporte un champ **Pseudo-code** — le pseudo-code de déclaration du supplément. Selon sa catégorie de produit, un supplément est soit déclaré à la mutuelle dans l’eFact (enregistrement ET50), soit facturé uniquement sur la facture de l’habitant. Voir [Facturer un mois en Belgique](../../belgique/facturation/).
 
 ## Le reporting
 
@@ -2246,7 +2269,7 @@ Le lit est conservé et l’habitant revient : enregistrez une [absence](../abse
 ## Ce que WideCare fait automatiquement
 
 - **Arrêt de la facturation** à la bonne date : plus rien n’est facturé après la sortie.
-- **Note de crédit pour l’hébergement payé d’avance** : pour un habitant facturé **un mois à l’avance**, s’il part en cours d’un mois déjà facturé, WideCare **prépare une note de crédit** pour les jours non occupés.
+- **Hébergement facturé d’avance rendu** : pour un habitant facturé **un mois à l’avance**, les jours après le départ sont rendus (voir plus bas).
 - **Suppléments** : les suppléments récurrents ne sont pas non plus facturés après la date de départ. L’habitant reste dans l”[application Suppléments](../application-supplements/) jusqu’à ce que le mois de son départ soit facturé, pour que les derniers suppléments ponctuels puissent encore être saisis.
 
 En Belgique
@@ -2255,7 +2278,24 @@ La clôture prépare aussi la notification de sortie Annexe 11 vers la mutuelle,
 
 Facturation anticipative, en clair
 
-L’hébergement d’un mois est facturé **le mois précédent**. C’est pourquoi un départ en cours de mois donne lieu à un **remboursement** (note de crédit) : il avait été facturé d’avance, il est régularisé au départ. Le forfait de soins et les suppléments, eux, sont facturés sur le mois réellement presté. Voir [Type de facture : anticipative ou à période échue](../type-de-facture/).
+L’hébergement d’un mois est facturé **le mois précédent**. C’est pourquoi un départ en cours de mois donne lieu à un **remboursement** : il avait été facturé d’avance, il est rendu au départ. Le forfait de soins et les suppléments, eux, sont facturés sur le mois réellement presté. Voir [Type de facture : anticipative ou à période échue](../type-de-facture/).
+
+## L’hébergement facturé d’avance
+
+Le réglage **Hébergement facturé d’avance, au départ** (Paramètres → Facturation) choisit comment reviennent les jours déjà facturés après le départ :
+
+- **Sur la facture du mois** (par défaut) : rien n’est créé au départ. Le mois du départ montre une ligne **Remboursement d’hébergement prépayé** dans le détail de l’habitant (quantité = les jours, au prix journalier facturé en négatif), à côté des suppléments du mois. Un seul document pour le mois : s’il passe sous zéro, il devient une **note de crédit**.
+- **Notes de crédit tout de suite** : la clôture du séjour crée les notes de crédit pour les jours rendus, une par facture qui les a facturés.
+
+La fenêtre **Terminer le séjour** propose le même choix pour un seul départ.
+
+Quand le mois ne peut plus recevoir le remboursement
+
+Si le mois du départ est déjà clôturé, ou si la facture de l’habitant pour ce mois est déjà comptabilisée, WideCare passe aux **notes de crédit tout de suite** et le dit dans le chatter du séjour.
+
+Date de départ déplacée ou annulée
+
+Déplacez la date de départ ou cliquez sur **Annuler la fin de séjour (rouvrir)** : les lignes de remboursement et les notes de crédit brouillons après l’ancienne date sont retirées, et la prochaine actualisation les refait à partir de la nouvelle date. Rien de comptabilisé n’est touché.
 
 ## Réouvrir un séjour clôturé par erreur
 
@@ -2264,6 +2304,14 @@ Si vous avez clôturé un séjour par erreur, cliquez sur **Annuler la fin de s�
 Si le mois est déjà comptabilisé
 
 Une facture comptabilisée n’est jamais réécrite. La période de facturation affiche **Corrections en attente** : cliquez sur **Actualiser** pour créer la facture complémentaire ou la note de crédit. Les autres habitants ne sont pas touchés.
+
+Facturation partagée
+
+Quand la part de l’habitant est [partagée entre des débiteurs](../../facturation-partagee/), l’hébergement rendu va aux débiteurs, jamais à l’habitant : chacun récupère au prorata de ce qui lui a été facturé pour le mois, sur son propre document. Voir [Les documents produits](../../facturation-partagee/factures/).
+
+Décès avant l’admission effective
+
+Quand un séjour confirmé est clôturé par un décès avant que l’habitant ait été réellement admis, la chambre réservée est facturée jusqu’au décès, mais ni le forfait de soins ni les ristournes qui l’accompagnent. Si une date d’admission est saisie ensuite, le forfait de soins est facturé à partir de cette date.
 
 ## Pour aller plus loin
 
@@ -2410,6 +2458,10 @@ En Belgique
 
 Le forfait INAMI part à la mutuelle par eFact et n’est jamais partagé. Un CPAS qui paie une partie de la part habitant s’ajoute ici comme débiteur. Voir [Facturer un mois en Belgique](../belgique/facturation/) et [La prise en charge CPAS](../belgique/cpas/).
 
+En résidence-services
+
+Une résidence-services partage de la même façon : chaque mois du contrat, et le mois d’entrée facturé d’avance à l’emménagement, donnent un décompte plus une facture par débiteur. Voir [Facturer une résidence](../residences-services/facturation/).
+
 ## Deux façons de répartir
 
 - **En pourcentage** — chaque débiteur a une part ; le total doit faire **exactement 100 %**. Un message indique ce qu’il **reste à répartir**.
@@ -2421,8 +2473,8 @@ Les montants fixes sont facturés d’abord. Si la part habitant est **plus peti
 
 ## Pour continuer
 
-- [Mettre en place une répartition](configuration/) — les réglages, les débiteurs, l’admission.
-- [Les documents produits](factures/) — le décompte, les factures, le PDF.
+- [Mettre en place une répartition](configuration/) — les réglages, les débiteurs, l’admission, un débiteur qui arrête de payer.
+- [Les documents produits](factures/) — le décompte, les factures, le PDF, l’argent rendu.
 - [Type de facture](../facturation/type-de-facture/) — passer à la facturation partagée ou la quitter en cours de séjour, ou pour un seul mois.
 - [Réglages de facturation](../configuration/reglages-facturation/) — activer la facturation partagée.
 
@@ -2439,17 +2491,19 @@ Dans les [réglages de facturation](../../configuration/reglages-facturation/), 
 
 1. Cochez **Facturation partagée (débiteurs alimentaires)**. La fonctionnalité de facturation partagée est installée.
 2. Remplissez **Journal de facturation partagée** — un journal à lui, distinct du journal habitant.
-3. Remplissez **Compte d’attente de facturation partagée** — le compte qui porte le décompte habitant.
+3. Remplissez **Compte d’attente de facturation partagée** — le compte qui porte le décompte habitant. Ce doit être un compte de **bilan** (499xxx), jamais un compte de produits.
 
 Obligatoire avant toute génération
 
-Sans ces deux réglages, la génération des factures partagées s’arrête **avant** de toucher à quoi que ce soit. Rien n’est produit, rien n’est supprimé.
+Sans ces deux réglages, la génération des factures partagées s’arrête **avant** de toucher à quoi que ce soit. Rien n’est produit, rien n’est supprimé. La génération s’arrête aussi quand le compte d’attente n’est pas un compte de bilan, et dit quel compte remplacer.
+
+Le **Journal de facturation partagée** doit être différent du **Journal résident** : enregistrer les réglages avec le même journal aux deux endroits est refusé. Seul le décompte habitant va dans le journal de facturation partagée ; les factures des débiteurs restent dans le journal résident.
 
 ## 2. Les débiteurs sur l’habitant
 
 1. Ouvrez le contact de l’habitant : le lien **Contact** sous son nom.
 2. En haut du formulaire, réglez le **Type de facture** sur **Facturation partagée anticipative** ou **Facturation partagée période échue**, selon que le mois est facturé d’avance ou à période échue. Voir [Type de facture](../../facturation/type-de-facture/).
-3. Dans l’onglet **Facturation**, remplissez la liste **Partenaires de facturation partagée** : le **Débiteur**, le **Type d’intervention** (**Pourcentage**, **Montant fixe** ou **Variable**), et le **% facturé** ou le **Montant fixe**.
+3. Dans l’onglet **Facturation**, remplissez la liste **Partenaires de facturation partagée** : le **Débiteur**, le **Type d’intervention** (**Pourcentage**, **Montant fixe** ou **Variable**), et le **% facturé** ou le **Montant fixe**. **Début de participation** et **Fin de participation** restent vides pour un débiteur qui participe dès le début et jusqu’à nouvel ordre.
 4. Enregistrez.
 
 Tant que les pourcentages n’atteignent pas 100, une ligne rouge **Reste à répartir** montre ce qui reste. L’ordre des lignes compte : la **dernière** ligne absorbe l’arrondi.
@@ -2458,11 +2512,14 @@ Avec des montants fixes, ceux-ci sont facturés d’abord et le débiteur **Vari
 
 Les pourcentages s’équilibrent seuls
 
-À l’enregistrement, les lignes laissées à zéro se partagent le reste ; sinon la dernière ligne non touchée absorbe la différence. Supprimer une ligne libère sa part vers la dernière. Les montants fixes ne sont jamais rééquilibrés automatiquement.
+À l’enregistrement, les lignes laissées à zéro se partagent le reste ; sinon la dernière ligne non touchée absorbe la différence. Supprimer la ligne d’un débiteur jamais facturé libère sa part vers la dernière. Les montants fixes ne sont jamais rééquilibrés automatiquement.
 
 Quelques règles à connaître :
 
-- un habitant ne peut pas être son propre débiteur, et chaque débiteur n’apparaît qu’une fois ;
+- un habitant ne peut pas être son propre débiteur ;
+- un débiteur n’apparaît qu’une fois sur les mêmes jours : le même débiteur peut revenir sur une ligne ultérieure, une fois que la ligne précédente a une **Fin de participation** ;
+- un débiteur déjà facturé pour l’habitant **ne peut pas être supprimé** : mettez plutôt une **Fin de participation** (voir plus bas) ;
+- avec des dates, les parts doivent faire le compte sur chaque tranche de jours : le message donne le jour à partir duquel elles ne le font plus ;
 - un montant fixe doit être positif ;
 - **un débiteur archivé bloque la génération**, en nommant la personne concernée ;
 - un habitant en facturation partagée **sans aucun débiteur** est refusé.
@@ -2473,10 +2530,35 @@ L’[assistant d’admission](../../admissions/admettre/) porte la même liste :
 
 ## 4. Quand les débiteurs ou le type changent
 
-- **Un séjour en cours suit les débiteurs de l’habitant.** Un débiteur ajouté, modifié ou retiré s’applique dès la prochaine génération d’un mois pas encore facturé. Le formulaire du séjour montre la même liste **Partenaires de facturation partagée** et permet de la modifier : le changement est écrit sur l’habitant.
+- **Un séjour en cours suit les débiteurs de l’habitant.** Un débiteur ajouté, modifié ou doté d’une date de fin s’applique dès la prochaine génération d’un mois pas encore facturé. Les documents brouillons sont refaits ; un document comptabilisé ne change jamais. Le formulaire du séjour montre la même liste **Partenaires de facturation partagée** et permet de la modifier : le changement est écrit sur l’habitant.
+- **Quels débiteurs se partagent un mois.** Un mois est partagé entre les débiteurs qui participent le **premier jour du mois dont il facture la chambre**. Pour un habitant facturé d’avance, la période d’octobre facture la chambre de novembre : les débiteurs qui participent le 1er novembre se la partagent. À période échue, la période d’octobre est partagée par les débiteurs qui participent le 1er octobre. La facture d’admission suit les débiteurs de son premier jour facturé.
 - **Un séjour terminé garde ses débiteurs.** Ses **Partenaires de facturation partagée tels que facturés** restent tels quels, de sorte qu’un mois régénéré plus tard est réparti comme il a été facturé.
 - **Pour un seul mois**, ouvrez le détail de l’habitant dans la période de facturation : **Débiteurs alimentaires (cette période)** choisit parmi les débiteurs de l’habitant, ceux du séjour par défaut, et vérifie que les parts s’additionnent toujours.
 - **Changer le type de facture** (vers ou depuis la facturation partagée, ou d’avance ↔ à période échue) s’applique à partir d’aujourd’hui au séjour en cours. Voir [Type de facture](../../facturation/type-de-facture/).
+
+## 5. Retirer un débiteur du partage
+
+Un débiteur qui arrête de payer garde sa ligne : elle dit quels mois il a payés, et donc qui est remboursé si un mois est rendu plus tard.
+
+1. Ouvrez le contact de l’habitant, onglet **Facturation**, liste **Partenaires de facturation partagée**.
+2. Sur la ligne du débiteur, remplissez **Fin de participation** : son dernier jour.
+3. Enregistrez.
+
+Avec des pourcentages, les autres débiteurs reprennent la part libérée dès le lendemain. Une ligne qui couvre aussi des jours antérieurs garde sa part pour ceux-ci : elle se termine le même jour, et une copie prend la nouvelle part dès le lendemain. Par exemple, avec un fils et une fille à 50 % chacun, une **Fin de participation** au 30 novembre pour la fille donne :
+
+| Débiteur | Invoice % | Début de participation | Fin de participation |
+| --- | --- | --- | --- |
+| Fils | 50 |  | 30/11 |
+| Fille | 50 |  | 30/11 |
+| Fils | 100 | 01/12 |  |
+
+Avec des montants fixes, rien n’est rééquilibré : ajustez les parts vous-même, avec des dates, pour que chaque tranche de jours garde son débiteur variable.
+
+Débiteur retiré par erreur
+
+Supprimez la ligne ajoutée par la date de fin (**Fils 100 % dès le 01/12** dans l’exemple) et effacez les deux **Fin de participation**, dans le même enregistrement. La ligne ajoutée peut être supprimée tant qu’aucune facture de ce débiteur pour ces mois n’est comptabilisée.
+
+Un nouveau débiteur qui arrive plus tard reçoit une ligne avec un **Début de participation**.
 
 ## Pour continuer
 
@@ -2525,7 +2607,32 @@ L’onglet **Factures** de la période liste le décompte et la facture de chaqu
 
 - **La facture d’admission** — le premier hébergement d’un séjour, facturé à l’admission, produit lui aussi un décompte et une facture par débiteur.
 - **Le mois de bascule** — quand un habitant passe à la facturation partagée anticipative en cours de séjour, le rattrapage du mois de bascule est un décompte plus une facture par débiteur, libellés comme mois de bascule.
-- **Une facture d’admission comptabilisée à ajuster** — quand le type de facture change après la comptabilisation de la facture d’admission, l’ajustement se règle avec chaque débiteur qui a été facturé. Voir [Type de facture](../../facturation/type-de-facture/).
+- **Une facture d’admission comptabilisée à ajuster** — quand le type de facture change après la comptabilisation de la facture d’admission, l’ajustement se règle avec chaque débiteur qui a été facturé. Quand un changement de chambre modifie le prix du mois d’admission après comptabilisation, la différence est partagée entre les débiteurs qui participent à son premier jour, une facture complémentaire ou une note de crédit en brouillon pour chacun. Changer les débiteurs n’ajuste jamais une facture d’admission comptabilisée. Voir [Type de facture](../../facturation/type-de-facture/).
+
+## L’argent rendu
+
+Ce qu’un mois rend est partagé selon la **participation** : chaque débiteur récupère au prorata de ce qui lui a été facturé, quelle que soit la règle de partage (pourcentages, montant fixe plus variable, parts modifiées depuis).
+
+### L’hébergement facturé d’avance, au départ
+
+La manière dont les jours après un départ reviennent dépend du réglage décrit dans [Départ et décès](../../facturation/depart-deces/) :
+
+- **Sur la facture du mois** (par défaut) : la ligne **Remboursement d’hébergement prépayé** va sur le décompte du mois du départ comme toute autre ligne, et chaque débiteur en reçoit sa part dans son document du mois.
+- **Notes de crédit tout de suite** : la clôture du séjour prépare **une note de crédit par débiteur**, liée à sa facture. Une notification **Notes de crédit préparées** les liste, et le fil du séjour dit qui reçoit quoi. Vérifiez-les et comptabilisez-les.
+
+Exemple : un montant fixe de 1 500,00 € et un débiteur variable qui paie 1 050,00 € sur un mois de 2 550,00 €. L’habitant décède le 16 : 14 jours, 1 190,00 €, sont rendus. Le débiteur fixe reçoit 700,00 € (58,82 %), le débiteur variable 490,00 € (41,18 %). Chaque ligne de note de crédit indique **Montant total : … — votre part : x %**, avec la facture du débiteur à laquelle elle se rapporte.
+
+Une note de crédit déjà faite à la main pour un débiteur ne compte que pour ce débiteur : elle ne réduit jamais ce qu’un autre débiteur récupère.
+
+### Les crédits du mois
+
+Les lignes négatives d’un décompte — hébergement rendu, une ristourne, une réduction d’absence — sont partagées selon la participation au dernier décompte qui a facturé l’hébergement, jamais selon la règle du montant fixe. Les charges du mois gardent la règle de partage. Le document du débiteur le dit dans sa note : **Montants rendus : x %, votre participation à** le décompte concerné.
+
+Un débiteur retiré du partage (avec une **Fin de participation**) qui a payé le mois rendu reçoit quand même sa part de ces crédits, sur une note de crédit à lui, et rien des charges du mois.
+
+### Un mois qui ne fait que rendre
+
+Quand le total du mois est sous zéro, le décompte devient une **note de crédit à 0,00 €**. Ses déductions sont sous une section **Notes de crédit des débiteurs**, une ligne **Note de crédit — débiteur (x %)** par débiteur, et chaque débiteur reçoit une note de crédit pour sa part. Sur le PDF du débiteur, la page **Facture du résident** montre le mois tel qu’il se lit : les jours rendus sont des montants négatifs.
 
 ## Les arrondis
 
@@ -4606,7 +4713,7 @@ Dans une maison de repos belge (**MR** ou **MRS**), chaque mois est facturé en 
 - la **part mutuelle** — le **[forfait INAMI de dépendance](../forfait-inami/)**, pris en charge à 100 % par la mutuelle (tiers payant) et envoyé électroniquement via **[eFact](../ehealth/efact/)** ;
 - la **part habitant** — hébergement, suppléments et conventions de suppléments, prestations de soins, médicaments, ajustés selon les absences → factures classiques, à l’habitant, à sa famille ou à un [CPAS](../cpas/).
 
-Le forfait est facturé sous des **pseudo-codes**, et non selon une liste de prix propre : le forfait de soins porte son **pseudo-code AViQ** (par exemple **770501** pour la catégorie **O**), et le même code figure sur la [note de frais (Annexe 12)](../note-de-frais-annexe12/). Le montant est **le même pour toutes les catégories Katz** aux tarifs AViQ ; la catégorie déclare le profil de dépendance à la mutuelle. Détails et tarifs : [Le forfait INAMI (dépendance)](../forfait-inami/).
+Le forfait est facturé sous des **pseudo-codes**, et non selon une liste de prix propre : l’eFact envoie le forfait de soins sous son pseudo-code — par exemple **123015** pour la catégorie **O** en MR, tandis que la série MRS commence à **120016** (catégorie **B**). Le produit le porte dans son champ **Pseudo-code**. La [note de frais (Annexe 12)](../note-de-frais-annexe12/) imprime à la place le numéro de nomenclature INAMI (**770501** pour la catégorie **O**, jusqu’à **770545** pour **Cd**). Le montant est **le même pour toutes les catégories Katz** aux tarifs AViQ ; la catégorie déclare le profil de dépendance à la mutuelle. Détails et tarifs : [Le forfait INAMI (dépendance)](../forfait-inami/).
 
 MR et MRS
 
@@ -4616,13 +4723,13 @@ En Belgique, les secteurs pour lesquels une maison est agréée sont la **MR** (
 
 Le guide commun [Facturer un mois, pas à pas](../../facturation/facturer-un-mois/) donne l’enchaînement commun à tous les pays. En Belgique, il s’enrichit de ses étapes eHealth :
 
-1. **Ouvrez la période** dans **Facturation → Facturation → Périodes → Périodes de facturation**.
+1. **Ouvrez la période** dans **Facturation → Facturation → Périodes → Périodes de facturation**. Le 1er de chaque mois, WideCare crée la période du mois précédent si elle manque et, tant qu’elle n’a aucun lot eFact, donne aux gestionnaires eHealth une tâche **eFact : facturer …** sur cette période.
 2. **Générer** — dans la fenêtre **Générer la facturation**, **Charger MDA Succès** (et **Charger MDA en attente**) préremplissent les habitants dont l’assurabilité a déjà été vérifiée, par exemple par un lot MDA lancé en début de mois. Le forfait est calculé sur les jours de présence de la **période d’intervention INAMI**, avec la catégorie Katz facturée. La période passe à l’état **Généré**. Un habitant sans Katz validée ne reçoit aucun forfait : sa ligne affiche **Pas de Katz**, et le fil vous demande de valider sa Katz et de régénérer.
 3. **Vérifiez l’assurabilité** — cliquez sur **Vérifier MDA** : une requête par habitant de la période, envoyée en un lot groupé. L’étape est franchie dès que chaque habitant facturé à une mutuelle a une requête — les réponses peuvent arriver plus tard. Corrigez les cas signalés (mauvaise mutuelle, perte d’assurabilité) ; **Réessayer les MDA échoués** renvoie les requêtes tombées en erreur. Voir [Assurabilité (MDA)](../ehealth/mda/).
-4. **Générer eFact** — dans la fenêtre **Générer les envois eFact**, cliquez sur **Générer les envois** : WideCare constitue les **lots** eFact à partir des lignes mutuelle de la période, regroupés **par union** de mutuelles. Un habitant sans évaluation Katz bloque cette étape. Les habitants laissés hors de l’eFact — sans NISS, sans mutuelle, sans journée facturable — sont nommés avec le motif et le montant, pour que personne ne disparaisse en silence.
+4. **Générer eFact** — dans la fenêtre **Générer les envois eFact**, cliquez sur **Générer les envois** : WideCare constitue les **lots** eFact à partir des lignes mutuelle de la période, regroupés **par union** de mutuelles. Un habitant sans évaluation Katz bloque cette étape. Si des prestations sont facturées sous une admission que l’organisme assureur n’a pas encore confirmée, la fenêtre **Prestations à risque de refus** demande d’abord s’il faut les retenir ou les réclamer quand même. Les habitants laissés hors de l’eFact — sans NISS, sans mutuelle, sans journée facturable — sont nommés avec le motif et le montant, pour que personne ne disparaisse en silence.
 5. **Créer les factures** — la part habitant devient des factures en **brouillon** ; vérifiez-les, puis cliquez sur **Confirmer**. La période passe à l’état **Facturé**.
 6. **Envoyez** — ouvrez **eHealth → eFact → À traiter → Cockpit** (ou les lots) et cliquez sur **Tout envoyer**, ou envoyez lot par lot. Les envois partent vers les organismes assureurs via le réseau eHealth.
-7. **Suivez les réponses** — cliquez sur **Récupérer les réponses** pour rapatrier les accusés de réception et les décomptes. Chaque lot passe par **Envoyé → Accusé reçu → Accepté / Rejeté**. En cas de **rejet**, corrigez la cause (assurabilité, dates, montants) et **renvoyez**.
+7. **Suivez les réponses** — cliquez sur **Récupérer les réponses** pour rapatrier les accusés de réception et les décomptes. Chaque lot passe par **Envoyé (plateforme) → Transmis à l’OA → Accusé reçu (OA) → Décompté**, ou **Rejet partiel** / **Rejeté**. Un lot rejeté est corrigé, puis renvoyé avec **Retransmettre** ; les prestations refusées dans un rejet partiel vont sur la liste d’attente et partent corrigées avec le prochain envoi.
 8. **Clôturer la période** — possible dès qu’aucune facture n’est plus en brouillon, que chaque lot a abouti à un résultat définitif, qu’aucune ligne mutuelle n’est hors lot et que chaque prestation refusée par l’organisme assureur a été corrigée.
 9. **Imprimez les notes de frais** — [Annexe 12](../note-de-frais-annexe12/), individuelle et récapitulative, une fois le mois facturé.
 
@@ -4658,13 +4765,17 @@ La catégorie Katz facturée est le profil déclaré à la mutuelle avec le forf
 
 **Générer eFact** constitue un lot par organisme assureur (par union de mutualités), juste après le MDA et avant les factures. Contrôlez-les, puis envoyez-les. Chaque lot passe ensuite par un **accusé de réception** et un **décompte** :
 
-- **lignes rejetées** — corrigez la cause et émettez un reliquat ;
+- **lignes rejetées** — mettez-les sur la liste d’attente (**Mettre les services refusés en attente**), corrigez-les, et elles partent avec le prochain envoi ;
 - **lot rejeté** — un problème de format, à faire remonter ;
 - **décompte** — vérifiez le montant payé au regard du montant accepté.
 
 Le **cockpit eFact** rassemble tout ce qui reste à faire en piles : à envoyer, en attente OA, à corriger, à pointer, paiements en retard.
 
-→ [Rejets eFact](../ehealth/efact-rejets/) · [Décomptes et paiements](../ehealth/efact-paiements/)
+### Un envoi par mois, et la liste d’attente
+
+Un organisme assureur accepte **un envoi par mois** d’une maison de repos. Il n’y a plus de lot séparé de reliquat ou de note de crédit : une prestation qui ne peut pas partir avec son mois — en attente d’un accord de l’OA ou d’une réponse MDA, retirée à la main, refusée par l’organisme assureur, ou une note de crédit à envoyer — attend dans **eHealth → eFact → À traiter → Prestations en attente**. Une fois sa cause traitée (**Prêt pour l’envoi suivant**), le prochain **Générer eFact** la réclame, avec ses propres dates de prestation. Les bandeaux bleus de la période (**N prestation(s) retenue(s)**, **N prestation(s) d’un mois antérieur**…) montrent ce qui passe d’un mois à l’autre.
+
+→ [Rejets eFact](../ehealth/efact-rejets/) · [Décomptes et paiements](../ehealth/efact-paiements/) · [Prestations en attente (liste d’attente eFact)](../ehealth/efact-attente/)
 
 ### Quand envoyer
 
@@ -4676,6 +4787,7 @@ L’ancienne échéance d’envoi — le 20 du mois suivant — a été **suppri
 | **Katz** | le compteur **Katz à faire** est vide |
 | **eFact** | les lots sont envoyés |
 | **Suivre** | les piles du **cockpit eFact** sont vides |
+| **Liste d’attente** | plus rien n’est **À corriger** dans **Prestations en attente** |
 
 ## Absences et hospitalisations vues par l’INAMI
 
@@ -4690,13 +4802,15 @@ La page commune [Absences et hospitalisations](../../facturation/absences/) expl
 
 WideCare crée ces notifications **au moment où vous enregistrez l’absence et le retour** ; il ne vous reste qu’à les vérifier et à les envoyer. Supprimer une absence encodée par erreur les retire, tant que la mutuelle ne les a pas validées.
 
+**Le contrôle du forfait perdu.** Chaque jour, WideCare recherche les absences de plus de 72 heures qu’aucun accord ne couvre. Chacune reçoit une tâche **Forfait en danger : envoyez l’Annexe 11** sur l’absence, pour que la notification de sortie parte avant que le forfait soit perdu. La tâche est retirée une fois le mois décompté, ou quand l’habitant fréquente un centre de soins de jour (aucune Annexe 11 de maison de repos n’est alors due).
+
 → [Accords (eAgreement)](../ehealth/eagreement/) · [Vacances collectives](../ehealth/vacances-collectives/)
 
 ## Départ et décès
 
 La clôture d’un séjour (voir [Départ et décès](../../facturation/depart-deces/)) prépare la notification de sortie **Annexe 11** vers la mutuelle.
 
-Contrairement à l’hébergement, le forfait INAMI est facturé sur le **mois réellement presté** : il s’arrête à la fin de l’intervention INAMI. Si un habitant part ou décède pendant un mois déjà facturé, l’autocontrôle signale le forfait déclaré en trop et WideCare prépare la note de crédit ou le reliquat, ainsi qu’un lot correctif côté mutuelle si nécessaire. L”[Annexe 12](../note-de-frais-annexe12/) reflète les jours de présence réels.
+Contrairement à l’hébergement, le forfait INAMI est facturé sur le **mois réellement presté** : il s’arrête à la fin de l’intervention INAMI. Si un habitant part ou décède pendant un mois déjà facturé, le bandeau **Corrections en attente** de la période signale le forfait déclaré en trop. Côté habitant, **Actualiser** crée le document correctif ; côté mutuelle, **Préparer les notes de crédit dues** place les notes de crédit sur la liste d’attente eFact, et elles partent avec le prochain envoi ordinaire. L”[Annexe 12](../note-de-frais-annexe12/) reflète les jours de présence réels.
 
 → [Accords (eAgreement)](../ehealth/eagreement/) · [Facturation électronique (eFact)](../ehealth/efact/)
 
@@ -4753,15 +4867,19 @@ Cette page explique la chaîne complète : **évaluation Katz → catégorie →
 
 L”[évaluation Katz](../katz/) cote les six activités de la vie quotidienne (se laver, s’habiller, transfert, aller à la toilette, continence, manger) et l’orientation dans le temps et l’espace de **1** (autonome) à **4** (totalement dépendant). À partir de ces cotations, WideCare calcule une **catégorie de dépendance**, qui est **déclarée à la mutuelle** :
 
-| Catégorie | Dépendance | Forfait INAMI |
-| --- | --- | --- |
-| **O** | Autonome | Oui (pseudo-code 770501) |
-| **A** | Légère | Oui |
-| **B** | Moyenne | Oui |
-| **C** | Forte | Oui |
-| **Cd** | Forte, avec désorientation / démence | Oui |
-| **D** | Démence (diagnostic spécialisé) | Oui |
-| **Ccoma** | Comateux | Uniquement avec l”**agrément Cc** — voir [Réglages belges](../reglages/) |
+| Catégorie | Dépendance | Forfait INAMI | Pseudo-code eFact MR | Pseudo-code eFact MRS |
+| --- | --- | --- | --- | --- |
+| **O** | Autonome | Oui | 123015 | — |
+| **A** | Légère | Oui | 123037 | — |
+| **B** | Moyenne | Oui | 123059 | 120016 |
+| **C** | Forte | Oui | 123074 | 120038 |
+| **Cd** | Forte, avec désorientation / démence | Oui | 123096 | 120053 |
+| **D** | Démence (diagnostic spécialisé) | Oui | 123457 | — |
+| **Ccoma** | Comateux | Uniquement avec l”**agrément Cc** — voir [Réglages belges](../reglages/) | — | — |
+
+Pseudo-code et code de nomenclature INAMI
+
+eFact envoie le forfait sous son **pseudo-code**, affiché dans la colonne **Pseudo-code (Z4)** des lignes de facturation d’un habitant dans la période. Un court séjour a sa propre série. Le **Code INAMI** d’une ligne de facturation (770501 pour la catégorie O jusqu’à 770545 pour Cd) est le numéro de nomenclature INAMI du forfait (Annexe 12) : ce n’est pas ce qu’eFact envoie.
 
 Le montant est le même pour toutes les catégories
 
@@ -4944,7 +5062,7 @@ Si les codes bénéficiaire reviennent à zéro (assuré mais cotisations impay�
 
 À vérifier
 
-- L’habitant a un **NISS** valide.
+- L’habitant a un **NISS** valide — ou, à défaut, son **Code affilié mutuelle** (numéro d’inscription auprès de la mutuelle).
 - Le **numéro INAMI** de l’établissement est configuré.
 - Le **certificat eHealth** est actif.
 
@@ -4954,15 +5072,23 @@ WideCare applique aussi des règles de période automatiques : la fin doit être
 
 ## Contrôle individuel
 
-1. Sur la fiche de l’habitant, cliquez sur **Vérifier Assurabilité** (affiché dès que le NISS est renseigné) — ou créez une **requête MDA** dans **eHealth → Assurabilité → Requêtes MDA** (habitant, NISS prérempli, période = le mois en cours par défaut).
+1. Sur la fiche de l’habitant, cliquez sur **Vérifier Assurabilité** (affiché dès que le NISS ou le **Code affilié mutuelle** est rempli) — ou créez une **Demande MDA** dans **eHealth → Assurabilité → Requêtes MDA** (habitant, NISS pré-rempli, période = le mois en cours par défaut).
 2. Dans la fenêtre **Vérifier Assurabilité**, contrôlez la période et cliquez sur **Vérifier** (sur une requête : **Envoyer (Sync)**). L’envoi est **immédiat** et la réponse revient tout de suite.
 3. Consultez le résumé et les périodes d’assurabilité ; **Voir requête MDA** ouvre la requête complète.
 
 ![Demande MDA aboutie, onglet Assurabilité : trois périodes de couverture avec leurs codes CT1/CT2 et le code de la mutuelle](../../../_images/21-mda-reponse.webp)
 
+Sans le NISS
+
+Une mutuelle ne communique parfois que le numéro d’inscription — pour des bénéficiaires de test, par exemple. Saisissez-le dans **Code affilié mutuelle** et cliquez sur **Vérifier Assurabilité** : quand aucune mutuelle n’est choisie sur la fiche, WideCare interroge les unions nationales l’une après l’autre. Le NISS renvoyé par la mutuelle est écrit sur la fiche — sauf si une autre fiche le porte déjà, auquel cas le fil le signale et rien n’est écrit.
+
 Un seul MDA par habitant et par période
 
 Refaire un contrôle pour le même habitant et la même période **réutilise** la requête existante — pas de doublon.
+
+### Hospitalisation signalée par la mutuelle
+
+Dans la fenêtre **Vérifier Assurabilité**, cochez **Hospitalisation** parmi les données à demander. Quand la mutuelle signale un séjour à l’hôpital, **Créer absence facturation** ouvre une nouvelle absence pour hospitalisation de l’habitant, pré-remplie avec la date d’admission et l’hôpital, pour que le forfait ne soit pas facturé sur les jours d’hospitalisation.
 
 ## Contrôle par lot (recommandé en début de mois)
 
@@ -4970,6 +5096,7 @@ Pour toute une période, lancez le contrôle **par lot** : sélectionnez les hab
 
 - **Envoi immédiat (Sync)** : pour de petits volumes.
 - **Envoi groupé (Async)** : pour les **gros lots mensuels** — la demande part, et la réponse se récupère un peu plus tard avec **Vérifier les réponses** (nécessite au moins 2 habitants).
+- **Créer brouillons** : prépare les demandes sans les envoyer.
 
 Le lot affiche des **compteurs** : Assuré, Non assuré, Erreurs, En attente, et « Décès détectés ». Depuis la liste des admissions, le même lot vérifie la **liste d’attente** : voir [Admettre un habitant en Belgique](../../admission/).
 
@@ -5003,7 +5130,7 @@ Lancez un MDA groupé **en début de mois** : la génération de la période en 
 | **Contacter l’OA** | Dans la barre d’outils du fil : ouvre un e-mail prérempli vers la mutuelle qui a répondu |
 | **Contacter le CIN** | Dans la barre d’outils du fil : ouvre un e-mail vers l’intermutualiste pour une requête que la plateforme a laissée sans réponse |
 
-Sur un lot, les mêmes actions existent en version groupée : **Envoyer Sync**, **Envoyer Async**, **Vérifier les réponses**, **Erreurs de réessai** et **Retry No-Facet**.
+Sur un lot, les mêmes actions existent en version groupée : **Envoyer Sync**, **Envoyer Async**, **Vérifier les réponses**, **Erreurs à réessayer** et **Retry No-Facet**. Dans l’environnement d’acceptation uniquement, un gestionnaire eHealth dispose aussi de **Vider la file**, qui supprime un arriéré de réponses orphelines qui ralentit chaque vérification.
 
 Un envoi sans réponse certaine n’est jamais renvoyé tout seul
 
@@ -5045,12 +5172,14 @@ Garde-fou régimes spéciaux
 
 Pour les habitants sous **régime particulier** (INIG, CEE, Fedasil, étranger, privé…), WideCare **n’écrase pas** la mutuelle du profil : un message explique que la réponse MDA a été ignorée pour ne pas casser une couverture non standard.
 
-## Réintégration (perte puis retour d’assurabilité)
+## Perte puis retour de l’assurabilité
 
-WideCare compare avec le contrôle précédent :
+WideCare compare avec la vérification précédente et affiche le résultat dans l’onglet **eHealth** de la période de facturation, sous **Bilan MDA** :
 
-- **Non assuré → assuré** : une notification apparaît sur la période, et l’action **Réintégration** permet de basculer vers l’OA les lignes qui avaient été facturées à l’habitant.
-- **Assuré → non assuré** : WideCare signale que l’habitant « n’est plus en ordre » — son forfait est exclu de la facturation OA de la période et facturé à l’habitant jusqu’au rétablissement.
+- **Assuré → non assuré** : WideCare publie une note sur la période de facturation et liste l’habitant sous **Plus en ordre d’assurabilité**. Sur l’envoi eFact, **Mettre les non assurés sur la liste d’attente** (ou **Mettre en attente ce qui bloque l’envoi**) déplace ses prestations sur la liste d’attente eFact, avec le motif **En attente d’assurabilité (MDA)** ; l’envoi peut alors partir sans elles.
+- **Non assuré → assuré** : l’habitant est listé sous **Redevenus en ordre**. Au prochain **Générer eFact**, les prestations retenues pour l’assurabilité sont libérées et partent avec l’envoi suivant vers la mutuelle, à leurs propres dates. Il n’y a pas d’action séparée à lancer.
+
+Voir [Facturation électronique (eFact)](../efact/) pour la liste d’attente.
 
 ## Gestion des erreurs
 
@@ -5104,7 +5233,7 @@ Rappel des statuts que WideCare peut afficher : **Brouillon**, **Envoyé**, **Po
 
 Certains habitants ne relèvent **pas** du flux mutuelle standard. Dans ces cas, WideCare **n’écrase pas** la mutuelle de leur profil avec la réponse du MDA, et la facturation se fait souvent **sur papier**, adressée au véritable payeur (ou à l’habitant), plutôt qu’en eFact.
 
-- **Statut BIM (intervention majorée)** — ce n’est pas un régime à part : le MDA le **récupère et met à jour tout seul**. Il ouvre droit à un **ticket modérateur réduit** pour l’habitant (la part à sa charge diminue) ; le forfait journalier, lui, est inchangé.
+- **Statut BIM (intervention majorée)** — ce n’est pas un régime à part : la MDA **le récupère et le met à jour d’elle-même**. WideCare l’enregistre sur la fiche de l’habitant, mais il ne change **aucun montant** facturé par WideCare : ni le forfait journalier, ni la facture de l’habitant.
 - **Invalides de guerre / victimes civiles** — l’habitant a **deux couvertures** : sa mutuelle standard (visible dans le MDA) **et** une couverture spécifique qui **ne passe pas** par le MDA. Le garde-fou évite d’écraser cette configuration.
 - **Retraités d’institutions internationales** — couverts par un régime propre à leur organisation, pas par une mutuelle belge classique.
 - **Pensionnés étrangers** — couverture d’un régime étranger via les formulaires européens de coordination ; en pratique, beaucoup s’affilient tout de même à une mutuelle belge.
@@ -5121,7 +5250,7 @@ Pour un régime particulier, en cas de doute sur l’organisme à facturer, rapp
   - **Envoi immédiat (Sync)** pour les **petits volumes** ;
   - **Envoi groupé (Async)** pour les **gros lots mensuels** : la demande part, puis on **récupère les réponses** un peu plus tard avec **Vérifier les réponses** (nécessite au moins 2 habitants).
 - Le lot affiche des **compteurs** (Assurés, Non assurés, Erreurs, En attente, Décès) pour repérer d’un coup d’œil ce qui reste à traiter.
-- **Ce que WideCare met à jour** après un MDA réussi : la **mutuelle (OA)** réelle, le **statut BIM**, le **numéro d’affiliation**, l’**identité** si des champs manquaient, et la **date de décès** si l’organisme la signale. Exception : la mutuelle d’un **régime particulier** n’est pas écrasée.
+- **Ce que WideCare met à jour** après une MDA réussie : la **mutuelle (OA)** réelle, le **statut BIM**, le **numéro d’affiliation**, la **date de naissance** et le **sexe** — toujours écrasés par les valeurs de l’organisme, chaque changement publié sous **MDA — identité corrigée** dans le fil de l’habitant — et la **date de décès** si l’organisme la signale. Une date de décès différente de celle encodée n’est pas changée : WideCare publie **MDA — date de décès différente** et vous laisse trancher. Exception : la mutuelle d’un **régime particulier** n’est pas écrasée.
 
 ## Pour aller plus loin
 
@@ -5144,6 +5273,10 @@ Obligation 2026
 
 La facturation électronique des forfaits est **obligatoire**. La production a démarré en **avril 2026** ; l’échéance finale pour être en conformité est le **1er octobre 2026**. L’ancienne échéance d’envoi par période (le 20 du mois suivant) a été **supprimée** ; ce qui court encore, c’est l’échéance de **paiement** de l’organisme assureur — voir [Suivi des paiements](../efact-paiements/).
 
+Un envoi par mois par organisme assureur
+
+Un organisme assureur accepte **un envoi par mois** d’une maison de repos. Il n’y a plus de lot séparé de reliquat ou de note de crédit : une prestation retenue, refusée par l’organisme assureur ou à créditer attend sur la liste d’attente eFact (**Prestations en attente**) et part avec le prochain envoi ordinaire — voir [Prestations en attente (liste d’attente eFact)](../efact-attente/).
+
 ## Le cycle d’une période, en un coup d’œil
 
 Chaque mois de facturation est une **période** qui passe par quatre états, dans l’ordre :
@@ -5159,7 +5292,9 @@ Le fil conducteur, dans l’ordre que la période propose elle-même : **Génér
 
 ## 1. Le tableau de bord des périodes
 
-Ouvrez l’application **Facturation → Tableau de bord**. Chaque mois est une carte qui résume l’essentiel.
+**Facturation → Tableau de bord** ouvre le tableau de bord de la facturation, avec ses cartes **Maison de repos** et **Organismes assureurs (eFact)**. Cliquez sur **Périodes de facturation** en haut du tableau de bord : chaque mois est une carte qui en résume l’essentiel.
+
+Le 1er de chaque mois, WideCare crée la période du mois précédent si elle n’existe pas encore et, tant qu’elle n’a aucun lot eFact, donne aux gestionnaires eHealth une tâche **eFact : facturer …** sur cette période.
 
 ![Tableau de bord des périodes de facturation, une carte par mois avec le statut eFact](../../../_images/01-tableau-de-bord.webp)
 
@@ -5208,11 +5343,22 @@ L’autocontrôle de WideCare
 Après la génération, WideCare parcourt la période et **signale les anomalies** dans le fil de discussion (à droite). Chaque message décrit le problème **et** l’action à mener. Les cas les plus fréquents :
 
 - **Chambre libérée mais toujours facturée** (surfacturation) — un habitant a quitté sa chambre en cours de mois, mais l’hébergement est toujours facturé. → Émettez une **note de crédit** ou clôturez l’hébergement.
-- **Forfait OA surdéclaré** — la fin de l’intervention INAMI (ou un décès) précède la fin de la période, mais le forfait a été déclaré au-delà. → Émettez une **note de crédit / reliquat** pour les jours surdéclarés.
+- **Forfait OA surdéclaré** — la fin de l’intervention INAMI (ou un décès) précède la fin de la période, mais le forfait a été déclaré au-delà. → Créditez les jours surdéclarés (voir « Notes de crédit et régularisations » plus bas).
 - **Décès — hébergement toujours facturé** — l’habitant est décédé mais la chambre n’a pas encore été libérée (« Clôturer l’hébergement »).
 - **Absences en cours** — des absences non clôturées influencent le forfait.
 
 Traitez chaque point (bouton **Fait** une fois réglé) avant de facturer.
+
+### Les bandeaux de la liste d’attente
+
+Des bandeaux bleus en haut de la période montrent ce qui passe d’un mois à l’autre par la liste d’attente eFact. Chacun a un lien **Les voir** vers les prestations concernées :
+
+- **N prestation(s) retenue(s)** — des prestations de ce mois qui partiront dans un envoi ultérieur (en attente d’un accord de l’OA, retirées à la main, ou refusées et pas encore corrigées).
+- **N prestation(s) d’un mois antérieur** — des prestations retenues à l’époque, libérées depuis, qui rejoignent l’envoi de cette période.
+- **N prestation(s) prête(s)** — des prestations libérées que **Générer eFact** réclame dans l’envoi de ce mois.
+- **N prestation(s) de ce mois** … **réclamées par l’envoi d’une période ultérieure** — les prestations de ce mois qui sont parties plus tard, avec leurs propres dates de prestation.
+
+Ces bandeaux sont une information, pas une tâche. Le travail se fait sur la liste d’attente : voir [Prestations en attente (liste d’attente eFact)](../efact-attente/).
 
 **Vérifier MDA** — une fois la période générée, le bouton **Vérifier MDA** envoie aux mutuelles une requête d’assurabilité par habitant de la période, en un lot groupé. C’est l’étape suivante tant qu’un habitant facturé à une mutuelle n’a pas de requête ; l’étape est franchie dès que toutes les requêtes sont **envoyées**, sans attendre les réponses. **Réessayer les MDA échoués** renvoie les requêtes tombées en erreur. Un habitant sans couverture valide ne peut pas être facturé en tiers payant.
 
@@ -5220,7 +5366,18 @@ Traitez chaque point (bouton **Fait** une fois réglé) avant de facturer.
 
 Une fois le MDA demandé, cliquez sur **Générer eFact**, puis sur **Générer les envois** dans la fenêtre qui s’ouvre. WideCare constitue les **lots** à partir des lignes mutuelle de la période — et non des factures, qui n’existent pas encore — un fichier électronique par organisme assureur, puis affiche la liste des **Envois eFact**.
 
-La génération est refusée tant qu’un habitant n’a aucune évaluation Katz : le message ouvre ses évaluations Katz. Elle est incrémentale — un deuxième passage ne regroupe que les lignes qui ne sont pas encore dans un lot ; **Générer eFact** reste donc disponible sur une période à l’état **Facturé**.
+La génération est refusée tant qu’un habitant n’a aucune évaluation Katz : le message ouvre ses évaluations Katz. Elle est incrémentale — un deuxième passage ne regroupe que les lignes qui ne sont pas encore dans un lot ; **Générer eFact** reste donc disponible sur une période à l’état **Facturé**. Chaque génération reprend aussi les prestations libérées de la liste d’attente.
+
+### Prestations à risque de refus
+
+Quand des prestations sont facturées sous une admission que l’organisme assureur n’a pas encore confirmée, la génération s’arrête sur une fenêtre **Prestations à risque de refus** avant de rien constituer. Les réclamer expose à un rejet **300448**, qui compte dans le taux d’erreur de 5 % qui fait couler tout l’envoi.
+
+- Chaque prestation est listée avec ses dates, son montant, le risque et le statut de sa demande d’accord (la flèche ouvre la demande). Une demande encore en **brouillon** n’a jamais été envoyée : attendre sa réponse, c’est attendre indéfiniment.
+- Laissée cochée (**Retenir**), la prestation attend sur la liste d’attente et part dans un envoi ultérieur avec ses propres dates de prestation. Décochée, elle est réclamée tout de suite et votre décision est enregistrée avec votre nom et la date (filtre **Risque assumé** sur la liste d’attente).
+- **Tout retenir** et **Tout réclamer quand même** cochent ou décochent tout d’un coup.
+- **Confirmer et générer** applique vos choix et constitue les lots.
+
+Les habitants dont l’assurabilité (MDA) n’est pas confirmée sont retenus d’office à la génération (**En attente d’assurabilité (MDA)**), puis libérés lors d’une génération ultérieure une fois que la MDA confirme la couverture.
 
 Un lot par union de mutualités
 
@@ -5231,7 +5388,7 @@ Chaque ligne de lot affiche :
 - l’**OA** et son **code** ;
 - la **référence** du lot (p. ex. `EF/2026/…`) et le **mois** de facturation ;
 - l’état **MDA** ;
-- le **statut** du lot (Brouillon, envoyé, accepté, rejeté…) ;
+- le **statut** du lot : **Brouillon**, **Prêt**, **Envoyé (plateforme)** (remis à la plateforme, pas encore à l’organisme assureur), **Transmis à l’OA**, **Accusé reçu (OA)**, **Rejet partiel**, **Reliquat créé**, **Rejeté**, **Erreur**, **Décompté** ou **Clôturé** ;
 - les **montants** : facturé, accepté, refusé ;
 - en cas de refus, le **code** et le **motif** de rejet.
 
@@ -5254,10 +5411,13 @@ En l’ouvrant, une ligne par problème s’affiche, avec l’habitant concerné
 | **Bloquant** | L’envoi est refusé, quel que soit l’environnement. |
 | **Bloquant en production** | Toléré en test, refusé en production. |
 | **Avertissement** | Mérite un regard ; n’empêche jamais l’envoi. |
+| **Information** | Ni faux ni risqué : une décision déjà prise (prestations exclues, notes de crédit écartées), affichée pour qu’elle ne soit pas oubliée. |
+
+Le lot affiche aussi une **Chance de passer sans rejet**. Un contrôle bloquant la met à 0. Sinon, elle part de la façon dont vos vrais envois à cet organisme assureur se sont passés, et baisse pour chaque avertissement ; le détail en dessous montre chaque terme.
 
 Un envoi refusé, c’est la fonction qui marche
 
-Si **Envoyer à l’OA** refuse, c’est délibéré. Chaque transmission consomme un **numéro d’envoi**, et un lot envoyé avec un défaut connu revient en rejet après avoir brûlé ce numéro pour rien. Corrigez la cause, régénérez le message, renvoyez.
+Si l’envoi est refusé, c’est délibéré. Chaque transmission consomme un **numéro d’envoi**, et un lot envoyé avec un défaut connu revient en rejet après avoir brûlé ce numéro pour rien. Corrigez la cause, régénérez le message, renvoyez.
 
 ### Ce que les contrôles cherchent
 
@@ -5268,43 +5428,69 @@ Si **Envoyer à l’OA** refuse, c’est délibéré. Chaque transmission consom
 | **Forfait au-delà de la fin d’intervention** | La ligne facture au-delà de la date de décès ou de départ. | Régénérez la période, ou émettez une note de crédit. |
 | **Facturation dans le futur** | Le dernier jour facturé n’est pas encore écoulé (rejet **300610 / 500610**). | Transmettez une fois le mois écoulé (M+1). |
 | **Code union au lieu d’une mutualité** | Facturé sous un code de fédération ; l’organisme assureur attend la mutuelle membre. | Relancez le MDA, ou assignez une mutuelle membre à l’habitant. |
-| **Assurabilité non confirmée** | Aucun MDA exploitable ne couvre la période facturée. | Lancez **Refaire le MDA** pour cet habitant. |
-| **Non assuré selon la MDA** | L’organisme assureur a répondu *« non assuré »* pour la période. | Utilisez **Scinder les non-assurés** (voir ci-dessous). |
+| **Assurabilité non confirmée** | Aucun MDA exploitable ne couvre la période facturée. | Cliquez sur **Refaire la MDA** sur le lot. |
+| **Non assuré selon la MDA** | L’organisme assureur a répondu *« non assuré »* pour la période. | Utilisez **Mettre les non assurés sur la liste d’attente** (voir plus bas). |
 | **Le CT1/CT2 partirait vide** | Les codes titulaire se résolvent en zéros (rejet **202703**). | Relancez le MDA pour la période facturée, puis régénérez le message. |
-| **L’assurabilité vient d’une simulation** | Un MDA simulé **fabrique** les codes titulaire. | Lancez un vrai MDA, puis régénérez le message. |
+| **L’assurabilité provient d’un run STUB** | Un MDA simulé **fabrique** les codes titulaire. | Lancez un vrai MDA, puis régénérez le message. |
+| **Assurabilité issue de l’environnement de test** | La MDA a été obtenue en acceptation ; les réponses de test portent des données fictives. | Relancez la MDA en production, puis régénérez le message. |
+| **La réponse d’assurabilité date de N jours pour une période encore en cours** *(avertissement)* | Facturation anticipée : la titularité peut avoir changé depuis. | Relancez la MDA avant l’envoi. |
 | **La dernière MDA a échoué — assurabilité périmée** *(avertissement)* | Ce qui s’affiche est le reliquat d’un succès plus ancien. | Réglez la cause avec l’organisme assureur, puis relancez le MDA. |
+| **Résident rattaché à une autre fédération** | La mutuelle de l’habitant appartient à une autre union que celle du lot. | Vérifiez la mutuelle de l’habitant et relancez une vraie MDA pour la période facturée, puis régénérez le message. |
+| **Aucun point de contact CM (PUC) pour ce résident** | La CM achemine ses factures par deux points de contact (134 FR, 120 NL) ; celui de l’habitant n’est pas renseigné. | Renseignez **Point de contact CM (PUC)** sur l’habitant, ou la valeur par défaut de l’établissement sur son profil régional. |
+| **Même prestation facturée N fois** | La même prestation apparaît deux fois pour le même habitant et les mêmes jours. | Régénérez le lot ; supprimez tout doublon ajouté à la main. |
+| **Facture corrective sans rien à référencer** | Une ligne de crédit doit nommer la facture et l’envoi qu’elle corrige ; rien n’est trouvé. | Régénérez le lot. Une vraie correction se fait depuis l’envoi qui portait la facture d’origine. |
+| **Suppléments sans forfait — non facturés** *(avertissement)* | Les suppléments ET50 ne peuvent pas partir sans le forfait de l’habitant : ils sont laissés hors du fichier. | Facturez le forfait de l’habitant pour la période (vérifiez sa mutuelle et son séjour), puis régénérez le message. |
+| **Aucun accord OA en vigueur pour la période facturée** *(avertissement)* | L’organisme assureur n’a rien accordé pour la période : la cause habituelle d’un rejet **300448**. | Faites enregistrer la décision d’accord, ou retenez la prestation. Facturer quand même est légitime quand l’accord est encore en cours. |
+| **Catégorie facturée différente de l’accord OA** | L’accord en vigueur accorde une autre catégorie Katz que celle facturée. | Régénérez l’eFact : il refacture à la catégorie accordée. Ne demandez un changement de catégorie que si votre catégorie est la bonne. |
+| **La période facturée commence avant l’admission déclarée** | Des jours sont réclamés avant la date d’admission déclarée à l’organisme assureur. | Vérifiez le séjour : sa date de début est peut-être fausse, ou le mois ne devrait pas être facturé. Puis régénérez l’eFact. |
+| **Secteur non agréé pour ce numéro INAMI** | Le secteur de la prestation (MR, MRS…) est facturé sous un agrément qui ne l’autorise pas. | Enregistrez le secteur sur l’agrément dont le numéro INAMI l’autorise (onglet **Secteurs**), puis régénérez l’eFact. |
+| **Fenêtre facturée en contradiction avec une absence enregistrée** | La ligne réclame des jours que les absences enregistrées excluent (rejets **300545 / 302240**). | Corrigez la ligne (crayon, prérempli depuis l’absence) ou corrigez l’absence, puis régénérez le message. |
+| **Prestation non rattachée à un séjour** *(avertissement)* / **Aucun code de forfait pour cette catégorie dans son secteur** | Sans séjour, ou pour une catégorie que son secteur ne facture pas, l’envoi utiliserait le pseudo-code d’un autre secteur. | Rattachez la prestation au séjour de l’habitant ; pour la catégorie, vérifiez l’évaluation et l’accord, puis régénérez. |
+| **Note de crédit et refacturation séparées entre deux envois** / **Refacturation sans sa note de crédit** | Les deux moitiés d’une correction doivent voyager ensemble. | Libérez les deux moitiés pour le même mois, ou sortez celle-ci jusqu’à ce que l’autre soit prête. |
+| **Notes de crédit écartées de cet envoi** *(information)* | Certaines lignes de crédit ne sont pas dans l’envoi ; les envoyer ferait rejeter tout le fichier. | Rien, sauf si le motif indiqué est faux. |
+| **Prestations exclues de l’eFact** *(information)* | Des prestations sorties volontairement qui ne seront plus réclamées. | Rien, sauf si l’une d’elles a été exclue par erreur. |
 
-## 7. Couverture d’assurabilité et lots retenus
+Le libellé ci-dessus est le **Problème** du contrôle ; sa colonne **À faire** à l’écran donne l’action exacte pour votre cas.
 
-Chaque lot porte une pastille **Couverture MDA** — **OK**, **Partielle**, **Manquante** ou **En attente** — avec le nombre de habitants réellement envoyables (*« 5/7 envoyables »*). Le même indicateur figure dans l’onglet eHealth de la période.
+## 7. Couverture d’assurabilité et prestations retenues
 
-Quand une partie du lot n’est pas couverte, vous n’avez pas à choisir entre retarder tout le monde et envoyer un fichier que vous savez rejeté :
+Chaque lot porte une pastille **Couverture MDA** — **OK**, **Partiel (non assurés)**, **Manquant** ou **En attente** — avec le nombre d’habitants réellement envoyables (*« 5/7 envoyables »*). Le même indicateur figure dans l’onglet eHealth de la période.
 
-- **Scinder les non-assurés** ne garde dans le lot que les habitants dont le MDA confirme l’assurance, et déplace tous les autres — sans MDA, *« non assuré »*, ou MDA en erreur — dans un lot **retenu** distinct. La partie saine peut partir tout de suite.
-- Le lot retenu attend. Relancez-y le MDA, réintégrez les habitants qui retrouvent une couverture, ou facturez-les directement.
-- **Débloquer le batch** le remet en circulation dès que la couverture est **OK**.
+Le bouton **Envoyer** reste masqué tant que la couverture n’est pas **OK**. Quand une partie du lot rendrait l’envoi rejetable, vous n’avez pas à choisir entre retarder tout le monde et envoyer un fichier que vous savez rejeté :
 
-La libération est refusée tant que la couverture n’est pas OK
+- **Mettre en attente ce qui bloque l’envoi** — le bouton principal dès qu’une prestation bloque. Il place sur la liste d’attente chaque prestation que l’organisme assureur rejetterait (MDA ayant répondu *« non assuré »*, ou accord de l’OA toujours attendu), chacune avec le motif qui la libérera. Le reste de l’envoi peut alors partir.
+- **Mettre les non assurés sur la liste d’attente** — le geste plus étroit : seulement les prestations pour lesquelles la MDA a répondu *« non assuré »*.
+- **Refaire la MDA** (gestionnaires eHealth) — interroge à nouveau les organismes assureurs pour les habitants qui en ont besoin. Les demandes sont mises en file et envoyées une à une : un bandeau **Rafraîchissement de l’assurabilité en cours** compte les habitants encore en file. Cliquez sur **Actualiser** pour le mettre à jour, puis régénérez le message une fois la file vide.
 
-**Débloquer le batch** refuse tant que la couverture n’est pas **OK**, et vous indique l’état courant. Rafraîchissez d’abord l’assurabilité — tout l’intérêt du lot retenu est qu’il ne parte jamais dans un état que l’organisme assureur rejetterait.
+Les prestations retenues partent avec un envoi ultérieur, avec leurs propres dates, une fois que l’organisme assureur a répondu — voir [Prestations en attente (liste d’attente eFact)](../efact-attente/).
 
-À la libération, WideCare traite aussi le cas où un MDA a **changé la mutuelle d’un habitant** : ces lignes sont réaiguillées vers le lot du bon organisme assureur — fusionnées dans un lot existant, ou placées dans un nouveau, lui-même retenu si un lot est déjà en vol pour cet organisme.
+Les lots retenus d’avant la liste d’attente
+
+Un lot retenu en entier (état signalé par le bandeau **Envoi retenu**) date d’avant la liste d’attente. **Débloquer le batch** le remet en circulation une fois la couverture **OK** ; les lignes d’un habitant dont la mutuelle a changé sont réacheminées vers le lot du bon organisme assureur. Les nouvelles générations ne créent plus de lots retenus.
 
 ## 8. Envoyer et suivre les réponses
 
-Une fois les lots construits, **envoyez-les** : la transmission part vers les organismes assureurs via le réseau eHealth.
+Une fois un lot **Prêt** et ses contrôles propres, cliquez sur **Envoyer**. La fenêtre **Envoyer à l’OA** demande quand :
+
+- **Envoyer maintenant** — transmet tout de suite.
+- **Programmer l’envoi** — place le lot dans la file d’envoi avec une heure **Ne pas envoyer avant**. Plusieurs organismes assureurs ne traitent qu’aux heures de bureau : le lot part alors seul au premier passage de la file après cette heure (la file tourne toutes les 2 minutes).
+
+Un lot en file affiche **Annuler l’envoi programmé** pour le retirer de la file. Les filtres **En file d’envoi** et **Programmés pour plus tard** de la liste les retrouvent. Pour envoyer plusieurs lots d’un coup, sélectionnez-les dans la liste **Envois eFact** et cliquez sur **Générer + envoyer (groupé)** : le message de chaque lot en brouillon est généré, puis la même fenêtre demande maintenant ou plus tard. Depuis le **Cockpit eFact**, **Tout envoyer** fait de même pour chaque lot encore à envoyer.
+
+Sur un lot **Brouillon** ou **Prêt**, **Actualiser** (gestionnaires eHealth) le resynchronise avec la facturation actuelle : les habitants qui n’appartiennent plus à cet organisme assureur sont retirés, et le lot repasse en brouillon.
 
 Le cycle des réponses est automatique :
 
-1. **Accusé de réception (931000)** — l’OA confirme avoir **reçu** le lot et passé le premier contrôle. **C’est normal : il n’y a rien à renvoyer, attendez le décompte** (quelques jours).
-2. **Notification avec avertissements (920098)** ou **rejet global (920099)** — le cas échéant : soit le lot est accepté malgré des erreurs mineures, soit l’ensemble du lot est refusé (à corriger et renvoyer).
-3. **Décompte (920900)** — le résultat final : montants **acceptés** et/ou **rejetés**. WideCare **rapproche** les réponses et met à jour chaque lot (code et motif de rejet).
+1. **Envoyé (plateforme)** — le fichier a atteint la plateforme MyCareNet / WalCareNet, pas encore l’organisme assureur. **Transmis à l’OA** suit quand la plateforme l’a remis.
+2. **Accusé de réception (931000)** — **Accusé reçu (OA)** : l’OA confirme avoir **reçu** le lot et passé le premier contrôle. **C’est normal : il n’y a rien à renvoyer, attendez le décompte** (quelques jours).
+3. **Notification avec avertissements (920098)** ou **rejet global (920099)** — le cas échéant : soit le lot est accepté malgré des erreurs mineures, soit l’ensemble du lot est refusé (**Rejeté**, à corriger et renvoyer).
+4. **Décompte (920900)** — le résultat final : montants **acceptés** et/ou **rejetés** (**Décompté** ou **Rejet partiel**). WideCare **rapproche** les réponses et met à jour chaque lot (code et motif de rejet). **Traiter la réponse** va chercher les réponses à la demande.
 
 Traiter un rejet
 
-Si un lot (ou une partie) est **rejeté**, le **code** et le **motif** de rejet vous indiquent pourquoi (assurabilité, forfait, dates…). Corrigez la cause, puis **renvoyez**. Le compteur **Renvois** assure le suivi des retransmissions pour éviter les doublons.
+Si l’ensemble du lot est **rejeté**, le **code** et le **motif** de rejet vous indiquent pourquoi (assurabilité, forfait, dates…). Corrigez la cause, puis **Retransmettre** : le même envoi est reposté, avec le même numéro d’envoi. Le compteur **Renvois** assure le suivi des retransmissions pour éviter les doublons.
 
-Le bouton **Réintégration** permet, le cas échéant, de réintégrer des lignes (par exemple après correction) dans un nouvel envoi.
+Si seules certaines prestations sont refusées (**Rejet partiel**), cliquez sur **Mettre les services refusés en attente** : corrigez-les là, et le prochain envoi vers cet organisme assureur les réclame à nouveau. Détails : [Rejets eFact](../efact-rejets/).
 
 ## 9. Le cockpit eFact
 
@@ -5312,7 +5498,23 @@ Depuis une période ou une carte du tableau de bord, le **Cockpit eFact** offre 
 
 ## 10. Notes de crédit et régularisations
 
-Lorsqu’un habitant **part** ou **décède** au cours d’un mois déjà facturé, une partie de l’hébergement ou du forfait a été **surfacturée**. WideCare le détecte (voir l’autocontrôle ci-dessus) et prépare la **note de crédit** ou le **reliquat** correspondant, pour rembourser la période indue — côté habitant **et**, si nécessaire, côté mutuelle via un lot correctif.
+Lorsqu’un habitant **part** ou **décède** au cours d’un mois déjà facturé, une partie de l’hébergement ou du forfait a été **surfacturée**. WideCare le détecte et le liste dans le bandeau **Corrections en attente** de la période :
+
+- côté habitant, **Actualiser** crée le document correctif ;
+- côté mutuelle, un gestionnaire eHealth clique sur **Préparer les notes de crédit dues**. Les notes de crédit (avec leur refacturation corrigée) vont sur la liste d’attente : vérifiez les montants, cliquez sur **Prêt pour l’envoi suivant**, et elles partent avec le prochain envoi ordinaire. Il n’y a pas de lot correctif séparé.
+
+Détails : [Corriger un envoi déjà décompté](../efact-corrections/) et [Prestations en attente (liste d’attente eFact)](../efact-attente/).
+
+## 11. Où trouver l’eFact
+
+Dans l’application **eHealth** :
+
+- **eFact → À traiter → Cockpit** — les piles de travail : à envoyer, en attente de l’organisme assureur, à corriger, à pointer.
+- **eFact → À traiter → Contrôle eFact** — tous les lots, groupés par agrément et par état : en attente de réponse, en retard, renvoyés, régénérés mais pas transmis.
+- **eFact → À traiter → À facturer** — les lots décomptés à comptabiliser.
+- **eFact → À traiter → Prestations en attente** — la liste d’attente.
+- **eFact → Envois et décomptes → Envois eFact**, **Lignes eFact** et **Décomptes eFact**.
+- **Configuration → Outils eFact** (gestionnaires eHealth) : **Décodeur eFact** (lit un fichier eFact zone par zone), **File eFact** (les messages qui attendent dans la boîte des organismes assureurs) et **Récupérer la file eFact** (relit cette boîte sans rien en retirer).
 
 ## Prérequis
 
@@ -5331,6 +5533,7 @@ Lorsqu’un habitant **part** ou **décède** au cours d’un mois déjà factur
 - **Un lot eFact par union** de mutuelles, pas par mutuelle.
 - L’échéance d’envoi a été **supprimée**, mais envoyez dès que le mois est facturé : l’échéance de paiement de l’organisme assureur court à partir de l’envoi.
 - Un **rejet** se corrige puis se **renvoie** — le compteur Renvois évite les doublons.
+- **Un envoi par mois par organisme assureur** : ce qui ne peut pas partir maintenant attend sur **Prestations en attente** et part avec le prochain envoi ordinaire.
 
 
 ---
@@ -5354,8 +5557,8 @@ Après l’envoi d’un lot, les réponses de l’OA font évoluer le **statut d
 3. **Acceptation et/ou rejet** — trois issues possibles :
 
    - **tout est accepté** → le lot est décompté, puis peut être clôturé ;
-   - **rejet partiel** — certaines lignes sont refusées, le reste est payé : on ne corrige et ne renvoie **que** les lignes refusées ;
-   - **rejet global** — le lot entier est refusé, rien n’est payé : on corrige la cause et on **renvoie un lot neuf**.
+   - **rejet partiel** — certaines lignes sont refusées, le reste est payé : les prestations refusées retournent sur la **liste d’attente** eFact, et l’envoi suivant vers cet organisme assureur les réclame à nouveau ;
+   - **rejet global** — tout l’envoi est refusé, rien n’est payé : vous corrigez la cause et le **retransmettez**.
 
 Quand un lot est-il rejeté globalement ?
 
@@ -5373,7 +5576,7 @@ Un lot rejeté n’est jamais modifié sur place : le corriger produit un **renv
 
 La liste s’ouvre sur le filtre **Fils actifs**, qui replie les fils déjà remplacés — rejetés globalement puis resoumis, ou abandonnés — dès qu’un nouvel envoi couvre le même organisme assureur pour le même mois. Une ligne vivante par organisme assureur, au lieu d’un empilement d’impasses.
 
-Rien n’est supprimé. Passez au filtre **Remplacés / classés sans suite** pour les retrouver, ou ouvrez le lot vivant et utilisez son bouton **Renvois / cycle de vie** (☰), qui liste tous les lots ayant facturé cet organisme assureur pour ce mois.
+Rien n’est supprimé. Passez au filtre **Remplacés / classés sans suite** pour les voir. La liste regroupe chaque fil sous son envoi d’origine et montre chaque renvoi juste en dessous ; sur un envoi, le bouton **Suivis** ouvre ses renvois et ses corrections.
 
 Sur chaque ligne refusée, un **code** et un **motif de rejet** en clair pointent la cause.
 
@@ -5385,31 +5588,48 @@ Sur chaque ligne refusée, un **code** et un **motif de rejet** en clair pointen
 | --- | --- | --- |
 | **Assurabilité (MDA) non valide ou manquante** | Compteur **MDA** pas au vert ; lot retenu à l’envoi ; ou rejet de l’OA pour assurabilité | Lancer **Vérifier MDA**, obtenir le statut **Succès** pour chaque habitant, puis **régénérer** l’eFact. Le MDA doit être validé **avant** de générer l’eFact. |
 | **Mutuelle erronée ou absente** | Le forfait part au mauvais OA (rejet) ou n’apparaît pas dans le lot | Renseigner/corriger la **mutuelle** sur la fiche de l’habitant, puis **régénérer**. Vérifier que chaque habitant facturé en tiers payant a bien une mutuelle. |
-| **Forfait déclaré au-delà de la fin d’intervention** | Auto-contrôle : **« forfait OA sur-déclaré »** ; l’OA refuse les jours en trop | Émettre une **note de crédit / un reliquat** pour les jours sur-déclarés (voir plus bas). |
+| **Forfait déclaré au-delà de la fin d’intervention** | Auto-contrôle : **« forfait OA sur-déclaré »** ; l’OA refuse les jours en trop | Émettez une **note de crédit** pour les jours surdéclarés s’ils ont été acceptés, ou **corrigez** la ligne refusée (voir [Corriger un envoi](../efact-corrections/)). |
 | **Chambre libérée / décès — hébergement encore facturé** | Auto-contrôle : **surfacturation** ; refus des jours indus | **Clôturer l’hébergement** à la bonne date + **note de crédit**. |
 | **Absence non clôturée** | Compteur **Absences** actif ; jours de forfait faussés | Clôturer les absences de la période, puis re-contrôler. |
 | **Catégorie Katz manquante ou évaluation expirée** | Le compteur **Katz à faire** ; la ligne de l’habitant affiche **Pas de Katz** et ne reçoit aucun forfait | Compléter ou renouveler l’**évaluation Katz**, puis **régénérer**. |
 | **NISS manquant ou incorrect** | Donnée d’identification obligatoire → rejet technique | Corriger le **NISS** sur la fiche de l’habitant, puis régénérer. |
-| **Double envoi** | L’OA signale un **envoi déjà reçu** | Ne pas renvoyer un lot **déjà accepté**. Pour un renvoi légitime, s’appuyer sur le compteur **Renvois** (anti-doublon). |
+| **Double envoi** | L’OA signale un **envoi déjà reçu** | Ne renvoyez pas un envoi **déjà accepté**. Un organisme assureur accepte **un envoi par mois** : les corrections partent dans l’envoi ordinaire suivant. |
 | **Discordance de montant / tarif** | L’OA renvoie un **montant/tarif inattendu** | Vérifier le **tarif** appliqué et le montant de la ligne, corriger le paramétrage, régénérer, renvoyer. |
-| **Rejet technique / de format** | **Rejet global** : le fichier n’a pas passé le contrôle de format | Cas rare à escalader : utiliser **Contact OA** ou **Helpdesk**, corriger, puis renvoyer un lot neuf. |
+| **Rejet technique / de format** | **Rejet global** : le fichier n’a pas passé le contrôle de format | Cas rare à escalader : utilisez **Contacter l’OA** ou **Helpdesk**, corrigez, puis **retransmettez**. |
 
-## Renvoyer, ou renoncer au rejet
+## Rejet partiel : retour sur la liste d’attente
 
-Un lot rejeté vous laisse deux voies, et WideCare garde trace des deux.
+Quand le décompte ne refuse que certaines lignes, il n’y a **pas de second fichier** : un organisme assureur accepte un envoi par mois. WideCare remet les prestations refusées sur la liste d’attente eFact, **Prestations en attente**, dès l’arrivée du décompte. Corrigez-les là une à une — le crayon **Corriger & refacturer** sur une ligne refusée permet d’en changer le montant ou les dates, voir [Corriger un envoi](../efact-corrections/) — et l’envoi suivant vers cet organisme assureur les réclame à nouveau, en renvoyant à la facture refusée. La liste d’attente elle-même est décrite dans [Facturation électronique (eFact)](../efact/).
+
+Sur l’envoi, **Mettre les services refusés en attente** confirme la remise et clôture l’envoi.
+
+## Rejet global : retransmettre, libérer ou classer sans suite
+
+Un envoi refusé en entier vous laisse trois voies, et WideCare en garde la trace.
 
 ### Retransmettre
 
-**Retransmettre** construit un **nouveau lot** à partir du lot rejeté. Chaque ligne est réacheminée vers la mutuelle à laquelle l’habitant appartient **réellement** aujourd’hui — ce qui est souvent l’objet même du rejet.
+**Retransmettre** construit un **nouvel envoi** à partir de l’envoi rejeté. Il garde le **numéro d’envoi** de l’envoi refusé : l’organisme assureur n’a rien enregistré, c’est donc le même envoi posté à nouveau.
 
-- Si les lignes relèvent désormais de **plusieurs mutuelles**, WideCare crée **un lot par mutuelle**.
+- Chaque ligne est réorientée vers la mutuelle à laquelle l’habitant appartient **réellement** aujourd’hui — c’est souvent l’objet même du rejet. Si les lignes relèvent désormais de **plusieurs mutuelles**, WideCare crée **un envoi par mutuelle**.
+- Le nouvel envoi **relit la grille des tarifs** : un forfait dont le tarif a été corrigé depuis la génération part au tarif actuel, et le fil de l’envoi nomme chaque habitant dont le prix a changé. Une note de crédit et sa refacturation gardent leur prix.
 - Un lot ne peut être retransmis qu’**une fois** : si un renvoi existe déjà, WideCare vous y renvoie plutôt que d’en créer un doublon.
 
-Retransmettre renvoie un contenu inchangé
+Quand un **décompte** a refusé toutes les lignes de l’envoi, le bouton s’appelle **Créer le reliquat** : il réintroduit les lignes refusées vers le même organisme assureur, en renvoyant à l’envoi refusé.
 
-Si la facturation a été **corrigée** depuis l’envoi du lot — séjour clôturé, décès plafonné, lignes régénérées — retransmettre renverrait les montants d’*avant* la correction. WideCare le détecte et vous oriente vers le flux de régénération, qui reconstruit à partir de la facturation actuelle.
+Retransmettre renvoie le contenu de l’envoi
 
-### Renoncer
+Si la facturation a été **corrigée** depuis l’envoi — un séjour clôturé, un décès plafonné, des lignes régénérées — retransmettre renverrait les montants d”*avant* la correction. WideCare le détecte et propose **Régénérer maintenant**, qui reconstruit l’envoi à partir de la facturation actuelle.
+
+Cochez « Cause du rejet résolue » avant l’envoi
+
+Renvoyer des lignes inchangées à un organisme assureur inchangé reproduit le même rejet et consomme un numéro d’envoi. Les contrôles avant envoi d’un renvoi affichent donc **Réintroduction de rejets non résolus** et **bloquent l’envoi** tant que vous n’avez pas coché **Cause du rejet résolue** sur l’envoi — une fois établi que la cause est corrigée, de votre côté ou de celui de l’organisme assureur. Quand le rejet ne portait que sur le montant et que chaque ligne refusée porte désormais un autre montant, le contrôle vous informe seulement.
+
+### Libérer les prestations
+
+Sur un envoi **Rejeté** ou en **Erreur** **sans montant accepté**, **Libérer les prestations** libère ses prestations : elles redeviennent facturables et partent dans un nouvel envoi à la génération suivante. L’envoi garde son fichier, son numéro d’envoi et son rejet, mais cesse de les réclamer et ne sera pas renvoyé.
+
+### Classer sans suite
 
 Parfois le rejet est fondé et il n’y a rien à corriger. **Classer sans suite** acte cette décision : le lot **ne sera pas renvoyé**, le rejet de la mutuelle est définitif, et le lot quitte la liste « À renvoyer ».
 
@@ -5423,9 +5643,8 @@ Ce n’est pas une façon de faire le ménage dans la liste. Renoncer, c’est a
 
 Le principe : **on ne repousse pas un lot rejeté tel quel — on corrige la cause à la source, puis on renvoie.**
 
-- **Boucle corriger → renvoyer.** Après avoir traité la cause (MDA, mutuelle, Katz, absence, dates…), régénérez la partie concernée et renvoyez. Le compteur **Renvois** garde la trace de chaque retransmission pour **éviter d’envoyer deux fois** le même lot.
-- **Réintégration.** Le bouton **Réintégration** permet de réintégrer des lignes (par exemple des lignes rejetées, une fois corrigées) dans un **nouvel envoi**, plutôt que de tout refaire.
-- **Note de crédit / lot correctif.** Chaque fois que vous avez **facturé plus que dû** — départ ou décès en cours de mois facturé, forfait sur-déclaré — WideCare prépare une **note de crédit** (côté habitant) et, si la part mutuelle est concernée, un **lot correctif** vers l’OA. Les lignes de crédit sont intégrées à l’**envoi eFact suivant**.
+- **Boucle corriger → renvoyer.** Après avoir traité la cause (MDA, mutuelle, Katz, absence, dates…), retransmettez un rejet global, ou laissez la liste d’attente emporter les prestations refusées d’un rejet partiel. **Suivis** sur l’envoi liste ses renvois, pour que le même envoi ne parte jamais deux fois.
+- **Note de crédit.** Chaque fois que vous avez **facturé plus que dû** — un départ ou un décès pendant un mois déjà facturé, un forfait surdéclaré — corrigez le côté habitant et, si la part mutuelle est touchée, cliquez sur **Créer la note de crédit** sur l’envoi concerné. La note de crédit part dans le **prochain envoi eFact** vers cet organisme assureur — voir [Corriger un envoi](../efact-corrections/).
 
 ## Les réponses que vous pouvez croiser
 
@@ -5436,18 +5655,19 @@ Selon le message renvoyé par l’OA, vous pouvez apercevoir, dans les statuts o
 | **Accusé de réception** | 931000 | L’OA a **reçu** le fichier et il a passé le premier contrôle. Étape normale. |
 | **Notification avec avertissements** | 920098 | Le lot est **accepté**, mais avec des **avertissements** (erreurs mineures) à lire. |
 | **Décompte** | 920900 | Le **résultat ligne par ligne** : montants **acceptés** et **refusés**. C’est ici qu’apparaissent les rejets partiels à corriger. |
-| **Rejet global** | 920099 | Le **lot entier est refusé** (trop d’erreurs). Corriger la cause et **renvoyer un lot neuf**. |
+| **Rejet global** | 920099 | **Tout l’envoi est refusé** (trop d’erreurs). Corrigez la cause et **retransmettez**. |
 | **Rejet technique** | 920999 | Le fichier n’a pas passé le **contrôle de format** ; retransmission nécessaire après correction. |
 
 ## Points clés
 
 - **Prévenez plutôt que guérir** : traitez les messages d”**auto-contrôle** et lancez **Vérifier MDA** avant **Générer eFact** — la plupart des rejets sont ainsi évités.
-- Un **rejet partiel** se corrige **ligne par ligne** ; un **rejet global** se **renvoie en lot neuf**.
-- Une **surfacturation** (départ, décès, forfait sur-déclaré) se corrige par une **note de crédit / un lot correctif**, pas par un simple renvoi.
+- Un **rejet partiel** se corrige **ligne par ligne** sur la liste d’attente ; un **rejet global** est **retransmis**, sous le même numéro d’envoi.
+- Une **surfacturation** (départ, décès, forfait surdéclaré) se corrige par une **note de crédit**, pas par un simple renvoi.
 
 ## Pour aller plus loin
 
 - [Facturation électronique (eFact)](../efact/)
+- [Corriger un envoi déjà parti](../efact-corrections/)
 - [Assurabilité (MDA)](../mda/) · [Erreurs MDA](../mda-erreurs/)
 - [Départ et décès](../../../facturation/depart-deces/)
 - [FAQ](../../../faq/) · [Glossaire](../../../glossaire/)
@@ -5489,8 +5709,10 @@ Quand un décompte revient de l’OA (via la récupération automatique ou le bo
 1. il crée un enregistrement **décompte (Settlement)** rattaché au lot ;
 2. il **réassocie chaque ligne** du décompte à la ligne facturée du bon habitant (par NISS et montant) ;
 3. il marque chaque ligne **acceptée** ou **rejetée** ; un forfait accepté n’est pas répété dans le décompte, donc **toute ligne non citée est réputée acceptée** (règle AViQ) ;
-4. il **met à jour le statut du lot** : **settled** (tout accepté), **rejected** (tout rejeté) ou **partial\_reject** (mélange, ou décompte partiel en attente du reste) ;
-5. si des lignes sont rejetées, il prépare **automatiquement un reliquat** pour les réintroduire (voir [Rejets eFact](../efact-rejets/)).
+4. il **met à jour le statut de l’envoi** : **Décompté** (tout accepté), **Rejeté** (tout rejeté) ou **Rejet partiel** (un mélange, ou un décompte partiel en attente du reste) ;
+5. si des lignes sont refusées, il **remet les prestations refusées sur la liste d’attente eFact**, **Prestations en attente**. Aucun second fichier n’est construit, puisqu’un organisme assureur accepte un envoi par mois : vous corrigez les prestations là et l’envoi suivant vers cet organisme les réclame à nouveau — voir [Rejets eFact](../efact-rejets/) et [Facturation électronique (eFact)](../efact/).
+
+Sur un envoi en **Rejet partiel**, **Mettre les services refusés en attente** confirme la remise et **clôture** l’envoi : il affiche alors **Décompté**, tandis que son montant refusé et son décompte restent au dossier. Le bouton refuse tant que des lignes attendent encore un décompte — certains organismes assureurs décomptent un envoi en plusieurs fois.
 
 En Compte C, dès que le décompte porte une **référence de paiement réelle** et un **montant accepté positif**, le lot est marqué **Payé** automatiquement. Un décompte entièrement rejeté (0 € accepté) porte une référence mais ne paie rien — il n’est donc **pas** marqué payé.
 
@@ -5511,7 +5733,7 @@ Ouvrez un décompte pour le détail. L’écran est en **lecture seule** (rien n
 | **Reconciled** (pointé) | Vous avez **confirmé** que l’argent a bien été reçu. |
 
 - Le bouton **Process** (traiter) n’apparaît que si un décompte est resté en *Received* sans traitement — cliquez pour le ventiler.
-- Le bouton **Mark Reconciled** (marquer pointé) confirme la réception du paiement une fois vérifié sur votre extrait bancaire.
+- Le bouton **Marquer comme réconcilié** confirme la réception du paiement une fois vérifié sur votre extrait bancaire. Il ne change que l’état du décompte : l’envoi sort de la pile **À pointer** du Cockpit quand il est **Payé** (voir plus bas).
 
 L’onglet **Lines** détaille, ligne par ligne : n°, habitant, montant réclamé, accepté, rejeté, la case **Accepted**, et — en cas de refus — le **code** et le **motif de rejet**. Les lignes rejetées ressortent en rouge.
 
@@ -5530,7 +5752,17 @@ Sur un lot ([Lots eFact](../efact/)), une fois l’envoi parti, le groupe **Paie
 
 Marquer payé manuellement
 
-Certains OA paient sans référence de paiement exploitable dans le décompte. Un gestionnaire eHealth peut alors activer **Marked Paid Manually** (marqué payé manuellement) pour attester le paiement reçu hors flux.
+Certains OA paient sans référence de paiement exploitable dans le décompte. Un gestionnaire eHealth peut alors activer **Marqué payé manuellement** sur l’envoi, ou sélectionner plusieurs envois dans la liste et cliquer sur **Marquer payé**, pour attester un paiement reçu hors flux. C’est ce qui les fait sortir de la pile **À pointer**.
+
+### Ce que la facture entière doit encore
+
+Un envoi n’est souvent qu’un maillon d’une chaîne : l’original, un renvoi, une correction. Le groupe **Montants** additionne **tout le fil**, pour qu’un renvoi montre ce que sa facture doit encore, pas seulement sa propre part :
+
+- **Facturé (fil)** — ce qui a été réclamé à l’OA pour cette facture ;
+- **Encaissé (fil)** — ce que les décomptes ont payé ;
+- **Restant dû (fil)** — ce qui est encore attendu.
+
+Parfois le solde ne rentrera jamais parce qu’il n’a **jamais été dû** — typiquement, des jours facturés avant qu’une hospitalisation ou un congé soit encodé. Cliquez sur **Ce solde n’est pas dû — le classer sans suite** : l’assistant montre ce qui a été **Réclamé à l’OA**, ce qui a été **Encaissé** et ce qui reste **Encore à récupérer**. Saisissez le **Montant non dû** et un **Motif**, puis cliquez sur **Classer sans suite**. Rien de ce qui a été envoyé à l’OA n’est annulé : le fil cesse simplement d’annoncer une dette qui n’existe pas, et l’envoi affiche le montant **Classé sans suite (non dû)** avec son **Motif du classement**.
 
 Un encart **Status** indique en un badge ce que le lot attend : *Awaiting OA response* (en attente de réponse), *Awaiting settlement (920900)* (en attente du décompte), *Complete* (terminé) ou *Rejected* (à corriger). Quand un lot est **settled**, le bouton **Close** (clôturer) permet de le classer définitivement.
 
@@ -5540,13 +5772,13 @@ Dans la liste des lots, les filtres **Paid** / **Unpaid** (payé / impayé) et l
 
 Une créance en tiers payant transite par le réseau santé et **ne passe aucune écriture dans vos livres**. Sans une action délibérée, tout le flux de revenus des organismes assureurs resterait invisible pour la comptabilité.
 
-Sur un lot **décompté** ou **clôturé**, **Créer le document comptable** le comptabilise en facture client vers l’organisme assureur, dans le journal INAMI. Les prestations de l’envoi sont reprises **groupées par habitant**, chacune avec son compte de produits.
+Sur un envoi **Décompté** ou **Clôturé** — et sur la partie acceptée d’un envoi en **Rejet partiel** ou **Reliquat créé** — **Créer pièce comptable** le comptabilise comme facture client envers l’organisme assureur, dans le journal INAMI. Les prestations de l’envoi sont reprises **groupées par habitant**, chacune avec son propre compte de produits.
 
 Seulement une fois le décompte reçu
 
-Le bouton n’apparaît qu’à partir de **décompté**, et c’est bien le principe : avant le décompte, le montant n’est pas définitif. WideCare comptabilise **ce que l’organisme assureur a réellement accepté**, ligne par ligne — une prestation acceptée pour moins que réclamé est comptabilisée au montant accepté, et une prestation ventilée à zéro ne l’est pas du tout.
+Le bouton n’apparaît qu’une fois que l’organisme assureur a répondu par un décompte, et c’est voulu : avant le décompte, le montant n’est pas définitif. WideCare comptabilise **ce que l’organisme assureur a réellement accepté**, ligne par ligne — une prestation acceptée pour moins que le montant réclamé est comptabilisée au montant accepté, et une prestation ventilée à zéro n’est pas comptabilisée du tout.
 
-Une [note de crédit](../efact-corrections/) fonctionne de la même façon, signes inversés : comme elle rend de l’argent à l’organisme assureur, elle se comptabilise en **avoir** plutôt qu’en facture.
+Une [note de crédit](../efact-corrections/) part dans un envoi ordinaire et diminue ce que cet envoi comptabilise. Un envoi dont le total rend de l’argent à l’organisme assureur est comptabilisé comme **avoir** plutôt que comme facture.
 
 Une fois créé, le document est accessible depuis le lot, et le lot depuis le document — de sorte qu’un comptable qui regarde une ligne du journal INAMI peut remonter à l’envoi qui l’a produite.
 
@@ -5556,11 +5788,21 @@ Un lot portant déjà un document comptable vivant ne peut pas être comptabilis
 
 ## 5. Le cockpit eFact : « ai-je été payé ? » d’un coup d’œil
 
-Menu **eHealth → eFact → À traiter → Cockpit** (aussi accessible depuis une période ou une carte du tableau de bord). Le Cockpit range tout le travail en **piles d’action**, avec un compteur et un bouton par pile. Trois piles répondent directement à la question du paiement.
+Menu **eHealth → eFact → À traiter → Cockpit** (aussi accessible depuis une période ou une carte du tableau de bord). Le Cockpit range tout le travail en **piles d’actions**, chacune avec un montant, un compteur et ses boutons :
+
+- **À envoyer** — **Tout envoyer** (gestionnaires eHealth) construit le fichier de chaque envoi encore à envoyer et les transmet ; un envoi dont les contrôles avant envoi échouent reste en arrière, et le rapport dit combien ;
+- **En attente OA** — **Récupérer les réponses** et, quand des réponses tardent, **Voir les retards** ;
+- **À corriger** — les envois à corriger et à renvoyer ;
+- **À pointer** et **Paiements OA en retard** — voir plus bas ;
+- **Décomptes reçus** — l’argent encaissé : **Voir les décomptes** ouvre les décomptes, **Où est l’argent** les tableaux par période et par OA.
+
+Au-dessus des piles, des boutons ouvrent les **Lignes rejetées**, les envois **En attente (MDA)**, les **Erreurs d’envoi**, les **Envois stub** (envois simulés, quand il y en a), les **Prestations en attente** et les **Récupérations OA**.
+
+Trois piles répondent directement à la question du paiement.
 
 ![Cockpit eFact avec les piles d'actions (À envoyer, En attente OA, À corriger, À pointer, Paiements OA en retard) et le tableau « Rejets par cause »](../../../_images/11-efact-cockpit.webp)
 
-- **To reconcile** (à pointer) — les lots **décomptés mais dont le paiement n’est pas encore confirmé**. Le montant total attendu est affiché ; le bouton **Reconcile payments** ouvre la liste pour les pointer un à un.
+- **À pointer** — les envois avec un **montant accepté** dont la case **Payé** n’est pas encore cochée (décomptés, clôturés, ou la partie acceptée d’un rejet partiel). Le montant total attendu est affiché ; le bouton **Pointer les paiements** ouvre la liste. Un envoi quitte cette pile quand il devient **Payé** : de lui-même quand le décompte porte une vraie référence de paiement et un montant positif, sinon avec **Marquer payé**.
 - **Paiements OA en retard** — les envois **acceptés mais toujours impayés** dont l”**échéance de paiement OA est dépassée**. Voir la relance ci-dessous.
 - **Rejected lines** (lignes rejetées) — la **liste de travail** des lignes rejetées encore à renvoyer (habitant + code + montant), filtrable par cause, OA et mois.
 
@@ -5571,13 +5813,13 @@ Deux repères complètent le tableau :
 
 Aller chercher les réponses
 
-Si des lots restent en attente, le bouton **Fetch responses** (récupérer les réponses) interroge la plateforme OA et met à jour les statuts. Les réponses arrivent aussi automatiquement, mais ce bouton force une vérification immédiate.
+Si des envois restent en attente, le bouton **Récupérer les réponses** interroge la plateforme des OA et met les statuts à jour. WideCare récupère aussi les réponses de lui-même **toutes les 8 heures** ; ce bouton force une vérification immédiate.
 
 ## 6. Relancer un organisme assureur en retard
 
 La pile **Paiements OA en retard** liste les envois **acceptés** par l’OA mais **non payés** au-delà de l’échéance de paiement OA. Le bouton **Relance (par OA)** ouvre ces lots **regroupés par organisme assureur** : vous voyez immédiatement **qui relancer** et **pour quel montant** (le total accepté est additionné par OA).
 
-Pour écrire à l’OA, le bouton **Contact OA** (présent sur chaque lot) prépare la prise de contact avec le bon interlocuteur de facturation.
+Pour écrire à l’OA, ouvrez l’envoi et cliquez sur **Contacter l’OA** dans la barre des messages au bas du formulaire, à côté de **Note** : il prépare un e-mail au bon correspondant facturation.
 
 ## 7. Intérêts de retard (intérêts moratoires)
 
@@ -5596,9 +5838,10 @@ Le calcul reste à **0 tant que le taux légal n’est pas saisi**. Indiquez le 
 ## Points clés à retenir
 
 - L’**accusé (931000)** ne paie rien ; seul le **décompte (920900)** dit ce qui est réellement payé.
-- WideCare **rapproche le décompte automatiquement** : lignes ventilées, statut du lot mis à jour, reliquat créé pour les rejets.
+- WideCare **rapproche le décompte automatiquement** : lignes ventilées, statut de l’envoi mis à jour, prestations refusées remises sur la liste d’attente.
 - En **Compte C**, un décompte avec référence de paiement réelle marque le lot **Payé** automatiquement (la date de paiement peut rester vide).
-- **Pointer** un décompte (**Mark Reconciled**), c’est confirmer l’argent reçu ; le Cockpit regroupe le **À pointer** et les **OA à relancer**.
+- **Rapprocher** un décompte (**Marquer comme réconcilié**), c’est confirmer l’argent reçu ; la pile **À pointer** du Cockpit suit la case **Payé** de l’envoi, et les **OA à relancer** se trouvent à côté.
+- Un solde qui n’a jamais été dû se clôture avec **Ce solde n’est pas dû — le classer sans suite**.
 - Les **intérêts de retard** ne se calculent qu’après avoir renseigné le **taux légal** dans les réglages eHealth.
 
 ## Pour aller plus loin
@@ -6792,9 +7035,9 @@ La fiche habitant est corrigée automatiquement : la **mutuelle (OA)** si elle d
 
 Une requête que la plateforme a clôturée sans aucune réponse affiche **No Facet (clôturé)** : sur le lot, utilisez **Retry No-Facet** ; si cela persiste, **Contacter le CIN** depuis le fil de la requête. Pour un rejet par l’OA, utilisez **Contacter l’OA** (le motif est affiché) ; pour une erreur technique, **Contacter le CIN**. → [Erreurs MDA — causes et solutions](../ehealth/mda-erreurs/)
 
-### Qu’est-ce que la réintégration (perte puis retour d’assurabilité) ?
+### Que se passe-t-il quand un habitant perd, puis retrouve, son assurabilité ?
 
-WideCare compare avec le contrôle précédent : si un habitant passe de **non assuré à assuré**, une notification apparaît et l’action **Réintégration** bascule vers l’OA les lignes qui avaient été facturées à l’habitant. À l’inverse (**assuré → non assuré**), son forfait est exclu de la facturation OA de la période et facturé à l’habitant jusqu’au rétablissement. → [Assurabilité (MDA)](../ehealth/mda/)
+WideCare compare avec la vérification précédente et affiche le résultat dans l’onglet **eHealth** de la période de facturation. Un habitant **plus en ordre d’assurabilité** y est listé ; sur l’envoi eFact, **Mettre les non assurés sur la liste d’attente** déplace ses prestations sur la liste d’attente eFact. Dès que l’habitant est **redevenu en ordre**, le prochain **Générer eFact** libère ces prestations et elles partent avec l’envoi suivant vers l’OA. Il n’y a pas d’action séparée à lancer. → [Assurabilité (MDA)](../ehealth/mda/)
 
 ---
 
@@ -6854,7 +7097,7 @@ Ouvrez **eHealth → eFact → À traiter → Cockpit** (ou les lots) et cliquez
 
 ### Pourquoi une facture eFact est-elle rejetée, et comment corriger ?
 
-Si un lot (ou une partie) est **rejeté**, le **code** et le **motif de rejet** vous disent pourquoi (assurabilité, forfait, dates…). Corrigez la cause, puis **renvoyez** : le compteur **Renvois** garde la trace des retransmissions pour éviter les doublons, et le bouton **Réintégration** permet le cas échéant de réintégrer des lignes dans un nouvel envoi. → [Rejets eFact — causes et solutions](../ehealth/efact-rejets/)
+Si un envoi (ou une partie) est **rejeté**, le **code** et le **motif** du rejet vous disent pourquoi (assurabilité, forfait, dates…). Corrigez la cause, puis renvoyez : les prestations refusées passent sur la liste d’attente (**Prestations en attente**) et partent dans le **prochain envoi** vers cet organisme assureur, puisqu’un organisme assureur accepte un envoi par mois. Un fichier rejeté en entier est **retransmis** sous le même numéro d’envoi. → [Rejets eFact — causes et solutions](../ehealth/efact-rejets/) · [Prestations en attente](../ehealth/efact-attente/)
 
 ### Y a-t-il encore une échéance pour envoyer l’eFact ?
 
@@ -7073,11 +7316,7 @@ La préparation de médication individuelle : la pharmacie prépare les médicam
 
 ## Pseudo-code
 
-Le code sous lequel le forfait est facturé à la mutuelle : chaque catégorie Katz (par exemple **770501** pour la catégorie **O**) et chaque catégorie CSJ porte le sien sur les tarifs INAMI, et le même code figure sur l’Annexe 12. Un supplément déclaré à la mutuelle porte lui aussi son pseudo-code de déclaration. Dites toujours **pseudo-code**, jamais « code INAMI ». Voir : [Facturer un mois en Belgique](../facturation/)
-
-## Réintégration
-
-Bascule des lignes **de l’habitant vers la mutuelle** (ou l’inverse) quand l’assurabilité change entre deux contrôles MDA (perte puis retour d’assurabilité, par exemple). Voir : [Assurabilité (MDA)](../ehealth/mda/)
+Le code sous lequel le forfait est facturé à la mutuelle dans l’eFact : chaque catégorie Katz (par exemple **123015** pour la catégorie **O** en MR) et chaque catégorie CSJ porte le sien sur les tarifs INAMI. Ce n’est pas le code de nomenclature INAMI (**770501** et suivants) que l’Annexe 12 imprime. Un supplément déclaré à l’organisme assureur porte lui aussi son pseudo-code de déclaration. Dites toujours **pseudo-code**, jamais « code INAMI ». Voir : [Facturer un mois en Belgique](../facturation/)
 
 ## RS (résidence-services)
 
@@ -7419,13 +7658,12 @@ L’onglet s’appelle **Facturation MR/MRS** et contient d’autres réglages :
 
 ## Facturation automatique
 
-Ce bloc décide **comment** et **quand** les factures sont produites, et si les périodes ouvertes se maintiennent à jour d’elles-mêmes.
+Ce bloc décide si les périodes ouvertes se tiennent à jour d’elles-mêmes, et comment un départ rend l’hébergement facturé d’avance. Les factures elles-mêmes sont toujours produites par le cycle mensuel (générer → facturer).
 
 | Réglage | Ce que ça fait | Valeur recommandée |
 | --- | --- | --- |
-| **Facturation automatique** | Génère d’elle-même les factures de séjour mensuelles, sans passer par le cycle manuel. Désactivée par défaut. | Souvent laissée **désactivée** au profit du cycle manuel (générer → facturer), qui donne plus de contrôle. |
-| **Jour de facturation** … **du mois** | Le jour du mois où les factures automatiques sont générées. Affiché uniquement quand la Facturation automatique est activée. | **1** par défaut ; ajustez selon votre organisation. |
 | **Actualisation automatique de la facturation** | Maintient à jour chaque période ouverte dès que les données sous-jacentes changent : supplément, absence, fin de séjour, changement de chambre, changement de payeur, admission en cours de mois. | **Activé** — recommandé. |
+| **Hébergement facturé d’avance, au départ** | Comment reviennent les jours facturés d’avance après un départ : **Sur la facture du mois** (une ligne de remboursement sur la facture du mois du départ) ou **Notes de crédit tout de suite**. La fenêtre Terminer le séjour peut choisir autrement pour un seul départ. Voir [Départ et décès](../../facturation/depart-deces/). | **Sur la facture du mois** (par défaut) : un seul document pour le mois du départ. |
 
 L’actualisation automatique et le bouton Actualiser
 

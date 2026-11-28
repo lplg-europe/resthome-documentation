@@ -14,13 +14,13 @@ Why is an eFact invoice rejected?
 : Most often: invalid insurability (MDA), the wrong mutuality on the record, an allowance declared beyond the end of the INAMI intervention, an unclosed absence, a missing Katz category, an incorrect NISS or a duplicate sending. The rejection code and reason returned by the insurance organisation indicate the cause.
 
 What should you do when an eFact batch is rejected?
-: You do not resend a batch as-is: you fix the cause at the source (MDA, mutuality, Katz, dates…), regenerate, then resend. The Resends counter tracks retransmissions to avoid duplicates.
+: You do not resend a batch as-is: you fix the cause at the source (MDA, mutuality, Katz, dates…), then retransmit. A batch can be retransmitted only once, and its resends are listed under Follow-ups to avoid duplicates.
 
 What is the difference between a global rejection and a partial rejection?
-: A partial rejection refuses only some lines (the rest is paid): you fix and resend only those lines. A global rejection refuses the whole batch: you fix the cause and resend a new batch.
+: A partial rejection refuses only some lines (the rest is paid): the refused services go back on the eFact waiting list and leave again with the next sending to that insurer. A global rejection refuses the whole batch: you fix the cause and retransmit it.
 
 How do I correct an over-invoicing (departure, death, over-declared allowance)?
-: WideCare detects it through the self-check and prepares a credit note on the resident side and, if the mutuality share is affected, a corrective batch to the insurance organisation. The credit lines are included in the next sending.
+: The self-check flags it. Correct the resident side, and if the mutuality share is affected, click Create Credit Note on the sending concerned: the services go on the eFact waiting list and the credit note leaves inside the next sending to that insurer.
 :::
 
 When you send the [eFact](efact.md), the **insurance organisation (OA)** checks
@@ -49,10 +49,11 @@ in the **amounts** (invoiced / accepted / refused):
    updates the batch amounts.
 3. **Acceptance and/or rejection** — three possible outcomes:
     - **everything is accepted** → the batch is settled, then can be closed;
-    - **partial rejection** — some lines are refused, the rest is paid: you fix
-      and resend **only** the refused lines;
+    - **partial rejection** — some lines are refused, the rest is paid: the
+      refused services go back on the eFact **waiting list**, and the next
+      sending to that insurer claims them again;
     - **global rejection** — the whole batch is refused, nothing is paid: you
-      fix the cause and **resend a new batch**.
+      fix the cause and **retransmit** it.
 
 :::{admonition} When is a batch rejected globally?
 :class: note
@@ -87,9 +88,9 @@ already superseded — globally rejected then re-submitted, or waived — when a
 fresh submission covers the same insurer for the same month. One live row per
 insurer, instead of a pile of dead ends.
 
-Nothing is deleted. Switch to the **Superseded / waived** filter to see them, or
-open the live batch and use its **Resends / lifecycle** (☰) button, which lists
-every batch that has billed this insurer for this month.
+Nothing is deleted. Switch to the **Superseded / waived** filter to see them. The
+list groups each thread under its original batch and shows every resend right
+below it; on a batch, the **Follow-ups** button opens its resends and corrections.
 :::
 
 On each refused line, a **code** and a **rejection reason** in plain language
@@ -103,38 +104,80 @@ point to the cause.
 |---|---|---|
 | **Invalid or missing insurability (MDA)** | The **MDA** counter is not green; batch held back at sending; or an OA rejection for insurability | Run **Check MDA**, get the **Success** status for each resident, then **regenerate** the eFact. The MDA must be validated **before** generating the eFact. |
 | **Wrong or missing mutuality** | The allowance goes to the wrong OA (rejection) or does not appear in the batch | Enter/correct the **mutuality** on the resident's record, then **regenerate**. Check that each resident invoiced under third-party payment does have a mutuality. |
-| **Allowance declared beyond the end of the intervention** | Self-check: **"Over-declared OA allowance"**; the OA refuses the extra days | Issue a **credit note / remainder** for the over-declared days (see below). |
+| **Allowance declared beyond the end of the intervention** | Self-check: **"Over-declared OA allowance"**; the OA refuses the extra days | Issue a **credit note** for the over-declared days if they were accepted, or **correct** the refused line (see [Correcting a sending](efact-corrections.md)). |
 | **Room freed / death — accommodation still invoiced** | Self-check: **over-invoicing**; refusal of the undue days | **Close the accommodation** on the correct date + **credit note**. |
 | **Unclosed absence** | The **Absences** counter is active; allowance days are distorted | Close the period's absences, then re-check. |
 | **Missing Katz category or expired evaluation** | The **Katz à faire** counter; the resident's row shows **No Katz** and gets no allowance | Complete or renew the **Katz evaluation**, then **regenerate**. |
 | **Missing or incorrect NISS** | Mandatory identification data → technical rejection | Correct the **NISS** on the resident's record, then regenerate. |
-| **Duplicate sending** | The OA reports an **already received sending** | Do not resend an **already accepted** batch. For a legitimate resend, rely on the **Resends** counter (anti-duplicate). |
+| **Duplicate sending** | The OA reports an **already received sending** | Do not resend an **already accepted** batch. An insurer accepts **one sending per month**: corrections leave inside the next ordinary sending. |
 | **Amount / rate mismatch** | The OA returns an **unexpected amount/rate** | Check the applied **rate** and the line amount, correct the configuration, regenerate, resend. |
-| **Technical / format rejection** | **Global rejection**: the file did not pass the format check | Rare case to escalate: use **Contact OA** or **Helpdesk**, fix, then resend a new batch. |
+| **Technical / format rejection** | **Global rejection**: the file did not pass the format check | Rare case to escalate: use **Contact OA** or **Helpdesk**, fix, then **retransmit**. |
 
-## Resend, or waive the rejection
+## Partial rejection: back to the waiting list
 
-A rejected batch leaves you with two paths, and WideCare tracks both.
+When the settlement refuses only some lines, there is **no second file**: an
+insurer accepts one sending per month. WideCare puts the refused services back on
+the eFact waiting list, **Services on hold**, as soon as the settlement arrives.
+Correct each one there — the pencil **Correct & re-bill** on a refused line lets
+you change its amount or dates, see [Correcting a sending](efact-corrections.md) —
+and the next sending to that insurer claims them again, referencing the refused
+invoice. The waiting list itself is described in [Electronic invoicing
+(eFact)](efact.md).
+
+On the batch, **Put refused services on the waiting list** confirms the hand-over
+and closes the batch.
+
+## Global rejection: retransmit, release or waive
+
+A batch refused as a whole leaves you with three paths, and WideCare tracks them.
 
 ### Retransmit
 
-**Retransmit** builds a **new batch** from the rejected one. Each line is
-re-routed to the health insurance fund the resident **actually** belongs to
-today — which is often what the rejection was about.
+**Retransmit** builds a **new batch** from the rejected one. It keeps the refused
+sending's **mailing number**: the insurer registered nothing, so this is the same
+sending posted again.
 
-- If the lines now belong to **several funds**, WideCare creates **one batch per
-  fund**.
+- Each line is re-routed to the health insurance fund the resident **actually**
+  belongs to today — which is often what the rejection was about. If the lines now
+  belong to **several funds**, WideCare creates **one batch per fund**.
+- The new batch **re-reads the rate grid**: an allowance whose rate was corrected
+  since the generation goes out at the current rate, and the batch's thread names
+  each resident whose price moved. A credit note and its re-invoice keep their
+  price.
 - A batch can only be retransmitted **once**: if a resend already exists,
   WideCare points you to it rather than creating a duplicate.
 
-:::{admonition} Retransmit re-sends unchanged content
+When a **settlement** refused every line of the batch, the button reads **Create
+reliquat**: it re-introduces the refused lines towards the same insurer,
+referencing the refused sending.
+
+:::{admonition} Retransmit re-sends the content of the batch
 :class: warning
 
 If the billing was **corrected** since the batch was sent — a stay closed, a
 death capped, lines regenerated — retransmitting would re-send the amounts from
-*before* the correction. WideCare detects it and sends you to the regeneration
-flow instead, which rebuilds from the current billing.
+*before* the correction. WideCare detects it and offers **Regenerate now**, which
+rebuilds the batch from the current billing.
 :::
+
+:::{admonition} Tick "Reject cause resolved" before sending
+:class: important
+
+Re-sending unchanged lines to an unchanged insurer reproduces the same rejection
+and spends a mailing number. So the pre-send checks of a resend show
+**Reintroduction of unresolved rejects** and **block the sending** until you tick
+**Reject cause resolved** on the batch — once you have established that the cause
+is fixed, on your side or the insurer's. When the rejection was only about the
+amount and every refused line now carries a different amount, the check only
+informs you.
+:::
+
+### Release the services
+
+On a **Rejected** or **Error** batch with **no accepted amount**, **Release the
+services** frees its services: they become billable again and go into a new
+sending at the next generation. The batch keeps its file, its mailing number and
+its rejection, but stops claiming them and will not be resent.
 
 ### Waive
 
@@ -160,17 +203,14 @@ The principle: **you do not resend a rejected batch as-is — you fix the cause
 at the source, then resend.**
 
 - **Fix → resend loop.** After handling the cause (MDA, mutuality, Katz,
-  absence, dates…), regenerate the affected part and resend. The **Resends**
-  counter keeps track of each retransmission to **avoid sending the same batch
-  twice**.
-- **Reintegration.** The **Reintegration** button lets you reintegrate lines
-  (for example rejected lines, once corrected) into a **new sending**, rather
-  than redoing everything.
-- **Credit note / corrective batch.** Whenever you have **invoiced more than
-  due** — a departure or death during an already invoiced month, an
-  over-declared allowance — WideCare prepares a **credit note** (on the resident
-  side) and, if the mutuality share is affected, a **corrective batch** to the
-  OA. The credit lines are included in the **next eFact sending**.
+  absence, dates…), retransmit a global rejection, or let the waiting list carry
+  the refused services of a partial one. **Follow-ups** on the batch lists its
+  resends, so the same batch is never sent twice.
+- **Credit note.** Whenever you have **invoiced more than due** — a departure or
+  death during an already invoiced month, an over-declared allowance — correct
+  the resident side and, if the mutuality share is affected, click **Create Credit
+  Note** on the sending concerned. The credit note leaves inside the **next eFact
+  sending** to that insurer — see [Correcting a sending](efact-corrections.md).
 
 ## The responses you may come across
 
@@ -182,7 +222,7 @@ the batch log:
 | **Acknowledgement of receipt** | 931000 | The OA has **received** the file and it passed the first check. Normal step. |
 | **Notification with warnings** | 920098 | The batch is **accepted**, but with **warnings** (minor errors) to read. |
 | **Settlement** | 920900 | The **line-by-line result**: **accepted** and **refused** amounts. This is where the partial rejections to fix appear. |
-| **Global rejection** | 920099 | The **whole batch is refused** (too many errors). Fix the cause and **resend a new batch**. |
+| **Global rejection** | 920099 | The **whole batch is refused** (too many errors). Fix the cause and **retransmit**. |
 | **Technical rejection** | 920999 | The file did not pass the **format check**; retransmission required after correction. |
 
 ## Key points
@@ -190,14 +230,15 @@ the batch log:
 - **Prevent rather than cure**: handle the **self-check** messages and run
   **Check MDA** before **Generate eFact** — this way, most rejections are
   avoided.
-- A **partial rejection** is fixed **line by line**; a **global rejection** is
-  **resent as a new batch**.
+- A **partial rejection** is fixed **line by line** on the waiting list; a
+  **global rejection** is **retransmitted**, under the same mailing number.
 - An **over-invoicing** (departure, death, over-declared allowance) is corrected
-  with a **credit note / corrective batch**, not with a simple resend.
+  with a **credit note**, not with a simple resend.
 
 ## Further reading
 
 - [Electronic invoicing (eFact)](efact.md)
+- [Correcting a sending after it has left](efact-corrections.md)
 - [Insurability (MDA)](mda.md) · [MDA errors](mda-erreurs.md)
 - [Departure and death](../../facturation/depart-deces.md)
 - [FAQ](../../faq.md) · [Glossary](../../glossaire.md)

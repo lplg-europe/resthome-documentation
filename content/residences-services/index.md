@@ -40,6 +40,8 @@ appels
 demandes
 registres
 app-terrain
+/belgique/residences-services
+/belgique/residences-services-maison-de-repos
 :::
 
 In a **serviced residence**, independent people rent a flat — a **unit** — and

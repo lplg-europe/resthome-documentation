@@ -23,6 +23,14 @@ absences
 depart-deces
 indexation-des-prix
 pont-comptable
+/belgique/parcours-facturation
+/belgique/facturation
+/belgique/forfait-inami
+/belgique/note-de-frais-annexe12
+/belgique/cpas
+/belgique/ehealth/index
+/belgique/forfait/index
+/belgique/rapports-gestion
 :::
 
 WideCare automates the billing of the home: the **insurer's share** (the care
@@ -118,8 +126,8 @@ check; absences and departures are notified through eAgreement. See
   supplier's bill on to the residents.
 - [Absences and hospitalisations](absences.md) — absence discount rules and
   their effect on the month.
-- [Departure and death](depart-deces.md) — stopping billing, credit note for
-  prepaid accommodation.
+- [Departure and death](depart-deces.md) — stopping billing, giving back the
+  accommodation billed in advance.
 - [Price indexation](indexation-des-prix.md) — raising the prices from a date.
 - [Pocket money](../argent-de-poche/index.md) — the money held for a resident.
 - [Accounting bridge](pont-comptable.md) — sending the invoices to an

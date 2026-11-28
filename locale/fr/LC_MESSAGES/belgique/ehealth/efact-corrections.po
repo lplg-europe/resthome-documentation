@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-04 16:28+0200\n"
+"POT-Creation-Date: 2026-11-28 04:20+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: fr <LL@li.org>\n"
@@ -20,190 +20,480 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:6
-msgid "Correcting an already-settled sending"
-msgstr "Corriger un envoi déjà décompté"
+#: ../../content/belgique/ehealth/efact-corrections.md:7
+msgid "Correcting a sending after it has left"
+msgstr "Corriger un envoi déjà parti"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:9
-msgid "How to correct an eFact sending the insurer has already settled: credit notes for what was over-billed, and remainders to re-bill a rejected line after fixing it."
-msgstr "Comment corriger un envoi eFact que l'organisme assureur a déjà décompté : notes de crédit pour ce qui a été surfacturé, et reliquats pour refacturer une ligne rejetée après correction."
-
-#: ../../content/belgique/ehealth/efact-corrections.md:13
-msgid "How do I cancel an allowance already paid by the insurer?"
-msgstr "Comment annuler un forfait déjà payé par l'organisme assureur ?"
+#: ../../content/belgique/ehealth/efact-corrections.md:10
+msgid ""
+"How to correct an eFact sending the insurer has already received: credit "
+"notes for what was over-billed, and corrections to re-bill a refused line, "
+"both carried by the next ordinary sending."
+msgstr ""
+"Corriger un envoi eFact déjà reçu par l'organisme assureur : la note de "
+"crédit pour ce qui a été surfacturé, la correction pour refacturer une ligne"
+" refusée, toutes deux emportées par l'envoi ordinaire suivant."
 
 #: ../../content/belgique/ehealth/efact-corrections.md:14
-msgid "Create a credit note from the settled batch. WideCare builds a dedicated correction sending that references the original invoice — you do not simply put a negative line in next month's file."
-msgstr "Créez une note de crédit depuis le lot décompté. WideCare construit un envoi de correction dédié qui référence la facture d'origine — on ne se contente pas d'une ligne négative dans le fichier du mois suivant."
+msgid "How do I cancel an allowance already billed to the insurer?"
+msgstr "Comment annuler un forfait déjà facturé à l'organisme assureur ?"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:16
+#: ../../content/belgique/ehealth/efact-corrections.md:15
+msgid ""
+"Click Create Credit Note on the sending concerned. The services go to the "
+"eFact waiting list, marked \"To correct\", and the next sending to that "
+"insurer carries the credit note, which references the original invoice. You "
+"never simply put a negative line in next month's file."
+msgstr ""
+"Cliquez sur Créer la note de crédit sur l'envoi concerné. Les prestations "
+"passent sur la liste d'attente eFact, marquées « À corriger », et l'envoi "
+"suivant vers cet organisme assureur emporte la note de crédit, qui renvoie à"
+" la facture d'origine. On ne glisse jamais simplement une ligne négative "
+"dans le fichier du mois suivant."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:17
+msgid "Do I have to wait for the settlement before crediting?"
+msgstr "Faut-il attendre le décompte pour créditer ?"
+
+#: ../../content/belgique/ehealth/efact-corrections.md:18
+msgid ""
+"No. Create Credit Note is offered as soon as the sending has left (Sent "
+"(platform)), and up to Settled and Closed. Only a Rejected sending cannot be"
+" credited: nothing was claimed, so it is retransmitted instead."
+msgstr ""
+"Non. Créer la note de crédit est proposé dès que l'envoi est parti (Envoyé "
+"(plateforme)), et jusqu'à Décompté et Clôturé. Seul un envoi Rejeté ne se "
+"crédite pas : rien n'a été réclamé, on le retransmet."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:20
 msgid "Can I credit only one service instead of the whole invoice?"
 msgstr "Puis-je créditer une seule prestation plutôt que la facture entière ?"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:17
-msgid "Yes. The credit-note assistant lists every service in the sending, all ticked by default. Untick the correct ones to credit only the incorrect service."
-msgstr "Oui. L'assistant de note de crédit liste toutes les prestations de l'envoi, toutes cochées par défaut. Décochez les prestations correctes pour ne créditer que celle qui est erronée."
-
-#: ../../content/belgique/ehealth/efact-corrections.md:19
-msgid "A line was rejected but the amount was simply wrong — do I resend everything?"
-msgstr "Une ligne a été rejetée mais le montant était simplement faux — dois-je tout renvoyer ?"
-
-#: ../../content/belgique/ehealth/efact-corrections.md:20
-msgid "No. Use \"Correct & re-bill\" on the rejected line: enter the right amount and WideCare adds it to a remainder that re-introduces only that line, referencing the original invoice."
-msgstr "Non. Utilisez « Corriger et refacturer » sur la ligne rejetée : saisissez le bon montant et WideCare l'ajoute à un reliquat qui réintroduit cette seule ligne, en référençant la facture d'origine."
-
-#: ../../content/belgique/ehealth/efact-corrections.md:22
-msgid "What is the difference between a credit note and a remainder?"
-msgstr "Quelle est la différence entre une note de crédit et un reliquat ?"
+#: ../../content/belgique/ehealth/efact-corrections.md:21
+msgid ""
+"Yes. The credit-note assistant lists every service of the sending, all "
+"ticked by default. Untick the correct ones. You can also select the services"
+" in eFact Lines and credit them from there, across several months and "
+"insurers."
+msgstr ""
+"Oui. L'assistant de note de crédit liste toutes les prestations de l'envoi, "
+"toutes cochées par défaut. Décochez celles qui sont correctes. Vous pouvez "
+"aussi sélectionner les prestations dans Lignes eFact et les créditer de là, "
+"sur plusieurs mois et plusieurs organismes assureurs."
 
 #: ../../content/belgique/ehealth/efact-corrections.md:23
-msgid "A credit note **takes back** something already accepted and paid. A remainder **re-introduces** something the insurer refused, after you fixed the cause. Opposite directions, different regulatory codes."
-msgstr "Une note de crédit **reprend** quelque chose de déjà accepté et payé. Un reliquat **réintroduit** quelque chose que l'organisme assureur a refusé, après correction de la cause. Sens opposés, codes réglementaires différents."
+msgid ""
+"A line was refused but the amount was simply wrong — do I resend everything?"
+msgstr ""
+"Une ligne a été refusée mais le montant était simplement faux — dois-je tout"
+" renvoyer ?"
+
+#: ../../content/belgique/ehealth/efact-corrections.md:24
+msgid ""
+"No. Use \"Correct & re-bill\" on the refused line, enter the right amount "
+"and click Record the correction. The next sending to that insurer claims the"
+" line again, referencing the refused invoice."
+msgstr ""
+"Non. Utilisez « Corriger & refacturer » sur la ligne refusée, saisissez le "
+"bon montant et cliquez sur Enregistrer la correction. L'envoi suivant vers "
+"cet organisme assureur réclame à nouveau la ligne, en renvoyant à la facture"
+" refusée."
 
 #: ../../content/belgique/ehealth/efact-corrections.md:26
-msgid "Once a sending is **settled**, it is history: you never edit it. Two instruments exist to correct it afterwards, and picking the right one matters — the insurer reads them differently."
-msgstr "Une fois un envoi **décompté**, il appartient à l'histoire : on ne le modifie jamais. Deux instruments existent pour le corriger après coup, et choisir le bon compte — l'organisme assureur ne les lit pas de la même façon."
+msgid ""
+"What is the difference between a credit note and a correction of a refused "
+"line?"
+msgstr ""
+"Quelle différence entre une note de crédit et la correction d'une ligne "
+"refusée ?"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
+#: ../../content/belgique/ehealth/efact-corrections.md:27
+msgid ""
+"A credit note **takes back** something the insurer accepted. A correction "
+"**re-introduces** something the insurer refused, after you fixed the cause. "
+"Opposite directions, different regulatory codes."
+msgstr ""
+"Une note de crédit **reprend** ce que l'organisme assureur a accepté. Une "
+"correction **réintroduit** ce qu'il a refusé, après que vous en avez corrigé"
+" la cause. Sens opposés, codes réglementaires différents."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:30
+msgid ""
+"A sending that has left is history: you never edit it. Two instruments exist"
+" to correct it afterwards, and picking the right one matters — the insurer "
+"reads them differently."
+msgstr ""
+"Un envoi parti appartient à l'histoire : on ne le modifie jamais. Deux "
+"instruments existent pour le corriger après coup, et choisir le bon compte —"
+" l'organisme assureur ne les lit pas de la même façon."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:13
 msgid "Instrument"
 msgstr "Instrument"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
+#: ../../content/belgique/ehealth/efact-corrections.md:13
 msgid "Use it when"
 msgstr "À utiliser quand"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
+#: ../../content/belgique/ehealth/efact-corrections.md:13
 msgid "Direction"
 msgstr "Sens"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
+#: ../../content/belgique/ehealth/efact-corrections.md:13
 msgid "**Credit note**"
 msgstr "**Note de crédit**"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
-msgid "The insurer **accepted and paid** something that should not have been billed."
-msgstr "L'organisme assureur a **accepté et payé** quelque chose qui n'aurait pas dû être facturé."
+#: ../../content/belgique/ehealth/efact-corrections.md:13
+msgid "The insurer **accepted** something that should not have been billed."
+msgstr ""
+"L'organisme assureur a **accepté** quelque chose qui n'aurait pas dû être "
+"facturé."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
+#: ../../content/belgique/ehealth/efact-corrections.md:13
 msgid "Takes money back"
 msgstr "Reprend de l'argent"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
-msgid "**Remainder**"
-msgstr "**Reliquat**"
+#: ../../content/belgique/ehealth/efact-corrections.md:13
+msgid "**Correction of a refused line**"
+msgstr "**Correction d'une ligne refusée**"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
+#: ../../content/belgique/ehealth/efact-corrections.md:13
 msgid "The insurer **refused** a line, and you have fixed the cause."
-msgstr "L'organisme assureur a **refusé** une ligne, et vous en avez corrigé la cause."
+msgstr ""
+"L'organisme assureur a **refusé** une ligne, et vous en avez corrigé la "
+"cause."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:12
+#: ../../content/belgique/ehealth/efact-corrections.md:13
 msgid "Re-bills what was refused"
 msgstr "Refacture ce qui a été refusé"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:35
+#: ../../content/belgique/ehealth/efact-corrections.md:39
+msgid "One sending per month and per insurer"
+msgstr "Un envoi par mois et par organisme assureur"
+
+#: ../../content/belgique/ehealth/efact-corrections.md:42
+msgid ""
+"An insurer accepts **one** sending per month. There is no separate credit-"
+"note file and no separate remainder file any more: credit notes and "
+"corrections wait on the eFact waiting list, **Services on hold**, and leave "
+"inside the **next ordinary sending** to the insurer concerned. See "
+"[Electronic invoicing (eFact)](efact.md) for the waiting list itself."
+msgstr ""
+"Un organisme assureur accepte **un seul** envoi par mois. Il n'y a plus de "
+"fichier de note de crédit séparé ni de fichier de reliquat séparé : notes de"
+" crédit et corrections attendent sur la liste d'attente eFact, **Prestations"
+" en attente**, et partent dans le **prochain envoi ordinaire** vers "
+"l'organisme assureur concerné. Voir [Facturation électronique "
+"(eFact)](efact.md) pour la liste d'attente elle-même."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:49
 msgid "Credit note — taking back what was over-billed"
 msgstr "Note de crédit — reprendre ce qui a été surfacturé"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:37
-msgid "Typical cases: a resident died or left mid-month and the allowance was billed to the end; a category was billed higher than the one finally agreed."
-msgstr "Cas typiques : un habitant est décédé ou parti en cours de mois et le forfait a été facturé jusqu'au bout ; une catégorie a été facturée plus haut que celle finalement accordée."
-
-#: ../../content/belgique/ehealth/efact-corrections.md:40
-msgid "From a **settled** or **closed** batch, click **Create credit note**. An assistant lists every service in the sending, **all ticked by default**."
-msgstr "Depuis un lot **décompté** ou **clôturé**, cliquez **Créer une note de crédit**. Un assistant liste toutes les prestations de l'envoi, **toutes cochées par défaut**."
-
-#: ../../content/belgique/ehealth/efact-corrections.md:43
-msgid "Leave everything ticked to credit the **whole** invoice."
-msgstr "Laissez tout coché pour créditer la facture **entière**."
-
-#: ../../content/belgique/ehealth/efact-corrections.md:44
-msgid "Untick the correct services to credit **only** the incorrect one."
-msgstr "Décochez les prestations correctes pour ne créditer **que** celle qui est erronée."
-
-#: ../../content/belgique/ehealth/efact-corrections.md:46
-msgid "Confirm: WideCare creates a **dedicated correction sending**, a first-class batch of its own, visible in the eFact list with its own message. It carries the regulatory markers of a credit note and **back-references the original invoice**, so the insurer can match it to what it paid."
-msgstr "Confirmez : WideCare crée un **envoi de correction dédié**, un lot à part entière, visible dans la liste eFact avec son propre message. Il porte les marqueurs réglementaires d'une note de crédit et **référence la facture d'origine**, pour que l'organisme assureur puisse la rapprocher de ce qu'il a payé."
-
 #: ../../content/belgique/ehealth/efact-corrections.md:51
+msgid ""
+"Typical cases: a resident died or left mid-month and the allowance was "
+"billed to the end; a category was billed higher than the one finally agreed."
+msgstr ""
+"Cas typiques : un habitant est décédé ou parti en cours de mois et le "
+"forfait a été facturé jusqu'au bout ; une catégorie a été facturée plus haut"
+" que celle finalement accordée."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:54
+msgid "From the sending"
+msgstr "Depuis l'envoi"
+
+#: ../../content/belgique/ehealth/efact-corrections.md:56
+msgid ""
+"On the sending, click **Create Credit Note**. The button is offered from "
+"**Sent (platform)** onwards: **Transmitted (OA)**, **Acknowledged (OA)**, "
+"**Partial Reject**, **Reliquat created**, **Settled** and **Closed**. The "
+"insurer holds the claim as soon as the file leaves, so there is no need to "
+"wait for the settlement."
+msgstr ""
+"Sur l'envoi, cliquez sur **Créer la note de crédit**. Le bouton est proposé "
+"à partir de **Envoyé (plateforme)** : **Transmis à l'OA**, **Accusé reçu "
+"(OA)**, **Rejet partiel**, **Reliquat créé**, **Décompté** et **Clôturé**. "
+"L'organisme assureur détient la créance dès que le fichier part : inutile "
+"d'attendre le décompte."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:61
+msgid ""
+"The assistant lists the services of the sending, **all ticked by default**:"
+msgstr ""
+"L'assistant liste les prestations de l'envoi, **toutes cochées par défaut** "
+":"
+
+#: ../../content/belgique/ehealth/efact-corrections.md:63
+msgid "leave everything ticked to credit the **whole** invoice;"
+msgstr "laissez tout coché pour créditer la facture **entière** ;"
+
+#: ../../content/belgique/ehealth/efact-corrections.md:64
+msgid "untick the correct services to credit **only** the incorrect ones."
+msgstr ""
+"décochez les prestations correctes pour créditer **seulement** celles qui "
+"sont fausses."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:66
+msgid ""
+"Refused services are not listed — the insurer never accepted them, so there "
+"is nothing to take back (see the correction below). Services already "
+"credited are not listed either."
+msgstr ""
+"Les prestations refusées ne sont pas listées — l'organisme assureur ne les a"
+" jamais acceptées, il n'y a donc rien à reprendre (voir la correction plus "
+"bas). Les prestations déjà créditées ne le sont pas non plus."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:70
+msgid ""
+"**Re-invoice the credited services** is ticked by default: right behind the "
+"credit note, the same services are claimed again, and you adjust their "
+"amounts on the waiting list before the sending leaves. Untick it only when "
+"the service should not be billed at all."
+msgstr ""
+"**Refacturer les prestations créditées** est coché par défaut : juste "
+"derrière la note de crédit, les mêmes prestations sont réclamées à nouveau, "
+"et vous ajustez leurs montants sur la liste d'attente avant le départ de "
+"l'envoi. Ne le décochez que si la prestation ne doit pas être facturée du "
+"tout."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:75
+msgid ""
+"Click **Put on the waiting list to credit**. The services go back on the "
+"eFact waiting list, marked **To correct**. The next sending to their insurer"
+" carries the pair: first the credit note, which annuls what the insurer "
+"accepted and **references the original invoice**, then the corrected re-"
+"invoice."
+msgstr ""
+"Cliquez sur **Mettre en attente pour crédit**. Les prestations retournent "
+"sur la liste d'attente eFact, marquées **À corriger**. L'envoi suivant vers "
+"leur organisme assureur emporte la paire : d'abord la note de crédit, qui "
+"annule ce que l'organisme a accepté et **renvoie à la facture d'origine**, "
+"puis la refacturation corrigée."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:80
+msgid "From the eFact lines"
+msgstr "Depuis les lignes eFact"
+
+#: ../../content/belgique/ehealth/efact-corrections.md:82
+msgid ""
+"When three services out of forty are wrong, start from the lines instead. In"
+" **eHealth → eFact → Batches and Settlements → eFact Lines**, select the "
+"services, then **Actions → Create Credit Note**. The selection can cover "
+"**several months and several insurers**: WideCare warns you when it spans "
+"several insurers, and each service waits for the next sending to its own "
+"insurer — as many files as there are insurers, nothing to split by hand."
+msgstr ""
+"Quand trois prestations sur quarante sont fausses, partez plutôt des lignes."
+" Dans **eHealth → eFact → Envois et décomptes → Lignes eFact**, sélectionnez"
+" les prestations, puis **Actions → Créer la note de crédit**. La sélection "
+"peut couvrir **plusieurs mois et plusieurs organismes assureurs** : WideCare"
+" vous prévient quand elle en couvre plusieurs, et chaque prestation attend "
+"l'envoi suivant vers son propre organisme — autant de fichiers que "
+"d'organismes, rien à répartir à la main."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:89
 msgid "Never a negative line in next month's file"
 msgstr "Jamais une ligne négative dans le fichier du mois suivant"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:54
-msgid "A credit note is **not** a negative line slipped into the next monthly sending. That form carries no reference to the original invoice and does not comply with the INAMI instructions — the insurer cannot tell what is being taken back. Always go through **Create credit note** from the batch concerned."
-msgstr "Une note de crédit n'est **pas** une ligne négative glissée dans l'envoi mensuel suivant. Cette forme ne référence pas la facture d'origine et n'est pas conforme aux instructions INAMI — l'organisme assureur ne peut pas savoir ce qui est repris. Passez toujours par **Créer une note de crédit** depuis le lot concerné."
+#: ../../content/belgique/ehealth/efact-corrections.md:92
+msgid ""
+"A credit note travels **inside** the next monthly sending, but as its **own "
+"credit-note invoice** that names the invoice it corrects. A plain negative "
+"line slipped into the month's billing carries no such reference and does not"
+" comply with the INAMI instructions — the insurer cannot tell what is being "
+"taken back. Always go through **Create Credit Note**."
+msgstr ""
+"Une note de crédit voyage **dans** l'envoi mensuel suivant, mais comme "
+"**facture de crédit à part entière**, qui nomme la facture qu'elle corrige. "
+"Une simple ligne négative glissée dans la facturation du mois ne porte pas "
+"cette référence et n'est pas conforme aux instructions INAMI — l'organisme "
+"assureur ne peut pas savoir ce qui est repris. Passez toujours par **Créer "
+"la note de crédit**."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:60
-msgid "Only from a settled sending"
-msgstr "Uniquement depuis un envoi décompté"
+#: ../../content/belgique/ehealth/efact-corrections.md:99
+msgid "The sending total must stay above zero"
+msgstr "Le total de l'envoi doit rester supérieur à zéro"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:63
-msgid "The button is offered only on **settled** or **closed** batches. Before that there is nothing to credit: a sending still awaiting its settlement is corrected by fixing the period and regenerating."
-msgstr "Le bouton n'est proposé que sur les lots **décomptés** ou **clôturés**. Avant cela, il n'y a rien à créditer : un envoi qui attend encore son décompte se corrige en reprenant la période et en régénérant."
+#: ../../content/belgique/ehealth/efact-corrections.md:102
+msgid ""
+"The insurer refuses a sending whose total is zero or negative. A credit note"
+" therefore never leaves alone: it rides with the month's ordinary invoices, "
+"whose positive amounts keep the file above zero."
+msgstr ""
+"L'organisme assureur refuse un envoi dont le total est nul ou négatif. Une "
+"note de crédit ne part donc jamais seule : elle voyage avec les factures "
+"ordinaires du mois, dont les montants positifs maintiennent le fichier au-"
+"dessus de zéro."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:68
-msgid "Remainder — re-billing a line the insurer refused"
-msgstr "Reliquat — refacturer une ligne refusée par l'organisme assureur"
+#: ../../content/belgique/ehealth/efact-corrections.md:107
+msgid "Correcting a line the insurer refused"
+msgstr "Corriger une ligne refusée par l'organisme assureur"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:70
-msgid "When a settlement refuses part of a sending, the rest is paid and only the refused lines need attention. On a rejected line, **Correct & re-bill** opens an assistant showing:"
-msgstr "Quand un décompte refuse une partie d'un envoi, le reste est payé et seules les lignes refusées demandent une intervention. Sur une ligne rejetée, **Corriger et refacturer** ouvre un assistant qui affiche :"
+#: ../../content/belgique/ehealth/efact-corrections.md:109
+msgid ""
+"When a settlement refuses part of a sending, the rest is paid and only the "
+"refused lines need attention. On a refused line, the pencil **Correct & re-"
+"bill** (eHealth managers) opens the **Correct & re-invoice** assistant, "
+"showing:"
+msgstr ""
+"Quand un décompte refuse une partie d'un envoi, le reste est payé et seules "
+"les lignes refusées demandent votre attention. Sur une ligne refusée, le "
+"crayon **Corriger & refacturer** (gestionnaires eHealth) ouvre l'assistant "
+"**Corriger & refacturer**, qui montre :"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:74
+#: ../../content/belgique/ehealth/efact-corrections.md:113
 msgid "the amount **originally billed**;"
 msgstr "le montant **initialement facturé** ;"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:75
+#: ../../content/belgique/ehealth/efact-corrections.md:114
 msgid "the insurer's **rejection** — code and reason, as returned;"
-msgstr "le **rejet** de l'organisme assureur — code et motif, tels que renvoyés ;"
+msgstr ""
+"le **rejet** de l'organisme assureur — code et motif, tels que renvoyés ;"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:76
-msgid "the **corrected amount** to re-bill, pre-filled with the original."
-msgstr "le **montant corrigé** à refacturer, pré-rempli avec l'original."
+#: ../../content/belgique/ehealth/efact-corrections.md:115
+msgid "the corrected **Start date**, **End date** and day count;"
+msgstr ""
+"la **Date de début**, la **Date de fin** et le nombre de jours corrigés ;"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:78
-msgid "Enter the right amount, add a short note on what you corrected, and confirm."
-msgstr "Saisissez le bon montant, ajoutez une courte note sur ce que vous avez corrigé, et confirmez."
+#: ../../content/belgique/ehealth/efact-corrections.md:116
+msgid "the **Corrected amount** to claim, pre-filled with the original."
+msgstr ""
+"le **Montant corrigé** à réclamer, pré-rempli avec le montant d'origine."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:80
+#: ../../content/belgique/ehealth/efact-corrections.md:118
+msgid ""
+"Enter the right values, add a short note on what you corrected, and click "
+"**Record the correction**."
+msgstr ""
+"Saisissez les bonnes valeurs, ajoutez une courte note sur ce que vous avez "
+"corrigé, et cliquez sur **Enregistrer la correction**."
+
+#: ../../content/belgique/ehealth/efact-corrections.md:121
 msgid "WideCare then:"
 msgstr "WideCare, alors :"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:82
-msgid "**leaves the original line rejected** — that is the insurer's own follow-up status and it must not be rewritten;"
-msgstr "**laisse la ligne d'origine rejetée** — c'est le statut de suivi propre à l'organisme assureur, il ne doit pas être réécrit ;"
+#: ../../content/belgique/ehealth/efact-corrections.md:123
+msgid ""
+"**leaves the original line rejected** — that is the insurer's own answer and"
+" it must not be rewritten;"
+msgstr ""
+"**laisse la ligne d'origine rejetée** — c'est la réponse de l'organisme "
+"assureur et elle ne doit pas être réécrite ;"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:84
-msgid "adds the corrected amount to a **remainder** sending, which re-introduces the line with a back-reference to the original invoice."
-msgstr "ajoute le montant corrigé à un envoi de **reliquat**, qui réintroduit la ligne avec une référence à la facture d'origine."
+#: ../../content/belgique/ehealth/efact-corrections.md:125
+msgid ""
+"claims the corrected amount again as a **reintroduction** referencing the "
+"refused invoice: inside the **next sending to this insurer** when a line was"
+" refused, or inside the **resend** when the whole file was refused."
+msgstr ""
+"réclame à nouveau le montant corrigé comme **réintroduction** renvoyant à la"
+" facture refusée : dans le **prochain envoi vers cet organisme assureur** "
+"quand une ligne a été refusée, ou dans le **renvoi** quand tout le fichier "
+"l'a été."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:87
-msgid "The remainder is an ordinary batch: generate its message, run the [pre-send checks](efact.md) and send it like any other."
-msgstr "Le reliquat est un lot ordinaire : générez son message, passez les [contrôles avant envoi](efact.md) et envoyez-le comme n'importe quel autre."
+#: ../../content/belgique/ehealth/efact-corrections.md:129
+msgid ""
+"There is no separate remainder sending to generate: the next ordinary "
+"sending carries the correction, and its [pre-send checks](efact.md) apply as"
+" usual."
+msgstr ""
+"Il n'y a pas d'envoi de reliquat séparé à générer : l'envoi ordinaire "
+"suivant emporte la correction, et ses [contrôles avant envoi](efact.md) "
+"s'appliquent comme d'habitude."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:90
+#: ../../content/belgique/ehealth/efact-corrections.md:132
 msgid "Correct the cause first, the amount second"
 msgstr "Corrigez d'abord la cause, le montant ensuite"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:93
-msgid "Re-billing the same line with a different amount does not fix a rejection whose cause was insurability, dates or category. Read the reject reason: if it points at the resident's file, fix that first — otherwise the remainder comes back refused too."
-msgstr "Refacturer la même ligne avec un montant différent ne règle pas un rejet dont la cause était l'assurabilité, les dates ou la catégorie. Lisez le motif de rejet : s'il pointe vers le dossier de l'habitant, corrigez-le d'abord — sinon le reliquat revient refusé lui aussi."
+#: ../../content/belgique/ehealth/efact-corrections.md:135
+msgid ""
+"Re-billing the same line with a different amount does not fix a rejection "
+"whose cause was insurability, dates or category. Read the reject reason: if "
+"it points at the resident's file, fix that first — otherwise the correction "
+"comes back refused too."
+msgstr ""
+"Refacturer la même ligne avec un autre montant ne règle pas un rejet dont la"
+" cause était l'assurabilité, les dates ou la catégorie. Lisez le motif du "
+"rejet : s'il pointe le dossier de l'habitant, corrigez-le d'abord — sinon la"
+" correction revient refusée elle aussi."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:99
+#: ../../content/belgique/ehealth/efact-corrections.md:141
 msgid "Further reading"
 msgstr "Pour aller plus loin"
 
-#: ../../content/belgique/ehealth/efact-corrections.md:101
-msgid "[Rejections and how to fix them](efact-rejets.md) — reading a settlement, reject codes."
-msgstr "[Les rejets et comment les corriger](efact-rejets.md) — lire un décompte, les codes de rejet."
+#: ../../content/belgique/ehealth/efact-corrections.md:143
+msgid ""
+"[Rejections and how to fix them](efact-rejets.md) — reading a settlement, "
+"reject codes."
+msgstr ""
+"[Les rejets et comment les corriger](efact-rejets.md) — lire un décompte, "
+"les codes de rejet."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:102
-msgid "[Settlements and payments](efact-paiements.md) — what the insurer actually paid."
-msgstr "[Décomptes et paiements](efact-paiements.md) — ce que l'organisme assureur a réellement payé."
+#: ../../content/belgique/ehealth/efact-corrections.md:144
+msgid ""
+"[Settlements and payments](efact-paiements.md) — what the insurer actually "
+"paid."
+msgstr ""
+"[Décomptes et paiements](efact-paiements.md) — ce que l'organisme assureur a"
+" réellement payé."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:103
-msgid "[Electronic invoicing (eFact)](efact.md) — the full cycle."
-msgstr "[La facturation électronique (eFact)](efact.md) — le cycle complet."
+#: ../../content/belgique/ehealth/efact-corrections.md:145
+msgid ""
+"[Electronic invoicing (eFact)](efact.md) — the full cycle and the waiting "
+"list."
+msgstr ""
+"[Facturation électronique (eFact)](efact.md) — le cycle complet et la liste "
+"d'attente."
 
-#: ../../content/belgique/ehealth/efact-corrections.md:104
-msgid "[Departure and death](../../facturation/depart-deces.md) — the most common cause of an over-billed allowance."
-msgstr "[Départ et décès](../../facturation/depart-deces.md) — la cause la plus fréquente d'un forfait surfacturé."
+#: ../../content/belgique/ehealth/efact-corrections.md:146
+msgid ""
+"[Departure and death](../../facturation/depart-deces.md) — the most common "
+"cause of an over-billed allowance."
+msgstr ""
+"[Départ et décès](../../facturation/depart-deces.md) — la cause la plus "
+"fréquente d'un forfait surfacturé."
+
+#~ msgid "Correcting an already-settled sending"
+#~ msgstr "Corriger un envoi déjà décompté"
+
+#~ msgid "**Remainder**"
+#~ msgstr "**Reliquat**"
+
+#~ msgid ""
+#~ "Confirm: WideCare creates a **dedicated correction sending**, a first-class "
+#~ "batch of its own, visible in the eFact list with its own message. It carries"
+#~ " the regulatory markers of a credit note and **back-references the original "
+#~ "invoice**, so the insurer can match it to what it paid."
+#~ msgstr ""
+#~ "Confirmez : WideCare crée un **envoi de correction dédié**, un lot à part "
+#~ "entière, visible dans la liste eFact avec son propre message. Il porte les "
+#~ "marqueurs réglementaires d'une note de crédit et **référence la facture "
+#~ "d'origine**, pour que l'organisme assureur puisse la rapprocher de ce qu'il "
+#~ "a payé."
+
+#~ msgid "Only from a settled sending"
+#~ msgstr "Uniquement depuis un envoi décompté"
+
+#~ msgid ""
+#~ "The button is offered only on **settled** or **closed** batches. Before that"
+#~ " there is nothing to credit: a sending still awaiting its settlement is "
+#~ "corrected by fixing the period and regenerating."
+#~ msgstr ""
+#~ "Le bouton n'est proposé que sur les lots **décomptés** ou **clôturés**. "
+#~ "Avant cela, il n'y a rien à créditer : un envoi qui attend encore son "
+#~ "décompte se corrige en reprenant la période et en régénérant."
+
+#~ msgid ""
+#~ "adds the corrected amount to a **remainder** sending, which re-introduces "
+#~ "the line with a back-reference to the original invoice."
+#~ msgstr ""
+#~ "ajoute le montant corrigé à un envoi de **reliquat**, qui réintroduit la "
+#~ "ligne avec une référence à la facture d'origine."
+
+#~ msgid ""
+#~ "The remainder is an ordinary batch: generate its message, run the [pre-send "
+#~ "checks](efact.md) and send it like any other."
+#~ msgstr ""
+#~ "Le reliquat est un lot ordinaire : générez son message, passez les "
+#~ "[contrôles avant envoi](efact.md) et envoyez-le comme n'importe quel autre."

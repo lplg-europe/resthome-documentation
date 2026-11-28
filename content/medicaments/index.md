@@ -18,6 +18,11 @@ piluliers
 tour
 suivi
 catalogue
+/belgique/sam-base-medicaments
+/belgique/medicaments-regles
+/belgique/medicaments-lien-pharmacie
+/belgique/medicaments-ehealthbox
+/belgique/medicaments-facturation
 :::
 
 :::{rh-faq}

@@ -1,17 +1,17 @@
 ---
-modules: [healthcare_accommodation_billing, resthome_sales, resthome_split_billing, resthome_supplements, resthome_pocket_money]
+modules: [healthcare_accommodation_billing, resthome_sales, healthcare_split_billing, resthome_supplements, resthome_pocket_money]
 sectors: [mr, csj]
 ---
 
 # Billing settings
 
 :::{rh-description}
-Configure WideCare's Billing settings tab for a nursing home: automatic invoicing, billing refresh, journals, the resident fiscal position, pocket money and split billing.
+Configure WideCare's Billing settings tab for a nursing home: billing refresh, refunds at departure, journals, the resident fiscal position, pocket money and split billing.
 :::
 
 :::{rh-faq}
 Where are the billing settings located?
-: In Settings → Billing. The tab is only visible to the home's managers. It gathers automatic invoicing, the billing journals and the optional features such as split billing.
+: In Settings → Billing. The tab is only visible to the home's managers. It gathers the billing refresh, the billing journals and the optional features such as split billing.
 
 Should automatic billing refresh be turned on?
 : Yes, that is the recommended value. It keeps every open billing period up to date as soon as the data behind it changes: supplement, absence, end of stay, room change, payer change, mid-month admission. Turn it off only if you prefer to recalculate by clicking Refresh on the period.
@@ -49,14 +49,15 @@ certificate and credentials are set elsewhere. See
 
 ## Automatic Invoicing
 
-This block decides **how** and **when** invoices are produced, and whether open
-periods keep themselves up to date on their own.
+This block decides whether open periods keep themselves up to date on their
+own, and how a departure gives back the accommodation billed in advance. The
+invoices themselves are always produced by the monthly cycle (generate →
+invoice).
 
 | Setting | What it does | Recommended value |
 |---|---|---|
-| **Automatic Invoicing** | Generates the monthly stay invoices on its own, without going through the manual cycle. Off by default. | Often left **off** in favour of the manual cycle (generate → invoice), which gives more control. |
-| **Invoice Day** … **of the month** | The day of the month automatic invoices are generated. Shown only when Automatic Invoicing is on. | **1** by default; adjust to your organisation. |
 | **Automatic billing refresh** | Keeps every open period up to date as soon as the data behind it changes: supplement, absence, end of stay, room change, payer change, mid-month admission. | **On** — recommended. |
+| **Accommodation billed ahead, at departure** | How the days billed in advance after a departure come back: **On the monthly invoice** (a refund line on the departure month's invoice) or **Credit notes right away**. The End Stay window can choose otherwise for one departure. See [Departure and death](../facturation/depart-deces.md). | **On the monthly invoice** (default): one document for the departure month. |
 
 :::{admonition} Automatic refresh and the Refresh button
 :class: tip

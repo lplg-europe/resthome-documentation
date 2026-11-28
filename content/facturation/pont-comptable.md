@@ -1,5 +1,5 @@
 ---
-modules: [healthcare_accounting_bridge]
+modules: [healthcare_accounting_bridge, healthcare_accommodation_billing]
 sectors: [mr, csj, rs]
 ---
 
@@ -44,6 +44,25 @@ care record.
 
 A posted document is never rewritten over there. To correct a sent invoice,
 issue a credit note: it travels like any other document.
+
+### The year-end deferral
+
+December's invoice bills January's room in advance, and that revenue belongs
+to the next financial year. When a line bills days after the last day of the
+financial year, it is deferred: at posting, the revenue goes to a deferral
+account and comes back month by month over the days billed.
+
+- **Accounting kept in WideCare** — this needs Odoo Enterprise Accounting, with
+  the deferral journal and the deferred revenue account filled in the
+  Accounting settings. Without them, nothing is deferred and the invoice posts
+  as usual.
+- **Through the bridge** — each line carries the days it bills. The accounting
+  database applies the same rule against **its own** financial year, even when
+  WideCare itself cannot defer. If it has no deferral set up, the invoice is
+  filed undeferred, never refused.
+
+Only income lines billed ahead are concerned: what is billed for the elapsed
+month (care, supplements) is never deferred.
 
 ## 1. Prepare the accounting database
 

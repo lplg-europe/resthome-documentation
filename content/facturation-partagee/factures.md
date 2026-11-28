@@ -1,6 +1,6 @@
 ---
-modules: [resthome_split_billing]
-sectors: [mr]
+modules: [healthcare_split_billing]
+sectors: [mr, rs]
 ---
 
 # The documents produced
@@ -21,6 +21,9 @@ Why is a debtor missing an invoice?
 
 How do I find the statement from a debtor's invoice?
 : The Resident Statement smart button on the debtor's invoice opens it; on the statement, the Deposits smart button lists the debtors' invoices.
+
+How is the accommodation given back at departure shared?
+: In proportion to what each debtor was invoiced for the month, whatever the split rule. Each debtor gets their share on their own document.
 :::
 
 Generating the invoices of a month produces, for a resident in split billing,
@@ -77,8 +80,58 @@ and the totals at the bottom add up what is really owed.
   invoice per debtor, labelled as the switch month.
 - **A posted admission invoice to adjust** — when the invoice type changes
   after the admission invoice was posted, the adjustment is settled with each
-  debtor who was invoiced. See
+  debtor who was invoiced. When a room change re-prices the admission month
+  after posting, the difference is shared between the debtors taking part on
+  its first day, an additional invoice or a credit note in draft for each.
+  Changing the debtors never adjusts a posted admission invoice. See
   [Invoice type](../facturation/type-de-facture.md).
+
+## Money given back
+
+What a month gives back is shared by **participation**: each debtor gets back
+in proportion to what they were invoiced, whatever the split rule
+(percentages, fixed amount plus variable, shares changed since).
+
+### The accommodation billed ahead, at departure
+
+How the days after a departure come back depends on the setting described in
+[Departure and death](../facturation/depart-deces.md):
+
+- **On the monthly invoice** (default): the **Prepaid Accommodation Refund**
+  line goes on the departure month's statement like any other line, and each
+  debtor gets their share of it in their document of the month.
+- **Credit notes right away**: closing the stay drafts **one credit note per
+  debtor**, linked to their invoice. A notification **Credit notes prepared**
+  lists them, and the stay's thread says who gets what. Review and post them.
+
+Example: a fixed amount of 1,500.00 € and a variable debtor paying 1,050.00 €
+on a month of 2,550.00 €. The resident dies on the 16th: 14 days, 1,190.00 €,
+are given back. The fixed debtor gets 700.00 € (58.82 %), the variable debtor
+490.00 € (41.18 %). Each credit note line reads **Full amount: … — your share:
+x %**, with the debtor's invoice it relates to.
+
+A credit note already made by hand for one debtor is counted for that debtor
+only: it never reduces what another debtor gets back.
+
+### Credits of the month
+
+The negative lines of a statement — accommodation given back, a discount, an
+absence reduction — are shared by participation on the last statement that
+billed the accommodation, never by the fixed amount rule. The charges of the
+month keep the split rule. The debtor's document says so in its note:
+**Amounts given back: x %, your participation in** the statement concerned.
+
+A debtor taken out of the split (with a **Participation End**) who paid the
+month given back still gets their share of these credits, on a credit note of
+their own, and nothing of the month's charges.
+
+### A month that only gives back
+
+When the month's total is below zero, the statement becomes a **credit note at
+0.00 €**. Its deductions are under a **Debtors' Credit Notes** section, one line
+**Credit note — debtor (x %)** per debtor, and each debtor receives a credit
+note for their share. On the debtor's PDF, the **Resident Invoice** page shows
+the month as it reads: days given back are negative amounts.
 
 ## Rounding
 

@@ -20,7 +20,7 @@ Why did the MDA not find the resident?
 : Either the NISS is entered incorrectly (format rejected), or it is correct but not yet known to the platform (very recent registration, special case). Check the NISS; if it is correct, contact the mutuality.
 
 What does WideCare update after a successful MDA?
-: The actual mutuality (insurance organisation), the BIM status, the affiliation number, the identity if fields were missing, and the date of death if the organisation reports it. For a special scheme, the profile's mutuality is not overwritten.
+: The actual mutuality (insurance organisation), the BIM status, the affiliation number, the date of birth and sex — overwritten with the organisation's values, each change listed in the resident's thread under "MDA — identity corrected" — and the date of death if the organisation reports it and none is on file. For a special scheme, the profile's mutuality is not overwritten.
 :::
 
 The [MDA](mda.md) queries the mutualities platform (MyCareNet / WalCareNet) on
@@ -68,9 +68,9 @@ MDA response, and billing is often done **on paper**, addressed to the actual
 payer (or to the resident), rather than through eFact.
 
 - **BIM status (increased reimbursement)** — this is not a separate scheme: the
-  MDA **retrieves and updates it on its own**. It grants the resident a
-  **reduced co-payment** (the share they pay decreases); the daily allowance,
-  however, is unchanged.
+  MDA **retrieves and updates it on its own**. WideCare records it on the
+  resident's record, but it changes **no amount** WideCare bills: neither the
+  daily allowance nor the resident's invoice.
 - **War invalids / civilian victims** — the resident has **two coverages**:
   their standard mutuality (visible in the MDA) **and** a specific coverage that
   **does not go through** the MDA. The safeguard avoids overwriting this
@@ -99,9 +99,13 @@ with the mutuality or the organisation concerned before issuing the invoice.
 - The batch displays **counters** (Insured, Not insured, Errors, Pending,
   Deaths) to spot at a glance what remains to process.
 - **What WideCare updates** after a successful MDA: the actual **mutuality
-  (OA)**, the **BIM status**, the **affiliation number**, the **identity** if
-  fields were missing, and the **date of death** if the organisation reports it.
-  Exception: the mutuality of a **special scheme** is not overwritten.
+  (OA)**, the **BIM status**, the **affiliation number**, the **date of birth**
+  and **sex** — always overwritten with the organisation's values, each change
+  posted as **MDA — identity corrected** in the resident's thread — and the
+  **date of death** if the organisation reports it. A date of death that differs
+  from the one on file is not changed: WideCare posts **MDA — date of death
+  differs** and leaves you to decide. Exception: the mutuality of a **special
+  scheme** is not overwritten.
 
 ## Further reading
 

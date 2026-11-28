@@ -263,7 +263,81 @@
     if (card) { store(card.getAttribute("data-pick-sector"), SKEY); }
   });
 
+  /* --- Search results ------------------------------------------------------
+     The theme's search knows nothing of sectors and countries: its results
+     are filtered like the side bar, as they are drawn (the theme renders
+     them in batches while you scroll), and the count follows. A page of
+     another sector, or of another country's space, is left out. */
+  function searchFilter() {
+    var box = document.querySelector(".md-search-result");
+    if (!box || box.getAttribute("data-rh-filtered")) { return; }
+    box.setAttribute("data-rh-filtered", "1");
+    var root = rootUrl();
+    var spaces = [];
+    var ct = document.getElementById("rh-cs");
+    if (ct) {
+      var tmp = document.createElement("div");
+      tmp.innerHTML = ct.innerHTML;
+      Array.prototype.forEach.call(tmp.querySelectorAll("a[data-space]"), function (a) {
+        spaces.push({ code: a.getAttribute("data-country"), space: a.getAttribute("data-space") + "/" });
+      });
+    }
+    function otherCountry(doc) {
+      var here = document.documentElement.getAttribute("data-rh-country");
+      for (var i = 0; i < spaces.length; i++) {
+        if (doc.indexOf(spaces[i].space) === 0) { return spaces[i].code !== here; }
+      }
+      return false;
+    }
+    var words = {};
+    try {
+      words = JSON.parse(document.getElementById("__config").textContent).translations || {};
+    } catch (e) { /* no config: the count keeps the theme's text */ }
+    var busy = false;
+    var asked = 0;
+    function apply() {
+      if (busy) { return; }
+      busy = true;
+      var sector = document.documentElement.getAttribute("data-rh-sector") || "mr";
+      var items = box.querySelectorAll(".md-search-result__item");
+      var shown = 0;
+      for (var i = 0; i < items.length; i++) {
+        var a = items[i].querySelector("a.md-search-result__link");
+        var doc = a && docOf(a, root);
+        var off = !!doc && (!concerns(doc, sector) || otherCountry(doc));
+        items[i].classList.toggle("rh-sector-off", off);
+        if (!off) { shown++; }
+      }
+      // "55 documents found" → the number left once filtered.
+      var meta = box.querySelector(".md-search-result__meta");
+      if (meta && items.length) {
+        // The theme's own wording, so "1 document" stays singular.
+        var next = shown === 0 ? words["search.result.none"]
+          : shown === 1 ? words["search.result.one"]
+          : (words["search.result.other"] || "").replace("#", String(shown));
+        if (next && next !== meta.textContent) { meta.textContent = next; }
+      }
+      /* The theme renders results ten at a time, when the list is scrolled to
+         its end. With entries left out, the count would miss the batches not
+         drawn yet and a short list could never load them: ask for the next
+         batch ourselves, once per batch received, without moving the list. */
+      var wrap = box.closest(".md-search__scrollwrap");
+      if (wrap && items.length && items.length !== asked) {
+        asked = items.length;
+        var top = wrap.scrollTop;
+        wrap.scrollTop = wrap.scrollHeight;
+        wrap.dispatchEvent(new Event("scroll"));
+        wrap.scrollTop = top;
+      }
+      busy = false;
+    }
+    // Our own count rewrite comes back here once, finds nothing to change,
+    // and stops; the theme's rewrite of the count is corrected the same way.
+    new MutationObserver(apply).observe(box, { childList: true, subtree: true, characterData: true });
+  }
+
   function start() {
+    searchFilter();
     build();
     // A page with no sector menu (the portal) still drops the pending state.
     if (document.documentElement.classList.contains("rh-nav-pending")) {

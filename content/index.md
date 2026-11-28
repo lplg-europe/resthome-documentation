@@ -275,6 +275,7 @@ premiers-pas
 
 residents/index
 admissions/index
+belgique/centre-de-jour/index
 residences-services/index
 medecins/index
 soins/index
@@ -297,31 +298,6 @@ qualite/index
 :caption: Belgium
 
 belgique/index
-belgique/parcours-facturation
-belgique/dossier-resident
-belgique/lecture-eid
-belgique/admission
-belgique/katz
-belgique/facturation
-belgique/occupation-mr-mrs
-belgique/forfait-inami
-belgique/ehealth/index
-belgique/note-de-frais-annexe12
-belgique/cpas
-belgique/rapports-gestion
-belgique/forfait/index
-belgique/centre-de-jour/index
-belgique/residences-services
-belgique/residences-services-maison-de-repos
-belgique/medecins/index
-belgique/soins
-belgique/sam-base-medicaments
-belgique/medicaments-regles
-belgique/medicaments-lien-pharmacie
-belgique/medicaments-ehealthbox
-belgique/medicaments-facturation
-belgique/reglages
-belgique/reglages-ehealth
 belgique/faq
 belgique/glossaire
 :::

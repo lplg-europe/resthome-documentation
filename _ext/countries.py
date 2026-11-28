@@ -267,15 +267,21 @@ def _nav_style(app, pathto=None):
 def _style(app, pathto=None):
     """Filtre en CSS pur, appliqué avant le premier affichage (pas de flash).
 
-    Une section de la barre latérale qui mène à l'espace d'un AUTRE pays est
-    masquée. Les liens d'une section vers son propre espace sont relatifs
-    (« ../katz/ ») depuis une page de cet espace — mais on est alors dans ce
-    pays, donc cette section n'a jamais à disparaître."""
+    Les pages de l'espace d'un pays sont rangées dans les applications (Katz
+    dans Soins, eFact dans Facturation) et dans le groupe du pays :
+    _static/rh-sidebar.js marque leurs entrées `.rh-navc-<pays>`, masquées
+    ici pour un AUTRE pays. La barre latérale reste cachée jusqu'au filtre du
+    secteur (rh-nav-pending), qui passe après ce marquage : pas de flash."""
     rules = []
     for c in app.config.rh_countries:
         not_c = f'html:not([data-rh-country="{c["code"]}"])'
-        rules.append(f'{not_c} .md-nav__item--section:has(a[href*="{c["space"]}/"])'
-                     '{display:none}')
+        rules.append(f'{not_c} .rh-navc-{c["code"]}{{display:none}}')
+        if c.get("status") == "soon":
+            # Pas encore ouvert : absent du menu des pays, donc jamais marqué
+            # par rh-sidebar.js ; son groupe (sa seule page d'accueil) disparaît.
+            rules.append(f'.md-nav__item--section:has(a[href*="{c["space"]}/"])'
+                         '{display:none}')
+        rules.append(f'.rh-navc-{c["code"]}{{--rh-flag:{_flag_uri(c["code"])}}}')
         rules.append(f'{not_c} .rh-country-{c["code"]}{{display:none}}')
     for code in _live_sectors(app):
         rules.append(f'html:not([data-rh-sector="{code}"]) .rh-sector-{code}{{display:none}}')

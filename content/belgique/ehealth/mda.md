@@ -68,7 +68,8 @@ billing the OA.
 :::{admonition} To check
 :class: warning
 
-- The resident has a valid **NISS**.
+- The resident has a valid **NISS** — or, failing that, their **Insurance Member
+  Code** (membership number with the health insurance fund).
 - The facility's **INAMI number** is configured.
 - The **eHealth certificate** is active.
 
@@ -82,9 +83,9 @@ most **5 years** of history, and a standard MDA doesn't go beyond the current mo
 ## Individual check
 
 1. On the resident's record, click **Verify Insurability** (shown once the
-   NISS is filled in) — or create an **MDA request** in **eHealth → Insurability
-   → MDA Requests** (resident, NISS pre-filled, period = the current month by
-   default).
+   NISS or the **Insurance Member Code** is filled in) — or create an **MDA
+   request** in **eHealth → Insurability → MDA Requests** (resident, NISS
+   pre-filled, period = the current month by default).
 2. In the **Check Insurability** window, check the period and click **Check**
    (on a request: **Send (Sync)**). Sending is **immediate** and the response
    comes back right away.
@@ -93,12 +94,30 @@ most **5 years** of history, and a standard MDA doesn't go beyond the current mo
 
 ![Completed MDA request, Insurability tab: three coverage periods with their CT1/CT2 codes and the health insurance fund code](../../assets/screenshots/ehealth/21-mda-reponse.webp)
 
+:::{admonition} Without the NISS
+:class: tip
+
+A health insurance fund sometimes gives only the membership number — test
+beneficiaries, for instance. Enter it in **Insurance Member Code** and click
+**Verify Insurability**: when no fund is chosen on the record, WideCare asks the
+national unions one after the other. The NISS the fund answers with is written on
+the record — unless another record already carries it, in which case the thread
+says so and nothing is written.
+:::
+
 :::{admonition} One MDA per resident and per period
 :class: note
 
 Running a check again for the same resident and the same period **reuses** the
 existing request — no duplicate.
 :::
+
+### Hospitalisation reported by the fund
+
+In the **Check Insurability** window, tick **Hospitalisation** among the data to
+request. When the fund reports a hospital stay, **Create billing absence** opens a
+new hospitalisation absence for the resident, pre-filled with the admission date
+and the hospital, so the allowance is not billed over the hospitalised days.
 
 ## Batch check (recommended at the start of the month)
 
@@ -109,6 +128,7 @@ For a whole period, run the **batch** check: select the residents (you can
 - **Grouped send (Async)**: for **large monthly batches** — the request goes out,
   and the response is retrieved a bit later with **Check responses** (requires at
   least 2 residents).
+- **Create Drafts**: prepares the requests without sending them.
 
 The batch shows **counters**: Insured, Not insured, Errors, Pending, and
 "Deaths detected". From the admission list, the same batch checks the **waiting
@@ -151,7 +171,9 @@ insurance fund or a loss of insurability.
 | **Contact CIN** | In the thread's toolbar: opens an e-mail to the inter-mutualist for a request the platform left without answer |
 
 On a batch, the same actions exist in grouped form: **Send Sync**, **Send
-Async**, **Check Responses**, **Retry Errors** and **Retry No-Facet**.
+Async**, **Check Responses**, **Retry Errors** and **Retry No-Facet**. In the
+acceptance environment only, an eHealth manager also has **Drain queue**, which
+clears a backlog of orphan responses that slows every check.
 
 :::{admonition} A sending without a certain answer is never resent on its own
 :class: note
@@ -219,16 +241,22 @@ explains that the MDA response was ignored so as not to break a non-standard
 coverage.
 :::
 
-## Reinstatement (loss then return of insurability)
+## Loss then return of insurability
 
-WideCare compares with the previous check:
+WideCare compares with the previous check, and shows the result in the **eHealth**
+tab of the billing period, under **MDA overview**:
 
-- **Not insured → insured**: a notification appears on the period, and the
-  **Reinstatement** action lets you move the lines that had been billed to the
-  resident over to the OA.
-- **Insured → not insured**: WideCare flags that the resident is "no longer in
-  order" — their dependency fee (forfait) is excluded from OA billing for the
-  period and billed to the resident until they are reinstated.
+- **Insured → not insured**: WideCare posts a note on the billing period and
+  lists the resident under **No longer insurable**. On the eFact batch, **Put
+  non-insured on the waiting list** (or **Hold back what blocks the envoi**) moves
+  their services to the eFact waiting list, with the reason **Awaiting
+  insurability (MDA)**; the batch can then leave without them.
+- **Not insured → insured**: the resident is listed under **Insurable again**.
+  At the next **Generate eFact**, the services held for insurability are released
+  and leave with the next sending to the health insurance fund, on their own
+  dates. There is no separate action to run.
+
+See [Electronic invoicing (eFact)](efact.md) for the waiting list.
 
 ## Error handling
 

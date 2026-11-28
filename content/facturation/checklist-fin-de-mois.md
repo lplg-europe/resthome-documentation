@@ -141,8 +141,9 @@ yet** message shows under the header, it says what is still blocking. A
 :class: rh-country rh-country-be
 
 Before the close, the eFact batches built at step 3 — one per union — are sent
-by the **20th of the following month**, then followed up — acknowledgements, settlements, rejected lines to correct and
-remainders — in the **eFact Cockpit**. See
+as soon as the month is billed, then followed up — acknowledgements,
+settlements, refused services back on the waiting list — in the **eFact
+Cockpit**. See
 [Billing a month in Belgium](../belgique/facturation.md).
 :::
 

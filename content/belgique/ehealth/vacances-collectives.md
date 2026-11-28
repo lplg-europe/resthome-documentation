@@ -6,29 +6,31 @@ sectors: [mr]
 # Collective holidays
 
 :::{rh-description}
-Organise a group trip in WideCare: register the residents taking part, watch the 14-day yearly quota and notify each health insurance fund before departure.
+Organise a group trip in WideCare: register the residents taking part, watch the 14-day yearly quota and keep track of the notice given to each health insurance fund before departure.
 :::
 
 :::{rh-faq}
 How do I record a group trip in WideCare?
-: Create a collective holiday: give it a name, the departure and return dates, the destination, and the residents taking part. WideCare counts the days and prepares one notification per resident.
+: Create a collective holiday: give it a name, the departure and return dates, the destination, and the residents taking part. WideCare counts the days and checks each resident's yearly quota.
 
 How many days of collective holiday is a resident entitled to per year?
 : Fourteen days per calendar year. WideCare shows, for each resident selected, the days already taken this year plus this trip, and highlights in red anyone who would go over.
 
 When must the health insurance funds be notified?
-: At least two weeks before departure. WideCare warns you if the lead time is shorter, but does not block the send — a shorter notice may be justified.
+: At least two weeks before departure. WideCare warns you in the record's log if you mark the trip communicated with a shorter lead time, but does not block it — a shorter notice may be justified.
 
-Does each resident get their own notification?
-: Yes. Each resident taking part receives a separate Annexe 7 notification to their own health insurance fund.
+Does WideCare send the notification to the health insurance funds?
+: No. Communicate to OAs records that the funds were told, with one line per resident in the record's log, and moves the trip to Communicated to OAs. Nothing is sent to the funds from this record: the home notifies each resident's fund itself.
 
 Can I cancel a collective holiday?
 : Yes, as long as it is not marked Done. A cancelled trip can be reset to draft if the plan comes back on.
 :::
 
 A **collective holiday** is a group trip: the seaside, the mountains, a few days
-away. It has consequences for billing and for the health insurance funds, which
-must be told. WideCare handles the whole thing from one record.
+away. The health insurance funds must be told in advance, and each resident is
+entitled to a limited number of days per year. WideCare keeps the trip, its
+participants and their quota on one record, and tracks when the funds were
+notified.
 
 Menu: **Billing → Facturation → Residents → Collective Vacations**.
 
@@ -67,25 +69,42 @@ the overrun after the fact.
 
 ## 3. Notify the health insurance funds
 
-Click **Communicate to OAs**. Each participating resident receives a separate
-**Annexe 7** notification, addressed to their own health insurance fund.
+Notify each participating resident's health insurance fund yourself, by the
+channel the fund expects. Then click **Communicate to OAs**: WideCare writes one
+line per resident in the record's log — the trip, its dates, its length and its
+destination — and moves the trip to **Communicated to OAs**.
+
+:::{admonition} WideCare does not send the notification
+:class: important
+
+**Communicate to OAs** records that the funds were told; it sends **nothing** to
+them. No eHealth message and no Annexe 7 leave from this record. The
+notification to each fund remains the home's job.
+:::
 
 :::{admonition} Two weeks' notice
 :class: warning
 
-The funds must be notified **at least two weeks before departure**. If you send
-with a shorter lead time, WideCare records a warning in the record's log but
-does not block the send — a late departure may be justified, and the trace is
-what matters.
+The funds must be notified **at least two weeks before departure**. If you click
+**Communicate to OAs** with a shorter lead time, WideCare records a warning in the
+record's log but does not block it — a late departure may be justified, and the
+trace is what matters.
+:::
+
+:::{admonition} Not linked to billing
+:class: note
+
+The record does not touch the billing period: it creates no absence and changes
+no allowance day.
 :::
 
 ## Statuses
 
 | Status | Meaning |
 |---|---|
-| **Draft** | Being prepared; nothing has been sent. |
-| **Communicated to OAs** | The notifications have gone out. |
-| **Done** | The trip has taken place. |
+| **Draft** | Being prepared. |
+| **Communicated to OAs** | You recorded that the funds were notified. |
+| **Done** | The trip has taken place (**Mark Done**). |
 | **Cancelled** | Called off; can be reset to draft. |
 
 ## Key takeaways
@@ -93,8 +112,8 @@ what matters.
 - One record covers the whole trip: **dates, destination, participants**.
 - The **14 days per year** quota is checked per resident, with the year's
   running total.
-- **Communicate to OAs** produces one **Annexe 7** per resident, to their own
-  fund.
+- **Communicate to OAs** records the notice, one line per resident; the home
+  notifies each fund itself.
 - Notify **two weeks ahead**; a shorter notice warns without blocking.
 
 ## Further reading

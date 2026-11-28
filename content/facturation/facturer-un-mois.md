@@ -92,6 +92,16 @@ highlighted.
 
 The period becomes **Generated**.
 
+:::{admonition} The supplements envelopes of the month
+:class: note
+
+On the 1st of each month, WideCare opens the month's
+[supplements envelope](supplements.md) of every admitted resident, so
+supplements can be entered from the first day. A missing one is opened with
+**Create missing supplement envelopes (SOs)** in the gear menu of the period;
+residents who already have one are skipped.
+:::
+
 :::{admonition} A resident without an active stay
 :class: warning
 
@@ -152,9 +162,19 @@ the period refuses to create their invoices. See
 :::
 
 A mistake is cheaper to fix now: correct the source (stay, absence,
-supplement), then run **Refresh** from the gear menu of the period. With
+supplement), then run **Refresh** from the gear menu of the period. For a single
+resident, **Refresh** is also in the gear (**Action**) menu of their **Resident
+Billing** detail: it rebuilds their lines and their draft invoice only. With
 automatic billing refresh turned on, most changes reach the period on their
 own.
+
+:::{admonition} The month of a departure
+:class: note
+
+For a resident billed in advance who left during the month, the period may
+show a **Prepaid Accommodation Refund** line: the days already billed after the
+departure, given back. See [Departure and death](depart-deces.md).
+:::
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be

@@ -263,19 +263,13 @@ See: [Medication rules in Belgium](medicaments-regles.md)
 
 ## Pseudo-code
 
-The code under which the allowance is billed to the health insurance fund: each Katz
-category (for example **770501** for category **O**) and each CSJ category carries its
-own on the INAMI rates, and the same code appears on the Annexe 12. A supplement
+The code under which the allowance is billed to the health insurance fund in the
+eFact: each Katz category (for example **123015** for category **O** in an MR) and
+each CSJ category carries its own on the INAMI rates. It is not the INAMI
+nomenclature code (**770501** and following) that the Annexe 12 prints. A supplement
 declared to the insurer carries its declaration pseudo-code too. Always say
-**pseudo-code**, never "INAMI code".
+**pseudo-code** for it, never "INAMI code".
 See: [Billing a month in Belgium](facturation.md)
-
-## Reintegration
-
-Shifting lines **from the resident to the health insurance fund** (or the reverse) when
-insurability changes between two MDA checks (loss then return of insurability, for
-example).
-See: [Insurability (MDA)](ehealth/mda.md)
 
 ## RS (serviced residence)
 

@@ -1,12 +1,12 @@
 ---
-modules: [resthome_split_billing]
-sectors: [mr]
+modules: [healthcare_split_billing]
+sectors: [mr, rs]
 ---
 
 # Setting up a split
 
 :::{rh-description}
-Setting up split billing in WideCare: the accounting settings, the debtors on the resident's contact, capture at admission, and what happens to a stay when the debtors change.
+Setting up split billing in WideCare: the accounting settings, the debtors on the resident's contact and their participation dates, capture at admission, and what happens when the debtors change.
 :::
 
 :::{rh-faq}
@@ -21,6 +21,12 @@ I changed the debtors. Which months does it affect?
 
 Can the debtors differ for one month only?
 : Yes. In the resident's detail of a billing period, Debtors (this period) picks among the resident's debtors for that month alone.
+
+How do I take a debtor out of the split?
+: Give their line a Participation End. Do not delete it: a debtor already invoiced cannot be deleted, because their line says which months they paid.
+
+Which debtors share a month?
+: Those taking part on the first day of the month whose room is billed: the next month for a resident billed in advance, the month itself in arrears.
 :::
 
 ## 1. The accounting settings
@@ -33,14 +39,22 @@ In the [billing settings](../configuration/reglages-facturation.md), block
 2. Fill in **Split Billing Journal** — a journal of its own, separate from the
    resident journal.
 3. Fill in **Split Billing Suspense Account** — the account that carries the
-   resident statement.
+   resident statement. It must be a **balance sheet** account (499xxx), never
+   an income account.
 
 :::{admonition} Required before generating
 :class: warning
 
 Without these two settings, the generation of split invoices stops **before**
-touching anything. Nothing is produced, nothing is deleted.
+touching anything. Nothing is produced, nothing is deleted. The generation
+also stops when the suspense account is not a balance sheet account, and says
+which account to replace.
 :::
+
+The **Split Billing Journal** must differ from the **Resident Journal**: saving
+the settings with the same journal in both is refused. Only the resident
+statement goes in the split billing journal; the debtors' invoices stay in the
+resident journal.
 
 ## 2. The debtors on the resident
 
@@ -52,6 +66,8 @@ touching anything. Nothing is produced, nothing is deleted.
 3. In the **Invoicing** tab, fill in the **Split Billing Partners** list: the
    **Debtor**, the **Intervention Type** (**Percentage**, **Fixed amount** or
    **Variable**), and the **Invoice %** or the **Fixed Amount**.
+   **Participation Start** and **Participation End** stay empty for a debtor
+   who takes part from the start and until further notice.
 4. Save.
 
 While the percentages do not reach 100, a red **Remaining to allocate** line
@@ -68,13 +84,19 @@ is invoiced pro rata and the variable debtor gets nothing.
 :class: tip
 
 On saving, lines left at zero share what remains; otherwise the last untouched
-line absorbs the difference. Deleting a line frees its share to the last one.
-Fixed amounts are never rebalanced automatically.
+line absorbs the difference. Deleting the line of a debtor never invoiced frees
+their share to the last one. Fixed amounts are never rebalanced automatically.
 :::
 
 A few rules worth knowing:
 
-- a resident cannot be their own debtor, and each debtor appears once;
+- a resident cannot be their own debtor;
+- a debtor appears only once on the same days: the same debtor can come back
+  on a later line, once the earlier line has a **Participation End**;
+- a debtor already invoiced for the resident **cannot be deleted**: set a
+  **Participation End** instead (see below);
+- with dates, the shares must add up on every stretch of days: the message
+  names the day from which they no longer add up;
 - a fixed amount must be positive;
 - **an archived debtor blocks generation**, naming the person concerned;
 - a resident set to split billing **without any debtor** is refused.
@@ -89,9 +111,16 @@ resident's record rather than in the dialog.
 ## 4. When the debtors or the type change
 
 - **A running stay follows the resident's debtors.** A debtor added, changed
-  or removed applies from the next generation of a month not invoiced yet. The
-  stay form shows the same **Split Billing Partners** list and lets you edit it:
-  the change is written to the resident.
+  or given an end date applies from the next generation of a month not
+  invoiced yet. Draft documents are rebuilt; a posted document never changes.
+  The stay form shows the same **Split Billing Partners** list and lets you
+  edit it: the change is written to the resident.
+- **Which debtors share a month.** A month is shared between the debtors
+  taking part on the **first day of the month whose room it bills**. For a
+  resident billed in advance, the October period bills November's room: the
+  debtors taking part on 1 November share it. In arrears, the October period
+  is shared by the debtors taking part on 1 October. The admission invoice
+  follows the debtors of its first day billed.
 - **An ended stay keeps its debtors.** Its **Split Billing Partners as Billed**
   stay as they were, so a month regenerated later is split as it was billed.
 - **For one month only**, open the resident's detail in the billing period:
@@ -100,6 +129,42 @@ resident's record rather than in the dialog.
 - **Changing the invoice type** (to or from split billing, or in advance ↔ in
   arrears) applies from today to the running stay. See
   [Invoice type](../facturation/type-de-facture.md).
+
+## 5. Take a debtor out of the split
+
+A debtor who stops paying keeps their line: it says which months they paid,
+and so who gets the money back if a month is later given back.
+
+1. Open the resident's contact, **Invoicing** tab, **Split Billing Partners**
+   list.
+2. On the debtor's line, fill in **Participation End**: their last day.
+3. Save.
+
+With percentages, the other debtors take over the freed share from the next
+day. A line that also covers earlier days keeps its share for them: it ends on
+the same day, and a copy of it takes the new share from the next day. For
+example, with a son and a daughter at 50 % each, a **Participation End** on
+30 November for the daughter gives:
+
+| Debtor | Invoice % | Participation Start | Participation End |
+|---|---|---|---|
+| Son | 50 | | 30/11 |
+| Daughter | 50 | | 30/11 |
+| Son | 100 | 01/12 | |
+
+With fixed amounts, nothing is rebalanced: adjust the shares yourself, with
+dates, so that each stretch of days still has its variable debtor.
+
+:::{admonition} Debtor taken out by mistake
+:class: tip
+
+Delete the line the end date added (**Son 100 % from 01/12** in the example)
+and clear the two **Participation End** dates, in the same save. The added
+line can be deleted as long as no invoice of that debtor for those months is
+posted.
+:::
+
+A new debtor who joins later gets a line with a **Participation Start**.
 
 ## What's next
 

@@ -92,6 +92,11 @@ Réserver aux mises en garde / astuces utiles, sans en abuser.
 - **Texte alt** = une phrase décrivant l'action, non répétitive.
 - Fichiers en **minuscules-avec-traits-d'union**, rangés sous `content/assets/…`.
 - Placeholder tant que la capture manque : `<!-- screenshot to add: … -->`.
+- **Outil** : `docs-ops/tutorial_shot.py` (Playwright du venv de la doc) capture
+  l'écran réel à DPR 2 dans les trois langues et compose le bandeau, les
+  encadrés, les pastilles et les notes ; voir sa docstring. La session vient
+  d'une session admin créée côté serveur sur une base de test locale : aucun
+  mot de passe n'est saisi.
 
 ## Pays : pages communes et espaces pays
 

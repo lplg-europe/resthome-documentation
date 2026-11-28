@@ -41,9 +41,65 @@
     wrap.scrollTop += link.top - frame.top - (frame.height - link.height) / 2;
   }
 
+  /* Pages of a country space shelved in the applications (Katz under Care,
+   * eFact under Billing): each entry gets `rh-navc-<country>`, hidden for
+   * another country by the style _ext/countries.py emits, and the outermost
+   * one a small flag (`rh-navc-flag`). The country's own group (overview, FAQ,
+   * glossary) is marked whole and needs no flag. Runs before rh-country.js
+   * (loaded after this file), which reveals the column once filtered. */
+  function markCountries() {
+    var nav = document.querySelector(".md-sidebar--primary .md-nav--primary");
+    var menu = document.getElementById("rh-cs");
+    if (!nav || !menu || nav.querySelector(".rh-navc")) {
+      return;
+    }
+    var spaces = [];
+    var tmp = document.createElement("div");
+    tmp.innerHTML = menu.innerHTML;
+    Array.prototype.forEach.call(tmp.querySelectorAll("a[data-space]"), function (a) {
+      spaces.push({ code: a.getAttribute("data-country"), part: "/" + a.getAttribute("data-space") + "/" });
+    });
+    if (!spaces.length) {
+      return;
+    }
+    var links = nav.querySelectorAll("a.md-nav__link[href]");
+    Array.prototype.forEach.call(links, function (a) {
+      var href = a.getAttribute("href");
+      // "#" is the open page itself; "#section" is its table of contents.
+      if (href.charAt(0) === "#" && href.length > 1) { return; }
+      var p = new URL(href, location.href).pathname;
+      for (var i = 0; i < spaces.length; i++) {
+        if (p.indexOf(spaces[i].part) < 0) { continue; }
+        var item = a.closest(".md-nav__item");
+        if (!item) { return; }
+        var outer = item.parentNode.closest(".rh-navc");
+        item.classList.add("rh-navc", "rh-navc-" + spaces[i].code);
+        if (!outer) { item.classList.add("rh-navc-flag"); }
+        return;
+      }
+    });
+    // The country's own group: every entry belongs to it.
+    var groups = nav.querySelectorAll(":scope > .md-nav__list > .md-nav__item--section");
+    Array.prototype.forEach.call(groups, function (g) {
+      var items = g.querySelectorAll(":scope > nav > .md-nav__list > .md-nav__item");
+      if (!items.length) { return; }
+      var code = null;
+      for (var k = 0; k < items.length; k++) {
+        var m = /(?:^|\s)rh-navc-([a-z]{2})(?:\s|$)/.exec(items[k].className);
+        if (!m || (code && m[1] !== code)) { return; }
+        code = m[1];
+      }
+      g.classList.add("rh-navc", "rh-navc-" + code);
+      Array.prototype.forEach.call(g.querySelectorAll(".rh-navc-flag"), function (x) {
+        x.classList.remove("rh-navc-flag");
+      });
+    });
+  }
+
   /* Twice: once as soon as the tree exists, once after the browser has had
      its say — the restored offset is applied after `load`. */
   function schedule() {
+    markCountries();
     place();
     requestAnimationFrame(place);
   }

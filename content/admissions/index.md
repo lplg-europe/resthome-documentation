@@ -32,6 +32,8 @@ What is the waiting list?
 dossier-candidat
 liste-attente
 admettre
+/belgique/admission
+/belgique/occupation-mr-mrs
 :::
 
 The **Admissions** application follows every request for a place, from a

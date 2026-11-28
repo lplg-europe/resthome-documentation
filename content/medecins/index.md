@@ -31,6 +31,7 @@ rendez-vous
 consultations
 facturation-a-l-acte
 reglages
+/belgique/medecins/index
 :::
 
 WideCare serves the general practitioner **in their own practice**, alone or

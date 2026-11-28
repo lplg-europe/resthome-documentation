@@ -73,7 +73,10 @@ How these rules apply is described in [Changing the price](changement-prix.md).
 
 **Deposit** and **Deposit unit** (**Months of price** or **Days of price**): the
 contract shows the expected deposit, and warns when the deposit received is
-higher.
+higher. The price counted is the **rent** alone: the parts of the price whose
+product has **Rent** ticked, never the charges or the services. How the deposit
+is asked and returned is described in
+[Billing a residence](facturation.md).
 
 ### Ending the contract
 

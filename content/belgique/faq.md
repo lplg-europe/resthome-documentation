@@ -20,7 +20,7 @@ How do I send an eFact period and follow the responses?
 : From the eFact Cockpit or the batches, click Send all: the batches go to the mutualities through eHealth. Then click Fetch responses; each batch moves from Sent (platform) to Acknowledged (OA), then Settled — or Partial Reject / Rejected — with WideCare reconciling the amounts automatically.
 
 Why is an eFact invoice rejected, and how do I fix it?
-: The rejection code and reason state the cause (insurability, allowance, dates). Fix it then resend; the Resends counter avoids duplicates and the Reintegration button lets you reintegrate lines into a new sending.
+: The rejection code and reason state the cause (insurability, allowance, dates). Fix it: the refused services go on the waiting list (Services on hold) and leave in the next sending to that insurer; a fully rejected file is retransmitted under the same sending number.
 
 What is an eFact batch per union?
 : Sendings are grouped by union of mutualities (100 National Alliance, 300 Solidaris, 500 National Union, 600 CAAMI, 900 HR Rail…), not per small individual mutuality. WideCare takes care of the grouping.
@@ -209,13 +209,14 @@ CIN** from the request's thread. For a rejection by the OA, use **Contact OA**
 (the reason is shown); for a technical error, **Contact CIN**.
 → [MDA errors — causes and solutions](ehealth/mda-erreurs.md)
 
-### What is reintegration (loss then return of insurability)?
+### What happens when a resident loses, then regains, insurability?
 
-WideCare compares with the previous check: if a resident goes from **not insured
-to insured**, a notification appears and the **Reintegration** action switches
-the lines that had been invoiced to the resident over to the OA. Conversely
-(**insured → not insured**), their allowance is excluded from the period's OA
-billing and invoiced to the resident until it is restored.
+WideCare compares with the previous check and shows the result in the
+**eHealth** tab of the billing period. A resident who is **no longer insurable**
+is listed there; on the eFact batch, **Put non-insured on the waiting list** moves
+their services to the eFact waiting list. Once the resident is **insurable
+again**, the next **Generate eFact** releases those services and they leave with
+the next sending to the OA. There is no separate action to run.
 → [Insurability (MDA)](ehealth/mda.md)
 
 ---
@@ -335,10 +336,12 @@ resend) may arrive.
 
 If a batch (or part of it) is **rejected**, the rejection **code** and
 **reason** tell you why (insurability, allowance, dates…). Fix the cause, then
-**resend**: the **Resends** counter keeps track of retransmissions to avoid
-duplicates, and the **Reintegration** button lets you, where applicable,
-reintegrate lines into a new sending.
-→ [eFact rejections — causes and solutions](ehealth/efact-rejets.md)
+send again: the refused services go on the waiting list (**Services on
+hold**) and leave in the **next sending** to that insurer, since an insurer
+accepts one sending per month. A file rejected as a whole is **retransmitted**
+under the same sending number.
+→ [eFact rejections — causes and solutions](ehealth/efact-rejets.md) ·
+[Services on hold](ehealth/efact-attente.md)
 
 ### Is there still a deadline to send the eFact?
 

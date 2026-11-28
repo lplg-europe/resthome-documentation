@@ -27,6 +27,8 @@ registres
 hospitalisation
 prescriptions
 configuration-soins
+/belgique/soins
+/belgique/katz
 :::
 
 :::{rh-faq}

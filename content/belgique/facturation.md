@@ -17,7 +17,7 @@ Why must the MDA come before the eFact?
 : Because the MDA determines the health insurance fund and the insurability of each resident. Sending the eFact before it means billing the wrong insurer, and the batch comes back rejected. You can also run a batch MDA at the start of the month, before generating: the generation wizard then loads its results.
 
 Can I make corrections after billing?
-: As long as the eFact has not been sent, you can set the period back to draft. After sending, correct through a credit note or a corrective batch.
+: As long as the eFact has not been sent, you can set the period back to draft. After sending, correct through a credit note: on the mutuality side it waits on the eFact waiting list (**Services on hold**) and leaves with the next ordinary envoi — an insurer accepts one envoi per month.
 
 How does an absence affect the INAMI allowance?
 : The allowance is computed on presence days, so an absence reduces it for the days concerned. Presence at noon (Brussels time) determines whether a day counts: that is why the exact departure and return times matter.
@@ -63,9 +63,12 @@ flows, over the same billing period:
   [CPAS](cpas.md).
 
 The allowance is billed under **pseudo-codes**, not under a price list of your
-own: the care flat-rate carries its **AViQ pseudo-code** (for example
-**770501** for category **O**), and the same code appears on the
-[expense note (Annexe 12)](note-de-frais-annexe12.md). The amount is the **same
+own: the eFact sends the care flat-rate under its pseudo-code — for example
+**123015** for category **O** in MR, while the MRS series starts at **120016**
+(category **B**). The product carries it in its **Pseudo-code** field. The
+[expense note (Annexe 12)](note-de-frais-annexe12.md) prints the INAMI
+nomenclature number instead (**770501** for category **O**, up to **770545**
+for **Cd**). The amount is the **same
 for every Katz category** under the AViQ rates; the category declares the
 dependency profile to the health insurance fund. Details and rates:
 [The INAMI dependency allowance](forfait-inami.md).
@@ -86,6 +89,9 @@ gives the sequence common to every country. In Belgium, it gains its eHealth
 steps:
 
 1. **Open the period** in **Billing → Facturation → Periods → Billing Periods**.
+   On the 1st of each month, WideCare creates the previous month's period if it
+   is missing and, as long as it has no eFact batch, gives the eHealth managers a
+   to-do **eFact: bill …** on it.
 2. **Generate** — in the **Generate Billing** window, **Load MDA Success** (and
    **Load MDA Pending**) pre-fill the residents whose insurability was already
    checked, for instance by a batch MDA run at the start of the month. The
@@ -101,7 +107,9 @@ steps:
 4. **Generate eFact** — in the **Generate eFact Batches** window, click
    **Generate Batches**: WideCare builds the eFact **batches** from the
    period's mutuality lines, grouped **by union** of mutualities. A resident
-   with no Katz assessment blocks this step. Residents left out of the eFact —
+   with no Katz assessment blocks this step. If some services are billed under
+   an admission the insurer has not confirmed yet, the **Services at risk of
+   refusal** window asks first whether to hold them back or claim them anyway. Residents left out of the eFact —
    no NISS, no mutuality, no billable day — are named with the reason and the
    amount, so nobody disappears silently.
 5. **Create Invoices** — the resident's share becomes **draft** invoices; check
@@ -110,9 +118,11 @@ steps:
    **Send all**, or send batch by batch. The submissions go out to the insurers
    through the eHealth network.
 7. **Track the responses** — click **Fetch responses** to bring back the
-   acknowledgements and settlements. Each batch moves through **Sent →
-   Acknowledged → Accepted / Rejected**. In case of a **rejection**, fix the
-   cause (insurability, dates, amounts) and **resend**.
+   acknowledgements and settlements. Each batch moves through **Sent
+   (platform) → Transmitted (OA) → Acknowledged (OA) → Settled**, or
+   **Partial Reject** / **Rejected**. A rejected batch is fixed, then sent
+   again with **Retransmit**; the services refused in a partial reject go to the
+   waiting list, and leave corrected with the next envoi.
 8. **Close Period** — possible once no invoice is left in draft, every batch has
    reached a final outcome, no mutuality line is outside a batch and every
    service refused by the insurer has been corrected.
@@ -172,14 +182,27 @@ faire** counter lists them; the billing dashboard counts the **Katz to assess**.
 right after the MDA and before the invoices. Check them, then send. Each batch then goes through an **acknowledgement** and a
 **settlement**:
 
-- **rejected lines** — fix the cause and issue a remainder;
+- **rejected lines** — put them on the waiting list (**Put refused services on
+  the waiting list**), correct them, and they leave with the next envoi;
 - **rejected batch** — a format problem, to escalate;
 - **settlement** — check the amount paid against the amount accepted.
 
 The **eFact Cockpit** gathers everything to be done into stacks: to send,
 awaiting insurer, to correct, to reconcile, overdue payments.
 
+### One envoi per month, and the waiting list
+
+An insurer accepts **one envoi per month** from a nursing home. There is no
+separate remainder or credit-note batch any more: a service that cannot leave
+with its month — awaiting an OA agreement or an MDA answer, removed by hand,
+refused by the insurer, or a credit note to send — waits in **eHealth → eFact →
+To Handle → Services on hold**. Once its cause is dealt with (**Ready for the
+next envoi**), the next **Generate eFact** claims it, with its own service
+dates. The period's blue banners (**N service(s) held back**, **N service(s)
+from an earlier month**…) show what moves between months.
+
 → [eFact rejections](ehealth/efact-rejets.md) · [Settlements and payments](ehealth/efact-paiements.md)
+· [Services on hold (eFact waiting list)](ehealth/efact-attente.md)
 
 ### When to send
 
@@ -195,6 +218,7 @@ late-payment interest it opens, run from the day the batch is sent. See
 | **Katz** | the **Katz à faire** counter is empty |
 | **eFact** | the batches are sent |
 | **Follow up** | the **eFact Cockpit** stacks are empty |
+| **Waiting list** | nothing is left **To correct** in **Services on hold** |
 
 ## Absences and hospitalisations seen by the INAMI
 
@@ -216,6 +240,12 @@ WideCare creates these notifications **at the moment you record the absence and
 the return**; you only have to check and send them. Deleting an absence entered
 by mistake withdraws them, as long as the mutuality has not validated them.
 
+**The lost-forfait check.** Every day, WideCare looks for absences of more than
+72 hours that no agreement covers. Each one gets a to-do **Forfait risk: send
+Annexe 11** on the absence, so the departure notification is sent before the
+forfait is lost. The to-do is withdrawn once the month is settled, or when the
+resident attends a day care centre (no rest-home Annexe 11 is owed then).
+
 → [Agreements (eAgreement)](ehealth/eagreement.md) · [Collective holidays](ehealth/vacances-collectives.md)
 
 ## Departure and death
@@ -225,9 +255,11 @@ prepares the **Annexe 11** departure notification to the health insurance fund.
 
 The INAMI allowance, unlike the accommodation, is billed on the **month actually
 served**: it stops at the end of the INAMI intervention. If a resident leaves or
-dies during an already invoiced month, the self-check flags the over-declared
-allowance and WideCare prepares the credit note or remainder, and a corrective
-batch on the mutuality side if needed. The [Annexe 12](note-de-frais-annexe12.md)
+dies during an already invoiced month, the period's **Corrections pending**
+banner flags the over-declared allowance. On the resident side, **Refresh**
+raises the corrective document; on the mutuality side, **Prepare the due credit
+notes** puts the credit notes on the eFact waiting list, and they leave with the
+next ordinary envoi. The [Annexe 12](note-de-frais-annexe12.md)
 reflects the actual days of presence.
 
 → [Agreements (eAgreement)](ehealth/eagreement.md) · [Electronic invoicing (eFact)](ehealth/efact.md)

@@ -6,7 +6,7 @@ sectors: [rs]
 # Billing a residence
 
 :::{rh-description}
-Bill a serviced residence every month: the contract's price in parts, the deposit, the residents in the month's billing period, adjustments, credit notes and the services included in the price.
+Bill a serviced residence every month: the contract's price in parts, the deposit asked and returned, the month of entry billed ahead, the residents in the month's billing period, adjustments, credit notes and the services included in the price.
 :::
 
 :::{rh-faq}
@@ -27,6 +27,12 @@ Why is a service not billed?
 
 Does the contract fix the VAT?
 : No. Each part of the price has a product, and the product carries the VAT and the income account. Set the VAT on the products with your accountant.
+
+How do I ask for the deposit and give it back?
+: On the contract's Price tab, click Invoice the deposit: an entry is posted in the deposit journal. To give it back, click Return the deposit: the entry is reversed. Choose the deposit journal first in the Serviced living settings.
+
+Is the month of entry billed at the move-in?
+: Yes, for a resident billed in advance: WideCare invoices it on its own at the move-in. If it could not, click Invoice the month of entry on the contract.
 :::
 
 A residence bills from its **contracts**: no daily rate, no care allowance, an
@@ -64,12 +70,40 @@ too.
 
 The **Deposit** group of the **Price** tab keeps:
 
-- **Deposit expected** — what the regime asks for, at the current price;
-- **Deposit received** and **Received on**;
+- **Deposit expected** — what the regime asks for, on the **rent** alone at the
+  current price: only the parts whose product has **Rent** ticked count, never
+  the charges or the services;
+- **Deposit received** and **Received on** — read from the payments matched
+  with the deposit entry, and still editable by hand;
 - **Deposit account** — the individual account the deposit is kept on;
-- **Returned on**.
+- **Returned on** — the day of the payment to the resident matched with the
+  return entry.
 
 The contract warns when the deposit received is above what the regime allows.
+
+Two buttons, next to the **Deposit** title, ask for the deposit and give it
+back:
+
+1. **Invoice the deposit** posts an entry in the deposit journal for the
+   **Deposit expected**: the resident owes it, and the house owes it back on
+   the journal's account. It is never income. When the resident pays, match
+   the payment with this entry: **Deposit received** and **Received on** follow.
+2. **Return the deposit** posts the reverse entry in the same journal, after a
+   confirmation. Match the payment to the resident
+   with it: **Returned on** follows.
+
+The **Invoices** smart button of the contract lists both entries. The deposit
+journal is chosen in **Settings → Serviced living**, block **Invoicing**,
+**Deposit journal**: a miscellaneous journal with a default account.
+
+:::{admonition} When the deposit cannot be invoiced
+:class: note
+
+**Invoice the deposit** is refused, with the reason, when no deposit is
+expected, when the **Deposit journal** is not chosen, when that journal has no
+default account, or when the deposit is already invoiced. **Return the deposit**
+is refused while the deposit entry is not posted.
+:::
 
 ### Billed from
 
@@ -77,6 +111,25 @@ The contract warns when the deposit received is above what the regime allows.
 application — the entry date by default. Move it forward when earlier months
 were billed elsewhere, for example before the residence started with the
 application.
+
+### The month of entry, billed ahead
+
+For a resident billed in advance, the month of entry cannot wait for the
+monthly period. At the move-in, WideCare invoices it on its own, one line per
+part of the price, and shows **First invoice created**. The contract then shows
+it in **First invoice**, and the month's period bills only what changed since.
+
+If it cannot be created (no price yet, no income account on a product…),
+WideCare shows **First invoice not created** with the reason, and writes it on
+the contract. Fix the cause, then click **Invoice the month of entry** on the
+contract.
+
+Nothing is invoiced ahead for a month before the first billing period: that
+month was billed elsewhere.
+
+When the resident is in [split billing](../facturation-partagee/index.md), the
+month of entry is shared like every later month: a statement plus one invoice
+per debtor.
 
 ## The residence's own settings
 

@@ -6,15 +6,15 @@ sectors: [mr, csj]
 # Departure and death
 
 :::{rh-description}
-Close a stay (departure or death) in WideCare — billing stops on the correct date, automatic credit note for prepaid accommodation.
+Close a stay (departure or death) in WideCare — billing stops on the correct date and the accommodation billed in advance is given back.
 :::
 
 :::{rh-faq}
 How do I close a stay on departure or death?
 : Open the resident's stay and click End Stay. Enter the End Date & Time and the Departure Reason (deceased, external transfer, return to family or home…), then confirm with End Stay.
 
-Does WideCare issue a credit note automatically?
-: Yes. For a resident billed in advance, a departure partway through an already-billed month prepares a credit note for the unoccupied days.
+Does WideCare give back the accommodation billed in advance?
+: Yes. For a resident billed in advance, the days after the departure are given back on a Prepaid Accommodation Refund line of the departure month's invoice, or on credit notes right away if the home chose so.
 
 Why is there a refund when a resident leaves?
 : Because accommodation is billed the previous month (anticipatory billing). The care allowance and the supplements, by contrast, are billed on the month actually served.
@@ -49,9 +49,8 @@ The bed is kept and the resident returns: record an
 ## What WideCare does automatically
 
 - **Billing stops** on the correct date: nothing is billed after the departure.
-- **Credit note for prepaid accommodation**: for a resident billed **one month
-  in advance**, if they leave partway through an already-billed month, WideCare
-  **prepares a credit note** for the unoccupied days.
+- **Accommodation billed in advance given back**: for a resident billed **one
+  month in advance**, the days after the departure are given back (see below).
 - **Supplements**: recurring supplements are not billed after the departure
   date either. The resident
   stays in the [Supplements app](application-supplements.md) until the month
@@ -72,10 +71,42 @@ second click, **Close Stay (stop billing)**, closes it. See
 :class: note
 
 One month of accommodation is billed **the previous month**. That is why a
-departure partway through a month gives rise to a **refund** (credit note): it
-had been billed in advance, and it is adjusted upon departure. The care
+departure partway through a month gives rise to a **refund**: it had been
+billed in advance, and it is given back upon departure. The care
 allowance and the supplements, however, are billed on the month actually
 served. See [Invoice type: in advance or in arrears](type-de-facture.md).
+:::
+
+## The accommodation billed in advance
+
+The setting **Accommodation billed ahead, at departure** (Settings → Billing)
+chooses how the days already billed after the departure come
+back:
+
+- **On the monthly invoice** (default): nothing is created at the departure.
+  The departure month shows a **Prepaid Accommodation Refund** line in the
+  resident's details (quantity = the days, at minus the daily price billed),
+  next to the month's supplements. One document for the month: if it falls
+  below zero, it becomes a **credit note**.
+- **Credit notes right away**: closing the stay creates the credit notes for
+  the days given back, one per invoice that billed them.
+
+The **End Stay** window offers the same choice for one departure only.
+
+:::{admonition} When the month can no longer take the refund
+:class: note
+
+If the departure month is already closed, or the resident's invoice for that
+month is already posted, WideCare switches to **credit notes right away** and
+says so in the stay's chatter.
+:::
+
+:::{admonition} Departure date moved or cancelled
+:class: tip
+
+Move the departure date or click **Undo end of stay (reopen)**: the refund
+lines and draft credit notes after the old date are withdrawn, and the next
+refresh rebuilds them from the new date. Nothing posted is touched.
 :::
 
 ## Reopen a stay closed by mistake
@@ -90,6 +121,24 @@ billing resumes.
 A posted invoice is never rewritten. The billing period shows **Corrections
 pending**: click **Refresh** to create the supplementary invoice or credit
 note. Other residents are not affected.
+:::
+
+:::{admonition} Split billing
+:class: note
+
+When the resident's share is [split between debtors](../facturation-partagee/index.md),
+the accommodation given back goes to the debtors, never to the resident: each
+gets back in proportion to what they were invoiced for the month, on their own
+document. See [The documents produced](../facturation-partagee/factures.md).
+:::
+
+:::{admonition} Death before the effective admission
+:class: note
+
+When a confirmed stay is closed by a death before the resident was actually
+admitted, the room booked is billed up to the death, but neither the care
+allowance nor the discounts that go with it. If an admission date is entered
+afterwards, the care allowance is billed from that date.
 :::
 
 ## Further reading

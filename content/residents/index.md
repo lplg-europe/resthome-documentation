@@ -21,6 +21,8 @@ taches
 procedure-emmenagement
 etat-des-lieux
 mobilier
+/belgique/dossier-resident
+/belgique/lecture-eid
 :::
 
 Everything about a resident's life in the facility, from the admission to the

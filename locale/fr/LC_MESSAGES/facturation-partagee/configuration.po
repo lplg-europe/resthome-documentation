@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-23 15:49+0200\n"
+"POT-Creation-Date: 2026-11-28 04:20+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: fr <LL@li.org>\n"
@@ -20,174 +20,507 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../content/facturation-partagee/configuration.md:5
+#: ../../content/facturation-partagee/configuration.md:6
 msgid "Setting up a split"
 msgstr "Mettre en place une répartition"
 
-#: ../../content/facturation-partagee/configuration.md:12
+#: ../../content/facturation-partagee/configuration.md:9
+msgid ""
+"Setting up split billing in WideCare: the accounting settings, the debtors "
+"on the resident's contact and their participation dates, capture at "
+"admission, and what happens when the debtors change."
+msgstr ""
+"Mettre en place la facturation partagée dans WideCare : les réglages "
+"comptables, les débiteurs sur le contact de l'habitant et leurs dates de "
+"participation, la saisie à l'admission, et ce qui se passe quand les "
+"débiteurs changent."
+
+#: ../../content/facturation-partagee/configuration.md:13
 msgid "Where do I set the debtors?"
 msgstr "Où définir les débiteurs ?"
 
-#: ../../content/facturation-partagee/configuration.md:15
+#: ../../content/facturation-partagee/configuration.md:14
+msgid ""
+"On the resident's contact (the Contact link under their name): choose a "
+"split Invoice Type at the top, then fill in the Split Billing Partners list "
+"in the Invoicing tab. The same list can be edited from the stay."
+msgstr ""
+"Sur le contact de l'habitant (le lien Contact sous son nom) : choisissez un "
+"Type de facture partagé en haut, puis remplissez la liste Partenaires de "
+"facturation partagée dans l'onglet Facturation. La même liste peut être "
+"modifiée depuis le séjour."
+
+#: ../../content/facturation-partagee/configuration.md:16
 msgid "What must be configured before the first split invoice?"
 msgstr "Que faut-il configurer avant la première facture partagée ?"
 
-#: ../../content/facturation-partagee/configuration.md:25
-msgid "1. The accounting settings"
-msgstr "1\\. Les réglages comptables"
+#: ../../content/facturation-partagee/configuration.md:17
+msgid ""
+"A dedicated split billing journal and a suspense account, in the billing "
+"settings, Optional features block. Without them, generation stops before "
+"anything is produced."
+msgstr ""
+"Un journal de facturation partagée dédié et un compte d'attente, dans les "
+"réglages de facturation, bloc Fonctionnalités optionnelles. Sans eux, la "
+"génération s'arrête avant de produire quoi que ce soit."
 
-#: ../../content/facturation-partagee/configuration.md:37
-msgid "Required before generating"
-msgstr "Obligatoire avant toute génération"
-
-#: ../../content/facturation-partagee/configuration.md:40
-msgid "Without these two settings, the generation of split invoices stops **before** touching anything. Nothing is produced, nothing is deleted."
-msgstr "Sans ces deux réglages, la génération des factures partagées s'arrête **avant** de toucher à quoi que ce soit. Rien n'est produit, rien n'est supprimé."
-
-#: ../../content/facturation-partagee/configuration.md:44
-msgid "2. The debtors on the resident"
-msgstr "2\\. Les débiteurs sur l'habitant"
-
-#: ../../content/facturation-partagee/configuration.md:54
-msgid "Save."
-msgstr "Enregistrez."
-
-#: ../../content/facturation-partagee/configuration.md:66
-msgid "Percentages balance themselves"
-msgstr "Les pourcentages s'équilibrent seuls"
-
-#: ../../content/facturation-partagee/configuration.md:69
-msgid "On saving, lines left at zero share what remains; otherwise the last untouched line absorbs the difference. Deleting a line frees its share to the last one. Fixed amounts are never rebalanced automatically."
-msgstr "À l'enregistrement, les lignes laissées à zéro se partagent le reste ; sinon la dernière ligne non touchée absorbe la différence. Supprimer une ligne libère sa part vers la dernière. Les montants fixes ne sont jamais rééquilibrés automatiquement."
-
-#: ../../content/facturation-partagee/configuration.md:74
-msgid "A few rules worth knowing:"
-msgstr "Quelques règles à connaître :"
-
-#: ../../content/facturation-partagee/configuration.md:76
-msgid "a resident cannot be their own debtor, and each debtor appears once;"
-msgstr "un habitant ne peut pas être son propre débiteur, et chaque débiteur n'apparaît qu'une fois ;"
-
-#: ../../content/facturation-partagee/configuration.md:77
-msgid "a fixed amount must be positive;"
-msgstr "un montant fixe doit être positif ;"
-
-#: ../../content/facturation-partagee/configuration.md:78
-msgid "**an archived debtor blocks generation**, naming the person concerned;"
-msgstr "**un débiteur archivé bloque la génération**, en nommant la personne concernée ;"
-
-#: ../../content/facturation-partagee/configuration.md:79
-msgid "a resident set to split billing **without any debtor** is refused."
-msgstr "un habitant en facturation partagée **sans aucun débiteur** est refusé."
-
-#: ../../content/facturation-partagee/configuration.md:81
-msgid "3. At admission"
-msgstr "3\\. À l'admission"
-
-#: ../../content/facturation-partagee/configuration.md:83
-msgid "The [admission wizard](../admissions/admettre.md) carries the same list: the debtors can be recorded straight away. If the resident already has some, the wizard shows them for reference only, with a note saying to change them on the resident's record rather than in the dialog."
-msgstr "L’[assistant d'admission](../admissions/admettre.md) porte la même liste : les débiteurs peuvent être encodés tout de suite. Si l'habitant en a déjà, l'assistant les montre pour information, avec une note qui renvoie à la fiche de l'habitant plutôt qu'à la fenêtre."
-
-#: ../../content/facturation-partagee/configuration.md:103
-msgid "What's next"
-msgstr "Pour continuer"
-
-#: ../../content/facturation-partagee/configuration.md:105
-msgid "[The documents produced](factures.md)"
-msgstr "[Les documents produits](factures.md)"
-
-#: ../../content/facturation-partagee/configuration.md:108
-msgid "[Invoicing a month, step by step](../facturation/facturer-un-mois.md)"
-msgstr "[Facturer un mois, pas à pas](../facturation/facturer-un-mois.md)"
-
-#: ../../content/facturation-partagee/configuration.md:8
-msgid "Setting up split billing in WideCare: the accounting settings, the debtors on the resident's contact, capture at admission, and what happens to a stay when the debtors change."
-msgstr "Mettre en place la facturation partagée dans WideCare : les réglages comptables, les débiteurs sur le contact de l'habitant, la saisie à l'admission, et ce qui arrive à un séjour quand les débiteurs changent."
-
-#: ../../content/facturation-partagee/configuration.md:13
-msgid "On the resident's contact (the Contact link under their name): choose a split Invoice Type at the top, then fill in the Split Billing Partners list in the Invoicing tab. The same list can be edited from the stay."
-msgstr "Sur le contact de l'habitant (le lien Contact sous son nom) : choisissez un Type de facture partagé en haut, puis remplissez la liste Partenaires de facturation partagée dans l'onglet Facturation. La même liste peut être modifiée depuis le séjour."
-
-#: ../../content/facturation-partagee/configuration.md:16
-msgid "A dedicated split billing journal and a suspense account, in the billing settings, Optional features block. Without them, generation stops before anything is produced."
-msgstr "Un journal de facturation partagée dédié et un compte d'attente, dans les réglages de facturation, bloc Fonctionnalités optionnelles. Sans eux, la génération s'arrête avant de produire quoi que ce soit."
-
-#: ../../content/facturation-partagee/configuration.md:18
+#: ../../content/facturation-partagee/configuration.md:19
 msgid "I changed the debtors. Which months does it affect?"
 msgstr "J'ai changé les débiteurs. Quels mois cela concerne-t-il ?"
 
-#: ../../content/facturation-partagee/configuration.md:19
-msgid "The running stay follows the new debtors from the next generation of a month not invoiced yet. A stay that has ended keeps the debtors it was billed with."
-msgstr "Le séjour en cours suit les nouveaux débiteurs dès la prochaine génération d'un mois pas encore facturé. Un séjour terminé garde les débiteurs avec lesquels il a été facturé."
+#: ../../content/facturation-partagee/configuration.md:20
+msgid ""
+"The running stay follows the new debtors from the next generation of a month"
+" not invoiced yet. A stay that has ended keeps the debtors it was billed "
+"with."
+msgstr ""
+"Le séjour en cours suit les nouveaux débiteurs dès la prochaine génération "
+"d'un mois pas encore facturé. Un séjour terminé garde les débiteurs avec "
+"lesquels il a été facturé."
 
-#: ../../content/facturation-partagee/configuration.md:21
+#: ../../content/facturation-partagee/configuration.md:22
 msgid "Can the debtors differ for one month only?"
 msgstr "Les débiteurs peuvent-ils être différents pour un seul mois ?"
 
-#: ../../content/facturation-partagee/configuration.md:22
-msgid "Yes. In the resident's detail of a billing period, Debtors (this period) picks among the resident's debtors for that month alone."
-msgstr "Oui. Dans le détail de l'habitant d'une période de facturation, Débiteurs alimentaires (cette période) choisit parmi les débiteurs de l'habitant pour ce mois seul."
+#: ../../content/facturation-partagee/configuration.md:23
+msgid ""
+"Yes. In the resident's detail of a billing period, Debtors (this period) "
+"picks among the resident's debtors for that month alone."
+msgstr ""
+"Oui. Dans le détail de l'habitant d'une période de facturation, Débiteurs "
+"alimentaires (cette période) choisit parmi les débiteurs de l'habitant pour "
+"ce mois seul."
 
-#: ../../content/facturation-partagee/configuration.md:27
-msgid "In the [billing settings](../configuration/reglages-facturation.md), block **Optional features**:"
-msgstr "Dans les [réglages de facturation](../configuration/reglages-facturation.md), bloc **Fonctionnalités optionnelles** :"
+#: ../../content/facturation-partagee/configuration.md:25
+msgid "How do I take a debtor out of the split?"
+msgstr "Comment retirer un débiteur du partage ?"
 
-#: ../../content/facturation-partagee/configuration.md:30
-msgid "Tick **Split Billing (food debtors)**. The split billing feature is installed."
-msgstr "Cochez **Facturation partagée (débiteurs alimentaires)**. La fonctionnalité de facturation partagée est installée."
+#: ../../content/facturation-partagee/configuration.md:26
+msgid ""
+"Give their line a Participation End. Do not delete it: a debtor already "
+"invoiced cannot be deleted, because their line says which months they paid."
+msgstr ""
+"Donnez à sa ligne une Fin de participation. Ne la supprimez pas : un "
+"débiteur déjà facturé ne peut pas être supprimé, car sa ligne dit quels mois"
+" il a payés."
+
+#: ../../content/facturation-partagee/configuration.md:28
+msgid "Which debtors share a month?"
+msgstr "Quels débiteurs se partagent un mois ?"
+
+#: ../../content/facturation-partagee/configuration.md:29
+msgid ""
+"Those taking part on the first day of the month whose room is billed: the "
+"next month for a resident billed in advance, the month itself in arrears."
+msgstr ""
+"Ceux qui participent le premier jour du mois dont la chambre est facturée : "
+"le mois suivant pour un habitant facturé d'avance, le mois lui-même à "
+"période échue."
 
 #: ../../content/facturation-partagee/configuration.md:32
-msgid "Fill in **Split Billing Journal** — a journal of its own, separate from the resident journal."
-msgstr "Remplissez **Journal de facturation partagée** — un journal à lui, distinct du journal habitant."
+msgid "1. The accounting settings"
+msgstr "1\\. Les réglages comptables"
 
 #: ../../content/facturation-partagee/configuration.md:34
-msgid "Fill in **Split Billing Suspense Account** — the account that carries the resident statement."
-msgstr "Remplissez **Compte d'attente de facturation partagée** — le compte qui porte le décompte habitant."
+msgid ""
+"In the [billing settings](../configuration/reglages-facturation.md), block "
+"**Optional features**:"
+msgstr ""
+"Dans les [réglages de facturation](../configuration/reglages-"
+"facturation.md), bloc **Fonctionnalités optionnelles** :"
 
-#: ../../content/facturation-partagee/configuration.md:46
+#: ../../content/facturation-partagee/configuration.md:37
+msgid ""
+"Tick **Split Billing (food debtors)**. The split billing feature is "
+"installed."
+msgstr ""
+"Cochez **Facturation partagée (débiteurs alimentaires)**. La fonctionnalité "
+"de facturation partagée est installée."
+
+#: ../../content/facturation-partagee/configuration.md:39
+msgid ""
+"Fill in **Split Billing Journal** — a journal of its own, separate from the "
+"resident journal."
+msgstr ""
+"Remplissez **Journal de facturation partagée** — un journal à lui, distinct "
+"du journal habitant."
+
+#: ../../content/facturation-partagee/configuration.md:41
+msgid ""
+"Fill in **Split Billing Suspense Account** — the account that carries the "
+"resident statement. It must be a **balance sheet** account (499xxx), never "
+"an income account."
+msgstr ""
+"Remplissez **Compte d'attente de facturation partagée** — le compte qui "
+"porte le décompte habitant. Ce doit être un compte de **bilan** (499xxx), "
+"jamais un compte de produits."
+
+#: ../../content/facturation-partagee/configuration.md:45
+msgid "Required before generating"
+msgstr "Obligatoire avant toute génération"
+
+#: ../../content/facturation-partagee/configuration.md:48
+msgid ""
+"Without these two settings, the generation of split invoices stops "
+"**before** touching anything. Nothing is produced, nothing is deleted. The "
+"generation also stops when the suspense account is not a balance sheet "
+"account, and says which account to replace."
+msgstr ""
+"Sans ces deux réglages, la génération des factures partagées s'arrête "
+"**avant** de toucher à quoi que ce soit. Rien n'est produit, rien n'est "
+"supprimé. La génération s'arrête aussi quand le compte d'attente n'est pas "
+"un compte de bilan, et dit quel compte remplacer."
+
+#: ../../content/facturation-partagee/configuration.md:54
+msgid ""
+"The **Split Billing Journal** must differ from the **Resident Journal**: "
+"saving the settings with the same journal in both is refused. Only the "
+"resident statement goes in the split billing journal; the debtors' invoices "
+"stay in the resident journal."
+msgstr ""
+"Le **Journal de facturation partagée** doit être différent du **Journal "
+"résident** : enregistrer les réglages avec le même journal aux deux endroits"
+" est refusé. Seul le décompte habitant va dans le journal de facturation "
+"partagée ; les factures des débiteurs restent dans le journal résident."
+
+#: ../../content/facturation-partagee/configuration.md:59
+msgid "2. The debtors on the resident"
+msgstr "2\\. Les débiteurs sur l'habitant"
+
+#: ../../content/facturation-partagee/configuration.md:61
 msgid "Open the resident's contact: the **Contact** link under their name."
 msgstr "Ouvrez le contact de l'habitant : le lien **Contact** sous son nom."
 
-#: ../../content/facturation-partagee/configuration.md:47
-msgid "At the top of the form, set **Invoice Type** to **Split Billing — Anticipatory** or **Split Billing — Arrears**, depending on whether the month is billed in advance or in arrears. See [Invoice type](../facturation/type-de-facture.md)."
-msgstr "En haut du formulaire, réglez le **Type de facture** sur **Facturation partagée anticipative** ou **Facturation partagée période échue**, selon que le mois est facturé d'avance ou à période échue. Voir [Type de facture](../facturation/type-de-facture.md)."
+#: ../../content/facturation-partagee/configuration.md:62
+msgid ""
+"At the top of the form, set **Invoice Type** to **Split Billing — "
+"Anticipatory** or **Split Billing — Arrears**, depending on whether the "
+"month is billed in advance or in arrears. See [Invoice "
+"type](../facturation/type-de-facture.md)."
+msgstr ""
+"En haut du formulaire, réglez le **Type de facture** sur **Facturation "
+"partagée anticipative** ou **Facturation partagée période échue**, selon que"
+" le mois est facturé d'avance ou à période échue. Voir [Type de "
+"facture](../facturation/type-de-facture.md)."
 
-#: ../../content/facturation-partagee/configuration.md:51
-msgid "In the **Invoicing** tab, fill in the **Split Billing Partners** list: the **Debtor**, the **Intervention Type** (**Percentage**, **Fixed amount** or **Variable**), and the **Invoice %** or the **Fixed Amount**."
-msgstr "Dans l'onglet **Facturation**, remplissez la liste **Partenaires de facturation partagée** : le **Débiteur**, le **Type d'intervention** (**Pourcentage**, **Montant fixe** ou **Variable**), et le **% facturé** ou le **Montant fixe**."
+#: ../../content/facturation-partagee/configuration.md:66
+msgid ""
+"In the **Invoicing** tab, fill in the **Split Billing Partners** list: the "
+"**Debtor**, the **Intervention Type** (**Percentage**, **Fixed amount** or "
+"**Variable**), and the **Invoice %** or the **Fixed Amount**. "
+"**Participation Start** and **Participation End** stay empty for a debtor "
+"who takes part from the start and until further notice."
+msgstr ""
+"Dans l'onglet **Facturation**, remplissez la liste **Partenaires de "
+"facturation partagée** : le **Débiteur**, le **Type d'intervention** "
+"(**Pourcentage**, **Montant fixe** ou **Variable**), et le **% facturé** ou "
+"le **Montant fixe**. **Début de participation** et **Fin de participation** "
+"restent vides pour un débiteur qui participe dès le début et jusqu'à nouvel "
+"ordre."
 
-#: ../../content/facturation-partagee/configuration.md:56
-msgid "While the percentages do not reach 100, a red **Remaining to allocate** line shows what is left. The order of the lines matters: the **last** line absorbs the rounding."
-msgstr "Tant que les pourcentages n'atteignent pas 100, une ligne rouge **Reste à répartir** montre ce qui reste. L'ordre des lignes compte : la **dernière** ligne absorbe l'arrondi."
+#: ../../content/facturation-partagee/configuration.md:71
+#: ../../content/facturation-partagee/configuration.md:141
+msgid "Save."
+msgstr "Enregistrez."
 
-#: ../../content/facturation-partagee/configuration.md:60
-msgid "With fixed amounts, they are invoiced first and the **Variable** debtor takes what is left. When the resident's share is smaller than the fixed amounts, each is invoiced pro rata and the variable debtor gets nothing."
-msgstr "Avec des montants fixes, ceux-ci sont facturés d'abord et le débiteur **Variable** prend ce qui reste. Quand la part habitant est inférieure aux montants fixes, chacun est facturé au prorata et le débiteur variable ne reçoit rien."
+#: ../../content/facturation-partagee/configuration.md:73
+msgid ""
+"While the percentages do not reach 100, a red **Remaining to allocate** line"
+" shows what is left. The order of the lines matters: the **last** line "
+"absorbs the rounding."
+msgstr ""
+"Tant que les pourcentages n'atteignent pas 100, une ligne rouge **Reste à "
+"répartir** montre ce qui reste. L'ordre des lignes compte : la **dernière** "
+"ligne absorbe l'arrondi."
 
-#: ../../content/facturation-partagee/configuration.md:88
+#: ../../content/facturation-partagee/configuration.md:77
+msgid ""
+"With fixed amounts, they are invoiced first and the **Variable** debtor "
+"takes what is left. When the resident's share is smaller than the fixed "
+"amounts, each is invoiced pro rata and the variable debtor gets nothing."
+msgstr ""
+"Avec des montants fixes, ceux-ci sont facturés d'abord et le débiteur "
+"**Variable** prend ce qui reste. Quand la part habitant est inférieure aux "
+"montants fixes, chacun est facturé au prorata et le débiteur variable ne "
+"reçoit rien."
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "Percentages balance themselves"
+msgstr "Les pourcentages s'équilibrent seuls"
+
+#: ../../content/facturation-partagee/configuration.md:86
+msgid ""
+"On saving, lines left at zero share what remains; otherwise the last "
+"untouched line absorbs the difference. Deleting the line of a debtor never "
+"invoiced frees their share to the last one. Fixed amounts are never "
+"rebalanced automatically."
+msgstr ""
+"À l'enregistrement, les lignes laissées à zéro se partagent le reste ; sinon"
+" la dernière ligne non touchée absorbe la différence. Supprimer la ligne "
+"d'un débiteur jamais facturé libère sa part vers la dernière. Les montants "
+"fixes ne sont jamais rééquilibrés automatiquement."
+
+#: ../../content/facturation-partagee/configuration.md:91
+msgid "A few rules worth knowing:"
+msgstr "Quelques règles à connaître :"
+
+#: ../../content/facturation-partagee/configuration.md:93
+msgid "a resident cannot be their own debtor;"
+msgstr "un habitant ne peut pas être son propre débiteur ;"
+
+#: ../../content/facturation-partagee/configuration.md:94
+msgid ""
+"a debtor appears only once on the same days: the same debtor can come back "
+"on a later line, once the earlier line has a **Participation End**;"
+msgstr ""
+"un débiteur n'apparaît qu'une fois sur les mêmes jours : le même débiteur "
+"peut revenir sur une ligne ultérieure, une fois que la ligne précédente a "
+"une **Fin de participation** ;"
+
+#: ../../content/facturation-partagee/configuration.md:96
+msgid ""
+"a debtor already invoiced for the resident **cannot be deleted**: set a "
+"**Participation End** instead (see below);"
+msgstr ""
+"un débiteur déjà facturé pour l'habitant **ne peut pas être supprimé** : "
+"mettez plutôt une **Fin de participation** (voir plus bas) ;"
+
+#: ../../content/facturation-partagee/configuration.md:98
+msgid ""
+"with dates, the shares must add up on every stretch of days: the message "
+"names the day from which they no longer add up;"
+msgstr ""
+"avec des dates, les parts doivent faire le compte sur chaque tranche de "
+"jours : le message donne le jour à partir duquel elles ne le font plus ;"
+
+#: ../../content/facturation-partagee/configuration.md:100
+msgid "a fixed amount must be positive;"
+msgstr "un montant fixe doit être positif ;"
+
+#: ../../content/facturation-partagee/configuration.md:101
+msgid "**an archived debtor blocks generation**, naming the person concerned;"
+msgstr ""
+"**un débiteur archivé bloque la génération**, en nommant la personne "
+"concernée ;"
+
+#: ../../content/facturation-partagee/configuration.md:102
+msgid "a resident set to split billing **without any debtor** is refused."
+msgstr ""
+"un habitant en facturation partagée **sans aucun débiteur** est refusé."
+
+#: ../../content/facturation-partagee/configuration.md:104
+msgid "3. At admission"
+msgstr "3\\. À l'admission"
+
+#: ../../content/facturation-partagee/configuration.md:106
+msgid ""
+"The [admission wizard](../admissions/admettre.md) carries the same list: the"
+" debtors can be recorded straight away. If the resident already has some, "
+"the wizard shows them for reference only, with a note saying to change them "
+"on the resident's record rather than in the dialog."
+msgstr ""
+"L’[assistant d'admission](../admissions/admettre.md) porte la même liste : "
+"les débiteurs peuvent être encodés tout de suite. Si l'habitant en a déjà, "
+"l'assistant les montre pour information, avec une note qui renvoie à la "
+"fiche de l'habitant plutôt qu'à la fenêtre."
+
+#: ../../content/facturation-partagee/configuration.md:111
 msgid "4. When the debtors or the type change"
 msgstr "4\\. Quand les débiteurs ou le type changent"
 
-#: ../../content/facturation-partagee/configuration.md:90
-msgid "**A running stay follows the resident's debtors.** A debtor added, changed or removed applies from the next generation of a month not invoiced yet. The stay form shows the same **Split Billing Partners** list and lets you edit it: the change is written to the resident."
-msgstr "**Un séjour en cours suit les débiteurs de l'habitant.** Un débiteur ajouté, modifié ou retiré s'applique dès la prochaine génération d'un mois pas encore facturé. Le formulaire du séjour montre la même liste **Partenaires de facturation partagée** et permet de la modifier : le changement est écrit sur l'habitant."
+#: ../../content/facturation-partagee/configuration.md:113
+msgid ""
+"**A running stay follows the resident's debtors.** A debtor added, changed "
+"or given an end date applies from the next generation of a month not "
+"invoiced yet. Draft documents are rebuilt; a posted document never changes. "
+"The stay form shows the same **Split Billing Partners** list and lets you "
+"edit it: the change is written to the resident."
+msgstr ""
+"**Un séjour en cours suit les débiteurs de l'habitant.** Un débiteur ajouté,"
+" modifié ou doté d'une date de fin s'applique dès la prochaine génération "
+"d'un mois pas encore facturé. Les documents brouillons sont refaits ; un "
+"document comptabilisé ne change jamais. Le formulaire du séjour montre la "
+"même liste **Partenaires de facturation partagée** et permet de la modifier "
+": le changement est écrit sur l'habitant."
 
-#: ../../content/facturation-partagee/configuration.md:94
-msgid "**An ended stay keeps its debtors.** Its **Split Billing Partners as Billed** stay as they were, so a month regenerated later is split as it was billed."
-msgstr "**Un séjour terminé garde ses débiteurs.** Ses **Partenaires de facturation partagée tels que facturés** restent tels quels, de sorte qu'un mois régénéré plus tard est réparti comme il a été facturé."
+#: ../../content/facturation-partagee/configuration.md:118
+msgid ""
+"**Which debtors share a month.** A month is shared between the debtors "
+"taking part on the **first day of the month whose room it bills**. For a "
+"resident billed in advance, the October period bills November's room: the "
+"debtors taking part on 1 November share it. In arrears, the October period "
+"is shared by the debtors taking part on 1 October. The admission invoice "
+"follows the debtors of its first day billed."
+msgstr ""
+"**Quels débiteurs se partagent un mois.** Un mois est partagé entre les "
+"débiteurs qui participent le **premier jour du mois dont il facture la "
+"chambre**. Pour un habitant facturé d'avance, la période d'octobre facture "
+"la chambre de novembre : les débiteurs qui participent le 1er novembre se la"
+" partagent. À période échue, la période d'octobre est partagée par les "
+"débiteurs qui participent le 1er octobre. La facture d'admission suit les "
+"débiteurs de son premier jour facturé."
 
-#: ../../content/facturation-partagee/configuration.md:96
-msgid "**For one month only**, open the resident's detail in the billing period: **Debtors (this period)** picks among the resident's debtors, the stay's by default, and checks that the shares still add up."
-msgstr "**Pour un seul mois**, ouvrez le détail de l'habitant dans la période de facturation : **Débiteurs alimentaires (cette période)** choisit parmi les débiteurs de l'habitant, ceux du séjour par défaut, et vérifie que les parts s'additionnent toujours."
+#: ../../content/facturation-partagee/configuration.md:124
+msgid ""
+"**An ended stay keeps its debtors.** Its **Split Billing Partners as "
+"Billed** stay as they were, so a month regenerated later is split as it was "
+"billed."
+msgstr ""
+"**Un séjour terminé garde ses débiteurs.** Ses **Partenaires de facturation "
+"partagée tels que facturés** restent tels quels, de sorte qu'un mois "
+"régénéré plus tard est réparti comme il a été facturé."
 
-#: ../../content/facturation-partagee/configuration.md:99
-msgid "**Changing the invoice type** (to or from split billing, or in advance ↔ in arrears) applies from today to the running stay. See [Invoice type](../facturation/type-de-facture.md)."
-msgstr "**Changer le type de facture** (vers ou depuis la facturation partagée, ou d'avance ↔ à période échue) s'applique à partir d'aujourd'hui au séjour en cours. Voir [Type de facture](../facturation/type-de-facture.md)."
+#: ../../content/facturation-partagee/configuration.md:126
+msgid ""
+"**For one month only**, open the resident's detail in the billing period: "
+"**Debtors (this period)** picks among the resident's debtors, the stay's by "
+"default, and checks that the shares still add up."
+msgstr ""
+"**Pour un seul mois**, ouvrez le détail de l'habitant dans la période de "
+"facturation : **Débiteurs alimentaires (cette période)** choisit parmi les "
+"débiteurs de l'habitant, ceux du séjour par défaut, et vérifie que les parts"
+" s'additionnent toujours."
 
-#: ../../content/facturation-partagee/configuration.md:106
+#: ../../content/facturation-partagee/configuration.md:129
+msgid ""
+"**Changing the invoice type** (to or from split billing, or in advance ↔ in "
+"arrears) applies from today to the running stay. See [Invoice "
+"type](../facturation/type-de-facture.md)."
+msgstr ""
+"**Changer le type de facture** (vers ou depuis la facturation partagée, ou "
+"d'avance ↔ à période échue) s'applique à partir d'aujourd'hui au séjour en "
+"cours. Voir [Type de facture](../facturation/type-de-facture.md)."
+
+#: ../../content/facturation-partagee/configuration.md:133
+msgid "5. Take a debtor out of the split"
+msgstr "5\\. Retirer un débiteur du partage"
+
+#: ../../content/facturation-partagee/configuration.md:135
+msgid ""
+"A debtor who stops paying keeps their line: it says which months they paid, "
+"and so who gets the money back if a month is later given back."
+msgstr ""
+"Un débiteur qui arrête de payer garde sa ligne : elle dit quels mois il a "
+"payés, et donc qui est remboursé si un mois est rendu plus tard."
+
+#: ../../content/facturation-partagee/configuration.md:138
+msgid ""
+"Open the resident's contact, **Invoicing** tab, **Split Billing Partners** "
+"list."
+msgstr ""
+"Ouvrez le contact de l'habitant, onglet **Facturation**, liste **Partenaires"
+" de facturation partagée**."
+
+#: ../../content/facturation-partagee/configuration.md:140
+msgid "On the debtor's line, fill in **Participation End**: their last day."
+msgstr ""
+"Sur la ligne du débiteur, remplissez **Fin de participation** : son dernier "
+"jour."
+
+#: ../../content/facturation-partagee/configuration.md:143
+#, python-format
+msgid ""
+"With percentages, the other debtors take over the freed share from the next "
+"day. A line that also covers earlier days keeps its share for them: it ends "
+"on the same day, and a copy of it takes the new share from the next day. For"
+" example, with a son and a daughter at 50 % each, a **Participation End** on"
+" 30 November for the daughter gives:"
+msgstr ""
+"Avec des pourcentages, les autres débiteurs reprennent la part libérée dès "
+"le lendemain. Une ligne qui couvre aussi des jours antérieurs garde sa part "
+"pour ceux-ci : elle se termine le même jour, et une copie prend la nouvelle "
+"part dès le lendemain. Par exemple, avec un fils et une fille à 50 % chacun,"
+" une **Fin de participation** au 30 novembre pour la fille donne :"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "Debtor"
+msgstr "Débiteur"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "Invoice %"
+msgstr "% facturé"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "Participation Start"
+msgstr "Début de participation"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "Participation End"
+msgstr "Fin de participation"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "Son"
+msgstr "Fils"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "50"
+msgstr "50"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "30/11"
+msgstr "30/11"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "Daughter"
+msgstr "Fille"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "100"
+msgstr "100"
+
+#: ../../content/facturation-partagee/configuration.md:83
+msgid "01/12"
+msgstr "01/12"
+
+#: ../../content/facturation-partagee/configuration.md:155
+msgid ""
+"With fixed amounts, nothing is rebalanced: adjust the shares yourself, with "
+"dates, so that each stretch of days still has its variable debtor."
+msgstr ""
+"Avec des montants fixes, rien n'est rééquilibré : ajustez les parts vous-"
+"même, avec des dates, pour que chaque tranche de jours garde son débiteur "
+"variable."
+
+#: ../../content/facturation-partagee/configuration.md:158
+msgid "Debtor taken out by mistake"
+msgstr "Débiteur retiré par erreur"
+
+#: ../../content/facturation-partagee/configuration.md:161
+#, python-format
+msgid ""
+"Delete the line the end date added (**Son 100 % from 01/12** in the example)"
+" and clear the two **Participation End** dates, in the same save. The added "
+"line can be deleted as long as no invoice of that debtor for those months is"
+" posted."
+msgstr ""
+"Supprimez la ligne ajoutée par la date de fin (**Fils 100 % dès le 01/12** "
+"dans l'exemple) et effacez les deux **Fin de participation**, dans le même "
+"enregistrement. La ligne ajoutée peut être supprimée tant qu'aucune facture "
+"de ce débiteur pour ces mois n'est comptabilisée."
+
+#: ../../content/facturation-partagee/configuration.md:167
+msgid ""
+"A new debtor who joins later gets a line with a **Participation Start**."
+msgstr ""
+"Un nouveau débiteur qui arrive plus tard reçoit une ligne avec un **Début de"
+" participation**."
+
+#: ../../content/facturation-partagee/configuration.md:169
+msgid "What's next"
+msgstr "Pour continuer"
+
+#: ../../content/facturation-partagee/configuration.md:171
+msgid "[The documents produced](factures.md)"
+msgstr "[Les documents produits](factures.md)"
+
+#: ../../content/facturation-partagee/configuration.md:172
 msgid "[Invoice type](../facturation/type-de-facture.md)"
 msgstr "[Type de facture](../facturation/type-de-facture.md)"
 
-#: ../../content/facturation-partagee/configuration.md:107
+#: ../../content/facturation-partagee/configuration.md:173
 msgid "[Billing settings](../configuration/reglages-facturation.md)"
 msgstr "[Réglages de facturation](../configuration/reglages-facturation.md)"
+
+#: ../../content/facturation-partagee/configuration.md:174
+msgid "[Invoicing a month, step by step](../facturation/facturer-un-mois.md)"
+msgstr "[Facturer un mois, pas à pas](../facturation/facturer-un-mois.md)"

@@ -1,5 +1,5 @@
 ---
-modules: [resthome_supplements, resthome_meal_supplements, healthcare_accommodation_billing, resthome_sales]
+modules: [resthome_supplements, resthome_supplements_mobile, resthome_meal_supplements, healthcare_accommodation_billing, resthome_sales]
 sectors: [mr, csj]
 ---
 
@@ -27,6 +27,9 @@ Which residents does the app list?
 
 Can I track the supplements billed per resident or per month?
 : Yes, via the Reporting menu: graph, pivot table and list views break down the billed supplements per resident, per product and per month.
+
+Can the hairdresser enter her own services?
+: Yes. Tick Service Provider on her user and choose her Services: she records them in the WideCare field app, on the resident's envelope of the month.
 :::
 
 The **Supplements** app is the screen dedicated to entering and managing
@@ -119,6 +122,29 @@ For entry on a single resident, WideCare blocks the addition outright and
 prompts you to go through the convention.
 :::
 
+## Service providers in the field app
+
+A hairdresser, a pedicurist or a manicurist can record the services they give
+themselves, on a phone or a tablet, in the
+[WideCare app](../soins-mobile/index.md). Each service is a one-time supplement
+on the resident's open envelope, exactly as if it were entered at the desk.
+
+To set up their account:
+
+1. Open the user in **Settings → Users & Companies → Users**.
+2. In the **Nursing Home** block, tick **Service Provider**.
+3. In **Services**, choose the one-time supplements they give (haircut,
+   pedicure…).
+4. Save.
+
+A service provider sees only their own services and the residents' names and
+rooms: not the catalog of the house, not what a colleague recorded, not the
+invoices. A service already covered by an active convention of the resident is
+refused, as at the desk.
+
+In the **One-time supplements** list, the **Recorded in the field app** filter
+finds these lines, and **Recorded by** groups them by provider.
+
 ## One-time and recurring supplements
 
 The app distinguishes the two kinds of supplements already presented in
@@ -206,8 +232,8 @@ The search bar filters the catalog by supplement type.
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
 
-The catalog carries an **AViQ code** field — the declaration pseudo-code of the
-supplement. Depending on its product category, a supplement is either declared
+The catalog carries a **Pseudo-code** field — the declaration pseudo-code of
+the supplement. Depending on its product category, a supplement is either declared
 to the mutuality in the eFact (ET50 record) or billed only on the resident's
 invoice. See [Billing a month in Belgium](../belgique/facturation.md).
 :::

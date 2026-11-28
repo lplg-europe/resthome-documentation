@@ -16,6 +16,8 @@ reglages-generaux
 reglages-facturation
 reglages-repas
 reglages-documents
+/belgique/reglages
+/belgique/reglages-ehealth
 :::
 
 Before day-to-day use, a few basic settings give WideCare its structure. They are set up once, then only change at the margins.

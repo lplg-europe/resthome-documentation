@@ -44,15 +44,26 @@ time and space from **1** (independent) to **4** (fully dependent). From these r
 computes a **dependency category**, which is **declared to the health insurance
 fund**:
 
-| Category | Dependency | INAMI allowance |
-|---|---|---|
-| **O** | Independent | Yes (pseudo-code 770501) |
-| **A** | Mild | Yes |
-| **B** | Moderate | Yes |
-| **C** | Severe | Yes |
-| **Cd** | Severe, with disorientation / dementia | Yes |
-| **D** | Dementia (specialist diagnosis) | Yes |
-| **Ccoma** | Comatose | Only with the **Cc accreditation** — see [Belgian settings](reglages.md) |
+| Category | Dependency | INAMI allowance | eFact pseudo-code MR | eFact pseudo-code MRS |
+|---|---|---|---|---|
+| **O** | Independent | Yes | 123015 | — |
+| **A** | Mild | Yes | 123037 | — |
+| **B** | Moderate | Yes | 123059 | 120016 |
+| **C** | Severe | Yes | 123074 | 120038 |
+| **Cd** | Severe, with disorientation / dementia | Yes | 123096 | 120053 |
+| **D** | Dementia (specialist diagnosis) | Yes | 123457 | — |
+| **Ccoma** | Comatose | Only with the **Cc accreditation** — see [Belgian settings](reglages.md) | — | — |
+
+:::{admonition} Pseudo-code and INAMI nomenclature code
+:class: note
+
+eFact sends the allowance under its **pseudo-code**, shown in the **Pseudo-code
+(Z4)** column of a resident's billing lines in the period. A short stay has its
+own series. The
+**INAMI Code** of a billing line (770501 for category O up to 770545 for Cd) is
+the INAMI nomenclature number of the allowance (Annexe 12): it is not what eFact
+sends.
+:::
 
 :::{admonition} The amount is the same for all categories
 :class: important

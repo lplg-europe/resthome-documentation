@@ -93,11 +93,11 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 .md-typeset h1 { font-size: 2em; line-height: 1.15; margin-bottom: 0.9em; }
 /* La barre cyan de 44 × 4 px de la charte, sous le titre de page : la seule
    touche de cyan de la page. */
-.md-typeset h1::after {
+.md-content .md-typeset h1::after {
   content: ""; display: block; width: 44px; height: 4px; border-radius: 2px;
   background: var(--wc-cyan); margin-top: 0.55em;
 }
-.md-typeset h2 {
+.md-content .md-typeset h2 {
   padding-bottom: 0.3em;
   border-bottom: 1px solid var(--lplg-border);
   margin-top: 2.2em;
@@ -279,24 +279,27 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 .md-content { max-width: 40rem; margin-left: auto; margin-right: auto; }
 .md-header__inner { position: relative; gap: 0.35rem; }
 
-/* Recherche CENTRÉE sur écran large : logo à gauche, contrôles à droite,
-   recherche en position absolue au centre (native : overlay + clic intacts). */
+/* Recherche CENTRÉE sur écran large : logo à gauche, contrôles à droite.
+   Centrée par `left` et une marge négative, jamais par `transform` : un
+   transform sur un parent enfermerait le voile du thème (position fixed) dans
+   la boîte de recherche. Elle reste au centre une fois ouverte : seule sa
+   largeur grandit, et les résultats tombent juste dessous, à la même largeur. */
 @media screen and (min-width: 76.25em) {
-  .md-header__inner { position: relative; }
-  /* AU REPOS : boîte de recherche centrée, largeur maîtrisée. */
   .md-search {
-    position: absolute; left: 50%; top: 50%;
-    transform: translate(-50%, -50%);
-    width: 22rem; flex: none; z-index: 2;
+    --rh-search-w: 22rem;
+    position: absolute; top: 0; bottom: 0; left: 50%;
+    margin-left: calc(var(--rh-search-w) / -2);
+    width: var(--rh-search-w); flex: none; z-index: 2;
+    display: flex; align-items: center; padding: 0;
+    transition: width 0.2s ease, margin-left 0.2s ease;
   }
-  .md-search__inner { float: none; }
-  .md-search__form { width: 100%; }
-  /* ACTIVE (focus) : on relâche les contraintes → l'overlay natif reprend toute
-     sa largeur (sinon les résultats sont coupés). */
-  [data-md-toggle="search"]:checked ~ .md-header .md-search {
-    position: static; transform: none; width: auto; z-index: 2;
+  [data-md-toggle="search"]:checked ~ .md-header .md-search { --rh-search-w: 34rem; }
+  .md-search__inner,
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__inner {
+    float: none; width: 100%; padding: 0;
   }
-  [data-md-toggle="search"]:checked ~ .md-header .md-search__form { width: auto; }
+  .md-search__form { width: 100%; height: 1.9rem; }
+  .md-search__input { height: 100%; }
 }
 /* Champ de recherche : fond-page, filet bordure, arrondi 12 px. */
 .md-search__form {
@@ -304,12 +307,65 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   background: var(--wc-fond-page);
   border: 1px solid var(--lplg-border);
   box-shadow: none;
+  transition: border-color 0.15s, background-color 0.15s;
 }
 .md-search__form:hover { background: var(--wc-fond-page); border-color: var(--wc-bleu); }
-.md-search__input { color: var(--md-default-fg-color); }
+.md-search__input {
+  font-family: Karla, "Helvetica Neue", Arial, sans-serif; font-size: 0.8rem;
+  color: var(--md-default-fg-color);
+}
 .md-search__input::placeholder { color: var(--wc-gris-texte); }
 .md-search__icon { color: var(--wc-gris-texte); }
+.md-search__options .md-search__icon:hover { color: var(--wc-bleu); }
+/* Ouverte : champ blanc à filet bleu, collé au panneau des résultats. */
+[data-md-toggle="search"]:checked ~ .md-header .md-search__form {
+  background: #ffffff; border-color: var(--wc-bleu);
+  border-radius: 12px 12px 0 0; box-shadow: none;
+}
+.md-search__output {
+  border-radius: 0 0 12px 12px; overflow: hidden;
+  background: #ffffff;
+}
+[data-md-toggle="search"]:checked ~ .md-header .md-search__output {
+  border: 1px solid var(--lplg-border); border-top: 0;
+  box-shadow: 0 1px 2px rgba(11, 31, 77, 0.06), 0 10px 30px rgba(11, 31, 77, 0.12);
+}
+@media screen and (min-width: 60em) {
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__overlay { background-color: rgba(11, 31, 77, 0.28); }
+}
+/* Résultats : titre de page en Outfit navy, extraits en Karla, mot trouvé en
+   bleu gras ; aucun des ornements des titres de page (barre cyan, filet). */
+.md-search-result__meta {
+  background: var(--wc-fond-page); color: var(--wc-gris-texte);
+  font-family: var(--wc-label); font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase;
+  border-bottom: 1px solid var(--lplg-border);
+}
+.md-search-result__item { box-shadow: 0 -1px var(--lplg-border); }
+.md-search-result__link:focus, .md-search-result__link:hover,
+.md-search-result__more > summary:hover { background-color: var(--wc-fond-page); }
+.md-search-result .md-typeset { color: var(--wc-gris-texte); font-size: 0.72rem; }
+.md-search-result .md-typeset h1,
+.md-search-result .md-typeset h2 {
+  font-family: var(--wc-display); font-weight: 600; color: var(--wc-heading);
+  border: 0; padding: 0; margin: 0.5em 0;
+}
+.md-search-result .md-typeset h1 { font-size: 0.85rem; }
+.md-search-result .md-typeset h2 { font-size: 0.75rem; }
+.md-search-result .md-typeset h1::after { content: none; }
+.md-search-result mark { color: var(--wc-bleu); font-weight: 700; text-decoration: none; background: none; }
+.md-search-result__more > summary > div { color: var(--wc-bleu); font-size: 0.68rem; }
+.md-search-result__icon { color: var(--wc-gris-texte); }
 [data-md-color-scheme="slate"] .md-search__form { background: #13224a; border-color: #22355f; }
+[data-md-color-scheme="slate"] [data-md-toggle="search"]:checked ~ .md-header .md-search__form,
+[data-md-color-scheme="slate"] .md-search__output { background: #0e1a3a; }
+[data-md-color-scheme="slate"] [data-md-toggle="search"]:checked ~ .md-header .md-search__form { border-color: #5b84ff; }
+[data-md-color-scheme="slate"] .md-search-result__meta { background: #13224a; color: #b8c3dc; }
+[data-md-color-scheme="slate"] .md-search-result__link:hover,
+[data-md-color-scheme="slate"] .md-search-result__link:focus { background-color: #13224a; }
+[data-md-color-scheme="slate"] .md-search-result mark,
+[data-md-color-scheme="slate"] .md-search-result__more > summary > div { color: #8fb0ff; }
+[data-md-color-scheme="slate"] .md-search-result .md-typeset,
+[data-md-color-scheme="slate"] .md-search-result__icon { color: #b8c3dc; }
 [data-md-color-scheme="slate"] .md-search__input::placeholder,
 [data-md-color-scheme="slate"] .md-search__icon { color: #b8c3dc; }
 
@@ -555,6 +611,17 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   [data-md-color-scheme="slate"] .md-nav--primary .md-nav__list .md-nav__container:has(> a.md-nav__link--active) { background: #3b5bff; }
 }
 
+/* ---------- Pages d'un pays rangées dans les applications ----------
+   Katz dans Soins, eFact dans Facturation… : _static/rh-sidebar.js les marque
+   (.rh-navc-<pays>), _ext/countries.py les masque pour un autre pays, et un
+   petit drapeau, après le titre, dit qu'elles viennent des règles du pays. */
+.md-nav--primary .rh-navc-flag > a.md-nav__link::after,
+.md-nav--primary .rh-navc-flag > .md-nav__container > a.md-nav__link::after {
+  content: ""; flex: 0 0 auto; width: 0.8rem; height: 0.53rem; margin-left: 0.4rem;
+  border-radius: 1.5px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+  background: var(--rh-flag) center / cover no-repeat;
+}
+
 /* ---------- Cartes de la page d'accueil (sphinx-design + grid.cards) ---------- */
 .md-typeset .sd-card,
 .md-typeset .grid.cards > ul > li,
@@ -708,3 +775,6 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 
 /* Sector or country not live yet (status "soon" in conf.py): masked. */
 .rh-hidden { display: none !important; }
+
+/* Pendant une recherche, le bouton Support ne recouvre pas les résultats. */
+body:has(#__search:checked) .lplg-support-fab { display: none; }

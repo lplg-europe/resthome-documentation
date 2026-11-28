@@ -21,7 +21,7 @@ One eFact batch per mutuality or per union?
 : One batch per union of mutualities (100 National Alliance, 300 Solidaris, 500 National Union, 600 CAAMI, 900 HR Rail…), not per small individual mutuality. WideCare does the grouping automatically.
 
 How do I correct a rejected eFact batch?
-: The rejection code and reason state the cause (insurability, allowance, dates). Fix it and resend; the Resends counter avoids duplicates and the Reintegration button lets you reintegrate lines into a new sending.
+: The rejection code and reason state the cause (insurability, allowance, dates). Fix it and resend; the Resends counter avoids duplicates. When only some services were refused, put them on the waiting list (**Put refused services on the waiting list**): corrected, they leave in the next envoi.
 
 What is the difference between the acknowledgement (931000) and the settlement (920900)?
 : The 931000 only confirms that the insurance organisation received your batch and passed the first check. The settlement (920900) is the final result: it states the amounts actually accepted and/or rejected. Until the settlement arrives, nothing is final — but there is nothing to resend.
@@ -29,8 +29,11 @@ What is the difference between the acknowledgement (931000) and the settlement (
 What does a global rejection (920099) on an eFact batch mean?
 : The whole batch was refused by the insurance organisation. The rejection code and reason give the cause (insurability, allowance, dates…). Fix it, then resend the batch; the Resends counter keeps track of retransmissions to avoid duplicates.
 
-How do I reintegrate rejected eFact lines into a new sending?
-: After fixing the cause of the rejection, use the Reintegration button: it puts the affected lines back into a new sending, without redoing the whole period.
+How do I send rejected eFact lines again?
+: Put them on the eFact waiting list (**eHealth → eFact → To Handle → Services on hold**), correct them, then click **Ready for the next envoi**: the next ordinary envoi to that insurer claims them again, without redoing the whole period.
+
+Can I send a second envoi in the same month?
+: No. An insurer accepts one envoi per month from a nursing home. What cannot leave with this month's envoi — a held service, a refused one, a credit note — waits on the waiting list **Services on hold** and leaves with the next ordinary envoi.
 
 Can I invoice a resident through eFact if their insurability (MDA) is not validated?
 : No. Without valid insurability (MDA), the resident cannot be invoiced to the mutuality under third-party payment. Run Check MDA on the generated period before generating the eFact, and correct the resident's mutuality if needed.
@@ -39,10 +42,10 @@ Is electronic invoicing (eFact) mandatory?
 : Yes. The electronic sending of the INAMI allowances is mandatory: production started in April 2026 and the final deadline to be compliant is 1 October 2026. The former sending deadline per period was abolished.
 
 A resident leaves or dies during an already invoiced month, what happens to the eFact?
-: Part of the allowance was over-invoiced. WideCare detects it during the self-check and prepares the corresponding credit note (or remainder), on the resident side and, if needed, on the mutuality side through a corrective batch.
+: Part of the allowance was over-invoiced. WideCare detects it and shows it in the period's **Corrections pending** banner. On the resident side it prepares the corrective document; on the mutuality side, **Prepare the due credit notes** puts the credit notes on the waiting list, and they leave with the next envoi.
 
 Where do I see the status of an eFact sending and its settlement in WideCare?
-: On each batch, the status (Draft, sent, acknowledged, accepted, rejected) and the invoiced / accepted / refused amounts are displayed. For an overview of all sendings of a month, open the eFact Cockpit from the period or a dashboard card: it shows at a glance what is transmitted, accepted, rejected or awaiting settlement.
+: On each batch, the status (Draft, Ready, Sent (platform), Transmitted (OA), Acknowledged (OA), Settled, Partial Reject, Rejected…) and the invoiced / accepted / refused amounts are displayed. For an overview of all sendings of a month, open the eFact Cockpit from the period or a dashboard card: it shows at a glance what is transmitted, accepted, rejected or awaiting settlement.
 :::
 
 The **eFact** is the **electronic** sending of the **mutuality share** (the
@@ -63,6 +66,15 @@ The former sending deadline per period (the 20th of the following month) was
 [Payment tracking](efact-paiements.md).
 :::
 
+:::{admonition} One envoi per month per insurer
+:class: note
+An insurer accepts **one envoi per month** from a nursing home. There is no
+separate remainder or credit-note batch any more: a service held back, refused
+by the insurer or to credit waits on the eFact waiting list (**Services on
+hold**) and leaves with the next ordinary envoi — see [Services on hold (eFact
+waiting list)](efact-attente.md).
+:::
+
 ## The cycle of a period, at a glance
 
 Each billing month is a **period** that goes through four states, in order:
@@ -81,8 +93,13 @@ button on the left of the period — and the **To do** column of the list.
 
 ## 1. The periods dashboard
 
-Open the **Billing → Dashboard** application. Each month is a card summarising
-the essentials.
+**Billing → Dashboard** opens the billing board, with its **Rest home** and
+**Insurer billing** cards. Click **Billing periods** at the top of the board:
+each month is a card summarising the essentials.
+
+On the 1st of each month, WideCare creates the previous month's period if it
+does not exist yet and, as long as it has no eFact batch, gives the eHealth
+managers a to-do **eFact: bill …** on it.
 
 ![Billing periods dashboard, one card per month with the eFact status](../../assets/screenshots/efact/01-tableau-de-bord.webp)
 
@@ -153,13 +170,33 @@ the discussion thread (on the right). Each message describes the problem
   Issue a **credit note** or close the accommodation.
 - **Over-declared OA allowance** — the end of INAMI intervention (or a death)
   precedes the end of the period, but the allowance was declared beyond. →
-  Issue a **credit note / remainder** for the over-declared days.
+  Credit the over-declared days (see "Credit notes and regularisations"
+  below).
 - **Death — accommodation still invoiced** — the resident died but the room
   has not yet been freed ("Close the accommodation").
 - **Ongoing absences** — unclosed absences influence the allowance.
 
 Handle each point (**Done** button once settled) before invoicing.
 :::
+
+### The waiting-list banners
+
+Blue banners at the top of the period show what moves between months through
+the eFact waiting list. Each one has a **See them** link to the services
+concerned:
+
+- **N service(s) held back** — services of this month that will travel in a
+  later envoi (awaiting an OA agreement, removed by hand, or refused and not
+  corrected yet).
+- **N service(s) from an earlier month** — services held back at the time,
+  released since, which join this period's envoi.
+- **N service(s) ready** — released services that **Generate eFact** claims in
+  this month's envoi.
+- **N service(s) of this month** … **claimed by the envoi of a later period** —
+  this month's services that left later, with their own service dates.
+
+These banners are information, not tasks. The work is on the waiting list:
+see [Services on hold (eFact waiting list)](efact-attente.md).
 
 **Check MDA** — once the period is generated, the **Check MDA** button sends
 one insurability request per resident of the period to the mutualities, as a
@@ -179,7 +216,29 @@ list.
 Generation is refused while a resident has no Katz assessment at all: the
 message opens their Katz evaluations. It is incremental — a second run only
 bundles the lines not yet in a batch, so **Generate eFact** stays available on
-an **Invoiced** period.
+an **Invoiced** period. Each generation also picks up the services released
+from the waiting list.
+
+### Services at risk of refusal
+
+When some services are billed under an admission the insurer has not confirmed
+yet, generation stops on a **Services at risk of refusal** window before
+building anything. Claiming them invites a **300448** reject, which counts
+toward the 5 % error rate that sinks the whole envoi.
+
+- Each service is listed with its dates, its amount, the risk and the status of
+  its agreement request (the arrow opens the request). A request still in
+  **draft** was never sent: waiting for its answer means waiting forever.
+- Left ticked (**Hold back**), the service waits on the waiting list and travels
+  in a later envoi with its own service dates. Unticked, it is claimed now and
+  your decision is recorded with your name and the date (filter **Risk
+  accepted** on the waiting list).
+- **Hold all back** and **Claim all anyway** tick or untick everything at once.
+- **Confirm and generate** applies your choices and builds the batches.
+
+Residents whose insurability (MDA) is not confirmed are held back on their own
+at generation (**Awaiting insurability (MDA)**), and released at a later
+generation once the MDA confirms coverage.
 
 :::{admonition} One batch per union of mutualities
 :class: note
@@ -194,7 +253,10 @@ Each batch line shows:
 - the **OA** and its **code**;
 - the batch **reference** (e.g. `EF/2026/…`) and the billing **month**;
 - the **MDA** state;
-- the batch **status** (Draft, sent, accepted, rejected…);
+- the batch **status**: **Draft**, **Ready**, **Sent (platform)** (delivered to
+  the platform, not yet to the insurer), **Transmitted (OA)**, **Acknowledged
+  (OA)**, **Partial Reject**, **Reliquat created**, **Rejected**, **Error**,
+  **Settled** or **Closed**;
 - the **amounts**: invoiced, accepted, refused;
 - in case of refusal, the rejection **code** and **reason**.
 
@@ -227,11 +289,16 @@ do** column.
 | **Blocking** | The send is refused, whatever the environment. |
 | **Blocking in production** | Tolerated while testing, refused in production. |
 | **Warning** | Deserves a look; never stops the send. |
+| **Information** | Neither wrong nor risky: a decision already taken (services excluded, credit notes left out), shown so it is not forgotten. |
+
+The batch also shows a **Chance of passing without a reject**. A blocking check
+puts it at 0. Otherwise it starts from how your real envois to that insurer
+fared, and drops for each warning; the detail below it shows every term.
 
 :::{admonition} A refused send is the feature working
 :class: important
 
-If **Send to OA** refuses, that is deliberate. Every transmission consumes a
+If the send is refused, that is deliberate. Every transmission consumes a
 **mailing number**, and a batch sent with a known defect comes back as a
 rejection that has burned that number for nothing. Fix the cause, regenerate the
 message, send again.
@@ -246,68 +313,115 @@ message, send again.
 | **Forfait past intervention end** | The line bills beyond the death or departure date. | Regenerate the period, or issue a credit note. |
 | **Future-dated billing** | The last billed day has not elapsed (reject **300610 / 500610**). | Transmit once the month is over (M+1). |
 | **Union code instead of a member fund** | Billed under a federation code; the insurer wants the member fund. | Re-run the MDA, or assign a member fund to the resident. |
-| **Insurability not confirmed** | No usable MDA covering the billed period. | Run **Redo MDA** for that resident. |
-| **Not insured per MDA** | The insurer answered *"not insured"* for the period. | Use **Split Non-Insured** (see below). |
+| **Insurability not confirmed** | No usable MDA covering the billed period. | Click **Re-run MDA** on the batch. |
+| **Not insured per MDA** | The insurer answered *"not insured"* for the period. | Use **Put non-insured on the waiting list** (see below). |
 | **CT1/CT2 would be sent empty** | The titularity codes resolve to zeros (reject **202703**). | Re-run the MDA for the billed period, then regenerate the message. |
-| **Insurability comes from a stub run** | A simulated MDA **fabricates** the titularity codes. | Run a real MDA, then regenerate the message. |
+| **Insurability comes from a STUB run** | A simulated MDA **fabricates** the titularity codes. | Run a real MDA, then regenerate the message. |
+| **Insurability from the test environment** | The MDA was obtained in acceptance; test answers carry fictitious data. | Re-run the MDA in production, then regenerate the message. |
+| **Insurability answer is N days old for a period still running** *(warning)* | Billing ahead: the titularity may have changed since. | Re-run the MDA before sending. |
 | **Latest MDA failed — insurability is stale** *(warning)* | What is displayed is left over from an older successful run. | Settle the cause with the insurer, then re-run the MDA. |
+| **Resident resolves to another federation** | The resident's mutuality belongs to another union than the batch's. | Check the resident's mutuality and re-run a real MDA for the billed period, then regenerate the message. |
+| **No CM contact point (PUC) for this resident** | CM routes its invoices through two contact points (134 FR, 120 NL); the resident's is not set. | Set **CM Contact Point (PUC)** on the resident, or the establishment default on its region profile. |
+| **Same service billed N times** | The same service appears twice for the same resident and days. | Regenerate the batch; delete any duplicate added by hand. |
+| **Corrective invoice with nothing to reference** | A credit line must name the invoice and envoi it corrects; nothing is found. | Regenerate the batch. A real correction is raised from the envoi that carried the original invoice. |
+| **Supplements without a forfait — not billed** *(warning)* | ET50 supplements cannot leave without the resident's forfait: they are left out of the file. | Bill the resident's forfait for the period (check their mutuality and stay), then regenerate the message. |
+| **No OA agreement in force for the billed period** *(warning)* | The insurer has agreed to nothing for the period: the usual cause of a **300448** reject. | Get the agreement decision recorded, or hold the service back. Billing anyway is legitimate when the agreement is still in flight. |
+| **Billed category differs from the OA agreement** | The agreement in force grants another Katz category than the one billed. | Regenerate the eFact: it re-bills at the agreed category. File a category change only if your category is the right one. |
+| **Billed window starts before the declared admission** | Days are claimed before the admission date declared to the insurer. | Check the stay: its start date may be wrong, or the month should not be billed. Then regenerate the eFact. |
+| **Sector not licensed for this INAMI number** | The service's sector (MR, MRS…) is billed under an approval that does not license it. | Record the sector on the approval whose INAMI number licenses it (tab **Sectors**), then regenerate the eFact. |
+| **Billed window contradicts a recorded absence** | The line claims days the recorded absences exclude (rejects **300545 / 302240**). | Correct the line (pencil, pre-filled from the absence) or fix the absence, then regenerate the message. |
+| **Service not linked to a stay** *(warning)* / **No forfait code for this category in its sector** | Without a stay, or for a category its sector does not bill, the envoi would use another sector's pseudo-code. | Link the service to the resident's stay; for the category, check the evaluation and agreement, then regenerate. |
+| **Credit note and re-invoice split across envois** / **Re-invoice without its credit note** | The two halves of a correction must travel together. | Release both halves for the same month, or take this one out until its partner is ready. |
+| **Credit notes left out of this envoi** *(information)* | Some credit lines are not in the envoi; sending them would reject the whole file. | Nothing, unless the reason given is wrong. |
+| **Services excluded from eFact** *(information)* | Services taken out on purpose that will not be claimed again. | Nothing, unless one was excluded by mistake. |
 
-## 7. Insurability coverage and held batches
+The wording above is the check's **Problem**; its **What to do** column on
+screen gives the exact action for your case.
 
-Each batch carries an **MDA Coverage** badge — **OK**, **Partial**, **Missing**
-or **Pending** — with a count of the residents that can actually be sent
-(*"5/7 sendable"*). The same indicator appears in the period's eHealth tab.
+## 7. Insurability coverage and held services
 
-When part of the batch is not covered, you do not have to choose between
+Each batch carries an **MDA Coverage** badge — **OK**, **Partial (not
+insured)**, **Missing** or **Pending** — with a count of the residents that can
+actually be sent (*"5/7 sendable"*). The same indicator appears in the period's
+eHealth tab.
+
+The **Send** button stays hidden until coverage is **OK**. When part of the
+batch would make the envoi rejectable, you do not have to choose between
 delaying everyone and sending a file you know will be rejected:
 
-- **Split Non-Insured** keeps in the batch only the residents with a confirmed
-  insured MDA, and moves all the others — no MDA, *"not insured"*, or MDA in
-  error — into a separate **held** batch. The clean part can be sent at once.
-- The held batch waits. Re-run the MDA on it, reintegrate the residents who
-  regain coverage, or bill them directly.
-- **Release Held** puts it back into circulation once coverage is **OK**.
+- **Hold back what blocks the envoi** — the main button as soon as a service
+  blocks. It moves every service the insurer would reject (MDA answered *"not
+  insured"*, or OA agreement still awaited) to the waiting list, each with the
+  reason that will release it. The rest of the envoi can then be sent.
+- **Put non-insured on the waiting list** — the narrower gesture: only the
+  services the MDA answered *"not insured"* for.
+- **Re-run MDA** (eHealth managers) — asks the insurers again for the residents
+  that need it. The requests are queued and sent one at a time: a banner
+  **Insurability refresh in progress** counts the residents still queued. Click
+  **Refresh** to update it, then regenerate the message once the queue is
+  empty.
 
-:::{admonition} Releasing is refused while coverage is not OK
-:class: warning
+The held services leave with a later envoi, with their own dates, once the
+insurer has answered — see [Services on hold (eFact waiting list)](efact-attente.md).
 
-**Release Held** refuses as long as coverage is not **OK**, and tells you the
-current state. Refresh the insurability first — the whole point of the held
-batch is that it never leaves in a state the insurer would reject.
+:::{admonition} Batches held before the waiting list
+:class: note
+
+A batch held as a whole (state shown by the **Held batch** banner) dates from
+before the waiting list. **Release Held** puts it back into circulation once
+coverage is **OK**; the lines of a resident whose fund changed are rerouted to
+the batch of the right insurer. New generations no longer create held batches.
 :::
-
-On release, WideCare also handles the case where an MDA has **changed a
-resident's fund**: those lines are rerouted to the batch of the correct
-insurer — merged into an existing one, or placed in a new one, itself held if a
-batch for that insurer is already in flight.
 
 ## 8. Send and follow the responses
 
-Once the batches are built, **send them**: the transmission goes to the
-insurance organisations through the eHealth network.
+Once a batch is **Ready** and its checks are clean, click **Send**. The **Send
+to OA** window asks when:
+
+- **Send now** — transmits at once.
+- **Schedule the send** — puts the batch in the send queue with a **Do not send
+  before** time. Several insurers only process during office hours: the batch
+  then leaves on its own at the first run of the queue after that time (the
+  queue runs every 2 minutes).
+
+A queued batch shows **Cancel scheduled send** to take it out of the queue. The
+list's filters **In send queue** and **Scheduled for later** find them. To send
+several batches at once, select them in the **eFact Batches** list and click
+**Generate + send (batch)**: the message of each draft batch is generated, then
+the same window asks now or later. From the **eFact Cockpit**, **Send all**
+does the same for every batch still to send.
+
+On a **Draft** or **Ready** batch, **Refresh** (eHealth managers) re-syncs it
+with the current billing: residents who no longer belong to this insurer are
+removed, and the batch goes back to draft.
 
 The response cycle is automatic:
 
-1. **Acknowledgement of receipt (931000)** — the OA confirms having
-   **received** the batch and passed the first check. **This is normal: there
-   is nothing to resend, wait for the settlement** (a few days).
-2. **Notification with warnings (920098)** or **global rejection (920099)** —
+1. **Sent (platform)** — the file reached the MyCareNet / WalCareNet platform,
+   not yet the insurer. **Transmitted (OA)** follows when the platform has
+   delivered it.
+2. **Acknowledgement of receipt (931000)** — **Acknowledged (OA)**: the OA
+   confirms having **received** the batch and passed the first check. **This is
+   normal: there is nothing to resend, wait for the settlement** (a few days).
+3. **Notification with warnings (920098)** or **global rejection (920099)** —
    where applicable: either the batch is accepted despite minor errors, or the
-   whole batch is refused (to fix and resend).
-3. **Settlement (920900)** — the final result: **accepted** and/or
-   **rejected** amounts. WideCare **reconciles** the responses and updates
-   each batch (rejection code and reason).
+   whole batch is refused (**Rejected**, to fix and resend).
+4. **Settlement (920900)** — the final result: **accepted** and/or
+   **rejected** amounts (**Settled** or **Partial Reject**). WideCare
+   **reconciles** the responses and updates each batch (rejection code and
+   reason). **Process Response** fetches the answers on demand.
 
 :::{admonition} Handling a rejection
 :class: warning
-If a batch (or part of it) is **rejected**, the rejection **code** and
-**reason** tell you why (insurability, allowance, dates…). Fix the cause, then
-**resend**. The **Resends** counter keeps track of retransmissions to avoid
-duplicates.
-:::
+If the whole batch is **rejected**, the rejection **code** and **reason** tell
+you why (insurability, allowance, dates…). Fix the cause, then **Retransmit**:
+the same envoi is posted again, with the same mailing number. The **Resends**
+counter keeps track of retransmissions to avoid duplicates.
 
-The **Reintegration** button lets you, where applicable, reintegrate lines
-(for example after correction) into a new sending.
+If only some services are refused (**Partial Reject**), click **Put refused
+services on the waiting list**: correct them there, and the next envoi to that
+insurer claims them again. Details: [eFact rejections](efact-rejets.md).
+:::
 
 ## 9. The eFact Cockpit
 
@@ -320,9 +434,33 @@ campaign** and spot what is blocking.
 
 When a resident **leaves** or **dies** during an already invoiced month, part
 of the accommodation or the allowance was **over-invoiced**. WideCare detects
-it (see the self-check above) and prepares the corresponding **credit note**
-or **remainder**, to refund the undue period — on the resident side **and**,
-if needed, on the mutuality side through a corrective batch.
+it and lists it in the period's **Corrections pending** banner:
+
+- on the resident side, **Refresh** raises the corrective document;
+- on the mutuality side, an eHealth manager clicks **Prepare the due credit
+  notes**. The credit notes (with their corrected re-invoice) go to the waiting
+  list: check the amounts, click **Ready for the next envoi**, and they leave
+  with the next ordinary envoi. There is no separate corrective batch.
+
+Details: [Correcting an already-settled sending](efact-corrections.md) and
+[Services on hold (eFact waiting list)](efact-attente.md).
+
+## 11. Where to find eFact
+
+In the **eHealth** application:
+
+- **eFact → To Handle → Cockpit** — the stacks of work: to send, awaiting the
+  insurer, to correct, to reconcile.
+- **eFact → To Handle → eFact Control** — every batch, grouped by approval and
+  state: awaiting an answer, overdue, resent, regenerated but not transmitted.
+- **eFact → To Handle → To invoice** — settled batches to book in the accounts.
+- **eFact → To Handle → Services on hold** — the waiting list.
+- **eFact → Batches and Settlements → eFact Batches**, **eFact Lines** and
+  **eFact Settlements**.
+- **Configuration → eFact Tools** (eHealth managers): **eFact Decoder** (reads
+  an eFact file zone by zone), **eFact Queue** (the messages waiting in the
+  insurers' mailbox) and **Recover eFact queue** (reads that mailbox again
+  without removing anything from it).
 
 ## Prerequisites
 
@@ -345,3 +483,5 @@ if needed, on the mutuality side through a corrective batch.
   billed: the insurer's payment deadline runs from the sending.
 - A **rejection** is fixed then **resent** — the Resends counter avoids
   duplicates.
+- **One envoi per month per insurer**: what cannot leave now waits on
+  **Services on hold** and leaves with the next ordinary envoi.

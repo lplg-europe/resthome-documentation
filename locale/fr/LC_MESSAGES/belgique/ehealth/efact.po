@@ -9,729 +9,2032 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-23 17:25+0200\n"
+"POT-Creation-Date: 2026-11-28 04:20+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: fr <LL@li.org>\n"
 "Language: fr\n"
+"Language-Team: fr <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../content/belgique/ehealth/efact.md:6
+#: ../../content/belgique/ehealth/efact.md:7
 msgid "Electronic invoicing (eFact)"
 msgstr "Facturation électronique (eFact)"
 
-#: ../../content/belgique/ehealth/efact.md:9
-msgid "The complete eFact guide for nursing homes (MR/MRS) with WideCare: generate, check insurability, build and send the INAMI allowances to the mutualities, invoice the resident share, step by step."
-msgstr "Le guide eFact complet en maison de repos (MR/MRS) avec WideCare : générer, vérifier l'assurabilité, constituer et envoyer les forfaits INAMI aux mutuelles, facturer la part habitant, étape par étape."
-
-#: ../../content/belgique/ehealth/efact.md:13
-msgid "I receive an acknowledgement of receipt (931000) after the eFact sending, should I wait?"
-msgstr "Je reçois un accusé de réception (931000) après l'envoi eFact, dois-je attendre ?"
+#: ../../content/belgique/ehealth/efact.md:10
+msgid ""
+"The complete eFact guide for nursing homes (MR/MRS) with WideCare: "
+"generate, check insurability, build and send the INAMI allowances to the "
+"mutualities, invoice the resident share, step by step."
+msgstr ""
+"Le guide eFact complet en maison de repos (MR/MRS) avec WideCare : "
+"générer, vérifier l'assurabilité, constituer et envoyer les forfaits "
+"INAMI aux mutuelles, facturer la part habitant, étape par étape."
 
 #: ../../content/belgique/ehealth/efact.md:14
-msgid "Yes. The 931000 only confirms that the insurance organisation received the batch and passed the first check — it is not the final result. There is nothing to resend: wait for the settlement (920900), which states what is accepted and paid. This can take a few days."
-msgstr "Oui. Le 931000 confirme seulement que l'organisme assureur a reçu le lot et a passé le premier contrôle — ce n'est pas le résultat final. Il n'y a rien à renvoyer : attendez le décompte (920900), qui indique ce qui est accepté et payé. Cela peut prendre quelques jours."
-
-#: ../../content/belgique/ehealth/efact.md:19
-msgid "One eFact batch per mutuality or per union?"
-msgstr "Un lot eFact par mutuelle ou par union ?"
-
-#: ../../content/belgique/ehealth/efact.md:20
-msgid "One batch per union of mutualities (100 National Alliance, 300 Solidaris, 500 National Union, 600 CAAMI, 900 HR Rail…), not per small individual mutuality. WideCare does the grouping automatically."
-msgstr "Un lot par union de mutualités (100 Alliance nationale, 300 Solidaris, 500 Union nationale, 600 CAAMI, 900 HR Rail…), pas par petite mutuelle individuelle. WideCare effectue le regroupement automatiquement."
-
-#: ../../content/belgique/ehealth/efact.md:22
-msgid "How do I correct a rejected eFact batch?"
-msgstr "Comment corriger un lot eFact rejeté ?"
-
-#: ../../content/belgique/ehealth/efact.md:23
-msgid "The rejection code and reason state the cause (insurability, allowance, dates). Fix it and resend; the Resends counter avoids duplicates and the Reintegration button lets you reintegrate lines into a new sending."
-msgstr "Le code et le motif de rejet indiquent la cause (assurabilité, forfait, dates). Corrigez, puis renvoyez ; le compteur Renvois évite les doublons et le bouton Réintégration permet de réintégrer des lignes dans un nouvel envoi."
-
-#: ../../content/belgique/ehealth/efact.md:25
-msgid "What is the difference between the acknowledgement (931000) and the settlement (920900)?"
-msgstr "Quelle est la différence entre l'accusé de réception (931000) et le décompte (920900) ?"
-
-#: ../../content/belgique/ehealth/efact.md:26
-msgid "The 931000 only confirms that the insurance organisation received your batch and passed the first check. The settlement (920900) is the final result: it states the amounts actually accepted and/or rejected. Until the settlement arrives, nothing is final — but there is nothing to resend."
-msgstr "Le 931000 confirme seulement que l'organisme assureur a reçu votre lot et a passé le premier contrôle. Le décompte (920900) est le résultat final : il indique les montants réellement acceptés et/ou rejetés. Tant que le décompte n'est pas arrivé, rien n'est définitif — mais il n'y a rien à renvoyer."
-
-#: ../../content/belgique/ehealth/efact.md:28
-msgid "What does a global rejection (920099) on an eFact batch mean?"
-msgstr "Que signifie un rejet global (920099) sur un lot eFact ?"
-
-#: ../../content/belgique/ehealth/efact.md:29
-msgid "The whole batch was refused by the insurance organisation. The rejection code and reason give the cause (insurability, allowance, dates…). Fix it, then resend the batch; the Resends counter keeps track of retransmissions to avoid duplicates."
-msgstr "L'ensemble du lot a été refusé par l'organisme assureur. Le code et le motif de rejet en donnent la cause (assurabilité, forfait, dates…). Corrigez, puis renvoyez le lot ; le compteur Renvois assure le suivi des retransmissions pour éviter les doublons."
-
-#: ../../content/belgique/ehealth/efact.md:31
-msgid "How do I reintegrate rejected eFact lines into a new sending?"
-msgstr "Comment réintégrer des lignes eFact rejetées dans un nouvel envoi ?"
-
-#: ../../content/belgique/ehealth/efact.md:32
-msgid "After fixing the cause of the rejection, use the Reintegration button: it puts the affected lines back into a new sending, without redoing the whole period."
-msgstr "Après avoir corrigé la cause du rejet, utilisez le bouton Réintégration : il replace les lignes concernées dans un nouvel envoi, sans refaire toute la période."
-
-#: ../../content/belgique/ehealth/efact.md:34
-msgid "Can I invoice a resident through eFact if their insurability (MDA) is not validated?"
-msgstr "Puis-je facturer un habitant via eFact si son assurabilité (MDA) n'est pas validée ?"
-
-#: ../../content/belgique/ehealth/efact.md:35
-msgid "No. Without valid insurability (MDA), the resident cannot be invoiced to the mutuality under third-party payment. Run Check MDA on the generated period before generating the eFact, and correct the resident's mutuality if needed."
-msgstr "Non. Sans assurabilité (MDA) valide, l'habitant ne peut pas être facturé à la mutuelle en tiers payant. Lancez Vérifier MDA sur la période générée avant de générer l'eFact, et corrigez la mutuelle de l'habitant si nécessaire."
-
-#: ../../content/belgique/ehealth/efact.md:37
-msgid "Is electronic invoicing (eFact) mandatory?"
-msgstr "La facturation électronique (eFact) est-elle obligatoire ?"
-
-#: ../../content/belgique/ehealth/efact.md:40
-msgid "A resident leaves or dies during an already invoiced month, what happens to the eFact?"
-msgstr "Un habitant part ou décède au cours d'un mois déjà facturé, qu'advient-il de l'eFact ?"
-
-#: ../../content/belgique/ehealth/efact.md:41
-msgid "Part of the allowance was over-invoiced. WideCare detects it during the self-check and prepares the corresponding credit note (or remainder), on the resident side and, if needed, on the mutuality side through a corrective batch."
-msgstr "Une partie du forfait a été surfacturée. WideCare le détecte lors de l'autocontrôle et prépare la note de crédit (ou le reliquat) correspondante, côté habitant et, si nécessaire, côté mutuelle via un lot correctif."
-
-#: ../../content/belgique/ehealth/efact.md:43
-msgid "Where do I see the status of an eFact sending and its settlement in WideCare?"
-msgstr "Où voir le statut d'un envoi eFact et de son décompte dans WideCare ?"
-
-#: ../../content/belgique/ehealth/efact.md:44
-msgid "On each batch, the status (Draft, sent, acknowledged, accepted, rejected) and the invoiced / accepted / refused amounts are displayed. For an overview of all sendings of a month, open the eFact Cockpit from the period or a dashboard card: it shows at a glance what is transmitted, accepted, rejected or awaiting settlement."
-msgstr "Sur chaque lot, le statut (Brouillon, envoyé, accusé de réception, accepté, rejeté) et les montants facturé / accepté / refusé sont affichés. Pour une vue d'ensemble de tous les envois d'un mois, ouvrez le Cockpit eFact depuis la période ou une carte du tableau de bord : il montre d'un coup d'œil ce qui est transmis, accepté, rejeté ou en attente de décompte."
-
-#: ../../content/belgique/ehealth/efact.md:47
-msgid "The **eFact** is the **electronic** sending of the **mutuality share** (the INAMI allowance) to the **insurance organisations** (OA), through the eHealth / MyCareNet network. WideCare builds the files, transmits them and **follows the responses** for you — acknowledgements, settlements, acceptances and rejections."
-msgstr "L’**eFact** est l'envoi **électronique** de la **part mutuelle** (le forfait INAMI) aux **organismes assureurs** (OA), via le réseau eHealth / MyCareNet. WideCare construit les fichiers, les transmet et **suit les réponses** pour vous — accusés de réception, décomptes, acceptations et rejets."
-
-#: ../../content/belgique/ehealth/efact.md:52
-msgid "This guide walks you through from start to finish: generate a period, check it and the insurability, build the eFact, invoice the resident share, send the eFact and handle the returns."
-msgstr "Ce guide vous accompagne du début à la fin : générer une période, vérifier la période et l'assurabilité, constituer l'eFact, facturer la part habitant, envoyer l'eFact et traiter les retours."
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "2026 obligation"
-msgstr "Obligation 2026"
-
-#: ../../content/belgique/ehealth/efact.md:65
-msgid "The cycle of a period, at a glance"
-msgstr "Le cycle d'une période, en un coup d'œil"
-
-#: ../../content/belgique/ehealth/efact.md:67
-msgid "Each billing month is a **period** that goes through four states, in order:"
-msgstr "Chaque mois de facturation est une **période** qui passe par quatre états, dans l'ordre :"
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "State"
-msgstr "État"
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "What it means"
-msgstr "Ce que cela signifie"
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "**Draft**"
-msgstr "**Brouillon**"
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "The period is created, nothing is computed yet."
-msgstr "La période est créée, rien n'est encore calculé."
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "**Generated**"
-msgstr "**Générée**"
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "Allowances and shares are computed, resident by resident. The period is checked, the MDA requested and the eFact built at this stage."
-msgstr "Les forfaits et les parts sont calculés, habitant par habitant. À ce stade, la période est vérifiée, le MDA demandé et l'eFact constitué."
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "**Invoiced**"
-msgstr "**Facturée**"
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "The resident invoices are created. The eFact batches are sent and followed up until the close."
-msgstr "Les factures habitant sont créées. Les lots eFact sont envoyés et suivis jusqu'à la clôture."
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "**Closed**"
-msgstr "**Clôturée**"
-
-#: ../../content/belgique/ehealth/efact.md:56
-msgid "The period is finished and locked."
-msgstr "La période est terminée et verrouillée."
-
-#: ../../content/belgique/ehealth/efact.md:76
-msgid "The guiding thread, in the order the period itself proposes: **Generate → check → Check MDA → Generate eFact → Create Invoices → send → follow the responses → Close Period**. At each stage the next step is the highlighted button on the left of the period — and the **To do** column of the list."
-msgstr "Le fil conducteur, dans l'ordre que la période propose elle-même : **Générer → vérifier → Vérifier MDA → Générer eFact → Créer les factures → envoyer → suivre les réponses → Clôturer la période**. À chaque étape, l'étape suivante est le bouton mis en évidence à gauche de la période — et la colonne **À faire** de la liste."
-
-#: ../../content/belgique/ehealth/efact.md:81
-msgid "1. The periods dashboard"
-msgstr "1\\. Le tableau de bord des périodes"
-
-#: ../../content/belgique/ehealth/efact.md:83
-msgid "Open the **Billing → Dashboard** application. Each month is a card summarising the essentials."
-msgstr "Ouvrez l'application **Facturation → Tableau de bord**. Chaque mois est une carte qui résume l'essentiel."
-
-#: ../../content/belgique/ehealth/efact.md:86
-msgid "![Billing periods dashboard, one card per month with the eFact status](../../assets/screenshots/efact/01-tableau-de-bord.webp)"
-msgstr "![Tableau de bord des périodes de facturation, une carte par mois avec le statut eFact](../../assets/screenshots/efact/01-tableau-de-bord.webp)"
-
-#: ../../content/belgique/ehealth/efact.md:86
-msgid "Billing periods dashboard, one card per month with the eFact status"
-msgstr "Tableau de bord des périodes de facturation, une carte par mois avec le statut eFact"
-
-#: ../../content/belgique/ehealth/efact.md:88
-msgid "On each card:"
-msgstr "Sur chaque carte :"
-
-#: ../../content/belgique/ehealth/efact.md:90
-msgid "the **status** of the period (Invoiced, Generated…);"
-msgstr "le **statut** de la période (Facturée, Générée…) ;"
-
-#: ../../content/belgique/ehealth/efact.md:91
-msgid "**Invoices** (number of invoices) and **Total**;"
-msgstr "**Factures** (nombre de factures) et **Total** ;"
-
-#: ../../content/belgique/ehealth/efact.md:92
-msgid "**Resident Part** (the share charged to the resident);"
-msgstr "**Part habitant** (la part à charge de l'habitant) ;"
-
-#: ../../content/belgique/ehealth/efact.md:98
-msgid "shortcuts: **View Invoices**, **eFact** (the batches), **eFact Cockpit**."
-msgstr "des raccourcis : **Voir les factures**, **eFact** (les lots), **Cockpit eFact**."
-
-#: ../../content/belgique/ehealth/efact.md:102
-msgid "2. Generate the period (Draft → Generated)"
-msgstr "2\\. Générer la période (Brouillon → Générée)"
-
-#: ../../content/belgique/ehealth/efact.md:104
-msgid "Open the month's period. In **Draft** state, one button matters: **Generate**."
-msgstr "Ouvrez la période du mois. À l'état **Brouillon**, un bouton compte : **Générer**."
-
-#: ../../content/belgique/ehealth/efact.md:106
-msgid "![Billing period in Draft state, with the Generate button and the self-check messages on the right](../../assets/screenshots/efact/02-periode-draft.webp)"
-msgstr "![Période de facturation à l'état Brouillon, avec le bouton Générer et les messages d'autocontrôle à droite](../../assets/screenshots/efact/02-periode-draft.webp)"
-
-#: ../../content/belgique/ehealth/efact.md:106
-msgid "Billing period in Draft state, with the Generate button and the self-check messages on the right"
-msgstr "Période de facturation à l'état Brouillon, avec le bouton Générer et les messages d'autocontrôle à droite"
-
-#: ../../content/belgique/ehealth/efact.md:108
-msgid "A **\"Generate billing\"** wizard opens."
-msgstr "Un assistant **« Générer la facturation »** s'ouvre."
-
-#: ../../content/belgique/ehealth/efact.md:110
-msgid "![Generate billing wizard: period, dates, residents and MDA loading](../../assets/screenshots/efact/03-generer-wizard.webp)"
-msgstr "![Assistant Générer la facturation : période, dates, habitants et chargement MDA](../../assets/screenshots/efact/03-generer-wizard.webp)"
-
-#: ../../content/belgique/ehealth/efact.md:110
-msgid "Generate billing wizard: period, dates, residents and MDA loading"
-msgstr "Assistant Générer la facturation : période, dates, habitants et chargement MDA"
-
-#: ../../content/belgique/ehealth/efact.md:112
-msgid "**Billing Period / dates**: reminder of the month concerned."
-msgstr "**Période de facturation / dates** : rappel du mois concerné."
-
-#: ../../content/belgique/ehealth/efact.md:113
-msgid "**Residents**: leave **empty for all active residents** (or target one resident for a specific case)."
-msgstr "**Habitants** : laissez **vide pour tous les habitants actifs** (ou ciblez un habitant pour un cas particulier)."
-
-#: ../../content/belgique/ehealth/efact.md:115
-msgid "**Load MDA Success** / **Load MDA Pending**: pre-fill the residents whose insurability (MDA) is already verified or still in flight — for instance from a batch MDA run at the start of the month. The legend shows the MDA state of the period."
-msgstr "**Charger MDA Succès** / **Charger MDA en attente** : pré-remplissent les habitants dont l'assurabilité (MDA) est déjà vérifiée ou encore en cours — par exemple à partir d'un lot MDA lancé en début de mois. La légende indique l'état MDA de la période."
-
-#: ../../content/belgique/ehealth/efact.md:120
-msgid "Click **Generate**. The period becomes **Generated**: WideCare computed, for **each resident**, the Katz allowance, the **INAMI share** (mutuality) and the **resident share**."
-msgstr "Cliquez sur **Générer**. La période devient **Générée** : WideCare a calculé, pour **chaque habitant**, le forfait Katz, la **part INAMI** (mutuelle) et la **part habitant**."
-
-#: ../../content/belgique/ehealth/efact.md:124
-msgid "![Period in Generated state: toolbar Create invoices / Check MDA / Generate eFact, and residents table with INAMI share and resident share](../../assets/screenshots/efact/04-periode-generated.webp)"
-msgstr "![Période à l'état Générée : barre d'outils Créer les factures / Vérifier MDA / Générer l'eFact, et tableau des habitants avec part INAMI et part habitant](../../assets/screenshots/efact/04-periode-generated.webp)"
-
-#: ../../content/belgique/ehealth/efact.md:124
-msgid "Period in Generated state: toolbar Create invoices / Check MDA / Generate eFact, and residents table with INAMI share and resident share"
-msgstr "Période à l'état Générée : barre d'outils Créer les factures / Vérifier MDA / Générer l'eFact, et tableau des habitants avec part INAMI et part habitant"
-
-#: ../../content/belgique/ehealth/efact.md:126
-msgid "In the **Residents** tab, you find line by line:"
-msgstr "Dans l'onglet **Habitants**, vous trouvez ligne par ligne :"
-
-#: ../../content/belgique/ehealth/efact.md:128
-msgid "the **stay type** (MR / MRS) and the **room**;"
-msgstr "le **type de séjour** (MR / MRS) et la **chambre** ;"
-
-#: ../../content/belgique/ehealth/efact.md:129
-msgid "the **Katz category** (B, C, Cd, D…) or **No Katz**;"
-msgstr "la **catégorie Katz** (B, C, Cd, D…) ou **Pas de Katz** ;"
-
-#: ../../content/belgique/ehealth/efact.md:130
-msgid "the **presence days** and **absence days**;"
-msgstr "les **jours de présence** et **jours d'absence** ;"
-
-#: ../../content/belgique/ehealth/efact.md:131
-msgid "the **INAMI share**, the **resident share** and the **total amount**."
-msgstr "la **part INAMI**, la **part habitant** et le **montant total**."
-
-#: ../../content/belgique/ehealth/efact.md:133
-msgid "The other tabs: **Billing Lines** (the line details), **Invoices**, **eHealth** (the exchanges) and **Info**."
-msgstr "Les autres onglets : **Lignes de facturation** (le détail des lignes), **Factures**, **eHealth** (les échanges) et **Info**."
-
-#: ../../content/belgique/ehealth/efact.md:136
-msgid "3. Check the period and the insurability"
-msgstr "3\\. Vérifier la période et l'assurabilité"
-
-#: ../../content/belgique/ehealth/efact.md:144
-msgid "WideCare's self-check"
-msgstr "L'autocontrôle de WideCare"
-
-#: ../../content/belgique/ehealth/efact.md:146
-msgid "After generation, WideCare combs through the period and **flags anomalies** in the discussion thread (on the right). Each message describes the problem **and** the action to take. The most frequent cases:"
-msgstr "Après la génération, WideCare parcourt la période et **signale les anomalies** dans le fil de discussion (à droite). Chaque message décrit le problème **et** l'action à mener. Les cas les plus fréquents :"
-
-#: ../../content/belgique/ehealth/efact.md:150
-msgid "**Room freed but still invoiced** (over-invoicing) — a resident left their room during the month, but the accommodation is still being invoiced. → Issue a **credit note** or close the accommodation."
-msgstr "**Chambre libérée mais toujours facturée** (surfacturation) — un habitant a quitté sa chambre en cours de mois, mais l'hébergement est toujours facturé. → Émettez une **note de crédit** ou clôturez l'hébergement."
-
-#: ../../content/belgique/ehealth/efact.md:153
-msgid "**Over-declared OA allowance** — the end of INAMI intervention (or a death) precedes the end of the period, but the allowance was declared beyond. → Issue a **credit note / remainder** for the over-declared days."
-msgstr "**Forfait OA surdéclaré** — la fin de l'intervention INAMI (ou un décès) précède la fin de la période, mais le forfait a été déclaré au-delà. → Émettez une **note de crédit / reliquat** pour les jours surdéclarés."
-
-#: ../../content/belgique/ehealth/efact.md:156
-msgid "**Death — accommodation still invoiced** — the resident died but the room has not yet been freed (\"Close the accommodation\")."
-msgstr "**Décès — hébergement toujours facturé** — l'habitant est décédé mais la chambre n'a pas encore été libérée (« Clôturer l'hébergement »)."
-
-#: ../../content/belgique/ehealth/efact.md:158
-msgid "**Ongoing absences** — unclosed absences influence the allowance."
-msgstr "**Absences en cours** — des absences non clôturées influencent le forfait."
-
-#: ../../content/belgique/ehealth/efact.md:160
-msgid "Handle each point (**Done** button once settled) before invoicing."
-msgstr "Traitez chaque point (bouton **Fait** une fois réglé) avant de facturer."
-
-#: ../../content/belgique/ehealth/efact.md:163
-msgid "**Check MDA** — once the period is generated, the **Check MDA** button sends one insurability request per resident of the period to the mutualities, as a batch. It is the next step as long as a resident billed to a mutuality has no request; the step moves on once every request is **sent**, without waiting for the answers. **Retry Failed MDA** resends the requests that ended in an error. A resident without valid coverage cannot be invoiced under third-party payment."
-msgstr "**Vérifier MDA** — une fois la période générée, le bouton **Vérifier MDA** envoie aux mutuelles une requête d'assurabilité par habitant de la période, en un lot groupé. C'est l'étape suivante tant qu'un habitant facturé à une mutuelle n'a pas de requête ; l'étape est franchie dès que toutes les requêtes sont **envoyées**, sans attendre les réponses. **Réessayer les MDA échoués** renvoie les requêtes tombées en erreur. Un habitant sans couverture valide ne peut pas être facturé en tiers payant."
-
-#: ../../content/belgique/ehealth/efact.md:170
-msgid "4. Generate the eFact (the batches)"
-msgstr "4\\. Générer l'eFact (les lots)"
-
-#: ../../content/belgique/ehealth/efact.md:172
-msgid "Once the MDA is requested, click **Generate eFact**, then **Generate Batches** in the window that opens. WideCare builds the **batches** from the period's mutuality lines — not from the invoices, which do not exist yet — one electronic file per insurance organisation, then shows the **eFact Batches** list."
-msgstr "Une fois le MDA demandé, cliquez sur **Générer eFact**, puis sur **Générer les envois** dans la fenêtre qui s'ouvre. WideCare constitue les **lots** à partir des lignes mutuelle de la période — et non des factures, qui n'existent pas encore — un fichier électronique par organisme assureur, puis affiche la liste des **Envois eFact**."
-
-#: ../../content/belgique/ehealth/efact.md:178
-msgid "Generation is refused while a resident has no Katz assessment at all: the message opens their Katz evaluations. It is incremental — a second run only bundles the lines not yet in a batch, so **Generate eFact** stays available on an **Invoiced** period."
-msgstr "La génération est refusée tant qu'un habitant n'a aucune évaluation Katz : le message ouvre ses évaluations Katz. Elle est incrémentale — un deuxième passage ne regroupe que les lignes qui ne sont pas encore dans un lot ; **Générer eFact** reste donc disponible sur une période à l'état **Facturé**."
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "One batch per union of mutualities"
-msgstr "Un lot par union de mutualités"
-
-#: ../../content/belgique/ehealth/efact.md:185
-msgid "Sendings are grouped **per union** (the big OA families), not per small individual mutuality: **100** (National Alliance), **300** (Solidaris), **500** (National Union), **600** (CAAMI), **900** (HR Rail)… WideCare takes care of the grouping."
-msgstr "Les envois sont regroupés **par union** (les grandes familles d'OA), pas par petite mutuelle individuelle : **100** (Alliance nationale), **300** (Solidaris), **500** (Union nationale), **600** (CAAMI), **900** (HR Rail)… WideCare se charge du regroupement."
-
-#: ../../content/belgique/ehealth/efact.md:191
-msgid "Each batch line shows:"
-msgstr "Chaque ligne de lot affiche :"
-
-#: ../../content/belgique/ehealth/efact.md:193
-msgid "the **OA** and its **code**;"
-msgstr "l’**OA** et son **code** ;"
-
-#: ../../content/belgique/ehealth/efact.md:194
-msgid "the batch **reference** (e.g. `EF/2026/…`) and the billing **month**;"
-msgstr "la **référence** du lot (p. ex. `EF/2026/…`) et le **mois** de facturation ;"
-
-#: ../../content/belgique/ehealth/efact.md:196
-msgid "the batch **status** (Draft, sent, accepted, rejected…);"
-msgstr "le **statut** du lot (Brouillon, envoyé, accepté, rejeté…) ;"
-
-#: ../../content/belgique/ehealth/efact.md:197
-msgid "the **amounts**: invoiced, accepted, refused;"
-msgstr "les **montants** : facturé, accepté, refusé ;"
-
-#: ../../content/belgique/ehealth/efact.md:198
-msgid "in case of refusal, the rejection **code** and **reason**."
-msgstr "en cas de refus, le **code** et le **motif** de rejet."
-
-#: ../../content/belgique/ehealth/efact.md:200
-msgid "5. Create the invoices (Generated → Invoiced)"
-msgstr "5\\. Créer les factures (Généré → Facturé)"
-
-#: ../../content/belgique/ehealth/efact.md:202
-msgid "Once the eFact is built, click **Create Invoices**. WideCare creates the **resident invoices** (share charged to the resident / the family) in **draft**: check them, then **Confirm** them. The period becomes **Invoiced**."
-msgstr "Une fois l'eFact constitué, cliquez sur **Créer les factures**. WideCare crée les **factures habitant** (part à charge de l'habitant / de la famille) en **brouillon** : vérifiez-les, puis cliquez sur **Confirmer**. La période passe à l'état **Facturé**."
-
-#: ../../content/belgique/ehealth/efact.md:206
-msgid "The **mutuality share** is not invoiced here: it leaves in the eFact batches. Once the insurer has settled a batch, its accounting document is created from the **To invoice** list of eFact (**Create accounting documents** in the Actions menu)."
-msgstr "La **part mutuelle** n'est pas facturée ici : elle part dans les lots eFact. Une fois qu'un lot est réglé par l'organisme assureur, sa pièce comptable est créée depuis la liste **À facturer** d'eFact (**Créer les pièces comptables** dans le menu Actions)."
-
-#: ../../content/belgique/ehealth/efact.md:211
-msgid "You can still **Reset to Draft** as long as you have not sent the eFact, if a correction is needed."
-msgstr "Vous pouvez encore **Remettre en brouillon** tant que vous n'avez pas envoyé l'eFact, si une correction est nécessaire."
-
-#: ../../content/belgique/ehealth/efact.md:214
-msgid "6. The pre-send checks"
-msgstr "6\\. Les contrôles avant envoi"
-
-#: ../../content/belgique/ehealth/efact.md:216
-msgid "Before a batch leaves, WideCare inspects it against everything it can verify **without asking the insurer**. A batch in Draft or Ready carries a **Checks** button: green **Checks OK**, or red with the number of problems found."
-msgstr "Avant qu'un lot ne parte, WideCare le passe au crible de tout ce qu'il peut vérifier **sans interroger l'organisme assureur**. Un lot en Brouillon ou Prêt porte un bouton **Contrôles** : vert **Contrôles OK**, ou rouge avec le nombre de problèmes trouvés."
-
-#: ../../content/belgique/ehealth/efact.md:220
-msgid "Opening it lists one row per problem, with the resident concerned (or *\"(whole batch)\"*), a **Severity**, the reject the insurer would return, and a **What to do** column."
-msgstr "En l'ouvrant, une ligne par problème s'affiche, avec l'habitant concerné (ou *« (tout le lot) »*), une **Sévérité**, le rejet que renverrait l'organisme assureur, et une colonne **Que faire**."
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "Severity"
-msgstr "Sévérité"
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "Meaning"
-msgstr "Signification"
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "**Blocking**"
-msgstr "**Bloquant**"
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "The send is refused, whatever the environment."
-msgstr "L'envoi est refusé, quel que soit l'environnement."
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "**Blocking in production**"
-msgstr "**Bloquant en production**"
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "Tolerated while testing, refused in production."
-msgstr "Toléré en test, refusé en production."
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "**Warning**"
-msgstr "**Avertissement**"
-
-#: ../../content/belgique/ehealth/efact.md:183
-msgid "Deserves a look; never stops the send."
-msgstr "Mérite un regard ; n'empêche jamais l'envoi."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "A refused send is the feature working"
-msgstr "Un envoi refusé, c'est la fonction qui marche"
-
-#: ../../content/belgique/ehealth/efact.md:233
-msgid "If **Send to OA** refuses, that is deliberate. Every transmission consumes a **mailing number**, and a batch sent with a known defect comes back as a rejection that has burned that number for nothing. Fix the cause, regenerate the message, send again."
-msgstr "Si **Envoyer à l'OA** refuse, c'est délibéré. Chaque transmission consomme un **numéro d'envoi**, et un lot envoyé avec un défaut connu revient en rejet après avoir brûlé ce numéro pour rien. Corrigez la cause, régénérez le message, renvoyez."
-
-#: ../../content/belgique/ehealth/efact.md:239
-msgid "What the checks look for"
-msgstr "Ce que les contrôles cherchent"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Problem"
-msgstr "Problème"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Why the insurer would reject it"
-msgstr "Pourquoi l'organisme assureur le rejetterait"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "What to do"
-msgstr "Que faire"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Message not generated**"
-msgstr "**Message non généré**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "There is no file to send."
-msgstr "Il n'y a pas de fichier à envoyer."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Click **Generate message**."
-msgstr "Cliquez **Générer le message**."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Period ≠ billed days**"
-msgstr "**Période ≠ jours facturés**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "The billed period spans more days than it bills (reject **302240**)."
-msgstr "La période facturée couvre plus de jours qu'elle n'en facture (rejet **302240**)."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Regenerate the **billing period**, not the batch — the allowance is then split around the absence."
-msgstr "Régénérez la **période de facturation**, pas le lot — le forfait est alors découpé autour de l'absence."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Forfait past intervention end**"
-msgstr "**Forfait au-delà de la fin d'intervention**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "The line bills beyond the death or departure date."
-msgstr "La ligne facture au-delà de la date de décès ou de départ."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Regenerate the period, or issue a credit note."
-msgstr "Régénérez la période, ou émettez une note de crédit."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Future-dated billing**"
-msgstr "**Facturation dans le futur**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "The last billed day has not elapsed (reject **300610 / 500610**)."
-msgstr "Le dernier jour facturé n'est pas encore écoulé (rejet **300610 / 500610**)."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Transmit once the month is over (M+1)."
-msgstr "Transmettez une fois le mois écoulé (M+1)."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Union code instead of a member fund**"
-msgstr "**Code union au lieu d'une mutualité**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Billed under a federation code; the insurer wants the member fund."
-msgstr "Facturé sous un code de fédération ; l'organisme assureur attend la mutuelle membre."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Re-run the MDA, or assign a member fund to the resident."
-msgstr "Relancez le MDA, ou assignez une mutuelle membre à l'habitant."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Insurability not confirmed**"
-msgstr "**Assurabilité non confirmée**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "No usable MDA covering the billed period."
-msgstr "Aucun MDA exploitable ne couvre la période facturée."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Run **Redo MDA** for that resident."
-msgstr "Lancez **Refaire le MDA** pour cet habitant."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Not insured per MDA**"
-msgstr "**Non assuré selon la MDA**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "The insurer answered *\"not insured\"* for the period."
-msgstr "L'organisme assureur a répondu *« non assuré »* pour la période."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Use **Split Non-Insured** (see below)."
-msgstr "Utilisez **Scinder les non-assurés** (voir ci-dessous)."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**CT1/CT2 would be sent empty**"
-msgstr "**Le CT1/CT2 partirait vide**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "The titularity codes resolve to zeros (reject **202703**)."
-msgstr "Les codes titulaire se résolvent en zéros (rejet **202703**)."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Re-run the MDA for the billed period, then regenerate the message."
-msgstr "Relancez le MDA pour la période facturée, puis régénérez le message."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Insurability comes from a stub run**"
-msgstr "**L'assurabilité vient d'une simulation**"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "A simulated MDA **fabricates** the titularity codes."
-msgstr "Un MDA simulé **fabrique** les codes titulaire."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Run a real MDA, then regenerate the message."
-msgstr "Lancez un vrai MDA, puis régénérez le message."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "**Latest MDA failed — insurability is stale** *(warning)*"
-msgstr "**La dernière MDA a échoué — assurabilité périmée** *(avertissement)*"
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "What is displayed is left over from an older successful run."
-msgstr "Ce qui s'affiche est le reliquat d'un succès plus ancien."
-
-#: ../../content/belgique/ehealth/efact.md:230
-msgid "Settle the cause with the insurer, then re-run the MDA."
-msgstr "Réglez la cause avec l'organisme assureur, puis relancez le MDA."
-
-#: ../../content/belgique/ehealth/efact.md:254
-msgid "7. Insurability coverage and held batches"
-msgstr "7\\. Couverture d'assurabilité et lots retenus"
-
-#: ../../content/belgique/ehealth/efact.md:256
-msgid "Each batch carries an **MDA Coverage** badge — **OK**, **Partial**, **Missing** or **Pending** — with a count of the residents that can actually be sent (*\"5/7 sendable\"*). The same indicator appears in the period's eHealth tab."
-msgstr "Chaque lot porte une pastille **Couverture MDA** — **OK**, **Partielle**, **Manquante** ou **En attente** — avec le nombre de habitants réellement envoyables (*« 5/7 envoyables »*). Le même indicateur figure dans l'onglet eHealth de la période."
-
-#: ../../content/belgique/ehealth/efact.md:260
-msgid "When part of the batch is not covered, you do not have to choose between delaying everyone and sending a file you know will be rejected:"
-msgstr "Quand une partie du lot n'est pas couverte, vous n'avez pas à choisir entre retarder tout le monde et envoyer un fichier que vous savez rejeté :"
-
-#: ../../content/belgique/ehealth/efact.md:263
-msgid "**Split Non-Insured** keeps in the batch only the residents with a confirmed insured MDA, and moves all the others — no MDA, *\"not insured\"*, or MDA in error — into a separate **held** batch. The clean part can be sent at once."
-msgstr "**Scinder les non-assurés** ne garde dans le lot que les habitants dont le MDA confirme l'assurance, et déplace tous les autres — sans MDA, *« non assuré »*, ou MDA en erreur — dans un lot **retenu** distinct. La partie saine peut partir tout de suite."
-
-#: ../../content/belgique/ehealth/efact.md:266
-msgid "The held batch waits. Re-run the MDA on it, reintegrate the residents who regain coverage, or bill them directly."
-msgstr "Le lot retenu attend. Relancez-y le MDA, réintégrez les habitants qui retrouvent une couverture, ou facturez-les directement."
-
-#: ../../content/belgique/ehealth/efact.md:268
-msgid "**Release Held** puts it back into circulation once coverage is **OK**."
-msgstr "**Débloquer le batch** le remet en circulation dès que la couverture est **OK**."
-
-#: ../../content/belgique/ehealth/efact.md:270
-msgid "Releasing is refused while coverage is not OK"
-msgstr "La libération est refusée tant que la couverture n'est pas OK"
-
-#: ../../content/belgique/ehealth/efact.md:273
-msgid "**Release Held** refuses as long as coverage is not **OK**, and tells you the current state. Refresh the insurability first — the whole point of the held batch is that it never leaves in a state the insurer would reject."
-msgstr "**Débloquer le batch** refuse tant que la couverture n'est pas **OK**, et vous indique l'état courant. Rafraîchissez d'abord l'assurabilité — tout l'intérêt du lot retenu est qu'il ne parte jamais dans un état que l'organisme assureur rejetterait."
-
-#: ../../content/belgique/ehealth/efact.md:278
-msgid "On release, WideCare also handles the case where an MDA has **changed a resident's fund**: those lines are rerouted to the batch of the correct insurer — merged into an existing one, or placed in a new one, itself held if a batch for that insurer is already in flight."
-msgstr "À la libération, WideCare traite aussi le cas où un MDA a **changé la mutuelle d'un habitant** : ces lignes sont réaiguillées vers le lot du bon organisme assureur — fusionnées dans un lot existant, ou placées dans un nouveau, lui-même retenu si un lot est déjà en vol pour cet organisme."
-
-#: ../../content/belgique/ehealth/efact.md:283
-msgid "8. Send and follow the responses"
-msgstr "8\\. Envoyer et suivre les réponses"
-
-#: ../../content/belgique/ehealth/efact.md:285
-msgid "Once the batches are built, **send them**: the transmission goes to the insurance organisations through the eHealth network."
-msgstr "Une fois les lots construits, **envoyez-les** : la transmission part vers les organismes assureurs via le réseau eHealth."
-
-#: ../../content/belgique/ehealth/efact.md:288
-msgid "The response cycle is automatic:"
-msgstr "Le cycle des réponses est automatique :"
-
-#: ../../content/belgique/ehealth/efact.md:290
-msgid "**Acknowledgement of receipt (931000)** — the OA confirms having **received** the batch and passed the first check. **This is normal: there is nothing to resend, wait for the settlement** (a few days)."
-msgstr "**Accusé de réception (931000)** — l'OA confirme avoir **reçu** le lot et passé le premier contrôle. **C'est normal : il n'y a rien à renvoyer, attendez le décompte** (quelques jours)."
-
-#: ../../content/belgique/ehealth/efact.md:293
-msgid "**Notification with warnings (920098)** or **global rejection (920099)** — where applicable: either the batch is accepted despite minor errors, or the whole batch is refused (to fix and resend)."
-msgstr "**Notification avec avertissements (920098)** ou **rejet global (920099)** — le cas échéant : soit le lot est accepté malgré des erreurs mineures, soit l'ensemble du lot est refusé (à corriger et renvoyer)."
-
-#: ../../content/belgique/ehealth/efact.md:296
-msgid "**Settlement (920900)** — the final result: **accepted** and/or **rejected** amounts. WideCare **reconciles** the responses and updates each batch (rejection code and reason)."
-msgstr "**Décompte (920900)** — le résultat final : montants **acceptés** et/ou **rejetés**. WideCare **rapproche** les réponses et met à jour chaque lot (code et motif de rejet)."
-
-#: ../../content/belgique/ehealth/efact.md:300
-msgid "Handling a rejection"
-msgstr "Traiter un rejet"
-
-#: ../../content/belgique/ehealth/efact.md:302
-msgid "If a batch (or part of it) is **rejected**, the rejection **code** and **reason** tell you why (insurability, allowance, dates…). Fix the cause, then **resend**. The **Resends** counter keeps track of retransmissions to avoid duplicates."
-msgstr "Si un lot (ou une partie) est **rejeté**, le **code** et le **motif** de rejet vous indiquent pourquoi (assurabilité, forfait, dates…). Corrigez la cause, puis **renvoyez**. Le compteur **Renvois** assure le suivi des retransmissions pour éviter les doublons."
-
-#: ../../content/belgique/ehealth/efact.md:308
-msgid "The **Reintegration** button lets you, where applicable, reintegrate lines (for example after correction) into a new sending."
-msgstr "Le bouton **Réintégration** permet, le cas échéant, de réintégrer des lignes (par exemple après correction) dans un nouvel envoi."
-
-#: ../../content/belgique/ehealth/efact.md:311
-msgid "9. The eFact Cockpit"
-msgstr "9\\. Le cockpit eFact"
-
-#: ../../content/belgique/ehealth/efact.md:313
-msgid "From a period or a dashboard card, the **eFact Cockpit** offers a **steering view**: the state of all batches and sendings at a glance — transmitted, accepted, rejected, pending. It is the ideal screen to **follow a monthly campaign** and spot what is blocking."
-msgstr "Depuis une période ou une carte du tableau de bord, le **Cockpit eFact** offre une **vue de pilotage** : l'état de tous les lots et envois d'un coup d'œil — transmis, acceptés, rejetés, en attente. C'est l'écran idéal pour **suivre une campagne mensuelle** et repérer ce qui bloque."
-
-#: ../../content/belgique/ehealth/efact.md:318
-msgid "10. Credit notes and regularisations"
-msgstr "10\\. Notes de crédit et régularisations"
-
-#: ../../content/belgique/ehealth/efact.md:320
-msgid "When a resident **leaves** or **dies** during an already invoiced month, part of the accommodation or the allowance was **over-invoiced**. WideCare detects it (see the self-check above) and prepares the corresponding **credit note** or **remainder**, to refund the undue period — on the resident side **and**, if needed, on the mutuality side through a corrective batch."
-msgstr "Lorsqu'un habitant **part** ou **décède** au cours d'un mois déjà facturé, une partie de l'hébergement ou du forfait a été **surfacturée**. WideCare le détecte (voir l'autocontrôle ci-dessus) et prépare la **note de crédit** ou le **reliquat** correspondant, pour rembourser la période indue — côté habitant **et**, si nécessaire, côté mutuelle via un lot correctif."
-
-#: ../../content/belgique/ehealth/efact.md:326
-msgid "Prerequisites"
-msgstr "Prérequis"
-
-#: ../../content/belgique/ehealth/efact.md:328
-msgid "To check before sending"
-msgstr "À vérifier avant d'envoyer"
-
-#: ../../content/belgique/ehealth/efact.md:330
-msgid "**Insurability (MDA)** requested for the period (**Check MDA**)."
-msgstr "**Assurabilité (MDA)** demandée pour la période (**Vérifier MDA**)."
-
-#: ../../content/belgique/ehealth/efact.md:331
-msgid "Correct **mutuality** on each resident."
-msgstr "**Mutuelle** correcte sur chaque habitant."
-
-#: ../../content/belgique/ehealth/efact.md:332
-msgid "A **Katz** assessment for every resident billed to a mutuality."
-msgstr "Une évaluation **Katz** pour chaque habitant facturé à une mutuelle."
-
-#: ../../content/belgique/ehealth/efact.md:333
-msgid "Active **eHealth certificate**."
-msgstr "**Certificat eHealth** actif."
-
-#: ../../content/belgique/ehealth/efact.md:336
-msgid "Key points to remember"
-msgstr "Points clés à retenir"
-
-#: ../../content/belgique/ehealth/efact.md:338
-msgid "The period always follows the order **Draft → Generated → Invoiced → Closed**."
-msgstr "La période suit toujours l'ordre **Brouillon → Générée → Facturée → Clôturée**."
-
-#: ../../content/belgique/ehealth/efact.md:339
-msgid "**Check before invoicing**: handle every self-check message."
-msgstr "**Vérifiez avant de facturer** : traitez chaque message d'autocontrôle."
-
-#: ../../content/belgique/ehealth/efact.md:340
-msgid "**Check MDA, then Generate eFact, then Create Invoices** — no third-party payment without valid insurability."
-msgstr "**Vérifier MDA, puis Générer eFact, puis Créer les factures** — pas de tiers payant sans assurabilité valide."
-
-#: ../../content/belgique/ehealth/efact.md:342
-msgid "**One eFact batch per union** of mutualities, not per mutuality."
-msgstr "**Un lot eFact par union** de mutuelles, pas par mutuelle."
-
-#: ../../content/belgique/ehealth/efact.md:345
-msgid "A **rejection** is fixed then **resent** — the Resends counter avoids duplicates."
-msgstr "Un **rejet** se corrige puis se **renvoie** — le compteur Renvois évite les doublons."
-
-#: ../../content/belgique/ehealth/efact.md:16
+msgid ""
+"I receive an acknowledgement of receipt (931000) after the eFact sending,"
+" should I wait?"
+msgstr ""
+"Je reçois un accusé de réception (931000) après l'envoi eFact, dois-je "
+"attendre ?"
+
+#: ../../content/belgique/ehealth/efact.md:15
+msgid ""
+"Yes. The 931000 only confirms that the insurance organisation received "
+"the batch and passed the first check — it is not the final result. There "
+"is nothing to resend: wait for the settlement (920900), which states what"
+" is accepted and paid. This can take a few days."
+msgstr ""
+"Oui. Le 931000 confirme seulement que l'organisme assureur a reçu le lot "
+"et a passé le premier contrôle — ce n'est pas le résultat final. Il n'y a"
+" rien à renvoyer : attendez le décompte (920900), qui indique ce qui est "
+"accepté et payé. Cela peut prendre quelques jours."
+
+#: ../../content/belgique/ehealth/efact.md:17
 msgid "Is there still a deadline to send an eFact batch?"
 msgstr "Y a-t-il encore une échéance pour envoyer un lot eFact ?"
 
-#: ../../content/belgique/ehealth/efact.md:17
-msgid "No. The former \"20th of the following month\" sending deadline was abolished: a late batch is no longer refused. The insurer's payment deadline, and the late-payment interest it opens, run from the day the batch is sent, so send as soon as the month is billed."
-msgstr "Non. L'ancienne échéance d'envoi « le 20 du mois suivant » a été supprimée : un lot tardif n'est plus refusé. L'échéance de paiement de l'organisme assureur, et les intérêts de retard qu'elle ouvre, courent à partir du jour de l'envoi du lot : envoyez donc dès que le mois est facturé."
+#: ../../content/belgique/ehealth/efact.md:18
+msgid ""
+"No. The former \"20th of the following month\" sending deadline was "
+"abolished: a late batch is no longer refused. The insurer's payment "
+"deadline, and the late-payment interest it opens, run from the day the "
+"batch is sent, so send as soon as the month is billed."
+msgstr ""
+"Non. L'ancienne échéance d'envoi « le 20 du mois suivant » a été "
+"supprimée : un lot tardif n'est plus refusé. L'échéance de paiement de "
+"l'organisme assureur, et les intérêts de retard qu'elle ouvre, courent à "
+"partir du jour de l'envoi du lot : envoyez donc dès que le mois est "
+"facturé."
+
+#: ../../content/belgique/ehealth/efact.md:20
+msgid "One eFact batch per mutuality or per union?"
+msgstr "Un lot eFact par mutuelle ou par union ?"
+
+#: ../../content/belgique/ehealth/efact.md:21
+msgid ""
+"One batch per union of mutualities (100 National Alliance, 300 Solidaris,"
+" 500 National Union, 600 CAAMI, 900 HR Rail…), not per small individual "
+"mutuality. WideCare does the grouping automatically."
+msgstr ""
+"Un lot par union de mutualités (100 Alliance nationale, 300 Solidaris, "
+"500 Union nationale, 600 CAAMI, 900 HR Rail…), pas par petite mutuelle "
+"individuelle. WideCare effectue le regroupement automatiquement."
+
+#: ../../content/belgique/ehealth/efact.md:23
+msgid "How do I correct a rejected eFact batch?"
+msgstr "Comment corriger un lot eFact rejeté ?"
+
+#: ../../content/belgique/ehealth/efact.md:24
+msgid ""
+"The rejection code and reason state the cause (insurability, allowance, "
+"dates). Fix it and resend; the Resends counter avoids duplicates. When "
+"only some services were refused, put them on the waiting list (**Put "
+"refused services on the waiting list**): corrected, they leave in the "
+"next envoi."
+msgstr ""
+"Le code et le motif de rejet indiquent la cause (assurabilité, forfait, "
+"dates). Corrigez, puis renvoyez ; le compteur Renvois évite les doublons."
+" Quand seules certaines prestations ont été refusées, mettez-les sur la "
+"liste d'attente (**Mettre les services refusés en attente**) : une fois "
+"corrigées, elles partent dans le prochain envoi."
+
+#: ../../content/belgique/ehealth/efact.md:26
+msgid ""
+"What is the difference between the acknowledgement (931000) and the "
+"settlement (920900)?"
+msgstr ""
+"Quelle est la différence entre l'accusé de réception (931000) et le "
+"décompte (920900) ?"
+
+#: ../../content/belgique/ehealth/efact.md:27
+msgid ""
+"The 931000 only confirms that the insurance organisation received your "
+"batch and passed the first check. The settlement (920900) is the final "
+"result: it states the amounts actually accepted and/or rejected. Until "
+"the settlement arrives, nothing is final — but there is nothing to "
+"resend."
+msgstr ""
+"Le 931000 confirme seulement que l'organisme assureur a reçu votre lot et"
+" a passé le premier contrôle. Le décompte (920900) est le résultat final "
+": il indique les montants réellement acceptés et/ou rejetés. Tant que le "
+"décompte n'est pas arrivé, rien n'est définitif — mais il n'y a rien à "
+"renvoyer."
+
+#: ../../content/belgique/ehealth/efact.md:29
+msgid "What does a global rejection (920099) on an eFact batch mean?"
+msgstr "Que signifie un rejet global (920099) sur un lot eFact ?"
+
+#: ../../content/belgique/ehealth/efact.md:30
+msgid ""
+"The whole batch was refused by the insurance organisation. The rejection "
+"code and reason give the cause (insurability, allowance, dates…). Fix it,"
+" then resend the batch; the Resends counter keeps track of "
+"retransmissions to avoid duplicates."
+msgstr ""
+"L'ensemble du lot a été refusé par l'organisme assureur. Le code et le "
+"motif de rejet en donnent la cause (assurabilité, forfait, dates…). "
+"Corrigez, puis renvoyez le lot ; le compteur Renvois assure le suivi des "
+"retransmissions pour éviter les doublons."
+
+#: ../../content/belgique/ehealth/efact.md:32
+msgid "How do I send rejected eFact lines again?"
+msgstr "Comment renvoyer des lignes eFact rejetées ?"
+
+#: ../../content/belgique/ehealth/efact.md:33
+msgid ""
+"Put them on the eFact waiting list (**eHealth → eFact → To Handle → "
+"Services on hold**), correct them, then click **Ready for the next "
+"envoi**: the next ordinary envoi to that insurer claims them again, "
+"without redoing the whole period."
+msgstr ""
+"Mettez-les sur la liste d'attente eFact (**eHealth → eFact → À traiter → "
+"Prestations en attente**), corrigez-les, puis cliquez sur **Prêt pour "
+"l'envoi suivant** : le prochain envoi ordinaire vers cet organisme "
+"assureur les réclame à nouveau, sans refaire toute la période."
+
+#: ../../content/belgique/ehealth/efact.md:35
+msgid "Can I send a second envoi in the same month?"
+msgstr "Puis-je faire un deuxième envoi le même mois ?"
+
+#: ../../content/belgique/ehealth/efact.md:36
+msgid ""
+"No. An insurer accepts one envoi per month from a nursing home. What "
+"cannot leave with this month's envoi — a held service, a refused one, a "
+"credit note — waits on the waiting list **Services on hold** and leaves "
+"with the next ordinary envoi."
+msgstr ""
+"Non. Un organisme assureur accepte un envoi par mois d'une maison de "
+"repos. Ce qui ne peut pas partir avec l'envoi de ce mois — une prestation"
+" retenue, une prestation refusée, une note de crédit — attend sur la "
+"liste d'attente **Prestations en attente** et part avec le prochain envoi"
+" ordinaire."
 
 #: ../../content/belgique/ehealth/efact.md:38
-msgid "Yes. The electronic sending of the INAMI allowances is mandatory: production started in April 2026 and the final deadline to be compliant is 1 October 2026. The former sending deadline per period was abolished."
-msgstr "Oui. L'envoi électronique des forfaits INAMI est obligatoire : la production a démarré en avril 2026 et l'échéance finale pour être en conformité est le 1er octobre 2026. L'ancienne échéance d'envoi par période a été supprimée."
+msgid ""
+"Can I invoice a resident through eFact if their insurability (MDA) is not"
+" validated?"
+msgstr ""
+"Puis-je facturer un habitant via eFact si son assurabilité (MDA) n'est "
+"pas validée ?"
 
-#: ../../content/belgique/ehealth/efact.md:58
-msgid "Electronic invoicing of the allowances is **mandatory**. Production started in **April 2026**; the final deadline to be compliant is **1 October 2026**. The former sending deadline per period (the 20th of the following month) was **abolished**; what still runs is the insurer's **payment** deadline — see [Payment tracking](efact-paiements.md)."
-msgstr "La facturation électronique des forfaits est **obligatoire**. La production a démarré en **avril 2026** ; l'échéance finale pour être en conformité est le **1er octobre 2026**. L'ancienne échéance d'envoi par période (le 20 du mois suivant) a été **supprimée** ; ce qui court encore, c'est l'échéance de **paiement** de l'organisme assureur — voir [Suivi des paiements](efact-paiements.md)."
+#: ../../content/belgique/ehealth/efact.md:39
+msgid ""
+"No. Without valid insurability (MDA), the resident cannot be invoiced to "
+"the mutuality under third-party payment. Run Check MDA on the generated "
+"period before generating the eFact, and correct the resident's mutuality "
+"if needed."
+msgstr ""
+"Non. Sans assurabilité (MDA) valide, l'habitant ne peut pas être facturé "
+"à la mutuelle en tiers payant. Lancez Vérifier MDA sur la période générée"
+" avant de générer l'eFact, et corrigez la mutuelle de l'habitant si "
+"nécessaire."
 
-#: ../../content/belgique/ehealth/efact.md:93
-msgid "the **eFact** state: **eFact: sent** with the date of the last sending, or **eFact: nothing to send**;"
-msgstr "l'état **eFact** : **eFact : envoyé** avec la date du dernier envoi, ou **eFact : rien à envoyer** ;"
+#: ../../content/belgique/ehealth/efact.md:41
+msgid "Is electronic invoicing (eFact) mandatory?"
+msgstr "La facturation électronique (eFact) est-elle obligatoire ?"
 
-#: ../../content/belgique/ehealth/efact.md:95
-msgid "badges for what is left: **to send**, **awaiting** (the OA's answer), **to correct** (rejected, to resend) and **to reconcile** — each one opens the batches behind it;"
-msgstr "des badges pour ce qui reste : **à envoyer**, **en attente** (la réponse de l'OA), **à corriger** (rejeté, à renvoyer) et **à pointer** — chacun ouvre les lots qui se trouvent derrière ;"
+#: ../../content/belgique/ehealth/efact.md:42
+msgid ""
+"Yes. The electronic sending of the INAMI allowances is mandatory: "
+"production started in April 2026 and the final deadline to be compliant "
+"is 1 October 2026. The former sending deadline per period was abolished."
+msgstr ""
+"Oui. L'envoi électronique des forfaits INAMI est obligatoire : la "
+"production a démarré en avril 2026 et l'échéance finale pour être en "
+"conformité est le 1er octobre 2026. L'ancienne échéance d'envoi par "
+"période a été supprimée."
+
+#: ../../content/belgique/ehealth/efact.md:44
+msgid ""
+"A resident leaves or dies during an already invoiced month, what happens "
+"to the eFact?"
+msgstr ""
+"Un habitant part ou décède au cours d'un mois déjà facturé, qu'advient-il"
+" de l'eFact ?"
+
+#: ../../content/belgique/ehealth/efact.md:45
+msgid ""
+"Part of the allowance was over-invoiced. WideCare detects it and shows it"
+" in the period's **Corrections pending** banner. On the resident side it "
+"prepares the corrective document; on the mutuality side, **Prepare the "
+"due credit notes** puts the credit notes on the waiting list, and they "
+"leave with the next envoi."
+msgstr ""
+"Une partie du forfait a été surfacturée. WideCare le détecte et l'affiche"
+" dans le bandeau **Corrections en attente** de la période. Côté habitant,"
+" il prépare le document correctif ; côté mutuelle, **Préparer les notes "
+"de crédit dues** place les notes de crédit sur la liste d'attente, et "
+"elles partent avec le prochain envoi."
+
+#: ../../content/belgique/ehealth/efact.md:47
+msgid ""
+"Where do I see the status of an eFact sending and its settlement in "
+"WideCare?"
+msgstr "Où voir le statut d'un envoi eFact et de son décompte dans WideCare ?"
+
+#: ../../content/belgique/ehealth/efact.md:48
+msgid ""
+"On each batch, the status (Draft, Ready, Sent (platform), Transmitted "
+"(OA), Acknowledged (OA), Settled, Partial Reject, Rejected…) and the "
+"invoiced / accepted / refused amounts are displayed. For an overview of "
+"all sendings of a month, open the eFact Cockpit from the period or a "
+"dashboard card: it shows at a glance what is transmitted, accepted, "
+"rejected or awaiting settlement."
+msgstr ""
+"Sur chaque lot, le statut (Brouillon, Prêt, Envoyé (plateforme), Transmis"
+" à l'OA, Accusé reçu (OA), Décompté, Rejet partiel, Rejeté…) et les "
+"montants facturé / accepté / refusé sont affichés. Pour une vue "
+"d'ensemble de tous les envois d'un mois, ouvrez le Cockpit eFact depuis "
+"la période ou une carte du tableau de bord : il montre d'un coup d'œil ce"
+" qui est transmis, accepté, rejeté ou en attente de décompte."
+
+#: ../../content/belgique/ehealth/efact.md:51
+msgid ""
+"The **eFact** is the **electronic** sending of the **mutuality share** "
+"(the INAMI allowance) to the **insurance organisations** (OA), through "
+"the eHealth / MyCareNet network. WideCare builds the files, transmits "
+"them and **follows the responses** for you — acknowledgements, "
+"settlements, acceptances and rejections."
+msgstr ""
+"L’**eFact** est l'envoi **électronique** de la **part mutuelle** (le "
+"forfait INAMI) aux **organismes assureurs** (OA), via le réseau eHealth /"
+" MyCareNet. WideCare construit les fichiers, les transmet et **suit les "
+"réponses** pour vous — accusés de réception, décomptes, acceptations et "
+"rejets."
+
+#: ../../content/belgique/ehealth/efact.md:56
+msgid ""
+"This guide walks you through from start to finish: generate a period, "
+"check it and the insurability, build the eFact, invoice the resident "
+"share, send the eFact and handle the returns."
+msgstr ""
+"Ce guide vous accompagne du début à la fin : générer une période, "
+"vérifier la période et l'assurabilité, constituer l'eFact, facturer la "
+"part habitant, envoyer l'eFact et traiter les retours."
+
+#: ../../content/belgique/ehealth/efact.md:60
+msgid "2026 obligation"
+msgstr "Obligation 2026"
+
+#: ../../content/belgique/ehealth/efact.md:62
+msgid ""
+"Electronic invoicing of the allowances is **mandatory**. Production "
+"started in **April 2026**; the final deadline to be compliant is **1 "
+"October 2026**. The former sending deadline per period (the 20th of the "
+"following month) was **abolished**; what still runs is the insurer's "
+"**payment** deadline — see [Payment tracking](efact-paiements.md)."
+msgstr ""
+"La facturation électronique des forfaits est **obligatoire**. La "
+"production a démarré en **avril 2026** ; l'échéance finale pour être en "
+"conformité est le **1er octobre 2026**. L'ancienne échéance d'envoi par "
+"période (le 20 du mois suivant) a été **supprimée** ; ce qui court "
+"encore, c'est l'échéance de **paiement** de l'organisme assureur — voir "
+"[Suivi des paiements](efact-paiements.md)."
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "One envoi per month per insurer"
+msgstr "Un envoi par mois par organisme assureur"
+
+#: ../../content/belgique/ehealth/efact.md:71
+msgid ""
+"An insurer accepts **one envoi per month** from a nursing home. There is "
+"no separate remainder or credit-note batch any more: a service held back,"
+" refused by the insurer or to credit waits on the eFact waiting list "
+"(**Services on hold**) and leaves with the next ordinary envoi — see "
+"[Services on hold (eFact waiting list)](efact-attente.md)."
+msgstr ""
+"Un organisme assureur accepte **un envoi par mois** d'une maison de "
+"repos. Il n'y a plus de lot séparé de reliquat ou de note de crédit : une"
+" prestation retenue, refusée par l'organisme assureur ou à créditer "
+"attend sur la liste d'attente eFact (**Prestations en attente**) et part "
+"avec le prochain envoi ordinaire — voir [Prestations en attente (liste "
+"d'attente eFact)](efact-attente.md)."
+
+#: ../../content/belgique/ehealth/efact.md:78
+msgid "The cycle of a period, at a glance"
+msgstr "Le cycle d'une période, en un coup d'œil"
+
+#: ../../content/belgique/ehealth/efact.md:80
+msgid ""
+"Each billing month is a **period** that goes through four states, in "
+"order:"
+msgstr ""
+"Chaque mois de facturation est une **période** qui passe par quatre "
+"états, dans l'ordre :"
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "State"
+msgstr "État"
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "What it means"
+msgstr "Ce que cela signifie"
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "**Draft**"
+msgstr "**Brouillon**"
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "The period is created, nothing is computed yet."
+msgstr "La période est créée, rien n'est encore calculé."
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "**Generated**"
+msgstr "**Générée**"
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid ""
+"Allowances and shares are computed, resident by resident. The period is "
+"checked, the MDA requested and the eFact built at this stage."
+msgstr ""
+"Les forfaits et les parts sont calculés, habitant par habitant. À ce "
+"stade, la période est vérifiée, le MDA demandé et l'eFact constitué."
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "**Invoiced**"
+msgstr "**Facturée**"
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid ""
+"The resident invoices are created. The eFact batches are sent and "
+"followed up until the close."
+msgstr ""
+"Les factures habitant sont créées. Les lots eFact sont envoyés et suivis "
+"jusqu'à la clôture."
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "**Closed**"
+msgstr "**Clôturée**"
+
+#: ../../content/belgique/ehealth/efact.md:69
+msgid "The period is finished and locked."
+msgstr "La période est terminée et verrouillée."
+
+#: ../../content/belgique/ehealth/efact.md:89
+msgid ""
+"The guiding thread, in the order the period itself proposes: **Generate →"
+" check → Check MDA → Generate eFact → Create Invoices → send → follow the"
+" responses → Close Period**. At each stage the next step is the "
+"highlighted button on the left of the period — and the **To do** column "
+"of the list."
+msgstr ""
+"Le fil conducteur, dans l'ordre que la période propose elle-même : "
+"**Générer → vérifier → Vérifier MDA → Générer eFact → Créer les factures "
+"→ envoyer → suivre les réponses → Clôturer la période**. À chaque étape, "
+"l'étape suivante est le bouton mis en évidence à gauche de la période — "
+"et la colonne **À faire** de la liste."
+
+#: ../../content/belgique/ehealth/efact.md:94
+msgid "1. The periods dashboard"
+msgstr "1\\. Le tableau de bord des périodes"
+
+#: ../../content/belgique/ehealth/efact.md:96
+msgid ""
+"**Billing → Dashboard** opens the billing board, with its **Rest home** "
+"and **Insurer billing** cards. Click **Billing periods** at the top of "
+"the board: each month is a card summarising the essentials."
+msgstr ""
+"**Facturation → Tableau de bord** ouvre le tableau de bord de la "
+"facturation, avec ses cartes **Maison de repos** et **Organismes "
+"assureurs (eFact)**. Cliquez sur **Périodes de facturation** en haut du "
+"tableau de bord : chaque mois est une carte qui en résume l'essentiel."
+
+#: ../../content/belgique/ehealth/efact.md:100
+msgid ""
+"On the 1st of each month, WideCare creates the previous month's period if"
+" it does not exist yet and, as long as it has no eFact batch, gives the "
+"eHealth managers a to-do **eFact: bill …** on it."
+msgstr ""
+"Le 1er de chaque mois, WideCare crée la période du mois précédent si elle"
+" n'existe pas encore et, tant qu'elle n'a aucun lot eFact, donne aux "
+"gestionnaires eHealth une tâche **eFact : facturer …** sur cette période."
+
+#: ../../content/belgique/ehealth/efact.md:104
+msgid ""
+"![Billing periods dashboard, one card per month with the eFact "
+"status](../../assets/screenshots/efact/01-tableau-de-bord.webp)"
+msgstr ""
+"![Tableau de bord des périodes de facturation, une carte par mois avec le"
+" statut eFact](../../assets/screenshots/efact/01-tableau-de-bord.webp)"
+
+#: ../../content/belgique/ehealth/efact.md:104
+msgid "Billing periods dashboard, one card per month with the eFact status"
+msgstr ""
+"Tableau de bord des périodes de facturation, une carte par mois avec le "
+"statut eFact"
+
+#: ../../content/belgique/ehealth/efact.md:106
+msgid "On each card:"
+msgstr "Sur chaque carte :"
+
+#: ../../content/belgique/ehealth/efact.md:108
+msgid "the **status** of the period (Invoiced, Generated…);"
+msgstr "le **statut** de la période (Facturée, Générée…) ;"
+
+#: ../../content/belgique/ehealth/efact.md:109
+msgid "**Invoices** (number of invoices) and **Total**;"
+msgstr "**Factures** (nombre de factures) et **Total** ;"
+
+#: ../../content/belgique/ehealth/efact.md:110
+msgid "**Resident Part** (the share charged to the resident);"
+msgstr "**Part habitant** (la part à charge de l'habitant) ;"
+
+#: ../../content/belgique/ehealth/efact.md:111
+msgid ""
+"the **eFact** state: **eFact: sent** with the date of the last sending, "
+"or **eFact: nothing to send**;"
+msgstr ""
+"l'état **eFact** : **eFact : envoyé** avec la date du dernier envoi, ou "
+"**eFact : rien à envoyer** ;"
+
+#: ../../content/belgique/ehealth/efact.md:113
+msgid ""
+"badges for what is left: **to send**, **awaiting** (the OA's answer), "
+"**to correct** (rejected, to resend) and **to reconcile** — each one "
+"opens the batches behind it;"
+msgstr ""
+"des badges pour ce qui reste : **à envoyer**, **en attente** (la réponse "
+"de l'OA), **à corriger** (rejeté, à renvoyer) et **à pointer** — chacun "
+"ouvre les lots qui se trouvent derrière ;"
+
+#: ../../content/belgique/ehealth/efact.md:116
+msgid "shortcuts: **View Invoices**, **eFact** (the batches), **eFact Cockpit**."
+msgstr ""
+"des raccourcis : **Voir les factures**, **eFact** (les lots), **Cockpit "
+"eFact**."
+
+#: ../../content/belgique/ehealth/efact.md:120
+msgid "2. Generate the period (Draft → Generated)"
+msgstr "2\\. Générer la période (Brouillon → Générée)"
+
+#: ../../content/belgique/ehealth/efact.md:122
+msgid ""
+"Open the month's period. In **Draft** state, one button matters: "
+"**Generate**."
+msgstr ""
+"Ouvrez la période du mois. À l'état **Brouillon**, un bouton compte : "
+"**Générer**."
+
+#: ../../content/belgique/ehealth/efact.md:124
+msgid ""
+"![Billing period in Draft state, with the Generate button and the self-"
+"check messages on the right](../../assets/screenshots/efact/02-periode-"
+"draft.webp)"
+msgstr ""
+"![Période de facturation à l'état Brouillon, avec le bouton Générer et "
+"les messages d'autocontrôle à droite](../../assets/screenshots/efact/02"
+"-periode-draft.webp)"
+
+#: ../../content/belgique/ehealth/efact.md:124
+msgid ""
+"Billing period in Draft state, with the Generate button and the self-"
+"check messages on the right"
+msgstr ""
+"Période de facturation à l'état Brouillon, avec le bouton Générer et les "
+"messages d'autocontrôle à droite"
+
+#: ../../content/belgique/ehealth/efact.md:126
+msgid "A **\"Generate billing\"** wizard opens."
+msgstr "Un assistant **« Générer la facturation »** s'ouvre."
+
+#: ../../content/belgique/ehealth/efact.md:128
+msgid ""
+"![Generate billing wizard: period, dates, residents and MDA "
+"loading](../../assets/screenshots/efact/03-generer-wizard.webp)"
+msgstr ""
+"![Assistant Générer la facturation : période, dates, habitants et "
+"chargement MDA](../../assets/screenshots/efact/03-generer-wizard.webp)"
+
+#: ../../content/belgique/ehealth/efact.md:128
+msgid "Generate billing wizard: period, dates, residents and MDA loading"
+msgstr ""
+"Assistant Générer la facturation : période, dates, habitants et "
+"chargement MDA"
+
+#: ../../content/belgique/ehealth/efact.md:130
+msgid "**Billing Period / dates**: reminder of the month concerned."
+msgstr "**Période de facturation / dates** : rappel du mois concerné."
+
+#: ../../content/belgique/ehealth/efact.md:131
+msgid ""
+"**Residents**: leave **empty for all active residents** (or target one "
+"resident for a specific case)."
+msgstr ""
+"**Habitants** : laissez **vide pour tous les habitants actifs** (ou "
+"ciblez un habitant pour un cas particulier)."
+
+#: ../../content/belgique/ehealth/efact.md:133
+msgid ""
+"**Load MDA Success** / **Load MDA Pending**: pre-fill the residents whose"
+" insurability (MDA) is already verified or still in flight — for instance"
+" from a batch MDA run at the start of the month. The legend shows the MDA"
+" state of the period."
+msgstr ""
+"**Charger MDA Succès** / **Charger MDA en attente** : pré-remplissent les"
+" habitants dont l'assurabilité (MDA) est déjà vérifiée ou encore en cours"
+" — par exemple à partir d'un lot MDA lancé en début de mois. La légende "
+"indique l'état MDA de la période."
 
 #: ../../content/belgique/ehealth/efact.md:138
-msgid "This is the most important step. At the top of the period, **counters** give the health state of the month: **Invoices**, **Absences**, **Unbilled**, **MDA**, **Agreements** and **Katz à faire** (residents whose Katz evaluation is missing or to renew). A resident without a validated Katz gets no allowance: their row shows **No Katz**."
-msgstr "C'est l'étape la plus importante. En haut de la période, des **compteurs** donnent l'état de santé du mois : **Factures**, **Absences**, **Non facturés**, **MDA**, **Accords** et **Katz à faire** (habitants dont l'évaluation Katz manque ou est à renouveler). Un habitant sans Katz validée ne reçoit aucun forfait : sa ligne affiche **Pas de Katz**."
+msgid ""
+"Click **Generate**. The period becomes **Generated**: WideCare computed, "
+"for **each resident**, the Katz allowance, the **INAMI share** "
+"(mutuality) and the **resident share**."
+msgstr ""
+"Cliquez sur **Générer**. La période devient **Générée** : WideCare a "
+"calculé, pour **chaque habitant**, le forfait Katz, la **part INAMI** "
+"(mutuelle) et la **part habitant**."
+
+#: ../../content/belgique/ehealth/efact.md:142
+msgid ""
+"![Period in Generated state: toolbar Create invoices / Check MDA / "
+"Generate eFact, and residents table with INAMI share and resident "
+"share](../../assets/screenshots/efact/04-periode-generated.webp)"
+msgstr ""
+"![Période à l'état Générée : barre d'outils Créer les factures / Vérifier"
+" MDA / Générer l'eFact, et tableau des habitants avec part INAMI et part "
+"habitant](../../assets/screenshots/efact/04-periode-generated.webp)"
+
+#: ../../content/belgique/ehealth/efact.md:142
+msgid ""
+"Period in Generated state: toolbar Create invoices / Check MDA / Generate"
+" eFact, and residents table with INAMI share and resident share"
+msgstr ""
+"Période à l'état Générée : barre d'outils Créer les factures / Vérifier "
+"MDA / Générer l'eFact, et tableau des habitants avec part INAMI et part "
+"habitant"
+
+#: ../../content/belgique/ehealth/efact.md:144
+msgid "In the **Residents** tab, you find line by line:"
+msgstr "Dans l'onglet **Habitants**, vous trouvez ligne par ligne :"
+
+#: ../../content/belgique/ehealth/efact.md:146
+msgid "the **stay type** (MR / MRS) and the **room**;"
+msgstr "le **type de séjour** (MR / MRS) et la **chambre** ;"
+
+#: ../../content/belgique/ehealth/efact.md:147
+msgid "the **Katz category** (B, C, Cd, D…) or **No Katz**;"
+msgstr "la **catégorie Katz** (B, C, Cd, D…) ou **Pas de Katz** ;"
+
+#: ../../content/belgique/ehealth/efact.md:148
+msgid "the **presence days** and **absence days**;"
+msgstr "les **jours de présence** et **jours d'absence** ;"
+
+#: ../../content/belgique/ehealth/efact.md:149
+msgid "the **INAMI share**, the **resident share** and the **total amount**."
+msgstr "la **part INAMI**, la **part habitant** et le **montant total**."
+
+#: ../../content/belgique/ehealth/efact.md:151
+msgid ""
+"The other tabs: **Billing Lines** (the line details), **Invoices**, "
+"**eHealth** (the exchanges) and **Info**."
+msgstr ""
+"Les autres onglets : **Lignes de facturation** (le détail des lignes), "
+"**Factures**, **eHealth** (les échanges) et **Info**."
+
+#: ../../content/belgique/ehealth/efact.md:154
+msgid "3. Check the period and the insurability"
+msgstr "3\\. Vérifier la période et l'assurabilité"
+
+#: ../../content/belgique/ehealth/efact.md:156
+msgid ""
+"This is the most important step. At the top of the period, **counters** "
+"give the health state of the month: **Invoices**, **Absences**, "
+"**Unbilled**, **MDA**, **Agreements** and **Katz à faire** (residents "
+"whose Katz evaluation is missing or to renew). A resident without a "
+"validated Katz gets no allowance: their row shows **No Katz**."
+msgstr ""
+"C'est l'étape la plus importante. En haut de la période, des "
+"**compteurs** donnent l'état de santé du mois : **Factures**, "
+"**Absences**, **Non facturés**, **MDA**, **Accords** et **Katz à faire** "
+"(habitants dont l'évaluation Katz manque ou est à renouveler). Un "
+"habitant sans Katz validée ne reçoit aucun forfait : sa ligne affiche "
+"**Pas de Katz**."
+
+#: ../../content/belgique/ehealth/efact.md:162
+msgid "WideCare's self-check"
+msgstr "L'autocontrôle de WideCare"
+
+#: ../../content/belgique/ehealth/efact.md:164
+msgid ""
+"After generation, WideCare combs through the period and **flags "
+"anomalies** in the discussion thread (on the right). Each message "
+"describes the problem **and** the action to take. The most frequent "
+"cases:"
+msgstr ""
+"Après la génération, WideCare parcourt la période et **signale les "
+"anomalies** dans le fil de discussion (à droite). Chaque message décrit "
+"le problème **et** l'action à mener. Les cas les plus fréquents :"
+
+#: ../../content/belgique/ehealth/efact.md:168
+msgid ""
+"**Room freed but still invoiced** (over-invoicing) — a resident left "
+"their room during the month, but the accommodation is still being "
+"invoiced. → Issue a **credit note** or close the accommodation."
+msgstr ""
+"**Chambre libérée mais toujours facturée** (surfacturation) — un habitant"
+" a quitté sa chambre en cours de mois, mais l'hébergement est toujours "
+"facturé. → Émettez une **note de crédit** ou clôturez l'hébergement."
+
+#: ../../content/belgique/ehealth/efact.md:171
+msgid ""
+"**Over-declared OA allowance** — the end of INAMI intervention (or a "
+"death) precedes the end of the period, but the allowance was declared "
+"beyond. → Credit the over-declared days (see \"Credit notes and "
+"regularisations\" below)."
+msgstr ""
+"**Forfait OA surdéclaré** — la fin de l'intervention INAMI (ou un décès) "
+"précède la fin de la période, mais le forfait a été déclaré au-delà. → "
+"Créditez les jours surdéclarés (voir « Notes de crédit et régularisations"
+" » plus bas)."
+
+#: ../../content/belgique/ehealth/efact.md:175
+msgid ""
+"**Death — accommodation still invoiced** — the resident died but the room"
+" has not yet been freed (\"Close the accommodation\")."
+msgstr ""
+"**Décès — hébergement toujours facturé** — l'habitant est décédé mais la "
+"chambre n'a pas encore été libérée (« Clôturer l'hébergement »)."
+
+#: ../../content/belgique/ehealth/efact.md:177
+msgid "**Ongoing absences** — unclosed absences influence the allowance."
+msgstr "**Absences en cours** — des absences non clôturées influencent le forfait."
+
+#: ../../content/belgique/ehealth/efact.md:179
+msgid "Handle each point (**Done** button once settled) before invoicing."
+msgstr "Traitez chaque point (bouton **Fait** une fois réglé) avant de facturer."
+
+#: ../../content/belgique/ehealth/efact.md:182
+msgid "The waiting-list banners"
+msgstr "Les bandeaux de la liste d'attente"
+
+#: ../../content/belgique/ehealth/efact.md:184
+msgid ""
+"Blue banners at the top of the period show what moves between months "
+"through the eFact waiting list. Each one has a **See them** link to the "
+"services concerned:"
+msgstr ""
+"Des bandeaux bleus en haut de la période montrent ce qui passe d'un mois "
+"à l'autre par la liste d'attente eFact. Chacun a un lien **Les voir** "
+"vers les prestations concernées :"
+
+#: ../../content/belgique/ehealth/efact.md:188
+msgid ""
+"**N service(s) held back** — services of this month that will travel in a"
+" later envoi (awaiting an OA agreement, removed by hand, or refused and "
+"not corrected yet)."
+msgstr ""
+"**N prestation(s) retenue(s)** — des prestations de ce mois qui partiront"
+" dans un envoi ultérieur (en attente d'un accord de l'OA, retirées à la "
+"main, ou refusées et pas encore corrigées)."
+
+#: ../../content/belgique/ehealth/efact.md:191
+msgid ""
+"**N service(s) from an earlier month** — services held back at the time, "
+"released since, which join this period's envoi."
+msgstr ""
+"**N prestation(s) d'un mois antérieur** — des prestations retenues à "
+"l'époque, libérées depuis, qui rejoignent l'envoi de cette période."
+
+#: ../../content/belgique/ehealth/efact.md:193
+msgid ""
+"**N service(s) ready** — released services that **Generate eFact** claims"
+" in this month's envoi."
+msgstr ""
+"**N prestation(s) prête(s)** — des prestations libérées que **Générer "
+"eFact** réclame dans l'envoi de ce mois."
 
 #: ../../content/belgique/ehealth/efact.md:195
+msgid ""
+"**N service(s) of this month** … **claimed by the envoi of a later "
+"period** — this month's services that left later, with their own service "
+"dates."
+msgstr ""
+"**N prestation(s) de ce mois** … **réclamées par l'envoi d'une période "
+"ultérieure** — les prestations de ce mois qui sont parties plus tard, "
+"avec leurs propres dates de prestation."
+
+#: ../../content/belgique/ehealth/efact.md:198
+msgid ""
+"These banners are information, not tasks. The work is on the waiting "
+"list: see [Services on hold (eFact waiting list)](efact-attente.md)."
+msgstr ""
+"Ces bandeaux sont une information, pas une tâche. Le travail se fait sur "
+"la liste d'attente : voir [Prestations en attente (liste d'attente eFact"
+")](efact-attente.md)."
+
+#: ../../content/belgique/ehealth/efact.md:201
+msgid ""
+"**Check MDA** — once the period is generated, the **Check MDA** button "
+"sends one insurability request per resident of the period to the "
+"mutualities, as a batch. It is the next step as long as a resident billed"
+" to a mutuality has no request; the step moves on once every request is "
+"**sent**, without waiting for the answers. **Retry Failed MDA** resends "
+"the requests that ended in an error. A resident without valid coverage "
+"cannot be invoiced under third-party payment."
+msgstr ""
+"**Vérifier MDA** — une fois la période générée, le bouton **Vérifier "
+"MDA** envoie aux mutuelles une requête d'assurabilité par habitant de la "
+"période, en un lot groupé. C'est l'étape suivante tant qu'un habitant "
+"facturé à une mutuelle n'a pas de requête ; l'étape est franchie dès que "
+"toutes les requêtes sont **envoyées**, sans attendre les réponses. "
+"**Réessayer les MDA échoués** renvoie les requêtes tombées en erreur. Un "
+"habitant sans couverture valide ne peut pas être facturé en tiers payant."
+
+#: ../../content/belgique/ehealth/efact.md:208
+msgid "4. Generate the eFact (the batches)"
+msgstr "4\\. Générer l'eFact (les lots)"
+
+#: ../../content/belgique/ehealth/efact.md:210
+msgid ""
+"Once the MDA is requested, click **Generate eFact**, then **Generate "
+"Batches** in the window that opens. WideCare builds the **batches** from "
+"the period's mutuality lines — not from the invoices, which do not exist "
+"yet — one electronic file per insurance organisation, then shows the "
+"**eFact Batches** list."
+msgstr ""
+"Une fois le MDA demandé, cliquez sur **Générer eFact**, puis sur "
+"**Générer les envois** dans la fenêtre qui s'ouvre. WideCare constitue "
+"les **lots** à partir des lignes mutuelle de la période — et non des "
+"factures, qui n'existent pas encore — un fichier électronique par "
+"organisme assureur, puis affiche la liste des **Envois eFact**."
+
+#: ../../content/belgique/ehealth/efact.md:216
+msgid ""
+"Generation is refused while a resident has no Katz assessment at all: the"
+" message opens their Katz evaluations. It is incremental — a second run "
+"only bundles the lines not yet in a batch, so **Generate eFact** stays "
+"available on an **Invoiced** period. Each generation also picks up the "
+"services released from the waiting list."
+msgstr ""
+"La génération est refusée tant qu'un habitant n'a aucune évaluation Katz "
+": le message ouvre ses évaluations Katz. Elle est incrémentale — un "
+"deuxième passage ne regroupe que les lignes qui ne sont pas encore dans "
+"un lot ; **Générer eFact** reste donc disponible sur une période à l'état"
+" **Facturé**. Chaque génération reprend aussi les prestations libérées de"
+" la liste d'attente."
+
+#: ../../content/belgique/ehealth/efact.md:222
+msgid "Services at risk of refusal"
+msgstr "Prestations à risque de refus"
+
+#: ../../content/belgique/ehealth/efact.md:224
+#, python-format
+msgid ""
+"When some services are billed under an admission the insurer has not "
+"confirmed yet, generation stops on a **Services at risk of refusal** "
+"window before building anything. Claiming them invites a **300448** "
+"reject, which counts toward the 5 % error rate that sinks the whole "
+"envoi."
+msgstr ""
+"Quand des prestations sont facturées sous une admission que l'organisme "
+"assureur n'a pas encore confirmée, la génération s'arrête sur une fenêtre"
+" **Prestations à risque de refus** avant de rien constituer. Les réclamer"
+" expose à un rejet **300448**, qui compte dans le taux d'erreur de 5 % "
+"qui fait couler tout l'envoi."
+
+#: ../../content/belgique/ehealth/efact.md:229
+msgid ""
+"Each service is listed with its dates, its amount, the risk and the "
+"status of its agreement request (the arrow opens the request). A request "
+"still in **draft** was never sent: waiting for its answer means waiting "
+"forever."
+msgstr ""
+"Chaque prestation est listée avec ses dates, son montant, le risque et le"
+" statut de sa demande d'accord (la flèche ouvre la demande). Une demande "
+"encore en **brouillon** n'a jamais été envoyée : attendre sa réponse, "
+"c'est attendre indéfiniment."
+
+#: ../../content/belgique/ehealth/efact.md:232
+msgid ""
+"Left ticked (**Hold back**), the service waits on the waiting list and "
+"travels in a later envoi with its own service dates. Unticked, it is "
+"claimed now and your decision is recorded with your name and the date "
+"(filter **Risk accepted** on the waiting list)."
+msgstr ""
+"Laissée cochée (**Retenir**), la prestation attend sur la liste d'attente"
+" et part dans un envoi ultérieur avec ses propres dates de prestation. "
+"Décochée, elle est réclamée tout de suite et votre décision est "
+"enregistrée avec votre nom et la date (filtre **Risque assumé** sur la "
+"liste d'attente)."
+
+#: ../../content/belgique/ehealth/efact.md:236
+msgid ""
+"**Hold all back** and **Claim all anyway** tick or untick everything at "
+"once."
+msgstr ""
+"**Tout retenir** et **Tout réclamer quand même** cochent ou décochent "
+"tout d'un coup."
+
+#: ../../content/belgique/ehealth/efact.md:237
+msgid "**Confirm and generate** applies your choices and builds the batches."
+msgstr "**Confirmer et générer** applique vos choix et constitue les lots."
+
+#: ../../content/belgique/ehealth/efact.md:239
+msgid ""
+"Residents whose insurability (MDA) is not confirmed are held back on "
+"their own at generation (**Awaiting insurability (MDA)**), and released "
+"at a later generation once the MDA confirms coverage."
+msgstr ""
+"Les habitants dont l'assurabilité (MDA) n'est pas confirmée sont retenus "
+"d'office à la génération (**En attente d'assurabilité (MDA)**), puis "
+"libérés lors d'une génération ultérieure une fois que la MDA confirme la "
+"couverture."
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "One batch per union of mutualities"
+msgstr "Un lot par union de mutualités"
+
+#: ../../content/belgique/ehealth/efact.md:245
+msgid ""
+"Sendings are grouped **per union** (the big OA families), not per small "
+"individual mutuality: **100** (National Alliance), **300** (Solidaris), "
+"**500** (National Union), **600** (CAAMI), **900** (HR Rail)… WideCare "
+"takes care of the grouping."
+msgstr ""
+"Les envois sont regroupés **par union** (les grandes familles d'OA), pas "
+"par petite mutuelle individuelle : **100** (Alliance nationale), **300** "
+"(Solidaris), **500** (Union nationale), **600** (CAAMI), **900** (HR "
+"Rail)… WideCare se charge du regroupement."
+
+#: ../../content/belgique/ehealth/efact.md:251
+msgid "Each batch line shows:"
+msgstr "Chaque ligne de lot affiche :"
+
+#: ../../content/belgique/ehealth/efact.md:253
+msgid "the **OA** and its **code**;"
+msgstr "l’**OA** et son **code** ;"
+
+#: ../../content/belgique/ehealth/efact.md:254
+msgid "the batch **reference** (e.g. `EF/2026/…`) and the billing **month**;"
+msgstr ""
+"la **référence** du lot (p. ex. `EF/2026/…`) et le **mois** de "
+"facturation ;"
+
+#: ../../content/belgique/ehealth/efact.md:255
 msgid "the **MDA** state;"
 msgstr "l'état **MDA** ;"
 
+#: ../../content/belgique/ehealth/efact.md:256
+msgid ""
+"the batch **status**: **Draft**, **Ready**, **Sent (platform)** "
+"(delivered to the platform, not yet to the insurer), **Transmitted "
+"(OA)**, **Acknowledged (OA)**, **Partial Reject**, **Reliquat created**, "
+"**Rejected**, **Error**, **Settled** or **Closed**;"
+msgstr ""
+"le **statut** du lot : **Brouillon**, **Prêt**, **Envoyé (plateforme)** "
+"(remis à la plateforme, pas encore à l'organisme assureur), **Transmis à "
+"l'OA**, **Accusé reçu (OA)**, **Rejet partiel**, **Reliquat créé**, "
+"**Rejeté**, **Erreur**, **Décompté** ou **Clôturé** ;"
+
+#: ../../content/belgique/ehealth/efact.md:260
+msgid "the **amounts**: invoiced, accepted, refused;"
+msgstr "les **montants** : facturé, accepté, refusé ;"
+
+#: ../../content/belgique/ehealth/efact.md:261
+msgid "in case of refusal, the rejection **code** and **reason**."
+msgstr "en cas de refus, le **code** et le **motif** de rejet."
+
+#: ../../content/belgique/ehealth/efact.md:263
+msgid "5. Create the invoices (Generated → Invoiced)"
+msgstr "5\\. Créer les factures (Généré → Facturé)"
+
+#: ../../content/belgique/ehealth/efact.md:265
+msgid ""
+"Once the eFact is built, click **Create Invoices**. WideCare creates the "
+"**resident invoices** (share charged to the resident / the family) in "
+"**draft**: check them, then **Confirm** them. The period becomes "
+"**Invoiced**."
+msgstr ""
+"Une fois l'eFact constitué, cliquez sur **Créer les factures**. WideCare "
+"crée les **factures habitant** (part à charge de l'habitant / de la "
+"famille) en **brouillon** : vérifiez-les, puis cliquez sur **Confirmer**."
+" La période passe à l'état **Facturé**."
+
+#: ../../content/belgique/ehealth/efact.md:269
+msgid ""
+"The **mutuality share** is not invoiced here: it leaves in the eFact "
+"batches. Once the insurer has settled a batch, its accounting document is"
+" created from the **To invoice** list of eFact (**Create accounting "
+"documents** in the Actions menu)."
+msgstr ""
+"La **part mutuelle** n'est pas facturée ici : elle part dans les lots "
+"eFact. Une fois qu'un lot est réglé par l'organisme assureur, sa pièce "
+"comptable est créée depuis la liste **À facturer** d'eFact (**Créer les "
+"pièces comptables** dans le menu Actions)."
+
+#: ../../content/belgique/ehealth/efact.md:274
+msgid ""
+"You can still **Reset to Draft** as long as you have not sent the eFact, "
+"if a correction is needed."
+msgstr ""
+"Vous pouvez encore **Remettre en brouillon** tant que vous n'avez pas "
+"envoyé l'eFact, si une correction est nécessaire."
+
+#: ../../content/belgique/ehealth/efact.md:277
+msgid "6. The pre-send checks"
+msgstr "6\\. Les contrôles avant envoi"
+
+#: ../../content/belgique/ehealth/efact.md:279
+msgid ""
+"Before a batch leaves, WideCare inspects it against everything it can "
+"verify **without asking the insurer**. A batch in Draft or Ready carries "
+"a **Checks** button: green **Checks OK**, or red with the number of "
+"problems found."
+msgstr ""
+"Avant qu'un lot ne parte, WideCare le passe au crible de tout ce qu'il "
+"peut vérifier **sans interroger l'organisme assureur**. Un lot en "
+"Brouillon ou Prêt porte un bouton **Contrôles** : vert **Contrôles OK**, "
+"ou rouge avec le nombre de problèmes trouvés."
+
+#: ../../content/belgique/ehealth/efact.md:283
+msgid ""
+"Opening it lists one row per problem, with the resident concerned (or "
+"*\"(whole batch)\"*), a **Severity**, the reject the insurer would "
+"return, and a **What to do** column."
+msgstr ""
+"En l'ouvrant, une ligne par problème s'affiche, avec l'habitant concerné "
+"(ou *« (tout le lot) »*), une **Sévérité**, le rejet que renverrait "
+"l'organisme assureur, et une colonne **Que faire**."
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "Severity"
+msgstr "Sévérité"
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "Meaning"
+msgstr "Signification"
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "**Blocking**"
+msgstr "**Bloquant**"
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "The send is refused, whatever the environment."
+msgstr "L'envoi est refusé, quel que soit l'environnement."
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "**Blocking in production**"
+msgstr "**Bloquant en production**"
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "Tolerated while testing, refused in production."
+msgstr "Toléré en test, refusé en production."
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "**Warning**"
+msgstr "**Avertissement**"
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "Deserves a look; never stops the send."
+msgstr "Mérite un regard ; n'empêche jamais l'envoi."
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid "**Information**"
+msgstr "**Information**"
+
+#: ../../content/belgique/ehealth/efact.md:243
+msgid ""
+"Neither wrong nor risky: a decision already taken (services excluded, "
+"credit notes left out), shown so it is not forgotten."
+msgstr ""
+"Ni faux ni risqué : une décision déjà prise (prestations exclues, notes "
+"de crédit écartées), affichée pour qu'elle ne soit pas oubliée."
+
+#: ../../content/belgique/ehealth/efact.md:294
+msgid ""
+"The batch also shows a **Chance of passing without a reject**. A blocking"
+" check puts it at 0. Otherwise it starts from how your real envois to "
+"that insurer fared, and drops for each warning; the detail below it shows"
+" every term."
+msgstr ""
+"Le lot affiche aussi une **Chance de passer sans rejet**. Un contrôle "
+"bloquant la met à 0. Sinon, elle part de la façon dont vos vrais envois à"
+" cet organisme assureur se sont passés, et baisse pour chaque "
+"avertissement ; le détail en dessous montre chaque terme."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "A refused send is the feature working"
+msgstr "Un envoi refusé, c'est la fonction qui marche"
+
+#: ../../content/belgique/ehealth/efact.md:301
+msgid ""
+"If the send is refused, that is deliberate. Every transmission consumes a"
+" **mailing number**, and a batch sent with a known defect comes back as a"
+" rejection that has burned that number for nothing. Fix the cause, "
+"regenerate the message, send again."
+msgstr ""
+"Si l'envoi est refusé, c'est délibéré. Chaque transmission consomme un "
+"**numéro d'envoi**, et un lot envoyé avec un défaut connu revient en "
+"rejet après avoir brûlé ce numéro pour rien. Corrigez la cause, régénérez"
+" le message, renvoyez."
+
+#: ../../content/belgique/ehealth/efact.md:307
+msgid "What the checks look for"
+msgstr "Ce que les contrôles cherchent"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Problem"
+msgstr "Problème"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Why the insurer would reject it"
+msgstr "Pourquoi l'organisme assureur le rejetterait"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "What to do"
+msgstr "Que faire"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Message not generated**"
+msgstr "**Message non généré**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "There is no file to send."
+msgstr "Il n'y a pas de fichier à envoyer."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Click **Generate message**."
+msgstr "Cliquez **Générer le message**."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Period ≠ billed days**"
+msgstr "**Période ≠ jours facturés**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The billed period spans more days than it bills (reject **302240**)."
+msgstr ""
+"La période facturée couvre plus de jours qu'elle n'en facture (rejet "
+"**302240**)."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Regenerate the **billing period**, not the batch — the allowance is then "
+"split around the absence."
+msgstr ""
+"Régénérez la **période de facturation**, pas le lot — le forfait est "
+"alors découpé autour de l'absence."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Forfait past intervention end**"
+msgstr "**Forfait au-delà de la fin d'intervention**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The line bills beyond the death or departure date."
+msgstr "La ligne facture au-delà de la date de décès ou de départ."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Regenerate the period, or issue a credit note."
+msgstr "Régénérez la période, ou émettez une note de crédit."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Future-dated billing**"
+msgstr "**Facturation dans le futur**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The last billed day has not elapsed (reject **300610 / 500610**)."
+msgstr ""
+"Le dernier jour facturé n'est pas encore écoulé (rejet **300610 / "
+"500610**)."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Transmit once the month is over (M+1)."
+msgstr "Transmettez une fois le mois écoulé (M+1)."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Union code instead of a member fund**"
+msgstr "**Code union au lieu d'une mutualité**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Billed under a federation code; the insurer wants the member fund."
+msgstr ""
+"Facturé sous un code de fédération ; l'organisme assureur attend la "
+"mutuelle membre."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Re-run the MDA, or assign a member fund to the resident."
+msgstr "Relancez le MDA, ou assignez une mutuelle membre à l'habitant."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Insurability not confirmed**"
+msgstr "**Assurabilité non confirmée**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "No usable MDA covering the billed period."
+msgstr "Aucun MDA exploitable ne couvre la période facturée."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Click **Re-run MDA** on the batch."
+msgstr "Cliquez sur **Refaire la MDA** sur le lot."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Not insured per MDA**"
+msgstr "**Non assuré selon la MDA**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The insurer answered *\"not insured\"* for the period."
+msgstr "L'organisme assureur a répondu *« non assuré »* pour la période."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Use **Put non-insured on the waiting list** (see below)."
+msgstr ""
+"Utilisez **Mettre les non assurés sur la liste d'attente** (voir plus "
+"bas)."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**CT1/CT2 would be sent empty**"
+msgstr "**Le CT1/CT2 partirait vide**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The titularity codes resolve to zeros (reject **202703**)."
+msgstr "Les codes titulaire se résolvent en zéros (rejet **202703**)."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Re-run the MDA for the billed period, then regenerate the message."
+msgstr "Relancez le MDA pour la période facturée, puis régénérez le message."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Insurability comes from a STUB run**"
+msgstr "**L'assurabilité provient d'un run STUB**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "A simulated MDA **fabricates** the titularity codes."
+msgstr "Un MDA simulé **fabrique** les codes titulaire."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Run a real MDA, then regenerate the message."
+msgstr "Lancez un vrai MDA, puis régénérez le message."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Insurability from the test environment**"
+msgstr "**Assurabilité issue de l'environnement de test**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The MDA was obtained in acceptance; test answers carry fictitious data."
+msgstr ""
+"La MDA a été obtenue en acceptation ; les réponses de test portent des "
+"données fictives."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Re-run the MDA in production, then regenerate the message."
+msgstr "Relancez la MDA en production, puis régénérez le message."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"**Insurability answer is N days old for a period still running** "
+"*(warning)*"
+msgstr ""
+"**La réponse d'assurabilité date de N jours pour une période encore en "
+"cours** *(avertissement)*"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Billing ahead: the titularity may have changed since."
+msgstr "Facturation anticipée : la titularité peut avoir changé depuis."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Re-run the MDA before sending."
+msgstr "Relancez la MDA avant l'envoi."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Latest MDA failed — insurability is stale** *(warning)*"
+msgstr "**La dernière MDA a échoué — assurabilité périmée** *(avertissement)*"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "What is displayed is left over from an older successful run."
+msgstr "Ce qui s'affiche est le reliquat d'un succès plus ancien."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Settle the cause with the insurer, then re-run the MDA."
+msgstr "Réglez la cause avec l'organisme assureur, puis relancez le MDA."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Resident resolves to another federation**"
+msgstr "**Résident rattaché à une autre fédération**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The resident's mutuality belongs to another union than the batch's."
+msgstr "La mutuelle de l'habitant appartient à une autre union que celle du lot."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Check the resident's mutuality and re-run a real MDA for the billed "
+"period, then regenerate the message."
+msgstr ""
+"Vérifiez la mutuelle de l'habitant et relancez une vraie MDA pour la "
+"période facturée, puis régénérez le message."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**No CM contact point (PUC) for this resident**"
+msgstr "**Aucun point de contact CM (PUC) pour ce résident**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"CM routes its invoices through two contact points (134 FR, 120 NL); the "
+"resident's is not set."
+msgstr ""
+"La CM achemine ses factures par deux points de contact (134 FR, 120 NL) ;"
+" celui de l'habitant n'est pas renseigné."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Set **CM Contact Point (PUC)** on the resident, or the establishment "
+"default on its region profile."
+msgstr ""
+"Renseignez **Point de contact CM (PUC)** sur l'habitant, ou la valeur par"
+" défaut de l'établissement sur son profil régional."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Same service billed N times**"
+msgstr "**Même prestation facturée N fois**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The same service appears twice for the same resident and days."
+msgstr ""
+"La même prestation apparaît deux fois pour le même habitant et les mêmes "
+"jours."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Regenerate the batch; delete any duplicate added by hand."
+msgstr "Régénérez le lot ; supprimez tout doublon ajouté à la main."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Corrective invoice with nothing to reference**"
+msgstr "**Facture corrective sans rien à référencer**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"A credit line must name the invoice and envoi it corrects; nothing is "
+"found."
+msgstr ""
+"Une ligne de crédit doit nommer la facture et l'envoi qu'elle corrige ; "
+"rien n'est trouvé."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Regenerate the batch. A real correction is raised from the envoi that "
+"carried the original invoice."
+msgstr ""
+"Régénérez le lot. Une vraie correction se fait depuis l'envoi qui portait"
+" la facture d'origine."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Supplements without a forfait — not billed** *(warning)*"
+msgstr "**Suppléments sans forfait — non facturés** *(avertissement)*"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"ET50 supplements cannot leave without the resident's forfait: they are "
+"left out of the file."
+msgstr ""
+"Les suppléments ET50 ne peuvent pas partir sans le forfait de l'habitant "
+": ils sont laissés hors du fichier."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Bill the resident's forfait for the period (check their mutuality and "
+"stay), then regenerate the message."
+msgstr ""
+"Facturez le forfait de l'habitant pour la période (vérifiez sa mutuelle "
+"et son séjour), puis régénérez le message."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**No OA agreement in force for the billed period** *(warning)*"
+msgstr "**Aucun accord OA en vigueur pour la période facturée** *(avertissement)*"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"The insurer has agreed to nothing for the period: the usual cause of a "
+"**300448** reject."
+msgstr ""
+"L'organisme assureur n'a rien accordé pour la période : la cause "
+"habituelle d'un rejet **300448**."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Get the agreement decision recorded, or hold the service back. Billing "
+"anyway is legitimate when the agreement is still in flight."
+msgstr ""
+"Faites enregistrer la décision d'accord, ou retenez la prestation. "
+"Facturer quand même est légitime quand l'accord est encore en cours."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Billed category differs from the OA agreement**"
+msgstr "**Catégorie facturée différente de l'accord OA**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The agreement in force grants another Katz category than the one billed."
+msgstr "L'accord en vigueur accorde une autre catégorie Katz que celle facturée."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Regenerate the eFact: it re-bills at the agreed category. File a category"
+" change only if your category is the right one."
+msgstr ""
+"Régénérez l'eFact : il refacture à la catégorie accordée. Ne demandez un "
+"changement de catégorie que si votre catégorie est la bonne."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Billed window starts before the declared admission**"
+msgstr "**La période facturée commence avant l'admission déclarée**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Days are claimed before the admission date declared to the insurer."
+msgstr ""
+"Des jours sont réclamés avant la date d'admission déclarée à l'organisme "
+"assureur."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Check the stay: its start date may be wrong, or the month should not be "
+"billed. Then regenerate the eFact."
+msgstr ""
+"Vérifiez le séjour : sa date de début est peut-être fausse, ou le mois ne"
+" devrait pas être facturé. Puis régénérez l'eFact."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Sector not licensed for this INAMI number**"
+msgstr "**Secteur non agréé pour ce numéro INAMI**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"The service's sector (MR, MRS…) is billed under an approval that does not"
+" license it."
+msgstr ""
+"Le secteur de la prestation (MR, MRS…) est facturé sous un agrément qui "
+"ne l'autorise pas."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Record the sector on the approval whose INAMI number licenses it (tab "
+"**Sectors**), then regenerate the eFact."
+msgstr ""
+"Enregistrez le secteur sur l'agrément dont le numéro INAMI l'autorise "
+"(onglet **Secteurs**), puis régénérez l'eFact."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Billed window contradicts a recorded absence**"
+msgstr "**Fenêtre facturée en contradiction avec une absence enregistrée**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"The line claims days the recorded absences exclude (rejects **300545 / "
+"302240**)."
+msgstr ""
+"La ligne réclame des jours que les absences enregistrées excluent (rejets"
+" **300545 / 302240**)."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Correct the line (pencil, pre-filled from the absence) or fix the "
+"absence, then regenerate the message."
+msgstr ""
+"Corrigez la ligne (crayon, prérempli depuis l'absence) ou corrigez "
+"l'absence, puis régénérez le message."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"**Service not linked to a stay** *(warning)* / **No forfait code for this"
+" category in its sector**"
+msgstr ""
+"**Prestation non rattachée à un séjour** *(avertissement)* / **Aucun code"
+" de forfait pour cette catégorie dans son secteur**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Without a stay, or for a category its sector does not bill, the envoi "
+"would use another sector's pseudo-code."
+msgstr ""
+"Sans séjour, ou pour une catégorie que son secteur ne facture pas, "
+"l'envoi utiliserait le pseudo-code d'un autre secteur."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Link the service to the resident's stay; for the category, check the "
+"evaluation and agreement, then regenerate."
+msgstr ""
+"Rattachez la prestation au séjour de l'habitant ; pour la catégorie, "
+"vérifiez l'évaluation et l'accord, puis régénérez."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"**Credit note and re-invoice split across envois** / **Re-invoice without"
+" its credit note**"
+msgstr ""
+"**Note de crédit et refacturation séparées entre deux envois** / "
+"**Refacturation sans sa note de crédit**"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "The two halves of a correction must travel together."
+msgstr "Les deux moitiés d'une correction doivent voyager ensemble."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Release both halves for the same month, or take this one out until its "
+"partner is ready."
+msgstr ""
+"Libérez les deux moitiés pour le même mois, ou sortez celle-ci jusqu'à ce"
+" que l'autre soit prête."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Credit notes left out of this envoi** *(information)*"
+msgstr "**Notes de crédit écartées de cet envoi** *(information)*"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid ""
+"Some credit lines are not in the envoi; sending them would reject the "
+"whole file."
+msgstr ""
+"Certaines lignes de crédit ne sont pas dans l'envoi ; les envoyer ferait "
+"rejeter tout le fichier."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Nothing, unless the reason given is wrong."
+msgstr "Rien, sauf si le motif indiqué est faux."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "**Services excluded from eFact** *(information)*"
+msgstr "**Prestations exclues de l'eFact** *(information)*"
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Services taken out on purpose that will not be claimed again."
+msgstr "Des prestations sorties volontairement qui ne seront plus réclamées."
+
+#: ../../content/belgique/ehealth/efact.md:298
+msgid "Nothing, unless one was excluded by mistake."
+msgstr "Rien, sauf si l'une d'elles a été exclue par erreur."
+
+#: ../../content/belgique/ehealth/efact.md:338
+msgid ""
+"The wording above is the check's **Problem**; its **What to do** column "
+"on screen gives the exact action for your case."
+msgstr ""
+"Le libellé ci-dessus est le **Problème** du contrôle ; sa colonne **À "
+"faire** à l'écran donne l'action exacte pour votre cas."
+
+#: ../../content/belgique/ehealth/efact.md:341
+msgid "7. Insurability coverage and held services"
+msgstr "7\\. Couverture d'assurabilité et prestations retenues"
+
 #: ../../content/belgique/ehealth/efact.md:343
-msgid "The sending deadline was **abolished**, but send as soon as the month is billed: the insurer's payment deadline runs from the sending."
-msgstr "L'échéance d'envoi a été **supprimée**, mais envoyez dès que le mois est facturé : l'échéance de paiement de l'organisme assureur court à partir de l'envoi."
+msgid ""
+"Each batch carries an **MDA Coverage** badge — **OK**, **Partial (not "
+"insured)**, **Missing** or **Pending** — with a count of the residents "
+"that can actually be sent (*\"5/7 sendable\"*). The same indicator "
+"appears in the period's eHealth tab."
+msgstr ""
+"Chaque lot porte une pastille **Couverture MDA** — **OK**, **Partiel (non"
+" assurés)**, **Manquant** ou **En attente** — avec le nombre d'habitants "
+"réellement envoyables (*« 5/7 envoyables »*). Le même indicateur figure "
+"dans l'onglet eHealth de la période."
+
+#: ../../content/belgique/ehealth/efact.md:348
+msgid ""
+"The **Send** button stays hidden until coverage is **OK**. When part of "
+"the batch would make the envoi rejectable, you do not have to choose "
+"between delaying everyone and sending a file you know will be rejected:"
+msgstr ""
+"Le bouton **Envoyer** reste masqué tant que la couverture n'est pas "
+"**OK**. Quand une partie du lot rendrait l'envoi rejetable, vous n'avez "
+"pas à choisir entre retarder tout le monde et envoyer un fichier que vous"
+" savez rejeté :"
+
+#: ../../content/belgique/ehealth/efact.md:352
+msgid ""
+"**Hold back what blocks the envoi** — the main button as soon as a "
+"service blocks. It moves every service the insurer would reject (MDA "
+"answered *\"not insured\"*, or OA agreement still awaited) to the waiting"
+" list, each with the reason that will release it. The rest of the envoi "
+"can then be sent."
+msgstr ""
+"**Mettre en attente ce qui bloque l'envoi** — le bouton principal dès "
+"qu'une prestation bloque. Il place sur la liste d'attente chaque "
+"prestation que l'organisme assureur rejetterait (MDA ayant répondu *« non"
+" assuré »*, ou accord de l'OA toujours attendu), chacune avec le motif "
+"qui la libérera. Le reste de l'envoi peut alors partir."
+
+#: ../../content/belgique/ehealth/efact.md:356
+msgid ""
+"**Put non-insured on the waiting list** — the narrower gesture: only the "
+"services the MDA answered *\"not insured\"* for."
+msgstr ""
+"**Mettre les non assurés sur la liste d'attente** — le geste plus étroit "
+": seulement les prestations pour lesquelles la MDA a répondu *« non "
+"assuré »*."
+
+#: ../../content/belgique/ehealth/efact.md:358
+msgid ""
+"**Re-run MDA** (eHealth managers) — asks the insurers again for the "
+"residents that need it. The requests are queued and sent one at a time: a"
+" banner **Insurability refresh in progress** counts the residents still "
+"queued. Click **Refresh** to update it, then regenerate the message once "
+"the queue is empty."
+msgstr ""
+"**Refaire la MDA** (gestionnaires eHealth) — interroge à nouveau les "
+"organismes assureurs pour les habitants qui en ont besoin. Les demandes "
+"sont mises en file et envoyées une à une : un bandeau **Rafraîchissement "
+"de l'assurabilité en cours** compte les habitants encore en file. Cliquez"
+" sur **Actualiser** pour le mettre à jour, puis régénérez le message une "
+"fois la file vide."
+
+#: ../../content/belgique/ehealth/efact.md:364
+msgid ""
+"The held services leave with a later envoi, with their own dates, once "
+"the insurer has answered — see [Services on hold (eFact waiting list"
+")](efact-attente.md)."
+msgstr ""
+"Les prestations retenues partent avec un envoi ultérieur, avec leurs "
+"propres dates, une fois que l'organisme assureur a répondu — voir "
+"[Prestations en attente (liste d'attente eFact)](efact-attente.md)."
+
+#: ../../content/belgique/ehealth/efact.md:367
+msgid "Batches held before the waiting list"
+msgstr "Les lots retenus d'avant la liste d'attente"
+
+#: ../../content/belgique/ehealth/efact.md:370
+msgid ""
+"A batch held as a whole (state shown by the **Held batch** banner) dates "
+"from before the waiting list. **Release Held** puts it back into "
+"circulation once coverage is **OK**; the lines of a resident whose fund "
+"changed are rerouted to the batch of the right insurer. New generations "
+"no longer create held batches."
+msgstr ""
+"Un lot retenu en entier (état signalé par le bandeau **Envoi retenu**) "
+"date d'avant la liste d'attente. **Débloquer le batch** le remet en "
+"circulation une fois la couverture **OK** ; les lignes d'un habitant dont"
+" la mutuelle a changé sont réacheminées vers le lot du bon organisme "
+"assureur. Les nouvelles générations ne créent plus de lots retenus."
+
+#: ../../content/belgique/ehealth/efact.md:376
+msgid "8. Send and follow the responses"
+msgstr "8\\. Envoyer et suivre les réponses"
+
+#: ../../content/belgique/ehealth/efact.md:378
+msgid ""
+"Once a batch is **Ready** and its checks are clean, click **Send**. The "
+"**Send to OA** window asks when:"
+msgstr ""
+"Une fois un lot **Prêt** et ses contrôles propres, cliquez sur "
+"**Envoyer**. La fenêtre **Envoyer à l'OA** demande quand :"
+
+#: ../../content/belgique/ehealth/efact.md:381
+msgid "**Send now** — transmits at once."
+msgstr "**Envoyer maintenant** — transmet tout de suite."
+
+#: ../../content/belgique/ehealth/efact.md:382
+msgid ""
+"**Schedule the send** — puts the batch in the send queue with a **Do not "
+"send before** time. Several insurers only process during office hours: "
+"the batch then leaves on its own at the first run of the queue after that"
+" time (the queue runs every 2 minutes)."
+msgstr ""
+"**Programmer l'envoi** — place le lot dans la file d'envoi avec une heure"
+" **Ne pas envoyer avant**. Plusieurs organismes assureurs ne traitent "
+"qu'aux heures de bureau : le lot part alors seul au premier passage de la"
+" file après cette heure (la file tourne toutes les 2 minutes)."
+
+#: ../../content/belgique/ehealth/efact.md:387
+msgid ""
+"A queued batch shows **Cancel scheduled send** to take it out of the "
+"queue. The list's filters **In send queue** and **Scheduled for later** "
+"find them. To send several batches at once, select them in the **eFact "
+"Batches** list and click **Generate + send (batch)**: the message of each"
+" draft batch is generated, then the same window asks now or later. From "
+"the **eFact Cockpit**, **Send all** does the same for every batch still "
+"to send."
+msgstr ""
+"Un lot en file affiche **Annuler l'envoi programmé** pour le retirer de "
+"la file. Les filtres **En file d'envoi** et **Programmés pour plus tard**"
+" de la liste les retrouvent. Pour envoyer plusieurs lots d'un coup, "
+"sélectionnez-les dans la liste **Envois eFact** et cliquez sur **Générer "
+"+ envoyer (groupé)** : le message de chaque lot en brouillon est généré, "
+"puis la même fenêtre demande maintenant ou plus tard. Depuis le **Cockpit"
+" eFact**, **Tout envoyer** fait de même pour chaque lot encore à envoyer."
+
+#: ../../content/belgique/ehealth/efact.md:394
+msgid ""
+"On a **Draft** or **Ready** batch, **Refresh** (eHealth managers) re-"
+"syncs it with the current billing: residents who no longer belong to this"
+" insurer are removed, and the batch goes back to draft."
+msgstr ""
+"Sur un lot **Brouillon** ou **Prêt**, **Actualiser** (gestionnaires "
+"eHealth) le resynchronise avec la facturation actuelle : les habitants "
+"qui n'appartiennent plus à cet organisme assureur sont retirés, et le lot"
+" repasse en brouillon."
+
+#: ../../content/belgique/ehealth/efact.md:398
+msgid "The response cycle is automatic:"
+msgstr "Le cycle des réponses est automatique :"
+
+#: ../../content/belgique/ehealth/efact.md:400
+msgid ""
+"**Sent (platform)** — the file reached the MyCareNet / WalCareNet "
+"platform, not yet the insurer. **Transmitted (OA)** follows when the "
+"platform has delivered it."
+msgstr ""
+"**Envoyé (plateforme)** — le fichier a atteint la plateforme MyCareNet / "
+"WalCareNet, pas encore l'organisme assureur. **Transmis à l'OA** suit "
+"quand la plateforme l'a remis."
+
+#: ../../content/belgique/ehealth/efact.md:403
+msgid ""
+"**Acknowledgement of receipt (931000)** — **Acknowledged (OA)**: the OA "
+"confirms having **received** the batch and passed the first check. **This"
+" is normal: there is nothing to resend, wait for the settlement** (a few "
+"days)."
+msgstr ""
+"**Accusé de réception (931000)** — **Accusé reçu (OA)** : l'OA confirme "
+"avoir **reçu** le lot et passé le premier contrôle. **C'est normal : il "
+"n'y a rien à renvoyer, attendez le décompte** (quelques jours)."
+
+#: ../../content/belgique/ehealth/efact.md:406
+msgid ""
+"**Notification with warnings (920098)** or **global rejection (920099)** "
+"— where applicable: either the batch is accepted despite minor errors, or"
+" the whole batch is refused (**Rejected**, to fix and resend)."
+msgstr ""
+"**Notification avec avertissements (920098)** ou **rejet global "
+"(920099)** — le cas échéant : soit le lot est accepté malgré des erreurs "
+"mineures, soit l'ensemble du lot est refusé (**Rejeté**, à corriger et "
+"renvoyer)."
+
+#: ../../content/belgique/ehealth/efact.md:409
+msgid ""
+"**Settlement (920900)** — the final result: **accepted** and/or "
+"**rejected** amounts (**Settled** or **Partial Reject**). WideCare "
+"**reconciles** the responses and updates each batch (rejection code and "
+"reason). **Process Response** fetches the answers on demand."
+msgstr ""
+"**Décompte (920900)** — le résultat final : montants **acceptés** et/ou "
+"**rejetés** (**Décompté** ou **Rejet partiel**). WideCare **rapproche** "
+"les réponses et met à jour chaque lot (code et motif de rejet). **Traiter"
+" la réponse** va chercher les réponses à la demande."
+
+#: ../../content/belgique/ehealth/efact.md:414
+msgid "Handling a rejection"
+msgstr "Traiter un rejet"
+
+#: ../../content/belgique/ehealth/efact.md:416
+msgid ""
+"If the whole batch is **rejected**, the rejection **code** and **reason**"
+" tell you why (insurability, allowance, dates…). Fix the cause, then "
+"**Retransmit**: the same envoi is posted again, with the same mailing "
+"number. The **Resends** counter keeps track of retransmissions to avoid "
+"duplicates."
+msgstr ""
+"Si l'ensemble du lot est **rejeté**, le **code** et le **motif** de rejet"
+" vous indiquent pourquoi (assurabilité, forfait, dates…). Corrigez la "
+"cause, puis **Retransmettre** : le même envoi est reposté, avec le même "
+"numéro d'envoi. Le compteur **Renvois** assure le suivi des "
+"retransmissions pour éviter les doublons."
+
+#: ../../content/belgique/ehealth/efact.md:421
+msgid ""
+"If only some services are refused (**Partial Reject**), click **Put "
+"refused services on the waiting list**: correct them there, and the next "
+"envoi to that insurer claims them again. Details: [eFact rejections"
+"](efact-rejets.md)."
+msgstr ""
+"Si seules certaines prestations sont refusées (**Rejet partiel**), "
+"cliquez sur **Mettre les services refusés en attente** : corrigez-les là,"
+" et le prochain envoi vers cet organisme assureur les réclame à nouveau. "
+"Détails : [Rejets eFact](efact-rejets.md)."
+
+#: ../../content/belgique/ehealth/efact.md:426
+msgid "9. The eFact Cockpit"
+msgstr "9\\. Le cockpit eFact"
+
+#: ../../content/belgique/ehealth/efact.md:428
+msgid ""
+"From a period or a dashboard card, the **eFact Cockpit** offers a "
+"**steering view**: the state of all batches and sendings at a glance — "
+"transmitted, accepted, rejected, pending. It is the ideal screen to "
+"**follow a monthly campaign** and spot what is blocking."
+msgstr ""
+"Depuis une période ou une carte du tableau de bord, le **Cockpit eFact** "
+"offre une **vue de pilotage** : l'état de tous les lots et envois d'un "
+"coup d'œil — transmis, acceptés, rejetés, en attente. C'est l'écran idéal"
+" pour **suivre une campagne mensuelle** et repérer ce qui bloque."
+
+#: ../../content/belgique/ehealth/efact.md:433
+msgid "10. Credit notes and regularisations"
+msgstr "10\\. Notes de crédit et régularisations"
+
+#: ../../content/belgique/ehealth/efact.md:435
+msgid ""
+"When a resident **leaves** or **dies** during an already invoiced month, "
+"part of the accommodation or the allowance was **over-invoiced**. "
+"WideCare detects it and lists it in the period's **Corrections pending** "
+"banner:"
+msgstr ""
+"Lorsqu'un habitant **part** ou **décède** au cours d'un mois déjà "
+"facturé, une partie de l'hébergement ou du forfait a été **surfacturée**."
+" WideCare le détecte et le liste dans le bandeau **Corrections en "
+"attente** de la période :"
+
+#: ../../content/belgique/ehealth/efact.md:439
+msgid "on the resident side, **Refresh** raises the corrective document;"
+msgstr "côté habitant, **Actualiser** crée le document correctif ;"
+
+#: ../../content/belgique/ehealth/efact.md:440
+msgid ""
+"on the mutuality side, an eHealth manager clicks **Prepare the due credit"
+" notes**. The credit notes (with their corrected re-invoice) go to the "
+"waiting list: check the amounts, click **Ready for the next envoi**, and "
+"they leave with the next ordinary envoi. There is no separate corrective "
+"batch."
+msgstr ""
+"côté mutuelle, un gestionnaire eHealth clique sur **Préparer les notes de"
+" crédit dues**. Les notes de crédit (avec leur refacturation corrigée) "
+"vont sur la liste d'attente : vérifiez les montants, cliquez sur **Prêt "
+"pour l'envoi suivant**, et elles partent avec le prochain envoi "
+"ordinaire. Il n'y a pas de lot correctif séparé."
+
+#: ../../content/belgique/ehealth/efact.md:445
+msgid ""
+"Details: [Correcting an already-settled sending](efact-corrections.md) "
+"and [Services on hold (eFact waiting list)](efact-attente.md)."
+msgstr ""
+"Détails : [Corriger un envoi déjà décompté](efact-corrections.md) et "
+"[Prestations en attente (liste d'attente eFact)](efact-attente.md)."
+
+#: ../../content/belgique/ehealth/efact.md:448
+msgid "11. Where to find eFact"
+msgstr "11\\. Où trouver l'eFact"
+
+#: ../../content/belgique/ehealth/efact.md:450
+msgid "In the **eHealth** application:"
+msgstr "Dans l'application **eHealth** :"
+
+#: ../../content/belgique/ehealth/efact.md:452
+msgid ""
+"**eFact → To Handle → Cockpit** — the stacks of work: to send, awaiting "
+"the insurer, to correct, to reconcile."
+msgstr ""
+"**eFact → À traiter → Cockpit** — les piles de travail : à envoyer, en "
+"attente de l'organisme assureur, à corriger, à pointer."
+
+#: ../../content/belgique/ehealth/efact.md:454
+msgid ""
+"**eFact → To Handle → eFact Control** — every batch, grouped by approval "
+"and state: awaiting an answer, overdue, resent, regenerated but not "
+"transmitted."
+msgstr ""
+"**eFact → À traiter → Contrôle eFact** — tous les lots, groupés par "
+"agrément et par état : en attente de réponse, en retard, renvoyés, "
+"régénérés mais pas transmis."
+
+#: ../../content/belgique/ehealth/efact.md:456
+msgid ""
+"**eFact → To Handle → To invoice** — settled batches to book in the "
+"accounts."
+msgstr "**eFact → À traiter → À facturer** — les lots décomptés à comptabiliser."
+
+#: ../../content/belgique/ehealth/efact.md:457
+msgid "**eFact → To Handle → Services on hold** — the waiting list."
+msgstr "**eFact → À traiter → Prestations en attente** — la liste d'attente."
+
+#: ../../content/belgique/ehealth/efact.md:458
+msgid ""
+"**eFact → Batches and Settlements → eFact Batches**, **eFact Lines** and "
+"**eFact Settlements**."
+msgstr ""
+"**eFact → Envois et décomptes → Envois eFact**, **Lignes eFact** et "
+"**Décomptes eFact**."
+
+#: ../../content/belgique/ehealth/efact.md:460
+msgid ""
+"**Configuration → eFact Tools** (eHealth managers): **eFact Decoder** "
+"(reads an eFact file zone by zone), **eFact Queue** (the messages waiting"
+" in the insurers' mailbox) and **Recover eFact queue** (reads that "
+"mailbox again without removing anything from it)."
+msgstr ""
+"**Configuration → Outils eFact** (gestionnaires eHealth) : **Décodeur "
+"eFact** (lit un fichier eFact zone par zone), **File eFact** (les "
+"messages qui attendent dans la boîte des organismes assureurs) et "
+"**Récupérer la file eFact** (relit cette boîte sans rien en retirer)."
+
+#: ../../content/belgique/ehealth/efact.md:465
+msgid "Prerequisites"
+msgstr "Prérequis"
+
+#: ../../content/belgique/ehealth/efact.md:467
+msgid "To check before sending"
+msgstr "À vérifier avant d'envoyer"
+
+#: ../../content/belgique/ehealth/efact.md:469
+msgid "**Insurability (MDA)** requested for the period (**Check MDA**)."
+msgstr "**Assurabilité (MDA)** demandée pour la période (**Vérifier MDA**)."
+
+#: ../../content/belgique/ehealth/efact.md:470
+msgid "Correct **mutuality** on each resident."
+msgstr "**Mutuelle** correcte sur chaque habitant."
+
+#: ../../content/belgique/ehealth/efact.md:471
+msgid "A **Katz** assessment for every resident billed to a mutuality."
+msgstr "Une évaluation **Katz** pour chaque habitant facturé à une mutuelle."
+
+#: ../../content/belgique/ehealth/efact.md:472
+msgid "Active **eHealth certificate**."
+msgstr "**Certificat eHealth** actif."
+
+#: ../../content/belgique/ehealth/efact.md:475
+msgid "Key points to remember"
+msgstr "Points clés à retenir"
+
+#: ../../content/belgique/ehealth/efact.md:477
+msgid ""
+"The period always follows the order **Draft → Generated → Invoiced → "
+"Closed**."
+msgstr ""
+"La période suit toujours l'ordre **Brouillon → Générée → Facturée → "
+"Clôturée**."
+
+#: ../../content/belgique/ehealth/efact.md:478
+msgid "**Check before invoicing**: handle every self-check message."
+msgstr "**Vérifiez avant de facturer** : traitez chaque message d'autocontrôle."
+
+#: ../../content/belgique/ehealth/efact.md:479
+msgid ""
+"**Check MDA, then Generate eFact, then Create Invoices** — no third-party"
+" payment without valid insurability."
+msgstr ""
+"**Vérifier MDA, puis Générer eFact, puis Créer les factures** — pas de "
+"tiers payant sans assurabilité valide."
+
+#: ../../content/belgique/ehealth/efact.md:481
+msgid "**One eFact batch per union** of mutualities, not per mutuality."
+msgstr "**Un lot eFact par union** de mutuelles, pas par mutuelle."
+
+#: ../../content/belgique/ehealth/efact.md:482
+msgid ""
+"The sending deadline was **abolished**, but send as soon as the month is "
+"billed: the insurer's payment deadline runs from the sending."
+msgstr ""
+"L'échéance d'envoi a été **supprimée**, mais envoyez dès que le mois est "
+"facturé : l'échéance de paiement de l'organisme assureur court à partir "
+"de l'envoi."
+
+#: ../../content/belgique/ehealth/efact.md:484
+msgid ""
+"A **rejection** is fixed then **resent** — the Resends counter avoids "
+"duplicates."
+msgstr ""
+"Un **rejet** se corrige puis se **renvoie** — le compteur Renvois évite "
+"les doublons."
+
+#: ../../content/belgique/ehealth/efact.md:486
+msgid ""
+"**One envoi per month per insurer**: what cannot leave now waits on "
+"**Services on hold** and leaves with the next ordinary envoi."
+msgstr ""
+"**Un envoi par mois par organisme assureur** : ce qui ne peut pas partir "
+"maintenant attend sur **Prestations en attente** et part avec le prochain"
+" envoi ordinaire."
+
+#~ msgid ""
+#~ "After fixing the cause of the "
+#~ "rejection, use the Reintegration button: "
+#~ "it puts the affected lines back "
+#~ "into a new sending, without redoing "
+#~ "the whole period."
+#~ msgstr ""
+#~ "Après avoir corrigé la cause du "
+#~ "rejet, utilisez le bouton Réintégration "
+#~ ": il replace les lignes concernées "
+#~ "dans un nouvel envoi, sans refaire "
+#~ "toute la période."
+
+#~ msgid ""
+#~ "Part of the allowance was over-"
+#~ "invoiced. WideCare detects it during the"
+#~ " self-check and prepares the "
+#~ "corresponding credit note (or remainder), "
+#~ "on the resident side and, if "
+#~ "needed, on the mutuality side through"
+#~ " a corrective batch."
+#~ msgstr ""
+#~ "Une partie du forfait a été "
+#~ "surfacturée. WideCare le détecte lors de"
+#~ " l'autocontrôle et prépare la note de"
+#~ " crédit (ou le reliquat) correspondante,"
+#~ " côté habitant et, si nécessaire, "
+#~ "côté mutuelle via un lot correctif."
+
+#~ msgid ""
+#~ "Open the **Billing → Dashboard** "
+#~ "application. Each month is a card "
+#~ "summarising the essentials."
+#~ msgstr ""
+#~ "Ouvrez l'application **Facturation → Tableau"
+#~ " de bord**. Chaque mois est une "
+#~ "carte qui résume l'essentiel."
+
+#~ msgid "the batch **status** (Draft, sent, accepted, rejected…);"
+#~ msgstr "le **statut** du lot (Brouillon, envoyé, accepté, rejeté…) ;"
+
+#~ msgid "Run **Redo MDA** for that resident."
+#~ msgstr "Lancez **Refaire le MDA** pour cet habitant."
+
+#~ msgid ""
+#~ "**Split Non-Insured** keeps in the "
+#~ "batch only the residents with a "
+#~ "confirmed insured MDA, and moves all "
+#~ "the others — no MDA, *\"not "
+#~ "insured\"*, or MDA in error — into"
+#~ " a separate **held** batch. The clean"
+#~ " part can be sent at once."
+#~ msgstr ""
+#~ "**Scinder les non-assurés** ne garde "
+#~ "dans le lot que les habitants dont"
+#~ " le MDA confirme l'assurance, et "
+#~ "déplace tous les autres — sans "
+#~ "MDA, *« non assuré »*, ou MDA "
+#~ "en erreur — dans un lot **retenu**"
+#~ " distinct. La partie saine peut "
+#~ "partir tout de suite."
+
+#~ msgid ""
+#~ "The held batch waits. Re-run the"
+#~ " MDA on it, reintegrate the residents"
+#~ " who regain coverage, or bill them"
+#~ " directly."
+#~ msgstr ""
+#~ "Le lot retenu attend. Relancez-y le "
+#~ "MDA, réintégrez les habitants qui "
+#~ "retrouvent une couverture, ou facturez-"
+#~ "les directement."
+
+#~ msgid "**Release Held** puts it back into circulation once coverage is **OK**."
+#~ msgstr ""
+#~ "**Débloquer le batch** le remet en "
+#~ "circulation dès que la couverture est"
+#~ " **OK**."
+
+#~ msgid "Releasing is refused while coverage is not OK"
+#~ msgstr "La libération est refusée tant que la couverture n'est pas OK"
+
+#~ msgid ""
+#~ "**Release Held** refuses as long as "
+#~ "coverage is not **OK**, and tells "
+#~ "you the current state. Refresh the "
+#~ "insurability first — the whole point "
+#~ "of the held batch is that it "
+#~ "never leaves in a state the "
+#~ "insurer would reject."
+#~ msgstr ""
+#~ "**Débloquer le batch** refuse tant que"
+#~ " la couverture n'est pas **OK**, et"
+#~ " vous indique l'état courant. Rafraîchissez"
+#~ " d'abord l'assurabilité — tout l'intérêt"
+#~ " du lot retenu est qu'il ne "
+#~ "parte jamais dans un état que "
+#~ "l'organisme assureur rejetterait."
+
+#~ msgid ""
+#~ "On release, WideCare also handles the"
+#~ " case where an MDA has **changed "
+#~ "a resident's fund**: those lines are "
+#~ "rerouted to the batch of the "
+#~ "correct insurer — merged into an "
+#~ "existing one, or placed in a new"
+#~ " one, itself held if a batch "
+#~ "for that insurer is already in "
+#~ "flight."
+#~ msgstr ""
+#~ "À la libération, WideCare traite aussi"
+#~ " le cas où un MDA a **changé"
+#~ " la mutuelle d'un habitant** : ces"
+#~ " lignes sont réaiguillées vers le lot"
+#~ " du bon organisme assureur — "
+#~ "fusionnées dans un lot existant, ou "
+#~ "placées dans un nouveau, lui-même "
+#~ "retenu si un lot est déjà en "
+#~ "vol pour cet organisme."
+
+#~ msgid ""
+#~ "Once the batches are built, **send "
+#~ "them**: the transmission goes to the "
+#~ "insurance organisations through the eHealth"
+#~ " network."
+#~ msgstr ""
+#~ "Une fois les lots construits, "
+#~ "**envoyez-les** : la transmission part "
+#~ "vers les organismes assureurs via le "
+#~ "réseau eHealth."
+
+#~ msgid ""
+#~ "The **Reintegration** button lets you, "
+#~ "where applicable, reintegrate lines (for "
+#~ "example after correction) into a new "
+#~ "sending."
+#~ msgstr ""
+#~ "Le bouton **Réintégration** permet, le "
+#~ "cas échéant, de réintégrer des lignes"
+#~ " (par exemple après correction) dans "
+#~ "un nouvel envoi."
+

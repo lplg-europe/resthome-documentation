@@ -1,6 +1,6 @@
 ---
-modules: [resthome_split_billing]
-sectors: [mr]
+modules: [healthcare_split_billing]
+sectors: [mr, rs]
 ---
 
 # Split billing
@@ -57,6 +57,14 @@ CPAS that pays part of the resident's share is added here as a debtor. See
 [CPAS coverage](../belgique/cpas.md).
 :::
 
+:::{admonition} In serviced residences
+:class: rh-sector rh-sector-rs
+
+A serviced residence splits the same way: each month of the contract, and the
+month of entry invoiced ahead at the move-in, give a statement plus one invoice
+per debtor. See [Billing a residence](../residences-services/facturation.md).
+:::
+
 ## Two ways of splitting
 
 - **By percentage** — every debtor has a share; the total must be **exactly
@@ -74,8 +82,10 @@ debtor gets nothing.
 
 ## What's next
 
-- [Setting up a split](configuration.md) — the settings, the debtors, the admission.
-- [The documents produced](factures.md) — the statement, the invoices, the PDF.
+- [Setting up a split](configuration.md) — the settings, the debtors, the
+  admission, a debtor who stops paying.
+- [The documents produced](factures.md) — the statement, the invoices, the PDF,
+  the money given back.
 - [Invoice type](../facturation/type-de-facture.md) — changing to or from split
   billing during a stay, or for one month.
 - [Billing settings](../configuration/reglages-facturation.md) — turning split

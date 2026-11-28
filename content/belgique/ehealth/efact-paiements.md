@@ -18,13 +18,13 @@ How can I tell whether an eFact batch has been paid in WideCare?
 : Open the batch: the Payment group of its Info tab shows Paid, the payment reference and the amount. Under Account C, as soon as the settlement carries a real payment reference, WideCare marks the batch Paid automatically. For an overview, the eFact Cockpit gathers the settled batches not yet reconciled and the overdue OAs.
 
 What does it mean to "reconcile" a settlement?
-: Reconciling means confirming that the money announced by the settlement has actually been received. WideCare automatically matches each settlement to its batch; you confirm receipt by opening the settlement and clicking Mark Reconciled.
+: Reconciling means confirming that the money announced by the settlement has actually been received. WideCare automatically matches each settlement to its batch; you confirm receipt by opening the settlement and clicking Mark Reconciled. The Cockpit's To reconcile stack, however, follows the batch's Paid box: a batch leaves it on its own when the settlement carries a payment reference and a positive amount, or when a manager uses Mark paid.
 
 An insurer is late paying: can I claim late-payment interest?
 : Yes. Every sent batch is eligible: the former condition of sending by the 20th of the following month fell with that deadline, which was abolished. The OA must pay by the end of the 2nd month following submission; beyond that, WideCare calculates the late-payment interest (accepted amount × legal rate × days late / 365). The legal rate is set in the eHealth settings.
 
 The settlement shows both accepted AND rejected amounts: what should I do?
-: This is a partial rejection: the accepted part is paid, the rejected lines must be corrected and resent. WideCare automatically creates a remainder for the rejected lines and lists them in the Cockpit's Rejected lines list.
+: This is a partial rejection: the accepted part is paid, the refused services must be corrected. WideCare puts them back on the eFact waiting list (Services on hold) and lists them in the Cockpit's Rejected lines list; you correct them there, and the next sending to that insurer claims them again. On the batch, Put refused services on the waiting list closes it.
 
 Where can I see the list of all settlements and responses received from the OAs?
 : The eFact Cockpit offers the OA retrievals list: all retrieved messages (acknowledgements, settlements, rejections), filterable by OA, month and type, with XLSX export. The eFact Settlements list, in contrast, shows only the settlements (920900).
@@ -78,11 +78,20 @@ input from you:
 3. it marks each line **accepted** or **rejected**; an accepted lump sum is not
    repeated in the settlement, so **any line not mentioned is deemed accepted**
    (AViQ rule);
-4. it **updates the batch status**: **settled** (all accepted), **rejected**
-   (all rejected) or **partial_reject** (a mix, or a partial settlement awaiting
+4. it **updates the batch status**: **Settled** (all accepted), **Rejected**
+   (all rejected) or **Partial Reject** (a mix, or a partial settlement awaiting
    the rest);
-5. if lines are rejected, it **automatically prepares a remainder** to resubmit
-   them (see [eFact rejections](efact-rejets.md)).
+5. if lines are refused, it **puts the refused services back on the eFact
+   waiting list**, **Services on hold**. No second file is built, since an
+   insurer accepts one sending per month: you correct the services there and the
+   next sending to that insurer claims them again — see [eFact
+   rejections](efact-rejets.md) and [Electronic invoicing (eFact)](efact.md).
+
+On a **Partial Reject** batch, **Put refused services on the waiting list**
+confirms the hand-over and **closes** the batch: it then reads **Settled**, while
+its refused amount and its settlement stay on file. The button refuses while some
+lines still await a settlement — some insurers settle one sending in several
+parts.
 
 Under Account C, as soon as the settlement carries a **real payment reference**
 and a **positive accepted amount**, the batch is marked **Paid** automatically.
@@ -112,7 +121,8 @@ entered by hand) and follows three states:
 - The **Process** button appears only if a settlement has stayed in *Received*
   without processing — click it to allocate the lines.
 - The **Mark Reconciled** button confirms receipt of the payment once verified
-  on your bank statement.
+  on your bank statement. It changes the state of the settlement only: the batch
+  leaves the Cockpit's **To reconcile** stack when it is **Paid** (see below).
 
 The **Lines** tab details, line by line: no., resident, amount claimed,
 accepted, rejected, the **Accepted** checkbox, and — in case of refusal — the
@@ -140,9 +150,29 @@ On a batch ([eFact batches](efact.md)), once the batch has been sent, the
 :class: info
 
 Some OAs pay without a usable payment reference in the settlement. An eHealth
-manager can then enable **Marked Paid Manually** to attest to a payment
-received outside the flow.
+manager can then enable **Marked Paid Manually** on the batch, or select several
+batches in the list and click **Mark paid**, to attest to a payment received
+outside the flow. This is what takes them out of the **To reconcile** stack.
 :::
+
+### What the whole invoice still owes
+
+A batch is often one link of a chain: the original, a resend, a correction. The
+**Amounts** group adds up the **whole thread**, so a resend shows what its invoice
+still owes, not only its own slice:
+
+- **Billed (thread)** — what was claimed from the OA for this invoice;
+- **Collected (thread)** — what the settlements paid;
+- **Outstanding (thread)** — what is still expected.
+
+Sometimes the balance will never come in because it was **never owed** — days
+billed before a hospitalisation or a leave was recorded, typically. Click **This
+balance is not due — write it off**: the assistant shows what was **Claimed from
+the OA**, what was **Collected** and what is **Still to recover**. Enter the
+**Amount not due** and a **Reason**, then click **Write off**. Nothing sent to the
+OA is cancelled: the thread simply stops reporting a debt that does not exist, and
+the batch shows the amount **Written off (not due)** with its **Write-off
+reason**.
 
 A **Status** box shows in a badge what the batch is waiting for: *Awaiting OA
 response*, *Awaiting settlement (920900)*, *Complete* or *Rejected*. When a
@@ -158,7 +188,8 @@ A third-party-payer claim travels over the health network and **posts nothing in
 your books**. Without a deliberate step, the entire insurer revenue stream would
 be invisible to accounting.
 
-On a **settled** or **closed** batch, **Create Accounting Document** books it as
+On a **Settled** or **Closed** batch — and on the accepted part of a **Partial
+Reject** or **Reliquat created** batch — **Create Accounting Document** books it as
 a customer invoice towards the insurer, in the INAMI journal. The services of the
 sending are carried over **grouped by resident**, each with its own income
 account.
@@ -166,16 +197,16 @@ account.
 :::{admonition} Only once the insurer has settled
 :class: important
 
-The button appears only from **settled** onwards, and that is the point: before
-the settlement the amount is not final. WideCare books **what the insurer
+The button appears only once the insurer has answered with a settlement, and
+that is the point: before the settlement the amount is not final. WideCare books **what the insurer
 actually accepted**, line by line — a service accepted for less than claimed is
 booked at the accepted amount, and one ventilated down to zero is not booked at
 all.
 :::
 
-A [credit note](efact-corrections.md) works the same way with the signs
-reversed: since it gives money back to the insurer, it is booked as a **refund**
-rather than an invoice.
+A [credit note](efact-corrections.md) leaves inside an ordinary sending and
+lowers what that sending books. A sending whose total gives money back to the
+insurer is booked as a **refund** rather than an invoice.
 
 Once created, the document is reachable from the batch, and the batch from the
 document — so an accountant looking at a line in the INAMI journal can trace it
@@ -194,14 +225,32 @@ rather than creating an empty document.
 
 Menu **eHealth → eFact → To Handle → Cockpit** (also accessible from a period or a
 dashboard card). The Cockpit organizes all the work into **action stacks**,
-with a counter and a button per stack. Three stacks answer the payment question
-directly.
+each with an amount, a counter and its buttons:
+
+- **To send** — **Send all** (eHealth managers) builds the file of every sending
+  still to send and transmits them; a sending whose pre-send checks fail stays
+  behind, and the report says how many;
+- **Awaiting OA** — **Fetch responses** and, when some answers are late, **View
+  overdue**;
+- **To correct** — the sendings to correct and resend;
+- **To reconcile** and **OA payments overdue** — see below;
+- **Settlements received** — the money collected: **View settlements** opens the
+  settlements, **Where is the money** the tables by period and by OA.
+
+Above the stacks, buttons open the **Rejected lines**, the sendings **Held
+(MDA)**, the **Send errors**, the **Stub sends** (simulated sendings, when there
+are any), the **Services on hold** and the **OA retrievals**.
+
+Three stacks answer the payment question directly.
 
 ![eFact Cockpit with the action stacks (To send, Awaiting OA, To correct, To reconcile, OA payments overdue) and the "Rejects by cause" table](../../assets/screenshots/ehealth/11-efact-cockpit.webp)
 
-- **To reconcile** — the batches **settled but whose payment is not yet
-  confirmed**. The total expected amount is shown; the **Reconcile payments**
-  button opens the list to reconcile them one by one.
+- **To reconcile** — the batches with an **accepted amount** whose **Paid** box
+  is not ticked yet (settled, closed, or the accepted part of a partial reject).
+  The total expected amount is shown; the **Reconcile payments** button opens the
+  list. A batch leaves this stack when it becomes **Paid**: on its own when the
+  settlement carries a real payment reference and a positive amount, otherwise
+  with **Mark paid**.
 - **OA payments overdue** — the batches **accepted but still unpaid** whose
   **OA payment deadline has passed**. See chasing below.
 - **Rejected lines** — the **worklist** of rejected lines still to be resent
@@ -219,8 +268,8 @@ Two markers round out the picture:
 :class: tip
 
 If batches stay pending, the **Fetch responses** button queries the OA platform
-and updates the statuses. Responses also arrive automatically, but this button
-forces an immediate check.
+and updates the statuses. WideCare also fetches the responses on its own **every
+8 hours**; this button forces an immediate check.
 :::
 
 ## 6. Chasing an overdue OA
@@ -230,8 +279,9 @@ The **OA payments overdue** stack lists the batches **accepted** by the OA but
 OA)** button opens these batches **grouped by insurer**: you immediately see
 **who to chase** and **for how much** (the accepted total is summed per OA).
 
-To write to the OA, the **Contact OA** button (present on each batch) prepares
-contact with the right billing correspondent.
+To write to the OA, open the batch and click **Contact OA** in the message bar at
+the bottom of the form, next to **Log note**: it prepares an e-mail to the right
+billing correspondent.
 
 ## 7. Late-payment interest (moratory interest)
 
@@ -264,11 +314,14 @@ This is a value **specific to your establishment / to the current year**.
 - The **acknowledgement (931000)** pays nothing; only the **settlement
   (920900)** tells you what is actually paid.
 - WideCare **reconciles the settlement automatically**: lines allocated, batch
-  status updated, remainder created for the rejections.
+  status updated, refused services put back on the waiting list.
 - Under **Account C**, a settlement with a real payment reference marks the
   batch **Paid** automatically (the payment date may stay empty).
 - **Reconciling** a settlement (**Mark Reconciled**) means confirming the money
-  received; the Cockpit gathers the **To reconcile** and the **OAs to chase**.
+  received; the Cockpit's **To reconcile** stack follows the batch's **Paid**
+  box, and the **OAs to chase** sit next to it.
+- A balance that was never owed is closed with **This balance is not due — write
+  it off**.
 - **Late-payment interest** is only calculated after entering the **legal rate**
   in the eHealth settings.
 

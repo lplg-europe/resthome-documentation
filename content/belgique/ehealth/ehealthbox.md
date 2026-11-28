@@ -17,7 +17,7 @@ Who can open the home's eHealthBox in WideCare?
 : The users of the eHealthBox group, which the head nurse and the eHealth manager hold by default. The menus that read another box or list every message are reserved to the eHealth managers.
 
 How often does WideCare fetch new messages?
-: Every 10 minutes. A new message raises a notification in the Odoo bell of every user of the mailbox.
+: Every 10 minutes in the background. While the mailbox is open on screen, every minute, and 10 seconds after you send a message. A new message raises a notification in the Odoo bell of every user of the mailbox.
 
 Can I link a message to a resident?
 : Yes. When you write a message, pick the **Resident** it concerns: the message shows it, and opens the resident in one click.
@@ -50,7 +50,9 @@ Open **eHealth → eHealthBox → Mailbox**. The screen has the usual folders:
 - **Drafts** — the messages started and not sent;
 - **Deleted** — the messages removed from the other folders.
 
-WideCare fetches new messages **every 10 minutes**. Each new message raises a
+WideCare fetches new messages **every 10 minutes** in the background. While the
+mailbox is open on screen, it reads the box **every minute**, and **10 seconds**
+after you send a message — no need to click **Fetch**. Each new message raises a
 notification in the **Odoo bell** of every user of the mailbox, so nobody has to
 watch the folder.
 
@@ -72,6 +74,20 @@ From an open message you can:
 The message shows the **Resident** it concerns, when the sender named one, and
 whether it is **Encrypted end to end**. **Metadata** shows the technical details
 the sender attached, when you need them.
+
+## Deleting several messages
+
+Each row of the list has a checkbox (except in **Deleted**), and the box at the
+top of the list ticks them all (**Select all**).
+
+- **Shift + click** a checkbox to tick or untick every message up to that one.
+- **Ctrl** or **Shift** + **↑ ↓** extends or shrinks the selection from the
+  keyboard.
+
+The head of the list then reads **N selected**, with **Delete** and **Unselect**.
+Before deleting, one confirmation says what happens to each kind of message:
+received messages leave the box on the platform for good and stay readable under
+**Deleted**, drafts are deleted for good, and sent messages are put away.
 
 ## Writing a message
 
@@ -119,7 +135,8 @@ Two more menus help when something looks wrong:
 ## Key points to remember
 
 - **eHealth → eHealthBox → Mailbox** opens the home's secure mailbox.
-- New messages arrive every **10 minutes** and ring the Odoo bell.
+- New messages arrive every **10 minutes** — every minute while the mailbox is
+  open — and ring the Odoo bell.
 - Link a message to its **Resident**; tick **Encrypted** for health data.
 - The **Receipts** say when a message was delivered, listed and read.
 

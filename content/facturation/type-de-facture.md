@@ -1,5 +1,5 @@
 ---
-modules: [healthcare_accommodation_billing, resthome_split_billing]
+modules: [healthcare_accommodation_billing, healthcare_split_billing]
 sectors: [mr, csj]
 ---
 
@@ -21,6 +21,9 @@ What happens when I change the invoice type of a resident who is already staying
 
 Can I change the invoice type for one month only?
 : Yes. Open the month's billing period, click the resident in the Residents tab and choose an Invoice Type (this period). It applies to that month only.
+
+Who receives the resident's invoice?
+: The stay's Invoice Address when it is filled in, otherwise the resident's Billing Contact, otherwise the resident. The Default Payer field does not change the recipient.
 
 Why is a resident's row yellow in the billing period?
 : Their invoice type for the month changed after the billing lines were built. Open the row and click Apply the Invoice Type: until then, WideCare refuses to create or post their invoices.
@@ -60,16 +63,46 @@ is hidden: there is no room to bill ahead.
 The type can also be chosen in the [admission wizard](../admissions/admettre.md),
 which writes it back to the resident.
 
+### Who receives the invoice
+
+The invoice goes to, in this order:
+
+1. the **Invoice Address** of the stay, when it is filled in;
+2. otherwise the **Billing Contact** of the resident — on the contact form,
+   **Invoicing** tab, **Default Payer** group;
+3. otherwise the resident.
+
+The **Default Payer** field next to it does not change who receives the
+invoice: fill in the **Billing Contact**.
+
 ### The first invoice of an admission
 
 For a resident billed in advance, the month of admission cannot wait for the
 next billing period. When the stay is **confirmed** or **started**, WideCare
 creates the **first accommodation invoice** on its own: from the admission date
-to the end of the month.
+to the end of the month. A **readmission** after a real departure gets one
+too; a transfer or a room change continues a stay already billed, and does
+not.
+
+The invoice line is written in the language of the person who receives the
+invoice, not in the language of the user who confirms the stay.
+
+No first invoice is created for an admission dated before the first billing
+period of the house: that month was billed before WideCare.
 
 If it cannot be created (no resident journal set, room without a price…), a
 notification says why, and the same message is written on the stay. Fix the
 cause, then click **Create First Invoice** on the stay.
+
+:::{admonition} Room changed after the first invoice was posted
+:class: note
+
+A posted invoice is never rewritten. When a room change re-prices the month of
+admission after the first invoice was posted, WideCare drafts the difference:
+an additional invoice when the new room costs more, a credit note when it costs
+less. The **Adjustments** smart button on the first invoice opens it. Review
+and post it. A further room change updates the same draft.
+:::
 
 ## Change the invoice type during a stay
 
