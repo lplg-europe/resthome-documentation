@@ -5,10 +5,11 @@
 {% block extrahead %}
   {{ metatags }}
   <style>
-    .lplg-support-fab{position:fixed;right:1.1rem;bottom:1.1rem;z-index:8;display:inline-flex;align-items:center;gap:.4rem;padding:.55rem .95rem;border-radius:2rem;background:#0F43FF;color:#fff !important;font-weight:600;font-size:.72rem;letter-spacing:.02em;box-shadow:0 3px 10px rgba(0,0,0,.28);text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
-    .lplg-support-fab:hover{transform:translateY(-2px);box-shadow:0 5px 16px rgba(0,0,0,.34)}
+    .lplg-support-fab{position:fixed;right:1.1rem;bottom:1.1rem;z-index:8;display:inline-flex;align-items:center;gap:.45rem;padding:.6rem 1.1rem;border-radius:12px;background:#0F43FF;color:#fff !important;font-family:Karla,"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:.74rem;box-shadow:0 0 0 3px #fff;text-decoration:none;transition:background-color .15s ease}
+    .lplg-support-fab:hover{background:#1F70FC}
     .lplg-support-fab svg{width:1.05rem;height:1.05rem;fill:currentColor;flex:0 0 auto}
-    @media (max-width:44.9375em){.lplg-support-fab span{display:none}.lplg-support-fab{padding:.6rem;border-radius:50%}}
+    [data-md-color-scheme="slate"] .lplg-support-fab{box-shadow:0 0 0 3px #0a1430}
+    @media (max-width:44.9375em){.lplg-support-fab span{display:none}.lplg-support-fab{padding:.65rem}}
     @media print{.lplg-support-fab{display:none}}
   </style>
   {{ super() }}
@@ -27,26 +28,19 @@
       var h = document.querySelector(".md-header__inner");
       if (!h) return;
       var gh = h.querySelector(".md-header__source");
-      // Fil « [WideCare] › [suite ▾] › [pays ▾] » à la place du titre du site :
-      // WideCare est l'écosystème, la suite est le métier de CE site (un site
-      // par suite), le pays filtre la navigation.
+      // Fil « [logo WideCare] › [suite ▾] › [pays ▾] » : WideCare est
+      // l'écosystème (le logo SVG de la charte, jamais le nom retapé), la suite
+      // est le métier de CE site, le pays filtre la navigation. Le logo mène
+      // au portail ; les menus viennent de _static/rh-country.js.
       var suite = document.getElementById("rh-sector");
-      var topic = h.querySelector(".md-header__title .md-header__topic .md-ellipsis");
-      if (suite && topic && !topic.querySelector(".rh-brand")) {
-        // « WideCare » mène au portail ; la suite et le pays sont des menus
-        // (_static/rh-country.js), placés juste après.
-        topic.innerHTML = "<a class='rh-brand' href='" + suite.getAttribute("data-portal") +
-          "'>WideCare</a>";
-        // Les titres du thème sont en position absolue (bascule vers le titre
-        // de la page au défilement) : le bloc n'a pas de largeur propre. On lui
-        // donne celle du fil, pour que le sélecteur de pays le suive.
-        var box = h.querySelector(".md-header__title");
-        var fit = function () {
-          box.style.width = "";
-          box.style.width = Math.ceil(topic.scrollWidth + 12) + "px";
-        };
-        fit();
-        window.addEventListener("resize", fit);
+      var logo = h.querySelector(".md-logo");
+      if (suite && logo && suite.getAttribute("data-portal")) {
+        logo.setAttribute("href", suite.getAttribute("data-portal"));
+      }
+      if (logo) {
+        logo.setAttribute("aria-label", "WideCare");
+        var img = logo.querySelector("img");
+        if (img) { img.setAttribute("alt", "WideCare"); }
       }
       // Lien vers le site vitrine widecare.eu.
       if (!h.querySelector(".lplg-site-link")) {

@@ -1,104 +1,187 @@
 /* ============================================================================
-   Documentation Resthome — thème « docs » aux couleurs LPLG.
-   Base : Material for MkDocs. Couleurs ADAPTATIVES clair + sombre.
-     bleu #0F43FF · fond clair #FBFCFF · titres Roboto Slab · corps Inter
+   Documentation WideCare — thème « docs » aux couleurs du WideCare Design System
+   (charte v1.1, section « Site »).
+   Base : sphinx-immaterial (Material for MkDocs). Clair + sombre.
+     navy #0B1F4D · bleu #0F43FF · bleu-clair #1F70FC · cyan #16C5D4 (accent rare)
+     encre #1B2733 · gris-texte #4A5568 · fond-page #F4F8FF · bordure #DBE6FB
+     titres Outfit 600 · texte Karla · étiquettes Space Grotesk capitales
+   À ne pas faire (charte) : dégradé, jaune #FBBC05, orange des statuts,
+   ombres sur les cartes et boutons, « WideCare » retapé au lieu du logo SVG.
    ============================================================================ */
 
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Slab:wght@500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Space+Grotesk:wght@500&family=Karla:wght@400;700&display=swap");
 
 /* ---------- Palette & polices ---------- */
 :root {
-  --md-primary-fg-color:        #0F43FF;
-  --md-primary-fg-color--light: #4f74ff;
-  --md-primary-fg-color--dark:  #0a34cc;
+  --wc-navy:        #0B1F4D;
+  --wc-bleu:        #0F43FF;
+  --wc-bleu-clair:  #1F70FC;
+  --wc-cyan:        #16C5D4;
+  --wc-encre:       #1B2733;
+  --wc-gris-texte:  #4A5568;
+  --wc-fond-page:   #F4F8FF;
+  --wc-bordure:     #DBE6FB;
+  --wc-vert-fond:   #E6F7EE;
+  --wc-vert:        #137A43;
+  --wc-display: "Outfit", "Helvetica Neue", Arial, sans-serif;
+  --wc-label:   "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+
+  --md-primary-fg-color:        var(--wc-bleu);
+  --md-primary-fg-color--light: var(--wc-bleu-clair);
+  --md-primary-fg-color--dark:  var(--wc-navy);
   --md-primary-bg-color:        #ffffff;
   --md-primary-bg-color--light: #ffffffcc;
-  --md-accent-fg-color:         #0F43FF;
-  --md-accent-fg-color--transparent: #0f43ff1a;
-  --md-typeset-a-color:         #0F43FF;
+  --md-accent-fg-color:         var(--wc-bleu);
+  --md-accent-fg-color--transparent: #0f43ff14;
+  --md-typeset-a-color:         var(--wc-bleu);
 
-  --md-text-font:    "Inter";
-  --md-heading-font: "Inter";
-  --lplg-slab-font:  "Roboto Slab";
+  --md-text-font:    "Karla";
+  --md-heading-font: "Outfit";
 
-  --lplg-blue:   #0F43FF;
-  --lplg-blue-2: #d8dffd;
-  --lplg-border: #e6e9f2;
+  /* Noms de travail des règles plus bas (adaptés au mode sombre). */
+  --lplg-blue:   var(--wc-bleu);
+  --lplg-blue-2: var(--wc-fond-page);
+  --lplg-border: var(--wc-bordure);
+  --wc-heading:  var(--wc-navy);
+  --wc-link:     var(--wc-encre);
+  --wc-hover-bg: var(--wc-fond-page);
 }
-[data-md-color-scheme="default"] { --md-default-bg-color: #FBFCFF; }
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #ffffff;
+  --md-default-fg-color: var(--wc-encre);
+  --md-default-fg-color--light: var(--wc-gris-texte);
+  --md-typeset-color: var(--wc-gris-texte);
+  --md-footer-bg-color: var(--wc-fond-page);
+  --md-footer-bg-color--dark: var(--wc-fond-page);
+  --md-footer-fg-color: var(--wc-navy);
+  --md-footer-fg-color--light: var(--wc-gris-texte);
+  --md-footer-fg-color--lighter: var(--wc-gris-texte);
+}
 
-/* Mode sombre : bleus plus clairs + bordures sombres. */
+/* Mode sombre : la charte n'a qu'un thème clair ; le sombre part du navy. */
 [data-md-color-scheme="slate"] {
-  --md-primary-fg-color:  #4f74ff;
-  --md-accent-fg-color:   #6f8dff;
-  --md-accent-fg-color--transparent: #6f8dff26;
-  --md-typeset-a-color:   #8aa2ff;
-  --lplg-border: #2b3a4a;
+  --md-default-bg-color:  #0a1430;
+  --md-primary-fg-color:  #5b84ff;
+  --md-accent-fg-color:   #7f9fff;
+  --md-accent-fg-color--transparent: #7f9fff26;
+  --md-typeset-a-color:   #8fb0ff;
+  --md-footer-bg-color:   #071027;
+  --md-footer-bg-color--dark: #071027;
+  --lplg-blue:   #3b63ff;
+  --lplg-blue-2: #13224a;
+  --lplg-border: #22355f;
+  --wc-heading:  #eef2fb;
+  --wc-link:     #c4cde0;
+  --wc-hover-bg: #13224a;
 }
 
 /* ---------- Typographie ---------- */
-.md-typeset { font-size: 0.78rem; line-height: 1.65; }
+body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, sans-serif; }
+.md-typeset { font-size: 0.8rem; line-height: 1.6; }
 .md-typeset p { margin: 0.7em 0 0.9em; }
 
-/* Titres en Roboto Slab — couleur héritée du thème (clair/sombre). */
+/* Titres : Outfit SemiBold navy, interlettrage −0,01 em. */
 .md-typeset h1,
 .md-typeset h2,
 .md-typeset h3,
 .md-typeset h4 {
-  font-family: var(--lplg-slab-font), Georgia, "Times New Roman", serif;
+  font-family: var(--wc-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--wc-heading);
 }
-.md-typeset h1 {
-  color: var(--md-default-fg-color);
-  font-weight: 700;
-  letter-spacing: -0.005em;
-  margin-bottom: 0.7em;
+.md-typeset h1 { font-size: 2em; line-height: 1.15; margin-bottom: 0.9em; }
+/* La barre cyan de 44 × 4 px de la charte, sous le titre de page : la seule
+   touche de cyan de la page. */
+.md-typeset h1::after {
+  content: ""; display: block; width: 44px; height: 4px; border-radius: 2px;
+  background: var(--wc-cyan); margin-top: 0.55em;
 }
 .md-typeset h2 {
-  color: var(--md-default-fg-color);
-  font-weight: 600;
-  padding-bottom: 0.28em;
+  padding-bottom: 0.3em;
   border-bottom: 1px solid var(--lplg-border);
   margin-top: 2.2em;
 }
-.md-typeset h3 { color: var(--md-default-fg-color); font-weight: 700; margin-top: 1.6em; }
+.md-typeset h3 { margin-top: 1.6em; }
+.md-typeset h5, .md-typeset h6 {
+  font-family: var(--wc-label); font-weight: 500; text-transform: uppercase;
+  letter-spacing: 0.14em; color: var(--wc-bleu);
+}
+.md-typeset a { text-underline-offset: 0.15em; }
+.md-typeset code { border-radius: 6px; }
 
-/* ---------- Encadrés (admonitions) ---------- */
+/* ---------- Encadrés (admonitions) ----------
+   Filet complet et arrondi 14 px, comme les volets de la charte ; jamais de
+   gros filet à gauche. Note = fond-page ; astuce = vert « Disponible » ;
+   attention = filet navy ; danger = rouge (à traiter maintenant). */
 .md-typeset .admonition,
 .md-typeset details {
   border: 1px solid var(--lplg-border);
-  border-left-width: 4px;
-  border-radius: 6px;
+  border-radius: 14px;
   box-shadow: none;
-  font-size: 0.75rem;
+  font-size: 0.78rem;
+  background: #ffffff;
 }
 .md-typeset .admonition-title,
-.md-typeset summary { font-weight: 700; background-color: transparent; }
+.md-typeset summary {
+  font-family: var(--wc-display); font-weight: 600;
+  color: var(--wc-heading); background-color: transparent;
+}
+/* Le thème teinte le titre de chaque type (orange pour « warning »…) avec un
+   sélecteur plus fort : on le neutralise, la couleur est portée par l'encadré. */
+.md-typeset .admonition > .admonition-title,
+.md-typeset details > summary { background-color: transparent; }
+.md-typeset .admonition-title::before,
+.md-typeset summary::before { background-color: var(--wc-bleu); }
 .md-typeset .admonition.note,
-.md-typeset details.note { border-left-color: var(--lplg-blue); background: #f2f5ff; }
-.md-typeset .note > .admonition-title::before { background-color: var(--lplg-blue); }
+.md-typeset details.note,
+.md-typeset .admonition.info,
+.md-typeset details.info,
+.md-typeset .admonition.seealso { border-color: var(--lplg-border); background: var(--wc-fond-page); }
 .md-typeset .admonition.tip,
-.md-typeset details.tip { border-left-color: #00a67d; background: #eefaf5; }
-.md-typeset .tip > .admonition-title::before { background-color: #00a67d; }
+.md-typeset details.tip,
+.md-typeset .admonition.hint,
+.md-typeset .admonition.success { border-color: #bfe6cf; background: var(--wc-vert-fond); }
+.md-typeset .tip > .admonition-title::before,
+.md-typeset .hint > .admonition-title::before,
+.md-typeset .success > .admonition-title::before { background-color: var(--wc-vert); }
 .md-typeset .admonition.warning,
-.md-typeset details.warning { border-left-color: #e8871e; background: #fff6ea; }
-.md-typeset .warning > .admonition-title::before { background-color: #e8871e; }
+.md-typeset details.warning,
+.md-typeset .admonition.important,
+.md-typeset .admonition.caution,
+.md-typeset .admonition.attention { border: 1.5px solid var(--wc-navy); background: #ffffff; }
+.md-typeset .warning > .admonition-title::before,
+.md-typeset .important > .admonition-title::before,
+.md-typeset .caution > .admonition-title::before,
+.md-typeset .attention > .admonition-title::before { background-color: var(--wc-navy); }
+.md-typeset .admonition.danger,
+.md-typeset .admonition.error { border-color: #f1c4c0; background: #fdf1f0; }
+.md-typeset .danger > .admonition-title::before,
+.md-typeset .error > .admonition-title::before { background-color: #b42318; }
 /* Fonds d'encadrés en mode sombre. */
+[data-md-color-scheme="slate"] .md-typeset .admonition,
+[data-md-color-scheme="slate"] .md-typeset details { background: #0e1a3a; }
 [data-md-color-scheme="slate"] .md-typeset .admonition.note,
-[data-md-color-scheme="slate"] .md-typeset details.note { background: #16203a; }
+[data-md-color-scheme="slate"] .md-typeset details.note,
+[data-md-color-scheme="slate"] .md-typeset .admonition.info { background: #13224a; }
 [data-md-color-scheme="slate"] .md-typeset .admonition.tip,
-[data-md-color-scheme="slate"] .md-typeset details.tip { background: #10261f; }
+[data-md-color-scheme="slate"] .md-typeset details.tip,
+[data-md-color-scheme="slate"] .md-typeset .admonition.hint { background: #0f2a20; border-color: #1f4a37; }
 [data-md-color-scheme="slate"] .md-typeset .admonition.warning,
-[data-md-color-scheme="slate"] .md-typeset details.warning { background: #2a2113; }
+[data-md-color-scheme="slate"] .md-typeset details.warning,
+[data-md-color-scheme="slate"] .md-typeset .admonition.important { border-color: #8fb0ff; }
+[data-md-color-scheme="slate"] .md-typeset .warning > .admonition-title::before,
+[data-md-color-scheme="slate"] .md-typeset .important > .admonition-title::before { background-color: #8fb0ff; }
 
 /* ---------- Images / captures encadrées ---------- */
 .md-typeset img:not(.twemoji):not(.emojione):not([src$=".svg"]) {
   max-width: 100%;
   border: 1px solid var(--lplg-border);
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(27, 39, 51, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(11, 31, 77, 0.06), 0 10px 30px rgba(11, 31, 77, 0.08);
   margin: 0.6em 0;
 }
-.md-typeset figure > figcaption { font-size: 0.72rem; opacity: 0.75; margin-top: 0.4em; }
+.md-typeset figure > figcaption { font-size: 0.72rem; color: var(--md-default-fg-color--light); margin-top: 0.4em; }
 /* Captures de l'app Soins : un écran de téléphone, affiché à sa taille de
    téléphone — étiré sur la largeur du texte, il devient une colonne géante.
    Ciblées par le NOM de fichier (phone-…) : Sphinx copie les images dans
@@ -116,50 +199,73 @@
 /* ---------- Tableaux ---------- */
 .md-typeset table:not([class]) {
   border: 1px solid var(--lplg-border);
-  border-radius: 8px;
+  border-radius: 12px;
   overflow: hidden;
-  font-size: 0.74rem;
+  font-size: 0.76rem;
+  box-shadow: none;
 }
 .md-typeset table:not([class]) th {
-  background: var(--md-accent-fg-color--transparent);
+  background: var(--lplg-blue-2);
+  color: var(--wc-heading);
   font-weight: 700;
 }
+.md-typeset table:not([class]) td { border-top-color: var(--lplg-border); }
 
-/* ---------- En-tête CLAIR (LPLG) ---------- */
+/* ---------- En-tête CLAIR ---------- */
 .md-header {
   background: #ffffff;
-  color: #1b2733;
+  color: var(--wc-navy);
   border-bottom: 1px solid var(--lplg-border);
-  box-shadow: 0 1px 4px rgba(27, 39, 51, 0.05);
+  box-shadow: none;
 }
+.md-header--shadow { box-shadow: none; }
 [data-md-color-scheme="slate"] .md-header {
-  background: #0d1522;
-  color: #eef2f7;
-  border-bottom-color: #223247;
+  background: var(--wc-navy);
+  color: #eef2fb;
+  border-bottom-color: #22355f;
 }
-/* Logo = icône de l'app WideCare (carré arrondi, cœur et pouls), telle quelle :
-   pas de bulle autour, elle porte déjà son fond bleu. */
+/* Logo : le logo horizontal SVG de la charte (symbole + « WideCare »), jamais
+   le nom retapé. Positif sur l'en-tête blanc, blanc sur l'en-tête navy du
+   mode sombre. Hauteur 1,6 rem (1,4 rem sur téléphone), comme sur widecare.eu. */
 .md-header__button.md-logo {
-  margin: 0 0.1rem 0 0.45rem;
-  padding: 0;
-  width: 1.85rem;
-  height: 1.85rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: inline-flex; align-items: center;
+  margin: 0 0.6rem 0 0.45rem; padding: 0;
+  width: auto; height: 1.6rem;
 }
 .md-header__button.md-logo img,
-.md-header__button.md-logo svg { width: 1.85rem; height: 1.85rem; border-radius: 22%; }
-.md-header__title { margin-left: 0.4rem; font-size: 1rem; color: inherit; }
-.md-header__topic .md-ellipsis { font-weight: 700; letter-spacing: -0.01em; }
+.md-header__button.md-logo svg { display: block; width: auto; height: 1.6rem; border-radius: 0; }
+[data-md-color-scheme="slate"] .md-header__button.md-logo img {
+  content: url("logos/widecare-horizontal-blanc.svg");
+}
+/* Le thème cache le logo sous 76,25 em (le menu prend sa place) : la marque
+   reste visible, à côté du menu. */
+@media screen and (max-width: 76.234375em) {
+  .md-header__button.md-logo { display: inline-flex; order: 1; margin-left: 0.1rem; height: 1.4rem; }
+  .md-header__button.md-logo img { height: 1.4rem; }
+  /* Le menu d'abord, puis la marque. */
+  .md-header__inner > label.md-header__button[for="__drawer"] { order: 0; }
+  .md-header__inner > :not(.md-logo):not(label[for="__drawer"]) { order: 2; }
+}
+/* Téléphone : le symbole seul (petits formats de la charte), pour laisser la
+   place au secteur et au pays. */
+@media screen and (max-width: 44.9375em) {
+  .md-header__button.md-logo { margin-right: 0.3rem; }
+  .md-header__button.md-logo img { content: url("logos/widecare-symbole-positif.svg"); height: 1.5rem; }
+  [data-md-color-scheme="slate"] .md-header__button.md-logo img { content: url("logos/widecare-symbole-blanc.svg"); }
+}
+/* Le titre texte du thème (« WideCare » tapé, puis titre de page au défilement)
+   cède la place au logo. Il reste dans le DOM : les menus de secteur et de pays
+   s'insèrent juste après lui (_static/rh-country.js). */
+.md-header__title { display: none; }
 .md-header__end { display: flex; align-items: center; gap: 0.25rem; }
 
 /* Icônes + dropdown de version : couleur du texte (donc adaptatifs clair/sombre). */
-.md-header__button.md-icon { color: currentColor; opacity: 0.68; }
-.md-header__button.md-icon:hover { opacity: 1; }
+.md-header__button.md-icon { color: currentColor; opacity: 0.75; }
+.md-header__button.md-icon:hover { opacity: 1; color: var(--wc-bleu); }
+[data-md-color-scheme="slate"] .md-header__button.md-icon:hover { color: #ffffff; }
 .md-header [data-md-component="palette"] .md-icon svg,
 .md-header__option .md-icon svg { fill: currentColor; }
-.md-header .md-version__current { color: inherit; font-weight: 600; }
+.md-header .md-version__current { color: inherit; font-weight: 700; }
 .md-header .md-version__link { color: inherit; }
 
 .md-grid { max-width: 100%; }
@@ -173,13 +279,10 @@
 .md-content { max-width: 40rem; margin-left: auto; margin-right: auto; }
 .md-header__inner { position: relative; gap: 0.35rem; }
 
-/* Recherche CENTRÉE sur écran large : titre à gauche, contrôles à droite,
+/* Recherche CENTRÉE sur écran large : logo à gauche, contrôles à droite,
    recherche en position absolue au centre (native : overlay + clic intacts). */
 @media screen and (min-width: 76.25em) {
   .md-header__inner { position: relative; }
-  /* Le titre GARDE son flex-grow (thème) : sinon son topic absolu l'effondre à 0
-     et « Resthome docs » disparaît. En grandissant, il pousse les contrôles à droite. */
-  .md-header__title { flex: 1 1 auto; min-width: 6rem; }
   /* AU REPOS : boîte de recherche centrée, largeur maîtrisée. */
   .md-search {
     position: absolute; left: 50%; top: 50%;
@@ -195,18 +298,20 @@
   }
   [data-md-toggle="search"]:checked ~ .md-header .md-search__form { width: auto; }
 }
-/* Champ de recherche : clair, bordé (sur header blanc). */
+/* Champ de recherche : fond-page, filet bordure, arrondi 12 px. */
 .md-search__form {
-  border-radius: 8px;
-  background: var(--md-default-bg-color);
+  border-radius: 12px;
+  background: var(--wc-fond-page);
   border: 1px solid var(--lplg-border);
   box-shadow: none;
 }
-.md-search__form:hover { background: var(--md-default-bg-color); }
+.md-search__form:hover { background: var(--wc-fond-page); border-color: var(--wc-bleu); }
 .md-search__input { color: var(--md-default-fg-color); }
-.md-search__input::placeholder { color: #6b7280; }
-.md-search__icon { color: #6b7280; }
-[data-md-color-scheme="slate"] .md-search__form { background: #16202e; border-color: #223247; }
+.md-search__input::placeholder { color: var(--wc-gris-texte); }
+.md-search__icon { color: var(--wc-gris-texte); }
+[data-md-color-scheme="slate"] .md-search__form { background: #13224a; border-color: #22355f; }
+[data-md-color-scheme="slate"] .md-search__input::placeholder,
+[data-md-color-scheme="slate"] .md-search__icon { color: #b8c3dc; }
 
 /* GitHub : icône seule, teinte du texte (sombre sur header clair). */
 .md-header__source { max-width: 2.4rem; margin-left: 0.15rem; }
@@ -215,30 +320,42 @@
 .md-header__source .md-source__icon { opacity: 0.68; }
 .md-header__source:hover .md-source__icon { opacity: 1; }
 
+/* ---------- Pied de page : fond-page, liens navy ---------- */
+.md-footer, .md-footer-meta { background: var(--md-footer-bg-color); color: var(--md-footer-fg-color--light); }
+.md-footer, .md-footer-meta { border-top: 1px solid var(--lplg-border); }
+.md-footer__link, .md-footer-meta a, .md-copyright a { color: var(--md-footer-fg-color) !important; }
+.md-footer__link:hover, .md-footer-meta a:hover { color: var(--wc-bleu) !important; }
+.md-footer__title { font-family: var(--wc-display); }
+.md-copyright { color: var(--md-footer-fg-color--light); font-size: 0.66rem; }
+[data-md-color-scheme="slate"] .md-footer__link,
+[data-md-color-scheme="slate"] .md-footer-meta a,
+[data-md-color-scheme="slate"] .md-copyright a { color: #eef2fb !important; }
+
 /* Sélecteur de langue FR|NL|EN (injecté dans l'en-tête par layout.html). */
 .lplg-langswitch {
   display: inline-flex; align-items: center; flex: 0 0 auto;
   margin: 0 0.3rem; border: 1px solid var(--lplg-border);
-  border-radius: 7px; overflow: hidden;
+  border-radius: 8px; overflow: hidden;
 }
 .lplg-langswitch .lplg-lang {
-  padding: 0.2rem 0.5rem; font-size: 0.7rem; font-weight: 700;
-  letter-spacing: 0.02em; color: inherit; opacity: 0.72; text-decoration: none;
+  padding: 0.2rem 0.5rem; font-family: var(--wc-label); font-size: 0.62rem; font-weight: 500;
+  letter-spacing: 0.14em; color: inherit; opacity: 0.72; text-decoration: none;
   border-left: 1px solid var(--lplg-border);
 }
 .lplg-langswitch .lplg-lang:first-child { border-left: 0; }
-.lplg-langswitch .lplg-lang:hover { opacity: 1; background: var(--md-accent-fg-color--transparent); }
+.lplg-langswitch .lplg-lang:hover { opacity: 1; background: var(--wc-hover-bg); color: var(--wc-bleu); }
 .lplg-langswitch .lplg-lang.is-current { background: var(--lplg-blue); color: #fff; opacity: 1; }
-[data-md-color-scheme="slate"] .lplg-langswitch { border-color: #223247; }
+[data-md-color-scheme="slate"] .lplg-langswitch .lplg-lang:hover { color: #ffffff; }
 
-/* Lien « Site Resthome » vers la vitrine lplg.eu (injecté par layout.html). */
+/* Lien « Site WideCare » vers widecare.eu (injecté par layout.html). */
 .lplg-site-link {
   display: inline-flex; align-items: center; gap: 0.3rem; flex: 0 0 auto;
-  padding: 0.28rem 0.55rem; font-size: 0.7rem; font-weight: 600;
-  letter-spacing: 0.01em; color: inherit; opacity: 0.78; text-decoration: none;
-  white-space: nowrap; border-radius: 7px;
+  padding: 0.28rem 0.6rem; font-size: 0.72rem; font-weight: 700;
+  color: inherit; text-decoration: none;
+  white-space: nowrap; border-radius: 8px;
 }
-.lplg-site-link:hover { opacity: 1; background: var(--md-accent-fg-color--transparent); }
+.lplg-site-link:hover { background: var(--wc-hover-bg); color: var(--wc-bleu); }
+[data-md-color-scheme="slate"] .lplg-site-link:hover { color: #ffffff; }
 .lplg-site-link svg { width: 0.85rem; height: 0.85rem; fill: currentColor; opacity: 0.8; }
 /* Header serré sur mobile : on masque le lien vitrine (l'icône GitHub suffit). */
 @media screen and (max-width: 44.9375em) { .lplg-site-link { display: none; } }
@@ -251,11 +368,12 @@
    Rien n'est ciblé par position : les groupes et les sections portent un id
    stable (#__nav_N_label, #__nav_2_N) donné par le thème dans l'ordre du sommaire. */
 .md-sidebar--primary { border-right: 1px solid var(--lplg-border); }
+.md-nav__title { font-family: var(--wc-label); }
 .md-sidebar--primary .md-nav--primary { background: transparent; }
-.md-nav { font-size: 0.74rem; line-height: 1.4; }
+.md-nav { font-size: 0.76rem; line-height: 1.4; }
 .md-nav--primary > .md-nav__title {
-  font-weight: 700; font-size: 0.72rem;
-  text-transform: uppercase; letter-spacing: 0.06em; color: #8a93ab;
+  font-family: var(--wc-label); font-weight: 500; font-size: 0.62rem;
+  text-transform: uppercase; letter-spacing: 0.18em; color: var(--wc-gris-texte);
 }
 
 @media screen and (min-width: 76.25em) {
@@ -274,14 +392,14 @@
      Windows posait donc sa barre par défaut, 10px avec ses deux flèches,
      entre la colonne et le contenu. Fine, sans flèches, visible au survol. */
   .md-sidebar__scrollwrap { scrollbar-width: thin; scrollbar-color: transparent transparent; }
-  .md-sidebar__scrollwrap:hover { scrollbar-color: #c3cad6 transparent; }
+  .md-sidebar__scrollwrap:hover { scrollbar-color: var(--wc-bordure) transparent; }
   .md-sidebar__scrollwrap::-webkit-scrollbar { width: 6px; }
   .md-sidebar__scrollwrap::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
   .md-sidebar__scrollwrap::-webkit-scrollbar-track { background: transparent; }
   .md-sidebar__scrollwrap::-webkit-scrollbar-thumb {
     background: transparent; border-radius: 3px; transition: background 0.2s;
   }
-  .md-sidebar__scrollwrap:hover::-webkit-scrollbar-thumb { background: #c3cad6; }
+  .md-sidebar__scrollwrap:hover::-webkit-scrollbar-thumb { background: var(--wc-bordure); }
   [data-md-color-scheme="slate"] .md-sidebar__scrollwrap:hover { scrollbar-color: #3a4558 transparent; }
   [data-md-color-scheme="slate"] .md-sidebar__scrollwrap:hover::-webkit-scrollbar-thumb { background: #3a4558; }
   .md-sidebar--primary { padding-top: 0.9rem; }
@@ -313,8 +431,9 @@
   .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link {
     display: flex; align-items: center; gap: 0.4rem;
     margin: 0 0 0.3rem; padding: 0.25rem 0.5rem 0.25rem var(--rh-nav-chevron);
-    font-size: 0.8rem; font-weight: 600; letter-spacing: 0;
-    color: var(--lplg-blue); background: none; cursor: default;
+    font-family: var(--wc-label); font-size: 0.62rem; font-weight: 500;
+    text-transform: uppercase; letter-spacing: 0.16em;
+    color: var(--wc-bleu); background: none; cursor: default;
   }
   .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link .md-nav__icon { display: none; }
   .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link::before {
@@ -342,16 +461,16 @@
   .md-nav--primary .md-nav__list .md-nav__link {
     display: flex; align-items: center;
     margin: 1px 0; padding: 0.32rem 0.5rem 0.32rem var(--rh-nav-rail);
-    border-radius: 6px; color: #2b3440;
+    border-radius: 8px; color: var(--wc-link);
   }
-  .md-nav--primary .md-nav__list .md-nav__link:hover { background: #f1f3f7; color: #1b2733; }
+  .md-nav--primary .md-nav__list .md-nav__link:hover { background: var(--wc-hover-bg); color: var(--wc-bleu); }
 
   /* Section repliable : [chevron][titre], le chevron passe à GAUCHE. */
   .md-nav--primary .md-nav__list .md-nav__container {
     display: flex; align-items: stretch; gap: 0;  /* le thème en met 8px */
-    margin: 1px 0; padding: 0; border-radius: 6px;
+    margin: 1px 0; padding: 0; border-radius: 8px;
   }
-  .md-nav--primary .md-nav__list .md-nav__container:hover { background: #f1f3f7; }
+  .md-nav--primary .md-nav__list .md-nav__container:hover { background: var(--wc-hover-bg); }
   .md-nav--primary .md-nav__list .md-nav__container > .md-nav__link { margin: 0; background: none; }
   .md-nav--primary .md-nav__list .md-nav__container > a.md-nav__link { flex: 1 1 auto; padding-left: 0.15rem; }
   .md-nav--primary .md-nav__list .md-nav__container > label.md-nav__link {
@@ -364,7 +483,7 @@
   }
   .md-nav--primary .md-nav__toggle:checked + .md-nav__container .md-nav__icon::after { transform: rotate(90deg); }
   /* Section ouverte : titre en gras. */
-  .md-nav--primary .md-nav__toggle:checked + .md-nav__container > a.md-nav__link { font-weight: 700; color: #1b2733; }
+  .md-nav--primary .md-nav__toggle:checked + .md-nav__container > a.md-nav__link { font-weight: 700; color: var(--wc-heading); }
   /* Section qui contient la page ouverte : en couleur de marque, pour qu'on
      voie la branche où l'on se trouve sans avoir à lire toute la colonne. */
   .md-nav--primary .md-nav__item--nested:has(.md-nav__link--active) > .md-nav__container > a.md-nav__link,
@@ -427,13 +546,11 @@
   .md-nav__item--nested:has(> nav a[href*="mda-erreurs/"]) > .md-nav__container > a { --rh-app-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M20.5 9.5C20.5 12 12 20 12 20S3.5 12 3.5 9.5 5.5 5 8 5c1.5 0 3 1 4 2.5C13 6 14.5 5 16 5c2.5 0 4.5 2 4.5 4.5z'/></svg>"); }
 
   /* --- Mode sombre ------------------------------------------------------ */
-  [data-md-color-scheme="slate"] .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link { color: #8aa2ff; }
-  [data-md-color-scheme="slate"] .md-nav--primary .md-nav__list .md-nav__link { color: #b7c0cc; }
+  [data-md-color-scheme="slate"] .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link { color: #8fb0ff; }
   [data-md-color-scheme="slate"] .md-nav--primary .md-nav__list .md-nav__link:hover,
-  [data-md-color-scheme="slate"] .md-nav--primary .md-nav__list .md-nav__container:hover { background: #1b2636; color: #eef2f7; }
-  [data-md-color-scheme="slate"] .md-nav--primary .md-nav__toggle:checked + .md-nav__container > a.md-nav__link { color: #eef2f7; }
+  [data-md-color-scheme="slate"] .md-nav--primary .md-nav__list .md-nav__container:hover { color: #ffffff; }
   [data-md-color-scheme="slate"] .md-nav--primary .md-nav__item--nested:has(.md-nav__link--active) > .md-nav__container > a.md-nav__link,
-  [data-md-color-scheme="slate"] .md-nav--primary .md-nav__item--nested:has(.md-nav__link--active) > .md-nav__container > label .md-nav__icon { color: #8aa2ff; }
+  [data-md-color-scheme="slate"] .md-nav--primary .md-nav__item--nested:has(.md-nav__link--active) > .md-nav__container > label .md-nav__icon { color: #8fb0ff; }
   [data-md-color-scheme="slate"] .md-nav--primary .md-nav__list .md-nav__link--active,
   [data-md-color-scheme="slate"] .md-nav--primary .md-nav__list .md-nav__container:has(> a.md-nav__link--active) { background: #3b5bff; }
 }
@@ -443,23 +560,24 @@
 .md-typeset .grid.cards > ul > li,
 .md-typeset .grid > .card {
   border: 1px solid var(--lplg-border);
-  border-radius: 0.7rem;
+  border-radius: 16px;
+  background: var(--md-default-bg-color);
   box-shadow: none;
-  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  transition: border-color 0.15s;
 }
 .md-typeset .sd-card:hover,
 .md-typeset .grid.cards > ul > li:hover,
 .md-typeset .grid > .card:hover {
-  border-color: var(--md-primary-fg-color);
-  box-shadow: 0 0.3rem 0.9rem rgba(15, 67, 255, 0.14);
-  transform: translateY(-2px);
+  border-color: var(--wc-bleu);
+  box-shadow: none;
+  transform: none;
 }
-/* Titre de carte = lien bleu de marque, sans soulignement ; corps en encre douce. */
+/* Titre de carte : Outfit navy, sans soulignement ; corps en gris-texte. */
 .md-typeset .sd-card-title,
-.md-typeset .sd-card-title a { color: var(--md-primary-fg-color); font-weight: 700; }
+.md-typeset .sd-card-title a { font-family: var(--wc-display); color: var(--wc-heading); font-weight: 600; }
 .md-typeset .sd-card-title a { text-decoration: none; }
 .md-typeset .sd-card-title a:hover { text-decoration: underline; }
-.md-typeset .sd-card-body { color: var(--md-default-fg-color--light); font-size: 0.75rem; }
+.md-typeset .sd-card-body { color: var(--md-default-fg-color--light); font-size: 0.78rem; }
 .md-typeset .grid.cards .twemoji svg,
 .md-typeset .grid.cards .lg svg { fill: var(--md-primary-fg-color); }
 
@@ -470,37 +588,36 @@
 .rh-switch { position: relative; flex: 0 0 auto; margin: 0 0.15rem 0 0.3rem; }
 .rh-switch__button {
   display: inline-flex; align-items: center; gap: 0.35rem;
-  padding: 0.2rem 0.45rem; font: inherit; font-size: 0.7rem; font-weight: 700;
+  padding: 0.2rem 0.5rem; font: inherit; font-size: 0.72rem; font-weight: 700;
   color: inherit; background: transparent; cursor: pointer;
-  border: 1px solid var(--lplg-border); border-radius: 7px;
+  border: 1px solid var(--lplg-border); border-radius: 8px;
 }
 .rh-switch__button:hover,
-.rh-switch.is-open .rh-switch__button { background: var(--md-accent-fg-color--transparent); }
+.rh-switch.is-open .rh-switch__button { background: var(--wc-hover-bg); border-color: var(--wc-bleu); }
 .rh-flag { width: 1.05rem; height: 0.7rem; flex: 0 0 auto; border-radius: 2px;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18); }
 .rh-caret { width: 0.9rem; height: 0.9rem; fill: currentColor; opacity: 0.75; margin-right: -0.15rem; }
 .rh-switch__menu {
   display: none; position: absolute; top: calc(100% + 0.35rem); right: 0; z-index: 10;
-  min-width: 12rem; padding: 0.3rem; border-radius: 9px;
+  min-width: 12rem; padding: 0.3rem; border-radius: 12px;
   background: var(--md-default-bg-color); color: var(--md-default-fg-color);
-  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.22); border: 1px solid var(--lplg-border);
+  box-shadow: 0 1px 2px rgba(11, 31, 77, 0.06), 0 10px 30px rgba(11, 31, 77, 0.12); border: 1px solid var(--lplg-border);
 }
 .rh-switch.is-open .rh-switch__menu { display: block; }
 .rh-switch__menu .rh-country {
   display: flex; align-items: center; gap: 0.55rem; padding: 0.45rem 0.6rem;
-  border-radius: 6px; font-size: 0.72rem; font-weight: 600; color: inherit !important;
+  border-radius: 8px; font-size: 0.74rem; font-weight: 700; color: inherit !important;
   text-decoration: none;
 }
-.rh-switch__menu .rh-country:hover, .rh-switch__menu .rh-country:focus { background: var(--md-accent-fg-color--transparent); outline: none; }
+.rh-switch__menu .rh-country:hover, .rh-switch__menu .rh-country:focus { background: var(--wc-hover-bg); outline: none; }
 .rh-switch__menu .rh-country.is-current { background: var(--lplg-blue); color: #fff !important; }
 .rh-country__name { flex: 1 1 auto; }
 .rh-soon {
   white-space: nowrap;
-  font-size: 0.58rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase;
-  padding: 0.1rem 0.4rem; border-radius: 1rem; background: #FBBC05; color: #1a1a1a;
+  font-family: var(--wc-label); font-size: 0.56rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 0.12rem 0.45rem; border-radius: 6px; background: var(--wc-bordure); color: var(--wc-navy);
 }
-[data-md-color-scheme="slate"] .rh-switch__button,
-[data-md-color-scheme="slate"] .rh-switch__menu { border-color: #223247; }
+[data-md-color-scheme="slate"] .rh-switch__menu .rh-country.is-current { background: #3b63ff; }
 /* Téléphone : le drapeau seul dans l'en-tête, le nom reste dans le menu. */
 @media screen and (max-width: 44.9375em) { .rh-switch__name { display: none; } }
 
@@ -508,84 +625,82 @@
    Il ne s'affiche que pour le pays choisi (CSS émise par _ext/countries.py)
    et renvoie vers les spécificités de ce pays. Titre précédé du drapeau. */
 .md-typeset .admonition.rh-country { border-color: var(--lplg-blue); }
-.md-typeset .admonition.rh-country > .admonition-title { background: var(--lplg-blue-2); padding-left: 2.2rem; }
+.md-typeset .admonition.rh-country { background: var(--lplg-blue-2); }
+.md-typeset .admonition.rh-country > .admonition-title { background: transparent; padding-left: 2.2rem; }
 .md-typeset .admonition.rh-country > .admonition-title::before {
   -webkit-mask: none; mask: none; background: var(--rh-flag) center / cover no-repeat;
   width: 1.05rem; height: 0.7rem; top: 50%; transform: translateY(-50%); left: 0.7rem;
   border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
 }
-[data-md-color-scheme="slate"] .md-typeset .admonition.rh-country > .admonition-title { background: #1b2a4a; }
 
 /* En-tête : « WideCare › Resthome · Maisons de repos › [pays ▾] » — la
    hiérarchie de la documentation, lue de gauche à droite (layout.html,
    _static/rh-country.js). Le titre ne s'étire plus : le sélecteur de pays le
    suit, et ce qui vient ensuite (recherche, langues) est poussé à droite. */
-.md-header__title { flex-grow: 0; }
 .rh-countryswitch { margin-right: auto; }
 .rh-switch { margin-left: 0.1rem; }
 .rh-switch::before {
   content: "›"; margin-right: 0.45rem; opacity: 0.55; font-weight: 400;
 }
 .rh-switch { display: inline-flex; align-items: center; }
-.rh-brand { font-weight: 800; letter-spacing: 0.01em; }
 .rh-crumb-sep { margin: 0 0.45rem; opacity: 0.55; font-weight: 400; }
-.rh-suite { font-weight: 700; }
+.rh-suite { font-family: var(--wc-display); font-weight: 600; }
 .rh-suite-label {
-  margin-left: 0.45rem; padding: 0.05rem 0.45rem; border-radius: 1rem;
-  font-size: 0.62rem; font-weight: 600; vertical-align: middle;
-  background: var(--md-accent-fg-color--transparent); opacity: 0.9;
+  margin-left: 0.45rem; padding: 0.08rem 0.45rem; border-radius: 6px;
+  font-family: var(--wc-label); font-size: 0.56rem; font-weight: 500;
+  letter-spacing: 0.14em; text-transform: uppercase; vertical-align: middle;
+  background: var(--lplg-blue-2); border: 1px solid var(--lplg-border);
 }
-/* Téléphone : le fil se réduit à « Resthome », le pays reste en drapeau. */
+/* Téléphone : symbole, secteur et drapeau ; le nom du pays reste dans son menu. */
 @media screen and (max-width: 44.9375em) {
-  .rh-brand, .rh-suite-label, .rh-switch__name, .rh-suiteswitch::before { display: none; }
+  .rh-switch__name, .rh-suite-label { display: none; }
+  /* Le mode suit le téléphone ; la bascule rendrait la place aux langues. */
+  .md-header__option[data-md-component="palette"], .md-header [data-md-component="palette"] { display: none; }
+  .lplg-langswitch { margin: 0 0.1rem; }
+  .lplg-langswitch .lplg-lang { padding: 0.2rem 0.35rem; letter-spacing: 0.06em; }
+  .rh-switch::before { display: none; }
+  .rh-switch { margin: 0 0.1rem; }
+  .rh-switch__button { padding: 0.2rem 0.35rem; gap: 0.2rem; }
 }
 
 /* Menu des suites : le nom de la suite, et son métier en petit dessous. */
 .rh-suite-sub { display: block; font-size: 0.6rem; font-weight: 500; opacity: 0.75; }
-.rh-brand { color: inherit !important; text-decoration: none; }
-.rh-brand:hover { text-decoration: underline; }
 
 /* Portail WideCare (content/widecare.md, directive {rh-suites}) : une carte
    par suite ; celle qui a sa documentation s'ouvre, les autres sont annoncées. */
 .rh-suite-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
   gap: 0.8rem; margin: 1.2rem 0 1.6rem; }
 .md-typeset .rh-suite-card { display: flex; flex-direction: column; gap: 0.25rem;
-  padding: 0.9rem 1rem; border: 1px solid var(--lplg-border); border-radius: 10px;
+  padding: 0.9rem 1rem; border: 1px solid var(--lplg-border); border-radius: 16px;
   color: inherit; text-decoration: none; min-height: 6.5rem; }
-.md-typeset a.rh-suite-card.is-live { border-color: var(--lplg-blue);
-  box-shadow: 0 2px 10px rgba(15, 67, 255, 0.12); }
-.md-typeset a.rh-suite-card.is-live:hover { transform: translateY(-2px);
-  box-shadow: 0 5px 16px rgba(15, 67, 255, 0.2); }
-.rh-suite-card__name { font-size: 0.95rem; font-weight: 800; }
-.rh-suite-card__label { font-size: 0.72rem; opacity: 0.75; }
+.rh-suite-card__name { font-family: var(--wc-display); font-size: 0.95rem; font-weight: 600; }
+.rh-suite-card__label { font-size: 0.74rem; color: var(--md-default-fg-color--light); }
 .rh-suite-card__badge { margin-top: auto; align-self: flex-start; font-size: 0.6rem;
-  font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; padding: 0.12rem 0.5rem;
-  border-radius: 1rem; background: var(--lplg-blue); color: #fff; }
-.rh-suite-card__badge.is-soon { background: #FBBC05; color: #1a1a1a; }
+  font-family: var(--wc-label); font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; padding: 0.15rem 0.5rem;
+  border-radius: 6px; background: var(--wc-vert-fond); color: var(--wc-vert); }
+.rh-suite-card__badge.is-soon { background: var(--wc-bordure); color: var(--wc-navy); }
 .md-typeset div.rh-suite-card { opacity: 0.85; }
-/* Same cards as the website's forum (/forum): sector photo, light WideCare-blue
-   veil from the bottom, white text. Photos: _static/sectors/<code>.webp. */
+/* Carte de secteur : photo du secteur, voile navy uni (jamais de dégradé),
+   texte blanc. Photos : _static/sectors/<code>.webp. */
 .rh-suite-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
 @media (max-width: 40em) { .rh-suite-cards { grid-template-columns: 1fr; } }
 .md-typeset a.rh-suite-card.is-live { position: relative; overflow: hidden; justify-content: flex-end;
-  min-height: 12rem; padding: 1.1rem 1.2rem; border: 0; border-radius: 12px; color: #fff;
-  background: var(--lplg-blue) center / cover no-repeat; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
-  transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  min-height: 12rem; padding: 1.1rem 1.2rem; border: 2px solid transparent; border-radius: 20px; color: #fff;
+  background: var(--wc-navy) center / cover no-repeat; box-shadow: none;
+  transition: border-color 0.15s ease; }
 .md-typeset a.rh-suite-card.is-live::before { content: ""; position: absolute; inset: 0;
-  background: linear-gradient(to top, rgba(10, 47, 184, 0.62) 0%, rgba(15, 67, 255, 0.36) 40%,
-    rgba(15, 67, 255, 0.04) 70%, rgba(15, 67, 255, 0) 100%); }
+  background: rgba(11, 31, 77, 0.42); }
 .md-typeset a.rh-suite-card.is-live > * { position: relative; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55); }
 .md-typeset a.rh-suite-card.is-live .rh-suite-card__name { font-size: 1.35rem; line-height: 1.2; }
-.md-typeset a.rh-suite-card.is-live .rh-suite-card__label { font-size: 0.8rem; opacity: 1; }
-.md-typeset a.rh-suite-card.is-live:hover { transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18); }
+.md-typeset a.rh-suite-card.is-live .rh-suite-card__label { font-size: 0.8rem; color: #fff; }
+.md-typeset a.rh-suite-card.is-live:hover { border-color: var(--wc-bleu); transform: none; box-shadow: none; }
 .md-typeset a.rh-suite-card[data-pick-sector="mr"] { background-image: url("sectors/mr.webp"); }
 .md-typeset a.rh-suite-card[data-pick-sector="csj"] { background-image: url("sectors/csj.webp"); }
 .md-typeset a.rh-suite-card[data-pick-sector="rs"] { background-image: url("sectors/rs.webp"); }
 .md-typeset a.rh-suite-card[data-pick-sector="gp"] { background-image: url("sectors/gp.webp"); }
-/* Portail (pas de menus de suite ni de pays) : le titre repousse lui-même le
+/* Portail (pas de menus de suite ni de pays) : le logo repousse lui-même le
    reste de l'en-tête à droite. */
-.md-header__inner:not(:has(.rh-switch)) .md-header__title { margin-right: auto; }
+.md-header__inner:not(:has(.rh-switch)) .md-logo { margin-right: auto; }
 
 /* Filtre de secteur (_static/rh-country.js) : pages, cartes et entrées de la
    barre latérale qui ne concernent pas le secteur choisi. */

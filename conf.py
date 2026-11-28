@@ -67,7 +67,7 @@ html_theme = "sphinx_immaterial"
 html_title = "WideCare"
 html_theme_options = {
     "site_url": "https://widecare.eu/documentation/",
-    "font": False,   # pas de fetch Google Fonts au build ; notre CSS importe Inter/Roboto Slab
+    "font": False,   # pas de fetch Google Fonts au build ; notre CSS importe Outfit, Karla et Space Grotesk
     # Arbre COMPLET dans la barre latérale : sans ça le thème n'écrit que les
     # sous-pages de la section active, et les autres sections ne peuvent pas
     # porter de chevron dépliable (disposition « à la Odoo »).
@@ -86,7 +86,7 @@ html_theme_options = {
         "toc.follow",
     ],
 }
-html_logo = "content/assets/favicon.svg"   # icône WideCare (cœur et pouls), pas le logo LPLG
+html_logo = "_static/logos/widecare-horizontal-positif.svg"   # logo horizontal de la charte (WideCare Design System) ; blanc en mode sombre (CSS)
 html_favicon = "content/assets/favicon.svg"
 html_css_files = ["resthome-brand.css"]
 # rh-mermaid.js est chargé par la directive elle-même (voir setup()) ; celui-ci
