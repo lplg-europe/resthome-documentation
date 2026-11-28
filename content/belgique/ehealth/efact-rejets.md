@@ -96,10 +96,12 @@ below it; on a batch, the **Follow-ups** button opens its resends and correction
 ![Batch rejected as a whole with its Follow-ups button, which opens its resends and corrections](../../assets/screenshots/efact/rejet-suivis.webp)
 
 
-On each refused line, a **code** and a **rejection reason** in plain language
-point to the cause.
+To see what was refused, click the batch's **Lines** button and filter on
+**Rejected**. On each refused line, the **Rejected Amount** says what the OA
+does not pay, and the **Rejection Code** with its **Rejection Reason** in plain
+language point to the cause.
 
-![eFact batch lines list showing the refused lines with their rejection code and reason](../../assets/screenshots/ehealth/13-efact-lignes-rejetees.webp)
+![Batch lines filtered on Rejected, with the rejected amount, the rejection code and the rejection reason of each line](../../assets/screenshots/ehealth/13-efact-lignes-rejetees.webp)
 
 ## Frequent rejection causes → action
 

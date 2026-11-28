@@ -52,8 +52,7 @@ app** and its entry shortcuts. The app does not create any parallel
 data: it acts on the same envelopes and the same conventions.
 :::
 
-<!-- screenshot to update: the Residents screen now uses the shared resident card and has a Presence / Sector side panel -->
-![Supplements app on the Residents screen in kanban view, one card per resident with room and stay type](../assets/screenshots/facturation/01-app-supplements-residents.webp)
+![Supplements app on the Residents screen: the Multiple selection button, the Presence and Sector side panel, and the basket on each resident card](../assets/screenshots/facturation/01-app-supplements-residents.webp)
 
 ## The Residents screen (the starting point)
 
@@ -164,8 +163,7 @@ The app distinguishes the two kinds of supplements already presented in
 - **Recurring** — renewed each month via a **convention** (see the next
   section).
 
-<!-- screenshot to update: menu renamed One-time supplements, new Vendor bill column -->
-![One-time supplements list grouped by resident, with quantities and subtotals per line](../assets/screenshots/facturation/02-supplements-ponctuels.webp)
+![One-time supplements list grouped by resident, with the resident, period, supplement, quantity, price, given on, recorded by and vendor bill columns](../assets/screenshots/facturation/02-supplements-ponctuels.webp)
 
 :::{admonition} Where did my supplement go?
 :class: tip
@@ -186,10 +184,9 @@ Each resident has **one single** convention, which gathers all their
 recurring lines; starting a second one shows a warning with a link to the
 existing one.
 
-In the app, the **Conventions** menu lists the recurring supplement
-lines (resident, convention, product, supplement type, unit price, dates,
-quantity, active). The convention itself — with its status and its buttons — is
-managed from **Billing → Facturation → Supplements → Supplement Conventions**, or from the
+In the app, the **Supplement Conventions** menu lists the conventions, one per
+resident, with their status. The same list is reachable from
+**Billing → Facturation → Supplements → Supplement Conventions**, or from the
 **Supplements** smart button on the resident's record.
 
 ![Supplement conventions list: one per resident, with the period covered and the Open or Closed status](../assets/screenshots/facturation/convention-supplements-liste.png)
@@ -201,14 +198,13 @@ On the convention:
 | **Status** | **Open** or **Closed** (at the top of the record). |
 | **Close** button | Asks for an **end date** and stops billing each line beyond it. |
 | **Reopen** button | Clears the end date and reopens the lines it had capped. |
-| **Lines** | Product, supplement type, **Negotiated price**, unit price, start date, end date, quantity, active, notes. Greyed lines are no longer billed. |
+| **Lines** | Supplement, supplement type, **Negotiated price**, unit price, start date, end date, quantity, active, billing notes. Greyed lines are no longer billed. |
 
 A line follows the official price, including its yearly
 [indexation](indexation-des-prix.md), unless **Negotiated price** is ticked:
 the **Unit Price** typed on the line is then charged.
 
-<!-- screenshot to update: the convention lines now carry a Negotiated price column -->
-![Open supplement convention with the Close button and its lines: product, supplement type, unit price, dates, quantity and Active box](../assets/screenshots/facturation/03-convention-supplements.webp)
+![Open supplement convention with its Close button and its lines: supplement, supplement type, negotiated price, unit price, dates, quantity and Active box](../assets/screenshots/facturation/03-convention-supplements.webp)
 
 :::{admonition} A product under a convention cannot be entered as one-time
 :class: warning
@@ -246,14 +242,14 @@ invoice. See [Billing a month in Belgium](../belgique/facturation.md).
 
 The **Reporting** menu opens an analysis view of **billed** supplements:
 
-- a **graph** of amounts per product;
+- a **graph** of amounts, opened **by resident**;
 - a **pivot table** (residents × months);
 - a detailed **list** of supplement lines.
 
 You can filter between **One-time** and **Convention** supplements, and
 group by **Resident**, **Supplement** or **Month**.
 
-![Supplements reporting on the graph view, one bar per resident with the billed amount](../assets/screenshots/facturation/04-supplements-reporting.webp)
+![Supplements reporting on the graph view, grouped by resident, with the graph, pivot and list switch](../assets/screenshots/facturation/04-supplements-reporting.webp)
 
 :::{admonition} After generation only
 :class: note

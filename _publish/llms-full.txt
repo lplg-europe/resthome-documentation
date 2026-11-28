@@ -2012,7 +2012,7 @@ Cette page complète « Les suppléments »
 
 Les notions de base — l’**enveloppe de suppléments** par habitant et par mois, la **synchronisation automatique** de la facture, la protection quand un mois est déjà comptabilisé — sont expliquées dans [Les suppléments](../supplements/). Cette page-ci décrit l’**application dédiée** et ses raccourcis de saisie. L’application ne crée aucune donnée parallèle : elle agit sur les mêmes enveloppes et les mêmes conventions.
 
-![Application Suppléments sur l'écran Habitants en vue kanban, une carte par habitant avec la chambre et le type de séjour](../../_images/01-app-supplements-residents.webp)
+![App Suppléments sur l'écran Habitants : le bouton Sélection multiple, le panneau Présence et Secteur, et le panier sur chaque carte d'habitant](../../_images/01-app-supplements-residents.fr.webp)
 
 ## L’écran Habitants (le point de départ)
 
@@ -2075,7 +2075,7 @@ L’application distingue les deux natures de suppléments déjà présentées d
 - **Ponctuel** — ajouté à l’enveloppe du mois via le catalogue (coiffeur, pédicure, boisson, téléphone…). Le menu **Suppléments ponctuels** en donne la **liste**, avec l’habitant, la période, le supplément, la quantité et le prix, et la **Facture fournisseur** dont il a été refacturé, le cas échéant. Regroupez-la par habitant, période, supplément ou facture fournisseur ; le filtre **Refacturé depuis une facture fournisseur** isole les [refacturations](../refacturation-fournisseur/). C’est l’endroit où passer en revue tout ce qui a été saisi pendant le mois.
 - **Récurrents** — reconduits chaque mois via une **convention** (voir la section suivante).
 
-![Liste des suppléments ponctuels groupée par habitant, avec les quantités et les sous-totaux par ligne](../../_images/02-supplements-ponctuels.webp)
+![Liste des suppléments ponctuels groupée par habitant, avec les colonnes habitant, période, supplément, quantité, prix, presté le, enregistré par et facture fournisseur](../../_images/02-supplements-ponctuels.fr.webp)
 
 Où est passé mon supplément ?
 
@@ -2085,7 +2085,7 @@ Où est passé mon supplément ?
 
 Une **convention** regroupe les suppléments **récurrents** d’un habitant (chambre individuelle, TV, téléphone…). Elle vit sur l”**habitant**, pas sur le séjour : elle **survit** à un changement de chambre ou à un transfert entre secteurs. Chaque habitant a **une seule** convention, qui rassemble toutes ses lignes récurrentes ; en commencer une seconde affiche un avertissement avec un lien vers celle qui existe.
 
-Dans l’application, le menu **Conventions** liste les lignes de suppléments récurrents (habitant, convention, produit, type de supplément, prix unitaire, dates, quantité, actif). La convention elle-même — avec son statut et ses boutons — se gère depuis **Facturation → Facturation → Suppléments → Conventions de suppléments**, ou depuis le bouton intelligent **Suppléments** de la fiche de l’habitant.
+Dans l’application, le menu **Conventions de suppléments** liste les conventions, une par habitant, avec leur statut. La même liste s’ouvre depuis **Facturation → Facturation → Suppléments → Conventions de suppléments**, ou depuis le bouton intelligent **Suppléments** de la fiche de l’habitant.
 
 ![Liste des conventions de suppléments : une par habitant, avec la période couverte et l'état Ouverte ou Fermée](../../_images/convention-supplements-liste.png)
 
@@ -2096,11 +2096,11 @@ Sur la convention :
 | **Statut** | **Ouverte** ou **Clôturé** (en haut de la fiche). |
 | Bouton **Clôturer** | Demande une **date de fin** et arrête de facturer chaque ligne au-delà. |
 | Bouton **Rouvrir** | Efface la date de fin et rouvre les lignes qu’elle avait plafonnées. |
-| **Lignes** | Produit, type de supplément, **Prix négocié**, prix unitaire, date de début, date de fin, quantité, actif, notes. Les lignes grisées ne sont plus facturées. |
+| **Lignes** | Supplément, type de supplément, **Prix négocié**, prix unitaire, date de début, date de fin, quantité, actif, notes facturation. Les lignes grisées ne sont plus facturées. |
 
 Une ligne suit le prix officiel, y compris son [indexation](../indexation-des-prix/) annuelle, sauf si **Prix négocié** est coché : c’est alors le **Prix unitaire** saisi sur la ligne qui est facturé.
 
-![Convention de suppléments ouverte, avec le bouton Clôturer et ses lignes : produit, type de supplément, prix unitaire, dates, quantité et case Actif](../../_images/03-convention-supplements.webp)
+![Convention de suppléments ouverte, avec son bouton Clôturer et ses lignes : supplément, type de supplément, prix négocié, prix unitaire, dates, quantité et case Actif](../../_images/03-convention-supplements.fr.webp)
 
 Un produit sous convention ne se saisit pas en ponctuel
 
@@ -2127,13 +2127,13 @@ Le catalogue comporte un champ **Pseudo-code** — le pseudo-code de déclaratio
 
 Le menu **Reporting** ouvre une vue d’analyse des suppléments **facturés** :
 
-- un **graphique** des montants par produit ;
+- un **graphique** des montants, ouvert **par habitant** ;
 - un **tableau croisé** (habitants × mois) ;
 - une **liste** détaillée des lignes de suppléments.
 
 Vous pouvez filtrer entre suppléments **Ponctuel** et **Convention**, et regrouper par **Habitant**, **Supplément** ou **Mois**.
 
-![Reporting des suppléments en vue graphique, une barre par habitant avec le montant facturé](../../_images/04-supplements-reporting.webp)
+![Reporting des suppléments en vue graphique, groupé par habitant, avec le choix graphique, tableau croisé et liste](../../_images/04-supplements-reporting.fr.webp)
 
 Après génération seulement
 
@@ -5337,38 +5337,41 @@ Sur chaque carte :
 
 ## 2. Générer la période (Brouillon → Générée)
 
-Ouvrez la période du mois. À l’état **Brouillon**, un bouton compte : **Générer**.
+Ouvrez la période du mois. À l’état **Brouillon**, un seul bouton compte : **Générer**. Les compteurs du haut (**Suppléments**, **Non facturés**, **MDA**, **Accords**…) montrent déjà ce que contient le mois.
 
-![Période de facturation à l'état Brouillon, avec le bouton Générer et les messages d'autocontrôle à droite](../../../_images/02-periode-draft.webp)
+![Période de facturation à l'état Brouillon, avec le bouton Générer, les compteurs et les états Brouillon, Généré, Facturé, Clôturé](../../../_images/02-periode-draft.fr.webp)
 
 Un assistant **« Générer la facturation »** s’ouvre.
 
-![Assistant Générer la facturation : période, dates, habitants et chargement MDA](../../../_images/03-generer-wizard.webp)
+![Assistant Générer la facturation : habitants à facturer, boutons Charger MDA Succès et Charger MDA en attente, et légende des couleurs MDA](../../../_images/03-generer-wizard.fr.webp)
 
 - **Période de facturation / dates** : rappel du mois concerné.
 - **Habitants** : laissez **vide pour tous les habitants actifs** (ou ciblez un habitant pour un cas particulier).
-- **Charger MDA Succès** / **Charger MDA en attente** : pré-remplissent les habitants dont l’assurabilité (MDA) est déjà vérifiée ou encore en cours — par exemple à partir d’un lot MDA lancé en début de mois. La légende indique l’état MDA de la période.
+- **Charger MDA Succès** / **Charger MDA en attente** : préremplissent les habitants dont l’assurabilité (MDA) est déjà vérifiée ou encore en cours — par exemple à partir d’un lot MDA lancé en début de mois. La couleur de chaque habitant donne l’état de sa MDA pour cette période : vert (réussie), bleu (en attente) ou gris (pas encore de MDA — lancez **Vérifier MDA**).
 
 Cliquez sur **Générer**. La période devient **Générée** : WideCare a calculé, pour **chaque habitant**, le forfait Katz, la **part INAMI** (mutuelle) et la **part habitant**.
 
-![Période à l'état Générée : barre d'outils Créer les factures / Vérifier MDA / Générer l'eFact, et tableau des habitants avec part INAMI et part habitant](../../../_images/04-periode-generated.webp)
+![Période à l'état Généré : boutons Vérifier MDA, Créer les factures, Remettre en brouillon et Générer eFact, les compteurs, et le tableau des habitants avec catégorie Katz, part INAMI et part habitant](../../../_images/04-periode-generated.fr.webp)
+
+Les boutons deviennent **Vérifier MDA**, **Créer les factures**, **Remettre en brouillon** (efface les lignes et les factures brouillon pour tout recalculer) et **Générer eFact**. Des bandeaux en haut comptent les **prestations retenues** pour un envoi ultérieur.
 
 Dans l’onglet **Habitants**, vous trouvez ligne par ligne :
 
-- le **type de séjour** (MR / MRS) et la **chambre** ;
+- le **type de facture**, la **chambre** et le **type de séjour** (MR / MRS) ;
+- **Facturer à** (qui reçoit la facture) et le **code mutualité** ;
 - la **catégorie Katz** (B, C, Cd, D…) ou **Pas de Katz** ;
-- les **jours de présence** et **jours d’absence** ;
+- les **jours de présence** et **jours d’absence**, et l’état de la **demande MDA** ;
 - la **part INAMI**, la **part habitant** et le **montant total**.
 
 Les autres onglets : **Lignes de facturation** (le détail des lignes), **Factures**, **eHealth** (les échanges) et **Info**.
 
 ## 3. Vérifier la période et l’assurabilité
 
-C’est l’étape la plus importante. En haut de la période, des **compteurs** donnent l’état de santé du mois : **Factures**, **Absences**, **Non facturés**, **MDA**, **Accords** et **Katz à faire** (habitants dont l’évaluation Katz manque ou est à renouveler). Un habitant sans Katz validée ne reçoit aucun forfait : sa ligne affiche **Pas de Katz**.
+C’est l’étape la plus importante. En haut de la période, des **compteurs** donnent l’état de santé du mois : **Suppléments**, **Factures**, **Absences**, **Non facturés**, **Envois eFact**, **MDA**, **Accords** et **Katz à faire** (habitants dont l’évaluation Katz manque ou est à renouveler). Un compteur sans rien derrière ne s’affiche pas, sauf **MDA** et **Accords**. Un habitant sans Katz validée ne reçoit aucun forfait : sa ligne affiche **Pas de Katz**.
 
 L’autocontrôle de WideCare
 
-Après la génération, WideCare parcourt la période et **signale les anomalies** dans le fil de discussion (à droite). Chaque message décrit le problème **et** l’action à mener. Les cas les plus fréquents :
+Après la génération, WideCare parcourt la période et **signale les anomalies** dans le fil de discussion. Chaque message décrit le problème **et** l’action à mener. Les cas les plus fréquents :
 
 - **Chambre libérée mais toujours facturée** (surfacturation) — un habitant a quitté sa chambre en cours de mois, mais l’hébergement est toujours facturé. → Émettez une **note de crédit** ou clôturez l’hébergement.
 - **Forfait OA surdéclaré** — la fin de l’intervention INAMI (ou un décès) précède la fin de la période, mais le forfait a été déclaré au-delà. → Créditez les jours surdéclarés (voir « Notes de crédit et régularisations » plus bas).
@@ -5620,9 +5623,9 @@ Rien n’est supprimé. Passez au filtre **Remplacés / classés sans suite** po
 
 ![Envoi rejeté en bloc avec son bouton Suivis, qui ouvre ses renvois et ses corrections](../../../_images/rejet-suivis.fr.webp)
 
-Sur chaque ligne refusée, un **code** et un **motif de rejet** en clair pointent la cause.
+Pour voir ce qui a été refusé, cliquez sur le bouton **Lignes** de l’envoi et filtrez sur **Rejeté**. Sur chaque ligne refusée, le **Montant refusé** dit ce que l’OA ne paie pas, et le **Code de rejet** avec son **Motif rejet** en clair désignent la cause.
 
-![Liste des lignes de lot eFact montrant les lignes rejetées avec leur code et leur motif de rejet](../../../_images/13-efact-lignes-rejetees.webp)
+![Lignes de l'envoi filtrées sur Rejeté, avec le montant refusé, le code de rejet et le motif de chaque ligne](../../../_images/13-efact-lignes-rejetees.fr.webp)
 
 ## Causes de rejet fréquentes → action
 

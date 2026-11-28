@@ -118,32 +118,40 @@ On each card:
 ## 2. Generate the period (Draft → Generated)
 
 Open the month's period. In **Draft** state, one button matters: **Generate**.
+The counters at the top (**Supplements**, **Unbilled**, **MDA**,
+**Agreements**…) already show what the month holds.
 
-![Billing period in Draft state, with the Generate button and the self-check messages on the right](../../assets/screenshots/efact/02-periode-draft.webp)
+![Billing period in Draft state, with the Generate button, the counters and the Draft, Generated, Invoiced, Closed states](../../assets/screenshots/efact/02-periode-draft.webp)
 
 A **"Generate billing"** wizard opens.
 
-![Generate billing wizard: period, dates, residents and MDA loading](../../assets/screenshots/efact/03-generer-wizard.webp)
+![Generate billing wizard: residents to bill, the Load MDA Success and Load MDA Pending buttons and the MDA colour legend](../../assets/screenshots/efact/03-generer-wizard.webp)
 
 - **Billing Period / dates**: reminder of the month concerned.
 - **Residents**: leave **empty for all active residents** (or target one
   resident for a specific case).
 - **Load MDA Success** / **Load MDA Pending**: pre-fill the residents whose
   insurability (MDA) is already verified or still in flight — for instance
-  from a batch MDA run at the start of the month. The legend shows the MDA
-  state of the period.
+  from a batch MDA run at the start of the month. Each resident's colour
+  gives the state of their MDA for this period: green (success), blue
+  (pending) or grey (no MDA yet — run **Check MDA**).
 
 Click **Generate**. The period becomes **Generated**: WideCare computed, for
 **each resident**, the Katz allowance, the **INAMI share** (mutuality) and the
 **resident share**.
 
-![Period in Generated state: toolbar Create invoices / Check MDA / Generate eFact, and residents table with INAMI share and resident share](../../assets/screenshots/efact/04-periode-generated.webp)
+![Period in Generated state: Check MDA, Create Invoices, Reset to Draft and Generate eFact buttons, the counters, and the residents table with Katz category, INAMI share and resident share](../../assets/screenshots/efact/04-periode-generated.webp)
+
+The buttons now read **Check MDA**, **Create Invoices**, **Reset to Draft**
+(clears the lines and draft invoices to compute again) and **Generate eFact**.
+Banners at the top count the **services held back** for a later sending.
 
 In the **Residents** tab, you find line by line:
 
-- the **stay type** (MR / MRS) and the **room**;
+- the **invoice type**, the **room** and the **stay type** (MR / MRS);
+- **Invoice To** (who receives the invoice) and the **mutuality code**;
 - the **Katz category** (B, C, Cd, D…) or **No Katz**;
-- the **presence days** and **absence days**;
+- the **presence days** and **absence days**, and the **MDA request** state;
 - the **INAMI share**, the **resident share** and the **total amount**.
 
 The other tabs: **Billing Lines** (the line details), **Invoices**, **eHealth**
@@ -152,15 +160,16 @@ The other tabs: **Billing Lines** (the line details), **Invoices**, **eHealth**
 ## 3. Check the period and the insurability
 
 This is the most important step. At the top of the period, **counters** give
-the health state of the month: **Invoices**, **Absences**, **Unbilled**,
-**MDA**, **Agreements** and **Katz à faire** (residents whose Katz evaluation is missing or to
-renew). A resident without a validated Katz gets no allowance: their row shows
+the health state of the month: **Supplements**, **Invoices**, **Absences**,
+**Unbilled**, **eFact Batches**, **MDA**, **Agreements** and **Katz à faire**
+(residents whose Katz evaluation is missing or to renew). A counter with
+nothing behind it is not shown, except **MDA** and **Agreements**. A resident without a validated Katz gets no allowance: their row shows
 **No Katz**.
 
 :::{admonition} WideCare's self-check
 :class: tip
 After generation, WideCare combs through the period and **flags anomalies** in
-the discussion thread (on the right). Each message describes the problem
+the discussion thread. Each message describes the problem
 **and** the action to take. The most frequent cases:
 
 - **Room freed but still invoiced** (over-invoicing) — a resident left their
