@@ -143,10 +143,12 @@ def html_page_context(app, pagename, templatename, context, doctree):
 
     out = []
 
-    # meta description (traduite)
+    # meta description (traduite), coupée à 160 caractères sur un mot : au-delà,
+    # Google la tronque lui-même au milieu d'un mot
     if desc:
         from html import escape
-        out.append(f'<meta name="description" content="{escape(desc, quote=True)}">')
+        short = desc if len(desc) <= 160 else desc[:157].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
+        out.append(f'<meta name="description" content="{escape(short, quote=True)}">')
 
     # hreflang absolus (même version, toutes langues) + x-default = langue racine
     for code in cfg.rh_languages:

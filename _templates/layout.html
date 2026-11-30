@@ -2,6 +2,24 @@
     description de _ext/resthome_meta.py) + bouton Support flottant. -#}
 {% extends "!layout.html" %}
 
+{#- <title> : « Page · Section - Documentation WideCare ». Un titre court
+    (« Repas », « Soins ») reçoit sa section, pour qu'aucune page ne porte le même
+    titre qu'une autre dans la même langue ; « Documentation » dit aux moteurs
+    ce qu'est la page. -#}
+{% block htmltitle %}
+  {%- set _doc = {'fr': 'Documentation WideCare', 'nl': 'WideCare-documentatie'}.get(language, 'WideCare documentation') %}
+  {%- set _home = {'fr': 'Documentation WideCare, logiciel maison de repos', 'nl': 'WideCare-documentatie, software voor woonzorgcentra'}.get(language, 'WideCare documentation, nursing home software') %}
+  {%- set _t = (page.title | striptags) if page and page.title else '' %}
+  {%- if not _t or (page and page.is_homepage) or pagename == 'index' %}
+  <title>{{ _home }}</title>
+  {%- else %}
+    {%- if parents and (_t | length) < 30 %}
+      {%- set _t = _t ~ ' · ' ~ (parents[-1].title | striptags) %}
+    {%- endif %}
+  <title>{{ _t }} - {{ _doc if (_t | length) + (_doc | length) <= 62 else 'WideCare' }}</title>
+  {%- endif %}
+{% endblock %}
+
 {% block extrahead %}
   {{ metatags }}
   <style>

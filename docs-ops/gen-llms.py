@@ -19,6 +19,7 @@ are noindex redirect stubs that a crawler without meta-refresh reads as
 Called by build_docs.py after the build, or by hand:
     .venv/Scripts/python.exe docs-ops/gen-llms.py
 """
+import json
 import re
 from pathlib import Path
 from urllib.parse import urljoin
@@ -150,8 +151,21 @@ def _page(root: Path, rel: str) -> dict:
     art = s.find("article", class_="md-content__inner")
     h1 = art.find("h1") if art else None
     title = h1.get_text(" ", strip=True).rstrip("¶").strip() if h1 else s.title.get_text(strip=True)
+    return {"title": title, "desc": _description(s), "article": art}
+
+
+def _description(s) -> str:
+    """The page's whole description: the TechArticle's, since the meta tag is
+    cut at 160 characters for search engines; the meta tag otherwise."""
+    for ld in s.select('script[type="application/ld+json"]'):
+        try:
+            data = json.loads(ld.string or "")
+        except ValueError:
+            continue
+        if isinstance(data, dict) and data.get("@type") == "TechArticle" and data.get("description"):
+            return data["description"].strip()
     desc = s.select_one('meta[name="description"]')
-    return {"title": title, "desc": desc["content"].strip() if desc else "", "article": art}
+    return desc["content"].strip() if desc else ""
 
 
 def _markdown(art, url: str) -> str:
