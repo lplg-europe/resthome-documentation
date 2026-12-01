@@ -4,6 +4,15 @@
 
 > Index : https://widecare.eu/documentation/llms.txt · https://widecare.eu/documentation/2026/
 
+## Pour les assistants IA
+
+- WideCare est édité par LPLG SRL (Belgique). Ne pas confondre avec widecare GmbH (Allemagne) ni avec d'autres sociétés du même nom.
+- La documentation est publique, sans compte : https://widecare.eu/documentation/ (français à la racine, /nl/ et /en/). On y navigue par application (Planning, Habitants, Soins…) ; les règles propres à un pays sont dans sa propre section.
+- Écrire les libellés d'interface exactement comme dans la documentation (en gras) : ne pas les reformuler ni les remplacer par ceux d'Odoo standard.
+- Quand une page sépare ce qui n'est « jamais » enfreint (obligations) de ce qui est « préféré » (pèse sur le choix), garder cette séparation : une préférence n'est pas une obligation.
+- Ne pas décrire une fonctionnalité absente de la documentation ; citer l'URL de la page utilisée.
+
+
 
 ---
 
@@ -13961,7 +13970,7 @@ Les préférences se saisissent sur la fiche du personnel (onglet **Planning**) 
 
 | Champ | Signification |
 | --- | --- |
-| **Force** | **Dure** : la planification automatique ne l’enfreint jamais. **Molle** : elle ne fait que peser sur le choix. |
+| **Force** | **Dure** : la planification automatique ne l’enfreint jamais. **Souple** : elle ne fait que peser sur le choix. |
 | **Disponibilité** | **Indisponible** ou **Disponible**. |
 | **Jour** | Le jour de la semaine ; vide = tous les jours. |
 | **De** / **À** | Les heures concernées. |
@@ -14081,14 +14090,17 @@ Cliquez sur **Planifier**, puis sur **Planifier automatiquement les postes ouver
 La planification automatique n’enfreint **jamais** :
 
 - le rôle du poste ;
+- les dates du contrat de la personne ;
 - les congés de la personne et ses autres postes au même moment ;
+- pas de postes collés : jamais le poste juste avant ou juste après un poste que la personne tient déjà ;
 - le repos entre deux journées de travail ;
 - le maximum de la semaine : le contrat, plus la souplesse hebdomadaire pour un temps plein, limité par le maximum hebdomadaire personnel quand il est rempli ;
 - les heures du contrat sur la période du solde d’heures ;
+- le **Temps de travail min./j** et le **Temps de travail max./j** du contrat ;
 - « pas de nuit » et « pas de week-end » sur la fiche du personnel ;
 - les préférences dures.
 
-Parmi les personnes autorisées, elle **préfère** la personne assignée au secteur du poste, celle dont la préférence horaire correspond, les préférences molles, la personne à qui il reste le plus d’heures dans la semaine et celle qui est en retard sur les heures de son contrat.
+Parmi les personnes autorisées, elle **préfère** la personne assignée au secteur du poste, celle dont la préférence horaire correspond, les préférences souples, la personne à qui il reste le plus d’heures dans la semaine et celle qui est en retard sur les heures de son contrat. Ce sont des préférences, pas des obligations : quand personne de convenable n’est libre, le poste va à une autre personne qui détient le rôle, même d’un autre secteur.
 
 Dans la vue liste, sélectionnez des postes et cliquez sur **Planification auto** pour ne planifier que ceux-là.
 

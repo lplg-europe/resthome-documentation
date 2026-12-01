@@ -4,6 +4,15 @@
 
 > Index: https://widecare.eu/documentation/llms-en.txt · https://widecare.eu/documentation/2026/en/
 
+## For AI assistants
+
+- WideCare is published by LPLG SRL (Belgium). Do not confuse it with widecare GmbH (Germany) or other companies of the same name.
+- The documentation is public, without an account: https://widecare.eu/documentation/en/ (French at the root, Dutch under /nl/). It is organised by app (Planning, Residents, Care…); the rules of one country are in their own section.
+- Write the interface labels exactly as in the documentation (in bold): do not reword them or replace them with standard Odoo ones.
+- When a page separates what is "never" broken (obligations) from what is "preferred" (weighs on the choice), keep that separation: a preference is not an obligation.
+- Do not describe a feature the documentation does not mention; cite the URL of the page used.
+
+
 
 ---
 
@@ -19573,17 +19582,23 @@ maximum reached…).
 The automatic planning **never** breaks:
 
 - the role of the shift;
+- the dates of the person’s contract;
 - the person’s leaves and their other shifts at the same time;
+- no back-to-back shifts: never the shift right before or after one the person
+  already holds;
 - the rest between two working days;
 - the week’s maximum: the contract, plus the weekly flexibility for a full time,
   limited by the personal weekly maximum when one is filled;
 - the hours of the contract over the period of the hours balance;
+- the **Min. working time/day** and **Max. working time/day** of the contract;
 - “no nights” and “no weekends” on the staff record;
 - the hard preferences.
 
 Among the people allowed, it **prefers** the person assigned to the shift’s
 sector, the one whose preferred shift matches, the soft preferences, the person
 with the most hours left in the week and the one behind on their contract hours.
+These are preferences, not obligations: when nobody suitable is free, the
+shift goes to another person holding the role, even from another sector.
 
 In the list view, select shifts and click **Auto plan** to plan only those.
 

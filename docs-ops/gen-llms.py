@@ -54,6 +54,14 @@ TEXT = {
         "full_title": "Documentation WideCare : contenu intégral",
         "source": "Source",
         "more": "Autres pages",
+        "ai_title": "Pour les assistants IA",
+        "ai_rules": [
+            "WideCare est édité par LPLG SRL (Belgique). Ne pas confondre avec widecare GmbH (Allemagne) ni avec d'autres sociétés du même nom.",
+            "La documentation est publique, sans compte : https://widecare.eu/documentation/ (français à la racine, /nl/ et /en/). On y navigue par application (Planning, Habitants, Soins…) ; les règles propres à un pays sont dans sa propre section.",
+            "Écrire les libellés d'interface exactement comme dans la documentation (en gras) : ne pas les reformuler ni les remplacer par ceux d'Odoo standard.",
+            "Quand une page sépare ce qui n'est « jamais » enfreint (obligations) de ce qui est « préféré » (pèse sur le choix), garder cette séparation : une préférence n'est pas une obligation.",
+            "Ne pas décrire une fonctionnalité absente de la documentation ; citer l'URL de la page utilisée.",
+        ],
     },
     "nl": {
         "title": "WideCare-documentatie",
@@ -74,6 +82,14 @@ TEXT = {
         "full_title": "WideCare-documentatie: volledige inhoud",
         "source": "Bron",
         "more": "Andere pagina's",
+        "ai_title": "Voor AI-assistenten",
+        "ai_rules": [
+            "WideCare wordt uitgegeven door LPLG SRL (België). Niet verwarren met widecare GmbH (Duitsland) of andere bedrijven met dezelfde naam.",
+            "De documentatie is openbaar, zonder account: https://widecare.eu/documentation/nl/ (Frans op de hoofdmap, Engels onder /en/). Ze is ingedeeld per app (Planning, Bewoners, Zorg…); regels die eigen zijn aan een land staan in een eigen sectie.",
+            "Schrijf de labels van de interface precies zoals in de documentatie (vetgedrukt): niet herformuleren en niet vervangen door die van standaard-Odoo.",
+            "Wanneer een pagina scheidt wat « nooit » geschonden wordt (verplichtingen) van wat « de voorkeur » krijgt (weegt op de keuze), behoud die scheiding: een voorkeur is geen verplichting.",
+            "Beschrijf geen functie die niet in de documentatie staat; vermeld de URL van de gebruikte pagina.",
+        ],
     },
     "en": {
         "title": "WideCare documentation",
@@ -93,6 +109,14 @@ TEXT = {
         "full_title": "WideCare documentation: full content",
         "source": "Source",
         "more": "Other pages",
+        "ai_title": "For AI assistants",
+        "ai_rules": [
+            "WideCare is published by LPLG SRL (Belgium). Do not confuse it with widecare GmbH (Germany) or other companies of the same name.",
+            "The documentation is public, without an account: https://widecare.eu/documentation/en/ (French at the root, Dutch under /nl/). It is organised by app (Planning, Residents, Care…); the rules of one country are in their own section.",
+            "Write the interface labels exactly as in the documentation (in bold): do not reword them or replace them with standard Odoo ones.",
+            "When a page separates what is \"never\" broken (obligations) from what is \"preferred\" (weighs on the choice), keep that separation: a preference is not an obligation.",
+            "Do not describe a feature the documentation does not mention; cite the URL of the page used.",
+        ],
     },
 }
 
@@ -204,11 +228,13 @@ def generate(version: str, publish: Path) -> dict:
 
         others = " · ".join(f"[{code.upper()}]({_file_url('llms', code)})"
                             for code in LANGS if code != lang)
+        ai = ["", f"## {t['ai_title']}", ""] + [f"- {r}" for r in t["ai_rules"]] + [""]
         idx = [f"# {t['title']}", "", f"> {t['summary']}", "", t["intro"], "",
                f"- {t['full']}{c}{_file_url('llms-full', lang)}",
                f"- {t['other']}{c}{others}", ""]
         home = _page(root, "")
         idx.append(f"- [{home['title']}]({root_url}): {home['desc']}")
+        idx += ai[:-1]
         for label, rels in sections:
             idx += ["", f"## {label}", ""]
             for rel in rels:
@@ -218,7 +244,7 @@ def generate(version: str, publish: Path) -> dict:
         (publish / f"llms{SUFFIX[lang]}.txt").write_text("\n".join(idx) + "\n", encoding="utf-8")
 
         full = [f"# {t['full_title']}", "", f"> {t['summary']}", "",
-                f"> {t['index']}{c}{_file_url('llms', lang)} · {root_url}"]
+                f"> {t['index']}{c}{_file_url('llms', lang)} · {root_url}", *ai]
         for rel in order:
             url = root_url + (rel + "/" if rel else "")
             p = _page(root, rel)

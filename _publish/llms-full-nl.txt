@@ -4,6 +4,15 @@
 
 > Index: https://widecare.eu/documentation/llms-nl.txt · https://widecare.eu/documentation/2026/nl/
 
+## Voor AI-assistenten
+
+- WideCare wordt uitgegeven door LPLG SRL (België). Niet verwarren met widecare GmbH (Duitsland) of andere bedrijven met dezelfde naam.
+- De documentatie is openbaar, zonder account: https://widecare.eu/documentation/nl/ (Frans op de hoofdmap, Engels onder /en/). Ze is ingedeeld per app (Planning, Bewoners, Zorg…); regels die eigen zijn aan een land staan in een eigen sectie.
+- Schrijf de labels van de interface precies zoals in de documentatie (vetgedrukt): niet herformuleren en niet vervangen door die van standaard-Odoo.
+- Wanneer een pagina scheidt wat « nooit » geschonden wordt (verplichtingen) van wat « de voorkeur » krijgt (weegt op de keuze), behoud die scheiding: een voorkeur is geen verplichting.
+- Beschrijf geen functie die niet in de documentatie staat; vermeld de URL van de gebruikte pagina.
+
+
 
 ---
 
@@ -14081,14 +14090,17 @@ Klik op **Plannen** en daarna op **Open diensten automatisch plannen**. WideCare
 De automatische planning schendt **nooit**:
 
 - de rol van de dienst;
+- de data van het contract van de persoon;
 - het verlof van de persoon en zijn andere diensten op hetzelfde moment;
+- geen aaneengesloten diensten: nooit de dienst vlak voor of na een dienst die de persoon al heeft;
 - de rust tussen twee werkdagen;
 - het weekmaximum: het contract, plus de wekelijkse flexibiliteit voor een voltijdse, beperkt door het persoonlijk weekmaximum als dat ingevuld is;
 - de uren van het contract over de periode van het urensaldo;
+- de **Min. arbeidstijd/dag** en **Max. arbeidstijd/dag** van het contract;
 - “geen nachten” en “geen weekends” op de personeelsfiche;
 - de harde voorkeuren.
 
-Onder de toegelaten personen geeft ze de **voorkeur** aan de persoon die aan de sector van de dienst is toegewezen, aan wie een passende voorkeur dienst heeft, aan de zachte voorkeuren, aan de persoon met de meeste resterende uren in de week en aan wie achterloopt op zijn contracturen.
+Onder de toegelaten personen geeft ze de **voorkeur** aan de persoon die aan de sector van de dienst is toegewezen, aan wie een passende voorkeur dienst heeft, aan de zachte voorkeuren, aan de persoon met de meeste resterende uren in de week en aan wie achterloopt op zijn contracturen. Dit zijn voorkeuren, geen verplichtingen: wanneer niemand geschikt vrij is, gaat de dienst naar een andere persoon met de rol, zelfs uit een andere sector.
 
 Selecteer in de lijstweergave diensten en klik op **Automatisch plannen** om alleen die te plannen.
 

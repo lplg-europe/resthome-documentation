@@ -23,6 +23,9 @@ Does Auto plan change the shifts I assigned by hand?
 What does a red shift mean?
 : The shift is To check: it overlaps another shift of the same person, falls during a leave, asks for a role the person does not hold, or breaks a hard preference. Saving is not blocked; the reason is written on the shift.
 
+Does Auto plan keep each person in their sector?
+: Not always. The sector, the preferred shift and the soft preferences only weigh on the choice: when nobody suitable is free, the shift goes to another person holding the role. The obligations are listed under step 2: the role, the contract, leaves, other shifts, rest, the weekly and daily limits, "no nights", "no weekends" and the hard preferences.
+
 Who receives the schedule email?
 : Only the staff whose shifts changed since the last sending: a new shift, a changed shift, or a shift removed or taken back to draft. Nobody else is written to.
 
@@ -114,17 +117,23 @@ maximum reached…).
 The automatic planning **never** breaks:
 
 - the role of the shift;
+- the dates of the person's contract;
 - the person's leaves and their other shifts at the same time;
+- no back-to-back shifts: never the shift right before or after one the person
+  already holds;
 - the rest between two working days;
 - the week's maximum: the contract, plus the weekly flexibility for a full time,
   limited by the personal weekly maximum when one is filled;
 - the hours of the contract over the period of the hours balance;
+- the **Min. working time/day** and **Max. working time/day** of the contract;
 - "no nights" and "no weekends" on the staff record;
 - the hard preferences.
 
 Among the people allowed, it **prefers** the person assigned to the shift's
 sector, the one whose preferred shift matches, the soft preferences, the person
 with the most hours left in the week and the one behind on their contract hours.
+These are preferences, not obligations: when nobody suitable is free, the
+shift goes to another person holding the role, even from another sector.
 
 In the list view, select shifts and click **Auto plan** to plan only those.
 
