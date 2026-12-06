@@ -44,14 +44,13 @@ Pillbox tracking is a setting: **Nursing Care → Configuration → General → 
   prepared again.
 
 Switched off, nothing of this page shows: no **Pillboxes** tab, no **Pillbox
-Issues** counter, no **Tomorrow's Pillboxes** link.
+Issues** counter.
 
 ## Preparing and checking at the desk
 
-From the [Medicines workstation](index.md), **Tomorrow's Pillboxes** (or **The
-Pillboxes** in the **Pillboxes** tab) opens tomorrow's doses, resident by
-resident, in the order of the day. Opening it places tomorrow's doses when they
-were not yet. The filters **Today**, **Tomorrow**, **To Prepare**, **To
+On the [Medicines workstation](index.md), **The Pillboxes** in the
+**Pillboxes** tab opens tomorrow's doses, resident by resident, in the order of
+the day. Opening it places tomorrow's doses when they were not yet. The filters **Today**, **Tomorrow**, **To Prepare**, **To
 Check**, **Issues** and **To Take Out** narrow the list.
 
 1. Select the doses you put in the box and click **Prepared**: they are
@@ -88,8 +87,9 @@ way round.
   out, then click **Taken Out**. The workstation lists these doses under **To
   take out of the pillboxes**.
 
-A medicine missing when filling the box (**Missing From Stock**) enters the
-pharmacy's basket. See [Pharmacy orders](pharmacie.md).
+A medicine missing when filling the box (**Missing From Stock**) is told to
+the pharmacy: a box outside the pharmacy's sachets enters its basket; a sachet
+is never ordered (see below). See [Pharmacy orders](pharmacie.md).
 
 ## The pharmacy's sachets
 
@@ -103,15 +103,27 @@ When the pharmacy prepares the medicines in a sachet per moment:
   delivery date, the days covered, the lot or series number printed on the
   sachet and the number of sachets. The doses they hold are marked as prepared
   by the pharmacy.
+- The delivery keeps the treatments its sachets were received with, in its
+  **Treatments in the Sachets** tab: only their doses are the pharmacy's. A
+  line new, revised or put in the sachets during the week stays with the house
+  to prepare until the next sachets.
+- Ticking or unticking **In the Pharmacy's Sachets** under a running delivery
+  tells the pharmacy, as a change of treatment does.
+- The pharmacy's sachets are never ordered. A sachet not available on the
+  round or missing from a pillbox is noted on its delivery, in **Missing
+  Sachets**, and the pharmacy is told: the head nurse on duty gets an activity
+  to do it.
 
 ### The deliveries
 
-From the workstation, **Pharmacy's Deliveries** (in the **Pharmacy** tab) or
-the **Pharmacy's Deliveries** smart button of a resident lists the deliveries:
-resident, pharmacy, **Delivered On**, **Sachets Until**, **Use By**, **Lot /
-Series**, **Still to Give**, **To Return** and the state **Received**,
-**Recalled** or **Returned**. Filters: **Received**, **Past the Use-By Date**,
-**Recalled**, **Returned**. A delivery is never created by hand at the desk.
+On the workstation, the **Pharmacy** tab lists the deliveries under **Sachet
+Deliveries** (**All the Sachet Deliveries** opens them all): resident,
+pharmacy, **Delivered On**, **Sachets Until**, **Use By**, **Lot / Series**,
+**Still to Give**, **To Return**, **Missing Sachets** and the state
+**Received**, **Recalled** or **Returned**. Filters: **Received**, **Past the
+Use-By Date**, **Recalled**, **Returned**. A delivery is never created by hand
+at the desk. **Missing Sachets**, beside it, lists the sachets found missing
+these last two weeks, at the round or at the pillbox.
 
 - **Lot Recalled** — every delivery of the same lot in the house is recalled:
   the doses they still hold are blocked and their sachets go back.
@@ -133,6 +145,9 @@ to give back to the pharmacy** as a line to do.
 The pharmacy's sachets must be used within fourteen days of the delivery,
 weekends and public holidays pushed to the next working day, and a split tablet
 stays with the house: see [Medication rules in Belgium](../belgique/medicaments-regles.md).
+
+When the pharmacy link sends by eHealthBox, a missing sachet is told to the
+pharmacy by an eHealthBox message: see [The pharmacy link](../belgique/medicaments-lien-pharmacie.md).
 :::
 
 ## Going further

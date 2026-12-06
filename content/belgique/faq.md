@@ -251,7 +251,8 @@ agreement (Annexe 10)**; end of stay / death → **exit notification (Annexe 11)
 
 An agreement goes through **Draft** (prepared, not sent), **Sent (platform)**,
 **Awaiting the OA**, then **Accepted** or **Refused** — the decision recorded
-from the mutuality's letter. **Rejected** is an electronic reject, with a
+from the mutuality's letter, or read electronically with **eAgreement Light
+v2**. **Rejected** is an electronic reject, with a
 reason, to correct and resend. If rejected, WideCare shows the **reason in
 plain language, in French and in Dutch**, directly on the agreement — so you know
 what to fix (often NISS, mutuality or dates) before resending.
@@ -394,17 +395,19 @@ the mutuality through the eFact.
 ### What is the effect of an absence on the INAMI allowance?
 
 The **INAMI allowance** is computed on the **presence days**; an absence
-**reduces** this allowance for the days concerned. The count follows the **"noon
-rule"** (Brussels time): it is the presence at noon that determines whether the
-day counts, hence the importance of the departure and return dates and times.
+**reduces** this allowance for the days concerned. On the day of departure and
+the day of return, the **time** (Brussels time) decides: leaving at **12:00** or
+later, or coming back before **12:00** — before **14:00** from a hospitalisation
+— still counts as a present day, hence the importance of the departure and
+return dates and times.
 → [Billing a month in Belgium](facturation.md)
 
 ### Which absences must be reported to the mutuality?
 
-An absence of **more than 72 h**, or **any hospitalisation**, prepares an
-**Annexe 11** (exit notification), and the **return** prepares an **Annexe 7**
-(readmission). WideCare creates these notifications the moment you record the
-absence and the return; you only have to check and send them.
+An absence of **more than 72 h**, or **any hospitalisation**: an **Annexe 11**
+(exit notification) on departure, and an **Annexe 7** (readmission) on the
+**return**. WideCare prepares them for **every** absence, when you confirm it
+and when you record the return: check them, and send those the rule requires.
 → [Absences and hospitalisations](../facturation/absences.md) ·
 [Agreements (eAgreement)](ehealth/eagreement.md)
 

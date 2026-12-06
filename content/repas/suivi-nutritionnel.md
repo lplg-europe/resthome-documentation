@@ -32,7 +32,7 @@ Who receives the undernutrition or deficit alerts?
 WideCare screens for **undernutrition** and tracks each resident's **intake**,
 drawing on the geriatric **ESPEN** recommendations and on established screening
 thresholds. Everything is read in the resident's **Nutrition** tab and on the
-**Meals** statistics page.
+**Meals** dashboard.
 
 The principle: you enter the **weight** and **height**, record the **meals
 served** and the **drinks**; WideCare derives an **undernutrition risk
@@ -227,22 +227,27 @@ marks done the **Hydration round** care of its period.
 
 ![Hydration log grouped by resident, with the quantity drunk and the daily total](../assets/screenshots/repas/hydratation-saisie.png)
 
-## The nutrition dashboard
+## On the Meals dashboard
 
-Open **Meals → Reporting → Statistics**. Below the cards **Residents**,
-**Menus**, **Warnings** and **Critical** (the last two open the alerts), three
-banners appear when they concern at least one resident:
+The **Nutrition follow-up** card of the Meals dashboard (**Meals → Dashboard**)
+lists what to keep an eye on. A line shows only when it counts someone, and
+opens the residents or the plates behind it:
 
-| Banner | Residents concerned | Button |
-|---|---|---|
-| Undernutrition risk (red) | Re-screen (MNA) or Undernutrition status | **Review** opens these residents |
-| Nutritional deficit (orange) | Intake below the ESPEN target | **Review** opens these residents |
-| Hydration deficit (blue) | Fluid intake below the target | **Review** opens these residents |
+| Line | What it counts |
+|---|---|
+| **Undernutrition risk** | Residents in the **Re-screen (MNA)** or **Undernutrition** status |
+| **Intake below target** | Residents with a **Nutrition Deficit** (energy or protein coverage below the threshold) |
+| **Drinking below target** | Residents with a **Hydration Deficit** (fluid coverage below the threshold) |
+| **Amounts eaten to note** | Plates served with **Intake Required**, still without an amount eaten |
 
-The **Today's Service** card at the bottom shows the meals served, pending and
-absent today.
+Beside it, **Today's service** gives, meal by meal, the plates served or refused
+out of the places expected. See [Meals](index.md).
 
-<!-- screenshot to add: Meals Statistics page with the three undernutrition / deficit / hydration banners -->
+To look back over several days, **Meals → Reporting → Meal Analysis** counts the
+places by meal type and by outcome (served, refused, absent…), over the last 30
+days by default.
+
+<!-- screenshot to add: Meals dashboard with the Nutrition follow-up card (Undernutrition risk, Intake below target, Drinking below target, Amounts eaten to note) -->
 
 ## The automatic alerts
 
@@ -275,8 +280,9 @@ raise it to be alerted earlier.
 - The **intake** comes from the **amount eaten** at meals and the **logged
   drinks**; coverage is a 3-day average, and an empty record is said, not
   scored.
-- The **Statistics** page and the **daily alerts** surface the residents at
-  risk; this monitoring does not change the care allowance.
+- The **Nutrition follow-up** card of the Meals dashboard and the **daily
+  alerts** surface the residents at risk; this monitoring does not change the
+  care allowance.
 
 ## Further reading
 

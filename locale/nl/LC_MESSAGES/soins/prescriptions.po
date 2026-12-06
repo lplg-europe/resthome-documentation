@@ -24,17 +24,17 @@ msgstr ""
 msgid "Prescriptions"
 msgstr "Voorschriften"
 
-#: ../../content/soins/prescriptions.md:8
-msgid "Receive, read and confirm the physicians' prescriptions in WideCare: by e-mail or typed in, lines read off the PDF, a batch of several patients, confirmation into treatments, expiry and renewal."
-msgstr "Voorschriften van artsen ontvangen, lezen en bevestigen in WideCare: per e-mail of met de hand ingevoerd, regels gelezen op de pdf, een reeks van meerdere patiënten, bevestiging tot behandelingen, vervaldatum en verlenging."
+#: ../../content/soins/prescriptions.md:9
+msgid "Receive, read and confirm the physicians' prescriptions in WideCare: by e-mail, uploaded or typed in, lines read off the PDF, a batch of several patients, confirmation into treatments, expiry and renewal."
+msgstr "Voorschriften van artsen ontvangen, lezen en bevestigen in WideCare: per e-mail, opgeladen of met de hand ingevoerd, regels gelezen op de pdf, een reeks van meerdere patiënten, bevestiging tot behandelingen, vervaldatum en verlenging."
 
 #: ../../content/soins/prescriptions.md:12
 msgid "How does a prescription arrive in WideCare?"
 msgstr "Hoe komt een voorschrift in WideCare terecht?"
 
-#: ../../content/soins/prescriptions.md:13
-msgid "Each e-mail sent to the house's prescriptions address becomes a draft prescription, its PDF beside the form. You can also create one with **New Prescription** on the Medicines workstation, or drop the PDF on a draft."
-msgstr "Elke e-mail die naar het voorschriftenadres van het huis wordt gestuurd, wordt een voorschrift in concept, met de pdf naast het formulier. U kunt er ook een aanmaken met **Nieuw voorschrift** op de werkpost Geneesmiddelen, of de pdf op een concept neerzetten."
+#: ../../content/soins/prescriptions.md:14
+msgid "Each e-mail sent to the house's prescriptions address becomes a draft prescription, its PDF beside the form. On the Medicines workstation, **Upload a Prescription** makes a draft from its PDF or photo, and **New Prescription** one typed in; you can also drop the PDF on a draft."
+msgstr "Elke e-mail die naar het voorschriftenadres van het huis wordt gestuurd, wordt een voorschrift in concept, met de pdf naast het formulier. Op de werkpost Geneesmiddelen maakt **Voorschrift opladen** een concept van de pdf of de foto ervan, en **Nieuw voorschrift** een met de hand ingevoerd voorschrift; u kunt de pdf ook op een concept neerzetten."
 
 #: ../../content/soins/prescriptions.md:15
 msgid "What happens when I confirm a prescription?"
@@ -97,6 +97,10 @@ msgid "A prescription sent from a physician's eHealthBox becomes a draft the sam
 msgstr "Een voorschrift dat vanuit de eHealthBox van een arts wordt verzonden, wordt op dezelfde manier een concept, en de verlenging kan daar worden aangevraagd: zie [Voorschriften via de eHealthBox](../belgique/medicaments-ehealthbox.md)."
 
 #: ../../content/soins/prescriptions.md:56
+msgid "The reference catalogue is SAM: see [The SAM medication database](../belgique/sam-base-medicaments.md)."
+msgstr "De referentiecatalogus is SAM: zie [De SAM-geneesmiddelendatabank](../belgique/sam-base-medicaments.md)."
+
+#: ../../content/soins/prescriptions.md:56
 msgid "1. Receive the prescription"
 msgstr "1\\. Het voorschrift ontvangen"
 
@@ -107,6 +111,10 @@ msgstr "Een voorschrift komt binnen als **Concept**:"
 #: ../../content/soins/prescriptions.md:60
 msgid "by **e-mail** to the prescriptions address — the PDF shows beside the form, and the message says how the resident was found, or why not;"
 msgstr "per **e-mail** naar het voorschriftenadres — de pdf verschijnt naast het formulier, en het bericht zegt hoe de bewoner werd gevonden, of waarom niet;"
+
+#: ../../content/soins/prescriptions.md:66
+msgid "with **Upload a Prescription**, in the **Prescriptions** tab of the workstation or above the list of prescriptions: choose one file or more, PDF or photo. Each becomes a draft, its document beside the form and, with OCR reading on, its lines read; a file of several patients, chosen alone, opens the batch below;"
+msgstr "met **Voorschrift opladen**, in het tabblad **Voorschriften** van de werkpost of boven de lijst van voorschriften: kies een of meer bestanden, pdf of foto. Elk bestand wordt een concept, met het document naast het formulier en, met OCR-lezing ingeschakeld, de regels gelezen; een bestand met meerdere patiënten, alleen gekozen, opent de reeks die hieronder wordt beschreven;"
 
 #: ../../content/soins/prescriptions.md:62
 msgid "with **New Prescription** on the workstation, typed in;"
@@ -156,9 +164,9 @@ msgstr "Op het concept toont het tabblad **Regels** wat de arts heeft voorgeschr
 msgid "Open a line to set:"
 msgstr "Open een regel om in te stellen:"
 
-#: ../../content/soins/prescriptions.md:93
-msgid "**Medication** — picked from the catalogue; **Read As** shows the name read when no medicine was matched;"
-msgstr "**Geneesmiddel** — gekozen uit de catalogus; **Gelezen als** toont de gelezen naam wanneer geen geneesmiddel werd herkend;"
+#: ../../content/soins/prescriptions.md:102
+msgid "**Medication** — the box of **Add a Treatment**, opened on the name read: the catalogue first, then the country's reference catalogue where the house has one; the medication manager can also create the medicine there. **Read As** shows the name read when no medicine was matched;"
+msgstr "**Medicatie** — het veld van **Behandeling toevoegen**, geopend op de gelezen naam: eerst de catalogus, dan de referentiecatalogus van het land waar het huis er een heeft; de medicatieverantwoordelijke kan het geneesmiddel daar ook aanmaken. **Gelezen als** toont de gelezen naam wanneer geen geneesmiddel werd herkend;"
 
 #: ../../content/soins/prescriptions.md:95
 msgid "**Dosage** — picked from the list of dosages (**Dosage Read** shows what the PDF said);"
@@ -168,13 +176,17 @@ msgstr "**Dosering** — gekozen uit de lijst van doseringen (**Gelezen dosering
 msgid "**Dosage Form**, **Meal Timing**, **End Date**;"
 msgstr "**Toedieningsvorm**, **Maaltijdmoment**, **Einddatum**;"
 
-#: ../../content/soins/prescriptions.md:98
-msgid "**Schedule** — **Frequency**, and the moments **Morning**, **Noon**, **Afternoon**, **Evening**, **Night** or **Specific Times**;"
-msgstr "**Schema** — **Frequentie**, en de momenten **Ochtend**, **Middag**, **Namiddag**, **Avond**, **Nacht** of **Specifieke tijdstippen**;"
+#: ../../content/soins/prescriptions.md:109
+msgid "**Schedule** — the **Frequency**, then the **Moments** (the house's periods of the day) or **Specific Times**, or **At Any Time** for a treatment given at no moment in particular;"
+msgstr "**Schema** — de **Frequentie**, dan de **Momenten** (de dagdelen van het huis) of de **Specifieke tijdstippen**, of **Op elk moment** voor een behandeling die op geen bepaald moment wordt gegeven;"
 
 #: ../../content/soins/prescriptions.md:100
 msgid "**Notes**."
 msgstr "**Notities**."
+
+#: ../../content/soins/prescriptions.md:114
+msgid "When the lines are read off the PDF, a moment the prescription names (*morning*, *evening*) ticks the house's period of that name, or else the nearest in time. With no moment ticked, a line takes the usual moments of its **Frequency**."
+msgstr "Wanneer de regels op de pdf worden gelezen, vinkt een moment dat het voorschrift noemt (*ochtend*, *avond*) het dagdeel van het huis met die naam aan, of anders het dichtstbijzijnde in de tijd. Zonder aangevinkt moment neemt een regel de gebruikelijke momenten van zijn **Frequentie**."
 
 #: ../../content/soins/prescriptions.md:102
 msgid "At the top of the form: **Prescription Date**, **Expiry Date** and **Physician**."

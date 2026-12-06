@@ -46,10 +46,11 @@ Morning Snack, Lunch, Afternoon Snack and Dinner are provided. For each type:
 
 ## Building a menu
 
-1. Go to **Meals → Operations → Menus** (or click **Create Today's Menus** on
-   the dashboard to create all of today's menus at once).
+1. Go to **Meals → Operations → Menus** (or, on the dashboard, click **Create**
+   on the line **No menu yet today** or **No menu yet tomorrow** to create all of
+   that day's missing menus at once).
 2. Choose the **Date** and the **Meal Type**. There is one menu per meal type and
-   per day.
+   per day in a home.
 3. In the **Dishes** tab, add the dishes from the catalogue. For each line:
    - **Category** — starter, main course, dessert…
    - **Alternative** — tick it for a dish offered instead of the main one. An
@@ -61,8 +62,20 @@ Morning Snack, Lunch, Afternoon Snack and Dinner are provided. For each type:
 
 <!-- screenshot to update: menu header now shows Confirm, Mark as Served, Lay Missing Couverts, Cancel -->
 
-The **Menus** list opens on today's menus; the **Today**, **Tomorrow** and
-**This Week** filters and the calendar view show the other days.
+The **Menus** list opens on this week's menus (the **This Week** filter),
+grouped by day, with what is **On the Menu** (the dishes, alternatives left out)
+and the number of dietary **Alerts**. Replace the filter with **Today** or
+**Tomorrow**, or remove it to see the other weeks, in the list or in the
+calendar view. To confirm several draft menus at once, select them and click
+**Confirm**.
+
+:::{admonition} Several homes
+:class: note
+
+In a group of several homes, each home has its own menus. A menu lays places
+only for the residents of its home, and the public menu, the kiosk, the family
+portal and the care app show the menus of the home concerned.
+:::
 
 ## The menu status
 
@@ -70,10 +83,12 @@ The **Menus** list opens on today's menus; the **Today**, **Tomorrow** and
 | --- | --- |
 | **Draft** | The menu is being prepared. Nothing is laid yet. |
 | **Confirmed** | The places are laid: the round can start. |
-| **Served** | The meal is over (**Mark as Served**, or **Complete** on the dashboard). |
+| **Served** | The meal is over (**Mark as Served**). |
 | **Cancelled** | The meal is not served. |
 
 ![Menus list: one row per date and meal type, with the Draft, Confirmed or Served status](../assets/screenshots/repas/02-menus.png)
+
+<!-- screenshot to update: the Menus list now opens on this week grouped by day, with the On the Menu and Alerts columns and the Confirm button -->
 
 - **Confirm** lays a place for every resident served at that meal, with the
   menu's dishes. Nobody in hospital or away that day gets one, and a resident who

@@ -24,6 +24,10 @@ msgstr ""
 msgid "Admitting a resident in Belgium"
 msgstr "Admettre un habitant en Belgique"
 
+#: ../../content/belgique/admission.md:8
+msgid "What a Belgian admission adds in WideCare: the MR, MRS or day care stay type and Annexe 7, the NISS and the eID card, the MDA insurability check before Admitted and on the waiting list, the Katz assessment and the admission agreement (eAgreement) when the stay starts."
+msgstr "Ce qu'une admission belge ajoute dans WideCare : le type de séjour MR, MRS ou centre de soins de jour et l'Annexe 7, le NISS et la carte eID, la vérification d'assurabilité MDA avant Admis et sur la liste d'attente, l'évaluation Katz et l'accord d'admission (eAgreement) au démarrage du séjour."
+
 #: ../../content/belgique/admission.md:12
 msgid "Why is the move to Admitted refused?"
 msgstr "Pourquoi le passage en Admis est-il refusé ?"
@@ -64,6 +68,14 @@ msgstr "Quand la mutuelle est-elle informée de l'admission ?"
 msgid "When the stay is **started**. WideCare then prepares the admission agreement (Annexe 7), sent through eAgreement."
 msgstr "Au **démarrage** du séjour. WideCare prépare alors l'accord d'admission (Annexe 7), envoyé via eAgreement."
 
+#: ../../content/belgique/admission.md:27
+msgid "How do I know whether a candidate on the waiting list has died?"
+msgstr "Comment savoir si un candidat de la liste d'attente est décédé ?"
+
+#: ../../content/belgique/admission.md:28
+msgid "Filter the admission list on **Waiting list**, select the requests and choose **Check insurability (MDA)** in the **Actions** menu. A death reported by the mutuality closes the request as **Died before admission**."
+msgstr "Filtrez la liste des admissions sur **Liste d'attente**, sélectionnez les demandes et choisissez **Vérifier l'assurabilité (MDA)** dans le menu **Actions**. Un décès signalé par la mutuelle clôture la demande comme **Décédé avant l'admission**."
+
 #: ../../content/belgique/admission.md:31
 msgid "The admission journey — pipeline, candidate's file, wizard — is described in [Admissions](../admissions/index.md) and works the same way in every country. This page gathers what **Belgium** adds to it: the sectors, the NISS, the MDA insurability check, the Katz assessment and the admission agreement sent to the mutuality."
 msgstr "Le parcours d'admission — pipeline, dossier du candidat, assistant — est décrit dans [Admissions](../admissions/index.md) et fonctionne de la même façon dans tous les pays. Cette page rassemble ce que la **Belgique** y ajoute : les secteurs, le NISS, la vérification d'assurabilité MDA, l'évaluation Katz et l'accord d'admission envoyé à la mutuelle."
@@ -76,21 +88,29 @@ msgstr "Avant la première admission"
 msgid "The facility's **approvals** are recorded: they decide which stay types the file offers. Without them, the banner **This establishment has no approval on file yet** appears on the file, with a **Record the approvals** link."
 msgstr "Les **agréments** de l'établissement sont enregistrés : ils déterminent les types de séjour que le dossier propose. Sans eux, le bandeau **Cet établissement n'a encore aucun agrément enregistré** apparaît sur le dossier, avec un lien **Enregistrer les agréments**."
 
+#: ../../content/belgique/admission.md:42
+msgid "The **approval** of the sector carries the **INAMI number** and an active **eHealth certificate**: the MDA and eAgreement need both. See [Belgian settings](reglages.md) and [eHealth and eFact settings](reglages-ehealth.md)."
+msgstr "L’**agrément** du secteur porte le **numéro INAMI** et un **certificat eHealth** actif : le MDA et l'eAgreement ont besoin des deux. Voir [Réglages belges](reglages.md) et [Réglages eHealth et eFact](reglages-ehealth.md)."
+
 #: ../../content/belgique/admission.md:46
 msgid "The stay type: MR, MRS or day care"
 msgstr "Le type de séjour : MR, MRS ou centre de soins de jour"
 
 #: ../../content/belgique/admission.md:48
 msgid "The **Desired stay type** on the **Resident Admission** tab offers **MR**, **MRS** or **day care (CSJ)**, according to the facility's approvals. It is not required to fill in the file, but it is required to admit: it determines the bed and **Annexe 7**, the admission document sent to the mutuality."
-msgstr "Le **Type de séjour souhaité**, dans l'onglet **Admission habitant**, propose **MR**, **MRS** ou **centre de soins de jour (CSJ)**, selon les agréments de l'établissement. Il n'est pas obligatoire pour remplir le dossier, mais il l'est pour admettre : il détermine le lit et l'**Annexe 7**, le document d'admission envoyé à la mutuelle."
+msgstr "Le **Type de séjour souhaité**, dans l'onglet **Admission habitant**, propose **MR**, **MRS** ou **centre de soins de jour (CSJ)**, selon les agréments de l'établissement. Il n'est pas obligatoire pour remplir le dossier, mais il l'est pour admettre : il détermine le lit et l’**Annexe 7**, le document d'admission envoyé à la mutuelle."
 
-#: ../../content/belgique/admission.md:53
-msgid "An **MRS** bed only takes Katz categories **B and above**; a resident at **O or A** belongs in an **MR** bed. Keep the candidate's dependency in mind when choosing the sector — see [The Katz assessment](katz.md)."
-msgstr "Un lit **MRS** n'admet que les catégories Katz **B et au-delà** ; un habitant en **O ou A** relève d'un lit **MR**. Gardez la dépendance du candidat à l'esprit en choisissant le secteur — voir [L'évaluation Katz](katz.md)."
+#: ../../content/belgique/admission.md:54
+msgid "An **MRS** bed only takes Katz categories **B and above**; a resident at **O or A** belongs in an **MR** bed. When **MRS** is asked for a candidate whose Katz reads O or A — even a Katz still to validate — a banner says so on the request; the admission dialog says it again for the type chosen there, and the MRS stay from its draft. **Apply the suggested type** switches the **Desired stay type** to the sector a validated Katz points to — see [The Katz assessment](katz.md)."
+msgstr "Un lit **MRS** n'admet que les catégories Katz **B et au-delà** ; un habitant en **O ou A** relève d'un lit **MR**. Quand **MRS** est demandé pour un candidat dont le Katz indique O ou A — même un Katz encore à valider — un bandeau le signale sur la demande ; la fenêtre d'admission le redit pour le type choisi, et le séjour MRS dès son brouillon. **Appliquer le type suggéré** bascule le **Type de séjour souhaité** vers le secteur qu'indique un Katz validé — voir [L'évaluation Katz](katz.md)."
 
 #: ../../content/belgique/admission.md:56
 msgid "A day care user is admitted with a **CSJ** stay in a day place — see [Admitting a day care user](centre-de-jour/admission.md)."
 msgstr "Un usager du centre de jour est admis avec un séjour **CSJ** sur une place de jour — voir [Admettre un usager du centre de jour](centre-de-jour/admission.md)."
+
+#: ../../content/belgique/admission.md:59
+msgid "Next to each sector, the file shows the free places against the approval (**3/40 free**, for example), or **not licensed** for a sector the establishment has no approval for."
+msgstr "À côté de chaque secteur, le dossier affiche les places libres par rapport à l'agrément (**3/40 libres**, par exemple), ou **hors agrément** pour un secteur pour lequel l'établissement n'a pas d'agrément."
 
 #: ../../content/belgique/admission.md:63
 msgid "Short stay: 90 days a year"
@@ -107,6 +127,10 @@ msgstr "Le NISS"
 #: ../../content/belgique/admission.md:75
 msgid "The **NISS** is entered with the candidate's identity on the **Resident Admission** tab. Everything that follows depends on it: the MDA request and the admission agreement cannot be sent without it."
 msgstr "Le **NISS** s'encode avec l'identité du candidat dans l'onglet **Admission habitant**. Tout ce qui suit en dépend : la demande MDA et l'accord d'admission ne peuvent pas être envoyés sans lui."
+
+#: ../../content/belgique/admission.md:79
+msgid "Rather than typing it, click **Read eID Card** in the header of the admission request: the card fills in the candidate behind the request — never the relative who enquires — with the NISS, the date of birth, the gender, the nationality and the place of birth, and the request takes the name read from the chip. See [Reading the eID card](lecture-eid.md)."
+msgstr "Plutôt que de la saisir, cliquez sur **Lire la carte eID** dans l'en-tête de la demande d'admission : la carte renseigne le candidat derrière la demande — jamais le proche qui se renseigne — avec le NISS, la date de naissance, le genre, la nationalité et le lieu de naissance, et la demande prend le nom lu sur la puce. Voir [Lire la carte eID](lecture-eid.md)."
 
 #: ../../content/belgique/admission.md:85
 msgid "**Check insurability** asks for the NISS first when it is missing."
@@ -160,74 +184,6 @@ msgstr "Quand le MDA échoue, voir [Erreurs MDA](ehealth/mda-erreurs.md)."
 msgid "The Katz assessment"
 msgstr "L'évaluation Katz"
 
-#: ../../content/belgique/admission.md:158
-msgid "When the stay starts: the admission agreement"
-msgstr "Au démarrage du séjour : l'accord d'admission"
-
-#: ../../content/belgique/admission.md:160
-msgid "The wizard's **Stay start date** starts the accommodation billing. The **Admission Date**, set when the stay is started (**Start Stay**), is the one from which the INAMI allowance runs."
-msgstr "La **Date de début de séjour** de l'assistant lance la facturation de l'hébergement. La **Date d'admission**, fixée au démarrage du séjour (**Démarrer le séjour**), est celle à partir de laquelle court le forfait INAMI."
-
-#: ../../content/belgique/admission.md:164
-msgid "Starting the stay is also what tells the mutuality: WideCare prepares the **admission agreement** (**Annexe 7**) as an eAgreement request, with nothing extra to enter. It needs a valid **NISS**, the **mutuality** and an active **eHealth certificate**; the request then follows **Draft → Sent → Accepted** or **Rejected**."
-msgstr "Le démarrage du séjour est aussi ce qui informe la mutuelle : WideCare prépare l'**accord d'admission** (**Annexe 7**) sous forme de demande eAgreement, sans rien à encoder de plus. Il lui faut un **NISS** valide, la **mutuelle** et un **certificat eHealth** actif ; la demande suit ensuite **Brouillon → Envoyé → Accepté** ou **Rejeté**."
-
-#: ../../content/belgique/admission.md:170
-msgid "Annexe 7 is signed by the institution manager — see [Responsible practitioner and annex signatures](ehealth/eagreement-signature.md)."
-msgstr "L'Annexe 7 est signée par le responsable de l'établissement — voir [Praticien responsable et signatures des annexes](ehealth/eagreement-signature.md)."
-
-#: ../../content/belgique/admission.md:172
-msgid "A rejected request shows its reason on the agreement — see [Agreements (eAgreement)](ehealth/eagreement.md)."
-msgstr "Une demande rejetée affiche son motif sur l'accord — voir [Accords (eAgreement)](ehealth/eagreement.md)."
-
-#: ../../content/belgique/admission.md:175
-msgid "What's next"
-msgstr "Pour continuer"
-
-#: ../../content/belgique/admission.md:177
-msgid "[Admitting a candidate](../admissions/admettre.md)"
-msgstr "[Admettre un candidat](../admissions/admettre.md)"
-
-#: ../../content/belgique/admission.md:179
-msgid "[Insurability (MDA)](ehealth/mda.md)"
-msgstr "[Assurabilité (MDA)](ehealth/mda.md)"
-
-#: ../../content/belgique/admission.md:180
-msgid "[The Katz assessment](katz.md)"
-msgstr "[L'évaluation Katz](katz.md)"
-
-#: ../../content/belgique/admission.md:181
-msgid "[Agreements (eAgreement)](ehealth/eagreement.md)"
-msgstr "[Accords (eAgreement)](ehealth/eagreement.md)"
-
-#: ../../content/belgique/admission.md:182
-msgid "[The billing journey](parcours-facturation.md)"
-msgstr "[Le parcours de facturation](parcours-facturation.md)"
-
-#: ../../content/belgique/admission.md:8
-msgid "What a Belgian admission adds in WideCare: the MR, MRS or day care stay type and Annexe 7, the NISS and the eID card, the MDA insurability check before Admitted and on the waiting list, the Katz assessment and the admission agreement (eAgreement) when the stay starts."
-msgstr "Ce qu'une admission belge ajoute dans WideCare : le type de séjour MR, MRS ou centre de soins de jour et l'Annexe 7, le NISS et la carte eID, la vérification d'assurabilité MDA avant Admis et sur la liste d'attente, l'évaluation Katz et l'accord d'admission (eAgreement) au démarrage du séjour."
-
-#: ../../content/belgique/admission.md:27
-msgid "How do I know whether a candidate on the waiting list has died?"
-msgstr "Comment savoir si un candidat de la liste d'attente est décédé ?"
-
-#: ../../content/belgique/admission.md:28
-msgid "Filter the admission list on **Waiting list**, select the requests and choose **Check insurability (MDA)** in the **Actions** menu. A death reported by the mutuality closes the request as **Died before admission**."
-msgstr "Filtrez la liste des admissions sur **Liste d'attente**, sélectionnez les demandes et choisissez **Vérifier l'assurabilité (MDA)** dans le menu **Actions**. Un décès signalé par la mutuelle clôture la demande comme **Décédé avant l'admission**."
-
-#: ../../content/belgique/admission.md:42
-msgid "The **approval** of the sector carries the **INAMI number** and an active **eHealth certificate**: the MDA and eAgreement need both. See [Belgian settings](reglages.md) and [eHealth and eFact settings](reglages-ehealth.md)."
-msgstr "L'**agrément** du secteur porte le **numéro INAMI** et un **certificat eHealth** actif : le MDA et l'eAgreement ont besoin des deux. Voir [Réglages belges](reglages.md) et [Réglages eHealth et eFact](reglages-ehealth.md)."
-
-#: ../../content/belgique/admission.md:59
-msgid "Next to each sector, the file shows the free places against the approval (**3/40 free**, for example), or **not licensed** for a sector the establishment has no approval for."
-msgstr "À côté de chaque secteur, le dossier affiche les places libres par rapport à l'agrément (**3/40 libres**, par exemple), ou **hors agrément** pour un secteur pour lequel l'établissement n'a pas d'agrément."
-
-#: ../../content/belgique/admission.md:79
-msgid "Rather than typing it, click **Read eID Card** in the header of the admission request: the card fills in the candidate behind the request — never the relative who enquires — with the NISS, the date of birth, the gender, the nationality and the place of birth, and the request takes the name read from the chip. See [Reading the eID card](lecture-eid.md)."
-msgstr "Plutôt que de la saisir, cliquez sur **Lire la carte eID** dans l'en-tête de la demande d'admission : la carte renseigne le candidat derrière la demande — jamais le proche qui se renseigne — avec le NISS, la date de naissance, le genre, la nationalité et le lieu de naissance, et la demande prend le nom lu sur la puce. Voir [Lire la carte eID](lecture-eid.md)."
-
 #: ../../content/belgique/admission.md:123
 msgid "The **Katz scale** block, at the top of the **Resident Admission** tab, decides the orientation before the identity:"
 msgstr "Le bloc **Échelle de Katz**, en haut de l'onglet **Admission habitant**, décide de l'orientation avant l'identité :"
@@ -256,22 +212,66 @@ msgstr "La liste d'attente vérifiée auprès des mutuelles"
 msgid "A long waiting list ages: some candidates die before a place frees up. Rather than phoning them, ask their mutualities."
 msgstr "Une longue liste d'attente vieillit : certains candidats décèdent avant qu'une place se libère. Plutôt que de les appeler, interrogez leurs mutuelles."
 
-#: ../../content/belgique/admission.md:144
-msgid "In the admission list, filter on **Waiting list** (requests not admitted, not refused or withdrawn, not given up)."
-msgstr "Dans la liste des admissions, filtrez sur **Liste d'attente** (demandes non admises, ni refusées ou retirées, ni abandonnées)."
+#: ../../content/belgique/admission.md:149
+msgid "In the admission list, filter on **Waiting list**: the open requests in the waiting-list stage. Any other open request can be selected too."
+msgstr "Dans la liste des admissions, filtrez sur **Liste d'attente** : les demandes ouvertes à l'étape de liste d'attente. Toute autre demande ouverte peut aussi être sélectionnée."
 
 #: ../../content/belgique/admission.md:146
 msgid "Select the requests and choose **Check insurability (MDA)** in the **Actions** menu. One request is checked at once; several open the batch wizard, pre-filled with the current month. Requests without a NISS are counted and listed."
 msgstr "Sélectionnez les demandes et choisissez **Vérifier l'assurabilité (MDA)** dans le menu **Actions**. Une seule demande est vérifiée immédiatement ; plusieurs ouvrent l'assistant par lot, prérempli avec le mois en cours. Les demandes sans NISS sont comptées et listées."
 
-#: ../../content/belgique/admission.md:150
-msgid "When a mutuality reports a **death**, the request is closed with the reason **Died before admission**, a dated note and an activity for the person in charge. An admitted request is never touched; an error or a \"not insured\" answer closes nothing."
-msgstr "Quand une mutuelle signale un **décès**, la demande est clôturée avec le motif **Décédé avant l'admission**, une note datée et une activité pour la personne responsable. Une demande admise n'est jamais touchée ; une erreur ou une réponse « non assuré » ne clôture rien."
-
 #: ../../content/belgique/admission.md:155
-msgid "To run this check every month on its own, turn on **Waiting list check** in the [eHealth settings](reglages-ehealth.md)."
-msgstr "Pour lancer cette vérification chaque mois automatiquement, activez **Contrôle de la liste d'attente** dans les [réglages eHealth](reglages-ehealth.md)."
+msgid "When a mutuality reports a **death**, every open request of the candidate is closed — on the waiting list or not — with the reason **Died before admission**, a dated note and an activity for the person in charge. An admitted request is never touched; an error or a \"not insured\" answer closes nothing."
+msgstr "Quand une mutuelle signale un **décès**, toutes les demandes ouvertes du candidat sont clôturées — sur la liste d'attente ou non — avec le motif **Décédé avant l'admission**, une note datée et une activité pour la personne responsable. Une demande admise n'est jamais touchée ; une erreur ou une réponse « non assuré » ne clôture rien."
+
+#: ../../content/belgique/admission.md:161
+msgid "To run this check every month on its own, turn on **Waiting list check** in the [eHealth settings](reglages-ehealth.md): it asks about the requests on the waiting list only, not the other open requests."
+msgstr "Pour lancer cette vérification chaque mois automatiquement, activez **Contrôle de la liste d'attente** dans les [réglages eHealth](reglages-ehealth.md) : elle ne porte que sur les demandes de la liste d'attente, pas sur les autres demandes ouvertes."
+
+#: ../../content/belgique/admission.md:158
+msgid "When the stay starts: the admission agreement"
+msgstr "Au démarrage du séjour : l'accord d'admission"
+
+#: ../../content/belgique/admission.md:160
+msgid "The wizard's **Stay start date** starts the accommodation billing. The **Admission Date**, set when the stay is started (**Start Stay**), is the one from which the INAMI allowance runs."
+msgstr "La **Date de début de séjour** de l'assistant lance la facturation de l'hébergement. La **Date d'admission**, fixée au démarrage du séjour (**Démarrer le séjour**), est celle à partir de laquelle court le forfait INAMI."
+
+#: ../../content/belgique/admission.md:164
+msgid "Starting the stay is also what tells the mutuality: WideCare prepares the **admission agreement** (**Annexe 7**) as an eAgreement request, with nothing extra to enter. It needs a valid **NISS**, the **mutuality** and an active **eHealth certificate**; the request then follows **Draft → Sent → Accepted** or **Rejected**."
+msgstr "Le démarrage du séjour est aussi ce qui informe la mutuelle : WideCare prépare l’**accord d'admission** (**Annexe 7**) sous forme de demande eAgreement, sans rien à encoder de plus. Il lui faut un **NISS** valide, la **mutuelle** et un **certificat eHealth** actif ; la demande suit ensuite **Brouillon → Envoyé → Accepté** ou **Rejeté**."
+
+#: ../../content/belgique/admission.md:177
+msgid "Annexe 7 is sent as is, without a signature — see [Responsible practitioner and annex signatures](ehealth/eagreement-signature.md)."
+msgstr "L'Annexe 7 est envoyée telle quelle, sans signature — voir [Praticien responsable et signatures des annexes](ehealth/eagreement-signature.md)."
+
+#: ../../content/belgique/admission.md:172
+msgid "A rejected request shows its reason on the agreement — see [Agreements (eAgreement)](ehealth/eagreement.md)."
+msgstr "Une demande rejetée affiche son motif sur l'accord — voir [Accords (eAgreement)](ehealth/eagreement.md)."
+
+#: ../../content/belgique/admission.md:175
+msgid "What's next"
+msgstr "Pour continuer"
+
+#: ../../content/belgique/admission.md:177
+msgid "[Admitting a candidate](../admissions/admettre.md)"
+msgstr "[Admettre un candidat](../admissions/admettre.md)"
 
 #: ../../content/belgique/admission.md:178
 msgid "[Reading the eID card](lecture-eid.md)"
 msgstr "[Lire la carte eID](lecture-eid.md)"
+
+#: ../../content/belgique/admission.md:179
+msgid "[Insurability (MDA)](ehealth/mda.md)"
+msgstr "[Assurabilité (MDA)](ehealth/mda.md)"
+
+#: ../../content/belgique/admission.md:180
+msgid "[The Katz assessment](katz.md)"
+msgstr "[L'évaluation Katz](katz.md)"
+
+#: ../../content/belgique/admission.md:181
+msgid "[Agreements (eAgreement)](ehealth/eagreement.md)"
+msgstr "[Accords (eAgreement)](ehealth/eagreement.md)"
+
+#: ../../content/belgique/admission.md:182
+msgid "[The billing journey](parcours-facturation.md)"
+msgstr "[Le parcours de facturation](parcours-facturation.md)"

@@ -92,17 +92,17 @@ msgstr "geeft een zorgkundige alleen een dosis die klaargemaakt is en geen afwij
 msgid "a dose with an issue, or missing, is blocked for everybody until it is prepared again."
 msgstr "is een dosis met een afwijking, of die ontbreekt, voor iedereen geblokkeerd tot ze opnieuw is klaargemaakt."
 
-#: ../../content/medicaments/piluliers.md:45
-msgid "Switched off, nothing of this page shows: no **Pillboxes** tab, no **Pillbox Issues** counter, no **Tomorrow's Pillboxes** link."
-msgstr "Uitgeschakeld verschijnt niets van deze pagina: geen tabblad **Pillendozen**, geen teller **Afwijkingen pillendozen**, geen link **Pillendozen van morgen**."
+#: ../../content/medicaments/piluliers.md:46
+msgid "Switched off, nothing of this page shows: no **Pillboxes** tab, no **Pillbox Issues** counter."
+msgstr "Uitgeschakeld verschijnt niets van deze pagina: geen tabblad **Pillendozen**, geen teller **Afwijkingen pillendozen**."
 
 #: ../../content/medicaments/piluliers.md:48
 msgid "Preparing and checking at the desk"
 msgstr "Klaarmaken en controleren aan het bureau"
 
-#: ../../content/medicaments/piluliers.md:50
-msgid "From the [Medicines workstation](index.md), **Tomorrow's Pillboxes** (or **The Pillboxes** in the **Pillboxes** tab) opens tomorrow's doses, resident by resident, in the order of the day. Opening it places tomorrow's doses when they were not yet. The filters **Today**, **Tomorrow**, **To Prepare**, **To Check**, **Issues** and **To Take Out** narrow the list."
-msgstr "Vanuit de [werkpost Geneesmiddelen](index.md) opent **Pillendozen van morgen** (of **De pillendozen** in het tabblad **Pillendozen**) de dosissen van morgen, bewoner per bewoner, in de volgorde van de dag. Bij het openen worden de dosissen van morgen geplaatst als dat nog niet gebeurd was. De filters **Vandaag**, **Morgen**, **Klaar te maken**, **Na te kijken**, **Afwijkingen** en **Eruit te halen** verfijnen de lijst."
+#: ../../content/medicaments/piluliers.md:51
+msgid "On the [Medicines workstation](index.md), **The Pillboxes** in the **Pillboxes** tab opens tomorrow's doses, resident by resident, in the order of the day. Opening it places tomorrow's doses when they were not yet. The filters **Today**, **Tomorrow**, **To Prepare**, **To Check**, **Issues** and **To Take Out** narrow the list."
+msgstr "Op de [werkpost Geneesmiddelen](index.md) opent **De pillendozen** in het tabblad **Pillendozen** de dosissen van morgen, bewoner per bewoner, in de volgorde van de dag. Bij het openen worden de dosissen van morgen geplaatst als dat nog niet gebeurd was. De filters **Vandaag**, **Morgen**, **Klaar te maken**, **Na te kijken**, **Afwijkingen** en **Eruit te halen** verfijnen de lijst."
 
 #: ../../content/medicaments/piluliers.md:56
 msgid "Select the doses you put in the box and click **Prepared**: they are prepared now, by you."
@@ -145,8 +145,8 @@ msgid "The moment moved, the dates or the frequency changed, or the treatment wa
 msgstr "Het moment is verschoven, de data of de frequentie zijn veranderd, of de behandeling werd gestopt of opgeschort: de klaargemaakte dosis is **Uit de doos te halen**. Haal ze eruit en klik daarna op **Eruit gehaald**. De werkpost toont deze dosissen onder **Uit de pillendozen te halen**."
 
 #: ../../content/medicaments/piluliers.md:90
-msgid "A medicine missing when filling the box (**Missing From Stock**) enters the pharmacy's basket. See [Pharmacy orders](pharmacie.md)."
-msgstr "Een geneesmiddel dat ontbreekt bij het vullen van de doos (**Ontbreekt in voorraad**) komt in de mand voor de apotheek. Zie [Apotheekbestellingen](pharmacie.md)."
+msgid "A medicine missing when filling the box (**Missing From Stock**) is told to the pharmacy: a box outside the pharmacy's sachets enters its basket; a sachet is never ordered (see below). See [Pharmacy orders](pharmacie.md)."
+msgstr "Een geneesmiddel dat ontbreekt bij het vullen van de doos (**Ontbreekt in voorraad**) wordt aan de apotheek gemeld: een doos buiten de zakjes van de apotheek komt in haar mand; een zakje wordt nooit besteld (zie verder). Zie [Apotheekbestellingen](pharmacie.md)."
 
 #: ../../content/medicaments/piluliers.md:93
 msgid "The pharmacy's sachets"
@@ -165,12 +165,24 @@ msgid "The sachets are **received in the care app**, on the Pillboxes screen: th
 msgstr "De zakjes worden **ontvangen in de zorgapp**, op het scherm Pillendozen: de leveringsdatum, de gedekte dagen, het lot- of reeksnummer dat op het zakje staat en het aantal zakjes. De dosissen die ze bevatten, worden gemarkeerd als klaargemaakt door de apotheek."
 
 #: ../../content/medicaments/piluliers.md:106
+msgid "The delivery keeps the treatments its sachets were received with, in its **Treatments in the Sachets** tab: only their doses are the pharmacy's. A line new, revised or put in the sachets during the week stays with the house to prepare until the next sachets."
+msgstr "De levering bewaart de behandelingen waarmee haar zakjes werden ontvangen, in haar tabblad **Behandelingen in de zakjes**: alleen hun dosissen zijn die van de apotheek. Een regel die in de loop van de week nieuw is, herzien of in de zakjes gezet, blijft door het huis klaar te maken tot de volgende zakjes."
+
+#: ../../content/medicaments/piluliers.md:110
+msgid "Ticking or unticking **In the Pharmacy's Sachets** under a running delivery tells the pharmacy, as a change of treatment does."
+msgstr "**In de zakjes van de apotheek (IMV)** aan- of uitvinken onder een lopende levering verwittigt de apotheek, zoals een wijziging van behandeling dat doet."
+
+#: ../../content/medicaments/piluliers.md:112
+msgid "The pharmacy's sachets are never ordered. A sachet not available on the round or missing from a pillbox is noted on its delivery, in **Missing Sachets**, and the pharmacy is told: the head nurse on duty gets an activity to do it."
+msgstr "De zakjes van de apotheek worden nooit besteld. Een zakje dat niet beschikbaar is in de ronde of in een pillendoos ontbreekt, wordt genoteerd op zijn levering, in **Ontbrekende zakjes**, en de apotheek wordt verwittigd: de hoofdverpleegkundige van dienst krijgt een activiteit om dat te doen."
+
+#: ../../content/medicaments/piluliers.md:106
 msgid "The deliveries"
 msgstr "De leveringen"
 
-#: ../../content/medicaments/piluliers.md:108
-msgid "From the workstation, **Pharmacy's Deliveries** (in the **Pharmacy** tab) or the **Pharmacy's Deliveries** smart button of a resident lists the deliveries: resident, pharmacy, **Delivered On**, **Sachets Until**, **Use By**, **Lot / Series**, **Still to Give**, **To Return** and the state **Received**, **Recalled** or **Returned**. Filters: **Received**, **Past the Use-By Date**, **Recalled**, **Returned**. A delivery is never created by hand at the desk."
-msgstr "Vanuit de werkpost toont **IMV-leveringen** (in het tabblad **Apotheek**) of de slimme knop **IMV-leveringen** van een bewoner de leveringen: bewoner, apotheek, **Afgeleverd op**, **Zakjes tot**, **Te gebruiken vóór**, **Lot / reeks**, **Nog te geven**, **Terug te brengen** en de status **Ontvangen**, **Teruggeroepen** of **Teruggebracht**. Filters: **Ontvangen**, **Uiterste gebruiksdatum verstreken**, **Teruggeroepen**, **Teruggebracht**. Een levering wordt nooit met de hand aan het bureau aangemaakt."
+#: ../../content/medicaments/piluliers.md:119
+msgid "On the workstation, the **Pharmacy** tab lists the deliveries under **Sachet Deliveries** (**All the Sachet Deliveries** opens them all): resident, pharmacy, **Delivered On**, **Sachets Until**, **Use By**, **Lot / Series**, **Still to Give**, **To Return**, **Missing Sachets** and the state **Received**, **Recalled** or **Returned**. Filters: **Received**, **Past the Use-By Date**, **Recalled**, **Returned**. A delivery is never created by hand at the desk. **Missing Sachets**, beside it, lists the sachets found missing these last two weeks, at the round or at the pillbox."
+msgstr "Op de werkpost toont het tabblad **Apotheek** de leveringen onder **IMV-leveringen** (**Alle IMV-leveringen** opent ze allemaal): bewoner, apotheek, **Afgeleverd op**, **Zakjes tot**, **Te gebruiken vóór**, **Lot / reeks**, **Nog te geven**, **Terug te brengen**, **Ontbrekende zakjes** en de status **Ontvangen**, **Teruggeroepen** of **Teruggebracht**. Filters: **Ontvangen**, **Uiterste gebruiksdatum verstreken**, **Teruggeroepen**, **Teruggebracht**. Een levering wordt nooit met de hand aan het bureau aangemaakt. **Ontbrekende zakjes**, ernaast, toont de zakjes die de laatste twee weken ontbrekend werden bevonden, in de ronde of bij de pillendoos."
 
 #: ../../content/medicaments/piluliers.md:115
 msgid "**Lot Recalled** — every delivery of the same lot in the house is recalled: the doses they still hold are blocked and their sachets go back."
@@ -195,6 +207,10 @@ msgstr "In België"
 #: ../../content/medicaments/piluliers.md:132
 msgid "The pharmacy's sachets must be used within fourteen days of the delivery, weekends and public holidays pushed to the next working day, and a split tablet stays with the house: see [Medication rules in Belgium](../belgique/medicaments-regles.md)."
 msgstr "De zakjes van de apotheek moeten binnen veertien dagen na de levering worden gebruikt, waarbij weekends en feestdagen naar de volgende werkdag worden verschoven, en een gehalveerde tablet blijft bij het huis: zie [Medicatieregels in België](../belgique/medicaments-regles.md)."
+
+#: ../../content/medicaments/piluliers.md:149
+msgid "When the pharmacy link sends by eHealthBox, a missing sachet is told to the pharmacy by an eHealthBox message: see [The pharmacy link](../belgique/medicaments-lien-pharmacie.md)."
+msgstr "Wanneer de koppeling met de apotheek via eHealthBox verzendt, wordt een ontbrekend zakje aan de apotheek gemeld met een eHealthBox-bericht: zie [De koppeling met de apotheek](../belgique/medicaments-lien-pharmacie.md)."
 
 #: ../../content/medicaments/piluliers.md:137
 msgid "Going further"

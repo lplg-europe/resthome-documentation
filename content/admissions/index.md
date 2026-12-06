@@ -23,7 +23,7 @@ How do I close a request that does not go ahead?
 : Click **Give up** on the request and choose the reason: admitted to another home, withdrew and staying at home, or died before admission.
 
 What is the waiting list?
-: Every request still open — not admitted, not refused or withdrawn, not given up. The **Waiting list** filter shows it. See [The waiting list](liste-attente.md).
+: The open requests in the **Waiting List** stage, where **Put on the waiting list** moves them. The **Waiting list** filter shows them. See [The waiting list](liste-attente.md).
 :::
 
 :::{toctree}
@@ -53,6 +53,7 @@ action turns the candidate into a **resident**, with their room and their stay.
 | **Visit Scheduled** | A visit to the facility has been booked. |
 | **Visit Completed** | The visit has taken place. |
 | **File Complete** | The administrative and medical file is ready. |
+| **Waiting List** | The request waits for a place — see [The waiting list](liste-attente.md). |
 | **Admitted** | Triggers the admission — see [Admitting a candidate](admettre.md). |
 | **Refused / Withdrawn** | The request does not go ahead (folded column). |
 
@@ -116,8 +117,8 @@ Belgium](../belgique/admission.md).
 
 The search bar of the pipeline offers, beside Odoo's own filters:
 
-- **Waiting list** — the requests still open (see [The waiting
-  list](liste-attente.md));
+- **Waiting list** — the open requests in the **Waiting List** stage (see
+  [The waiting list](liste-attente.md));
 - **Room type** in the **Group By** menu, to see the requests per price;
 - a search on the **Room type** planned.
 
@@ -150,6 +151,6 @@ request and ends on a contract to sign: see
 ## What's next
 
 - [The candidate's file](dossier-candidat.md) — identity, establishment, room type, key contacts.
-- [The waiting list](liste-attente.md) — the open requests, the rooms freeing up and the waiting-list rooms.
+- [The waiting list](liste-attente.md) — the requests in the waiting-list stage, the rooms freeing up and the waiting-list rooms.
 - [Admitting a candidate](admettre.md) — the checks, the wizard, the stay.
 - [Manage a resident](../residents/gerer-un-resident.md) — once admitted.

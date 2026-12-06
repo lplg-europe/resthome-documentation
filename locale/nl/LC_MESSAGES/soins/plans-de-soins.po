@@ -69,6 +69,22 @@ msgid "WideCare asks first. On a draft plan you choose **Add to the plan** (what
 msgstr "WideCare vraagt het eerst. Op een zorgplan in concept kiest u **Toevoegen aan het plan** (wat er al staat, blijft behouden en dubbels worden overgeslagen) of **Alles vervangen** (wat op het concept geschreven werd, verdwijnt; reeds gegeven of genoteerde zorg blijft). Op een geldend plan kan een sjabloon alleen toegevoegd worden."
 
 #: ../../content/soins/plans-de-soins.md:28
+msgid "How do I plan a care given only once?"
+msgstr "Hoe plan ik een zorg die maar één keer gegeven wordt?"
+
+#: ../../content/soins/plans-de-soins.md:29
+msgid "Choose the frequency **Once**: the care is planned on its start date only, and its line reads **Completed** once it is given."
+msgstr "Kies de frequentie **Eenmalig**: de zorg wordt alleen op de startdatum gepland, en de lijn toont **Voltooid** zodra ze gegeven is."
+
+#: ../../content/soins/plans-de-soins.md:31
+msgid "Where do I see the resident's observations and the care to come?"
+msgstr "Waar zie ik de observaties van de bewoner en de komende zorg?"
+
+#: ../../content/soins/plans-de-soins.md:32
+msgid "On the plan's buttons: **Observations** opens them as a list or on a calendar, **Care Calendar** shows the care tasks to come, **Treatment History** the treatments that ended."
+msgstr "Op de knoppen van het plan: **Observaties** opent ze als lijst of op een kalender, **Zorgagenda** toont de komende zorgtaken, **Behandelingsgeschiedenis** de beëindigde behandelingen."
+
+#: ../../content/soins/plans-de-soins.md:28
 msgid "A **care plan** describes the care of one resident: the **objectives** the team pursues and the **care lines** that are carried out every day. It lives in the **Nursing Care** app, under **Nursing Care → Care → Plans and Meetings → Care Plans**."
 msgstr "Een **zorgplan** beschrijft de zorg voor één bewoner: de **doelstellingen** die het team nastreeft en de **zorglijnen** die elke dag uitgevoerd worden. Het staat in de app **Zorg**, onder **Zorg → Zorg → Plannen en overleg → Zorgplannen**."
 
@@ -80,9 +96,9 @@ msgstr "Een plan openen of aanmaken"
 msgid "From the resident's form: **Create the care plan** when there is none, or **Care Plan** to open it."
 msgstr "Vanuit de bewonersfiche: **Het zorgplan aanmaken** als er geen is, of **Zorgplan** om het te openen."
 
-#: ../../content/soins/plans-de-soins.md:37
-msgid "From the list **Care Plans**: **New**, then pick the resident."
-msgstr "Vanuit de lijst **Zorgplannen**: **Nieuw**, en kies dan de bewoner."
+#: ../../content/soins/plans-de-soins.md:44
+msgid "From the list **Care Plans**: **New**, then pick the resident in the **About the Plan** tab."
+msgstr "Vanuit de lijst **Zorgplannen**: **Nieuw**, en kies dan de bewoner in het tabblad **Over het plan**."
 
 #: ../../content/soins/plans-de-soins.md:38
 msgid "From a [multidisciplinary meeting](reunion-pluridisciplinaire.md): **Create the care plan** on the resident's card."
@@ -204,9 +220,9 @@ msgstr "Fiche van het zorgplan met de knoppen in de koptekst, de bewoner en het 
 msgid "The plan form"
 msgstr "De fiche van het plan"
 
-#: ../../content/soins/plans-de-soins.md:84
-msgid "At the top, the **resident** (with their dependency category), **Start from template**, the **Care Coordinator** and the sector; on the right the **Start Date**, **End Date**, **Last Reviewed On**, **Next Review**, the review status (**Up to date**, **Due soon**, **Overdue**) and the share of care delivered. A **Review overdue** ribbon marks a plan whose review is late, and a yellow note warns when the resident is away."
-msgstr "Bovenaan de **bewoner** (met zijn afhankelijkheidscategorie), **Vertrekken van een sjabloon**, de **Zorgcoördinator** en de afdeling; rechts de **Startdatum**, **Einddatum**, **Laatst herzien op**, **Volgende herziening**, de herzieningsstatus (**Actueel**, **Binnenkort**, **Verlopen**) en het aandeel geleverde zorg. Een lint **Herziening achterstallig** markeert een plan waarvan de herziening te laat is, en een gele notitie waarschuwt wanneer de bewoner afwezig is."
+#: ../../content/soins/plans-de-soins.md:92
+msgid "The title gives the plan's reference and the resident, with a link to their form (for example *CP-00011 - Albert Peeters*). A **Review overdue** ribbon marks a plan whose review is late, and a yellow note warns when the resident is away."
+msgstr "De titel geeft de referentie van het plan en de bewoner, met een link naar zijn fiche (bijvoorbeeld *CP-00011 - Albert Peeters*). Een lint **Herziening achterstallig** markeert een plan waarvan de herziening te laat is, en een gele notitie waarschuwt wanneer de bewoner afwezig is."
 
 #: ../../content/soins/plans-de-soins.md:91
 msgid "Smart buttons:"
@@ -228,13 +244,21 @@ msgstr "**Taken van vandaag**"
 msgid "The plan's care tasks of the day"
 msgstr "De zorgtaken van vandaag van het plan"
 
-#: ../../content/soins/plans-de-soins.md:44
-msgid "**Scheduled**"
-msgstr "**Gepland**"
+#: ../../content/soins/plans-de-soins.md:52
+msgid "**Care Calendar**"
+msgstr "**Zorgagenda**"
 
-#: ../../content/soins/plans-de-soins.md:44
-msgid "The planned care tasks"
-msgstr "De geplande zorgtaken"
+#: ../../content/soins/plans-de-soins.md:52
+msgid "The resident's care tasks on a calendar, filtered on those to come"
+msgstr "De zorgtaken van de bewoner op een kalender, gefilterd op de komende"
+
+#: ../../content/soins/plans-de-soins.md:52
+msgid "**Observations**"
+msgstr "**Observaties**"
+
+#: ../../content/soins/plans-de-soins.md:52
+msgid "The resident's observations, as a list or on a calendar"
+msgstr "De observaties van de bewoner, als lijst of op een kalender"
 
 #: ../../content/soins/plans-de-soins.md:44
 msgid "**Missed care**"
@@ -251,6 +275,14 @@ msgstr "**Zorggeschiedenis**"
 #: ../../content/soins/plans-de-soins.md:44
 msgid "Care stopped, revised or archived"
 msgstr "Gestopte, herziene of gearchiveerde zorg"
+
+#: ../../content/soins/plans-de-soins.md:52
+msgid "**Treatment History**"
+msgstr "**Behandelingsgeschiedenis**"
+
+#: ../../content/soins/plans-de-soins.md:52
+msgid "The resident's treatments that ended, were stopped, revised or cancelled"
+msgstr "De behandelingen van de bewoner die beëindigd, gestopt, herzien of geannuleerd zijn"
 
 #: ../../content/soins/plans-de-soins.md:44
 msgid "**Objectives**"
@@ -284,9 +316,13 @@ msgstr "**Te overwegen** / **Onderbouwing**"
 msgid "What assessments and registers proposed for this plan"
 msgstr "Wat evaluaties en registers voor dit plan voorstelden"
 
-#: ../../content/soins/plans-de-soins.md:104
-msgid "Tabs: **Care Lines**, **Objectives**, **Pathologies** (the resident's diagnoses, the same list as on their record), **Treatments** (the resident's running treatments, given through the medication round, not through care lines), **Nutrition**, **Notes** and **Info**."
-msgstr "Tabbladen: **Zorglijnen**, **Doelstellingen**, **Pathologieën** (de diagnoses van de bewoner, dezelfde lijst als in zijn dossier), **Behandelingen** (de lopende behandelingen van de bewoner, gegeven via de medicatieronde, niet via zorglijnen), **Voeding**, **Notities** en **Info**."
+#: ../../content/soins/plans-de-soins.md:112
+msgid "Tabs: **Care Lines**, **Objectives**, **Pathologies** (the resident's diagnoses, the same list as on their record), **Treatments** (the same block as on the resident's record: the resident's treatments, given through the medication round, not through care lines), **Nutrition**, **Notes** and **About the Plan**."
+msgstr "Tabbladen: **Zorglijnen**, **Doelstellingen**, **Pathologieën** (de diagnoses van de bewoner, dezelfde lijst als in zijn dossier), **Behandelingen** (hetzelfde blok als in het dossier van de bewoner: zijn behandelingen, gegeven via de medicatieronde, niet via zorglijnen), **Voeding**, **Notities** en **Over het plan**."
+
+#: ../../content/soins/plans-de-soins.md:118
+msgid "**About the Plan** holds the **Resident** (with their dependency category), **Start from template**, the **Care Coordinator** and **Created By**; on the right the **Start Date**, **End Date**, **Last Reviewed On**, **Next Review**, the review status (**Up to date**, **Due soon**, **Overdue**) and the share of care **Delivered**."
+msgstr "**Over het plan** bevat de **Bewoner** (met zijn afhankelijkheidscategorie), **Vertrekken van een sjabloon**, de **Zorgcoördinator** en **Aangemaakt door**; rechts de **Startdatum**, **Einddatum**, **Laatst herzien op**, **Volgende herziening**, de herzieningsstatus (**Actueel**, **Binnenkort**, **Verlopen**) en het aandeel uitgevoerde zorg (**Uitgevoerd**)."
 
 #: ../../content/soins/plans-de-soins.md:109
 msgid "1. Add a care"
@@ -308,9 +344,9 @@ msgstr "Pas **Wat de zorgverlener zal lezen** aan."
 msgid "Set the **Rhythm**:"
 msgstr "Stel het **Ritme** in:"
 
-#: ../../content/soins/plans-de-soins.md:117
-msgid "**Frequency** — Daily, Weekly, Every Two Weeks, Every Second Day, Monthly or Custom;"
-msgstr "**Frequentie** — Dagelijks, Wekelijks, Om de twee weken, Om de twee dagen, Maandelijks of Aangepast;"
+#: ../../content/soins/plans-de-soins.md:132
+msgid "**Frequency** — Once, Daily, Weekly, Every Two Weeks, Every Second Day, Monthly or Custom; **Once** plans the care on its start date only;"
+msgstr "**Frequentie** — Eenmalig, Dagelijks, Wekelijks, Om de twee weken, Om de twee dagen, Maandelijks of Aangepast; **Eenmalig** plant de zorg alleen op de startdatum;"
 
 #: ../../content/soins/plans-de-soins.md:119
 msgid "**Moments of the Day** — one or several (Morning, Noon, Afternoon, Evening, Night…);"
@@ -347,6 +383,34 @@ msgstr "Dezelfde zorg 's ochtends **en** 's avonds is één lijn met twee moment
 #: ../../content/soins/plans-de-soins.md:137
 msgid "On a plan in force, lines typed by hand in the list are planned by the nightly run; **Generate Tasks** plans them at once."
 msgstr "Op een geldend plan worden lijnen die met de hand in de lijst ingevoerd zijn, door de nachtelijke run gepland; **Taken genereren** plant ze meteen."
+
+#: ../../content/soins/plans-de-soins.md:155
+msgid "A care whose activity is an evaluation, such as **Specific Evaluation**, names the **Evaluation Template** to fill in: see [Evaluation templates](modeles-evaluation.md)."
+msgstr "Een zorg waarvan de activiteit een evaluatie is, zoals **Specifieke evaluatie**, noemt het **Evaluatiesjabloon** dat ingevuld moet worden: zie [Evaluatiesjablonen](modeles-evaluation.md)."
+
+#: ../../content/soins/plans-de-soins.md:159
+msgid "A medicine if the reading calls for it"
+msgstr "Een geneesmiddel als de meting erom vraagt"
+
+#: ../../content/soins/plans-de-soins.md:161
+msgid "A care line can say what to give when a reading crosses a threshold: the blood pressure above 16, a temperature above 38.5, a fall. Open the line's own form with **Care Plan Line** on one of its care tasks (**See the care tasks** at the end of the line), then fill in **If the reading calls for it, give**:"
+msgstr "Een zorglijn kan zeggen wat er gegeven moet worden wanneer een meting een drempel overschrijdt: de bloeddruk boven 16, een temperatuur boven 38,5, een val. Open de eigen fiche van de lijn met **Zorgplanlijn** op een van haar zorgtaken (**De zorgtaken bekijken** aan het einde van de lijn), en vul dan **Als de meting erom vraagt, geven** in:"
+
+#: ../../content/soins/plans-de-soins.md:166
+msgid "**If** — Systolic Blood Pressure, Diastolic Blood Pressure, Heart Rate, Temperature, O2 Saturation, Blood Sugar, Weight Loss, Weight Gain or Fall;"
+msgstr "**Als** — Systolische bloeddruk, Diastolische bloeddruk, Hartslag, Temperatuur, O2-saturatie, Bloedsuiker, Gewichtsverlies, Gewichtstoename of Val;"
+
+#: ../../content/soins/plans-de-soins.md:168
+msgid "the **Operator** and the **Threshold**, written as it is said (16 for 160 mmHg); for a weight, the kilos and **Within (Days)**;"
+msgstr "de **Operator** en de **Drempel**, geschreven zoals men hem uitspreekt (16 voor 160 mmHg); voor een gewicht, de kilo's en **Binnen (dagen)**;"
+
+#: ../../content/soins/plans-de-soins.md:170
+msgid "the **Medicine** and its **Dose**."
+msgstr "het **Geneesmiddel** en de **Dosis**."
+
+#: ../../content/soins/plans-de-soins.md:172
+msgid "The medicine becomes one of the resident's **If Needed** treatments. When an observation records a reading that meets the condition, it shows **If needed: the reading calls for a medicine** with a **Give** button; in the WideCare app, the vital signs screen offers **Give** or **Do not give**. Nothing is given by itself, and the treatment's daily ceiling and interval still apply. The dose keeps the reading that called for it: **Doses Given**, on the observation, lists them."
+msgstr "Het geneesmiddel wordt een van de behandelingen **Indien nodig** van de bewoner. Wanneer een observatie een meting registreert die aan de voorwaarde voldoet, toont ze **Indien nodig: de meting vraagt om een geneesmiddel** met een knop **Geven**; in de WideCare-app biedt het scherm van de vitale parameters **Geven** of **Niet geven**. Niets wordt vanzelf gegeven, en het dagplafond en het interval van de behandeling blijven gelden. De dosis bewaart de meting die erom vroeg: **Gegeven dosissen**, op de observatie, toont ze."
 
 #: ../../content/soins/plans-de-soins.md:140
 msgid "2. Read the care lines"
@@ -412,6 +476,10 @@ msgstr "**Gestopt** / **Gearchiveerd**"
 msgid "No longer carried out"
 msgstr "Wordt niet meer uitgevoerd"
 
+#: ../../content/soins/plans-de-soins.md:145
+msgid "A care given **Once**, now given"
+msgstr "Een zorg met frequentie **Eenmalig**, nu gegeven"
+
 #: ../../content/soins/plans-de-soins.md:157
 msgid "3. Change, suspend or stop a care"
 msgstr "3\\. Een zorg wijzigen, opschorten of stoppen"
@@ -456,9 +524,9 @@ msgstr "Een zorg in **Zorggeschiedenis** kan van daaruit teruggehaald worden."
 msgid "4. Start from a template"
 msgstr "4\\. Vertrekken van een sjabloon"
 
-#: ../../content/soins/plans-de-soins.md:187
-msgid "Pick a template in **Start from template**, or click **Apply a template**. The dialog shows the resident, their dependency category, the template, **Care starts on**, **What this template assumes** and **What will be done**."
-msgstr "Kies een sjabloon in **Vertrekken van een sjabloon**, of klik op **Sjabloon toepassen**. Het venster toont de bewoner, zijn afhankelijkheidscategorie, het sjabloon, **De zorg begint op**, **Wat dit sjabloon veronderstelt** en **Wat er zal gebeuren**."
+#: ../../content/soins/plans-de-soins.md:228
+msgid "Pick a template in **Start from template**, in the **About the Plan** tab, or click **Apply a template**. The dialog shows the resident, their dependency category, the template, **Care starts on**, **What this template assumes** and **What will be done**."
+msgstr "Kies een sjabloon in **Vertrekken van een sjabloon**, in het tabblad **Over het plan**, of klik op **Sjabloon toepassen**. Het venster toont de bewoner, zijn afhankelijkheidscategorie, het sjabloon, **De zorg begint op**, **Wat dit sjabloon veronderstelt** en **Wat er zal gebeuren**."
 
 #: ../../content/soins/plans-de-soins.md:191
 msgid "On an **empty** plan, the template is simply applied."
@@ -540,6 +608,14 @@ msgstr "In België"
 msgid "A nursing-home care plan is reviewed every 30 days; a day-care user's plan once a year. The plan shows the resident's Katz category. See [Care in Belgium](../belgique/soins.md)."
 msgstr "Een zorgplan in een woonzorgcentrum wordt om de 30 dagen herzien; dat van een gebruiker van een dagverzorgingscentrum eenmaal per jaar. Het plan toont de Katz-categorie van de bewoner. Zie [Zorg in België](../belgique/soins.md)."
 
+#: ../../content/soins/plans-de-soins.md:291
+msgid "Print the day's care"
+msgstr "De zorg van de dag afdrukken"
+
+#: ../../content/soins/plans-de-soins.md:293
+msgid "**Round Sheet** prints the care of a day on paper, resident by resident, room by room: the hour, the care, what the carer reads and a box to tick. It sits at the head of the care dashboard, at the top of the care task list and in **Care Tasks → Care Tasks → All Care → Round Sheet**. Choose the **Day**, the **Moments of the Day** (empty: the whole day), the **Units** and the **Teams**, then click **Print**. The paper is a reminder: what is given is still recorded in the WideCare app."
+msgstr "**Rondeblad** drukt de zorg van een dag af op papier, bewoner per bewoner, kamer per kamer: het uur, de zorg, wat de zorgverlener leest en een vakje om aan te vinken. Het staat bovenaan het zorgdashboard, bovenaan de lijst van zorgtaken en in **Zorgtaken → Zorgtaken → Alle zorg → Rondeblad**. Kies de **Dag**, de **Momenten van de dag** (leeg: de hele dag), de **Eenheden** en de **Teams**, en klik dan op **Afdrukken**. Het papier is een geheugensteun: wat gegeven wordt, wordt nog altijd in de WideCare-app geregistreerd."
+
 #: ../../content/soins/plans-de-soins.md:250
 msgid "Find a plan"
 msgstr "Een plan vinden"
@@ -547,6 +623,10 @@ msgstr "Een plan vinden"
 #: ../../content/soins/plans-de-soins.md:252
 msgid "Filters: **My Care Plans**, **No Coordinator**, **My Sectors**, **Active**, **Under Review**, **Drafts**, **Completed**, **Cancelled**, **Review Due**, **Review due soon**. Group by resident, coordinator, state, sector or dependency. **Care Tasks → Care Tasks → My Care → My Care Plans** lists the plans you coordinate."
 msgstr "Filters: **Mijn zorgplannen**, **Zonder coördinator**, **Mijn afdelingen**, **Actief**, **In herziening**, **Concepten**, **Voltooid**, **Geannuleerd**, **Beoordeling gepland**, **Herziening binnenkort**. Groepeer per bewoner, coördinator, status, afdeling of afhankelijkheid. **Zorgtaken → Zorgtaken → Mijn zorg → Mijn zorgplannen** toont de plannen die u coördineert."
+
+#: ../../content/soins/plans-de-soins.md:309
+msgid "Besides the list, the kanban view shows one card per plan, like the residents' board: the resident with their age and dependency category, the next review, the coordinator, the review status and the state."
+msgstr "Naast de lijst toont de kanbanweergave één kaart per plan, zoals het bord van de bewoners: de bewoner met zijn leeftijd en afhankelijkheidscategorie, de volgende herziening, de coördinator, de herzieningsstatus en de status."
 
 #: ../../content/soins/plans-de-soins.md:258
 msgid "Going further"

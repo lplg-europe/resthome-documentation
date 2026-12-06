@@ -17,7 +17,7 @@ Does the allowance amount depend on the Katz category?
 : No. Under the AViQ rates, the dependency allowance is the same daily amount for all categories, including category O (independent). The category does not change the amount: it is used to declare the correct dependency profile to the health insurance fund and to obtain the agreement (eAgreement). The rate remains configurable per category in Configuration → Rates and Rules → INAMI Rates if a convention requires it.
 
 How is the dependency allowance calculated?
-: Allowance = the daily allowance rate (identical for all categories) × the number of billable days of presence over the INAMI intervention period. Absences reduce the days (noon rule). The applicable rate is the one in force on the billing date.
+: Allowance = the daily allowance rate (identical for all categories) × the number of billable days of presence over the INAMI intervention period. Absences reduce the days; on the day of departure and the day of return, the time decides whether the day counts (noon, or 14:00 for a return from a hospitalization). The applicable rate is the one in force on the billing date.
 
 Why does the billed category sometimes differ from the clinical category?
 : The health insurance fund reimburses the category it approved in the agreement (eAgreement), not necessarily your latest assessment. Until a change is accepted by the insurer (OA), WideCare keeps billing the previous category to avoid a rejection.
@@ -105,8 +105,12 @@ The allowance billed for a resident follows a simple rule:
   (from admission to the end of intervention), **minus absences**. This period can
   be **shorter** than the accommodation (admission mid-month, departure, death, end
   of intervention before the room is vacated).
-- An **absence** (hospitalization, holidays) **reduces** the number of days,
-  according to the **[noon rule](facturation.md)** (Brussels time).
+- An **absence** (hospitalization, holidays) **reduces** the number of days.
+  On the day of departure and the day of return, the **time** (Brussels time)
+  decides: leaving at **12:00** or later, or coming back before **12:00** —
+  before **14:00** from a hospitalization — still counts as a present day; a
+  hospitalization shorter than 24 hours that spans midnight counts as **one**
+  day of absence (see [Billing a month in Belgium](facturation.md)).
 - The **rate** applied is the one **in force on the date** of billing; it is
   indexed over time (see below).
 

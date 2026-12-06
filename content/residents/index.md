@@ -6,7 +6,7 @@ sectors: [mr, csj]
 # Residents
 
 :::{rh-description}
-Managing residents in a nursing home with WideCare: the record and the stay, geriatric assessments, rooms and room changes, housekeeping, staff tasks, the move-in procedure, the condition report and private furniture.
+Managing residents in a nursing home with WideCare: the record and the stay, geriatric assessments, rooms and room changes, housekeeping, staff tasks, the move-in procedure, the condition report, private furniture and emergency calls.
 :::
 
 :::{toctree}
@@ -21,6 +21,7 @@ taches
 procedure-emmenagement
 etat-des-lieux
 mobilier
+appels-urgence
 /belgique/dossier-resident
 /belgique/lecture-eid
 :::
@@ -65,7 +66,7 @@ sectors, and the resident's file carries the NISS and the mutualité — see
 ## What's next
 
 - [Manage a resident](gerer-un-resident.md) — the list, the record, the stay.
-- [Geriatric assessments](evaluations.md) — MMSE, Braden, MNA, OHAT, Tinetti and pain.
+- [Geriatric assessments](evaluations.md) — MMSE, Braden, MNA, OHAT, Tinetti, MHU and pain.
 - [Rooms and occupancy](chambres.md) — the board, the room record, generating the rooms.
 - [Room change and transfer](changement-chambre.md) — now or on a later date.
 - [Room housekeeping](entretien-chambres.md) — to prepare, to clean, ready.
@@ -73,3 +74,4 @@ sectors, and the resident's file carries the NISS and the mutualité — see
 - [The move-in procedure](procedure-emmenagement.md) — the tasks every new stay opens.
 - [The condition report (move-in and move-out)](etat-des-lieux.md)
 - [The resident's private furniture](mobilier.md)
+- [Emergency calls](appels-urgence.md) — the call register and the duty rota.

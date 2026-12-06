@@ -24,9 +24,9 @@ msgstr ""
 msgid "The pharmacy link"
 msgstr "Le lien avec la pharmacie"
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:8
-msgid "Exchange files with the residents' pharmacies in Belgium over HomeLink: the medication schedule (Therapylink) every day, the sachets to produce (Doselink), the orders (Orderlink) by eHealthBox, and the pharmacy's stock and invoices received back."
-msgstr "Échangez des fichiers avec les pharmacies des habitants en Belgique via HomeLink : le schéma de médication (Therapylink) chaque jour, les sachets à produire (Doselink), les commandes (Orderlink) par eHealthBox, et le stock et les factures de la pharmacie reçus en retour."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:9
+msgid "Exchange files with the house's pharmacy in Belgium over HomeLink: the medication schedule (Therapylink) every day, the sachets to produce (Doselink), the orders (Orderlink) by eHealthBox, its PMI formulary, and the pharmacy's stock and invoices received back."
+msgstr "Échangez des fichiers avec la pharmacie de la maison en Belgique via HomeLink : le schéma de médication (Therapylink) chaque jour, les sachets à produire (Doselink), les commandes (Orderlink) par eHealthBox, son formulaire PMI, et le stock et les factures de la pharmacie reçus en retour."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:12
 msgid "What is the pharmacy link?"
@@ -69,8 +69,16 @@ msgid "The head nurse, the administrative staff and the medication manager. A ph
 msgstr "L'infirmier en chef, le personnel administratif et le responsable de la médication. Un médecin lit le lien sans ses boutons."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:28
-msgid "**HomeLink** is the protocol Belgian care homes and pharmacies exchange files with. WideCare uses it to send each pharmacy the **medication schedule** of its residents, the **sachets** it must produce and the **orders**, and to receive back the pharmacy's **stock** and **invoice**."
-msgstr "**HomeLink** est le protocole avec lequel les maisons de repos et les pharmacies belges échangent des fichiers. WideCare l'utilise pour envoyer à chaque pharmacie le **schéma de médication** de ses habitants, les **sachets** qu'elle doit produire et les **commandes**, et pour recevoir en retour le **stock** et la **facture** de la pharmacie."
+msgid "Which residents do the files carry?"
+msgstr "Quels habitants les fichiers contiennent-ils ?"
+
+#: ../../content/belgique/medicaments-lien-pharmacie.md:29
+msgid "Every resident, when the link's pharmacy is the house's pharmacy (**House Pharmacy** on the link). A link with another pharmacy carries none."
+msgstr "Chaque habitant, quand la pharmacie du lien est la pharmacie de la maison (**Pharmacie de la maison** sur le lien). Un lien avec une autre pharmacie n'en contient aucun."
+
+#: ../../content/belgique/medicaments-lien-pharmacie.md:32
+msgid "**HomeLink** is the protocol Belgian care homes and pharmacies exchange files with. WideCare uses it to send the house's pharmacy the **medication schedule** of the residents, the **sachets** it must produce and the **orders**, and to receive back the pharmacy's **stock** and **invoice**."
+msgstr "**HomeLink** est le protocole avec lequel les maisons de repos et les pharmacies belges échangent des fichiers. WideCare l'utilise pour envoyer à la pharmacie de la maison le **schéma de médication** des habitants, les **sachets** qu'elle doit produire et les **commandes**, et pour recevoir en retour le **stock** et la **facture** de la pharmacie."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:33
 msgid "The link builds on the [pharmacy orders](../medicaments/pharmacie.md) of the Care app and on the CNK codes of [SAM](sam-base-medicaments.md): a pharmacy finds a medicine by its CNK."
@@ -88,9 +96,9 @@ msgstr "**Soins → Configuration → Pharmacie → Pharmacies** et **Liens phar
 msgid "**Nursing Home → Pharmacies**: **Pharmacies**, **Pharmacy Links**, **Files Sent**, **Import a Pharmacy File**, **Pharmacy Invoices** and **Pharmacy Stock** (administrative staff)."
 msgstr "**Maison de repos → Pharmacies** : **Pharmacies**, **Liens pharmacies**, **Fichiers envoyés**, **Importer un fichier de pharmacie**, **Factures de pharmacie** et **Stock de la pharmacie** (personnel administratif)."
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:44
-msgid "On the Medicines workstation (**Nursing Care → Medicines**), **Pharmacy** tab: the pharmacy links, and **Schedules Sent**, **Pharmacy Stock** and **Pharmacy Invoices**; the smart buttons **Files Not Received**, **Pharmacy Stock** and **Pharmacy Invoices** (head nurse, medication manager)."
-msgstr "Sur le poste Médicaments (**Soins → Médicaments**), onglet **Pharmacie** : les liens avec les pharmacies, et **Schémas envoyés**, **Stock de la pharmacie** et **Factures de pharmacie** ; les boutons intelligents **Fichiers non reçus**, **Stock de la pharmacie** et **Factures de pharmacie** (infirmier en chef, responsable de la médication)."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:48
+msgid "On the Medicines workstation (**Nursing Care → Medicines**), **Pharmacy** tab: **Schedules Sent**, **Stock** and **Invoices**; the smart buttons **Files Not Received**, **Pharmacy Stock** and **Pharmacy Invoices** (head nurse, medication manager). **Available in PMI** is for the nurses and the physicians. The links themselves are not on the workstation."
+msgstr "Sur le poste Médicaments (**Soins → Médicaments**), onglet **Pharmacie** : **Schémas envoyés**, **Stock** et **Factures** ; les boutons intelligents **Fichiers non reçus**, **Stock de la pharmacie** et **Factures de pharmacie** (infirmier en chef, responsable de la médication). **Disponible en PMI** est pour les infirmiers et les médecins. Les liens eux-mêmes ne sont pas sur le poste."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:49
 msgid "1. Set up the pharmacy"
@@ -112,17 +120,17 @@ msgstr "**Groupement** ;"
 msgid "**INAMI Number (eHealthBox)** — the pharmacy's eHealthBox, for sending the orders sealed."
 msgstr "**Numéro INAMI (eHealthBox)** — l'eHealthBox de la pharmacie, pour envoyer les commandes scellées."
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:58
-msgid "These fields show only once **Is a Pharmacy** is ticked, for a pharmacy in Belgium. A pharmacy shows in the **Pharmacies** list once it has an APB number or a resident chose it."
-msgstr "Ces champs n'apparaissent qu'une fois **Est une pharmacie** coché, pour une pharmacie en Belgique. Une pharmacie apparaît dans la liste **Pharmacies** dès qu'elle a un numéro APB ou qu'un habitant l'a choisie."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:63
+msgid "These fields show only once **Is a Pharmacy** is ticked, for a pharmacy in Belgium. The **Pharmacies** list shows the contacts with **Is a Pharmacy** ticked."
+msgstr "Ces champs n'apparaissent qu'une fois **Est une pharmacie** coché, pour une pharmacie en Belgique. La liste **Pharmacies** montre les contacts dont **Est une pharmacie** est coché."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:62
 msgid "2. Create the pharmacy link"
 msgstr "2\\. Créer le lien avec la pharmacie"
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:64
-msgid "One link per pharmacy the residents chose: **Pharmacy Links**, then **New**."
-msgstr "Un lien par pharmacie choisie par les habitants : **Liens pharmacies**, puis **Nouveau**."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:69
+msgid "Link the house with its pharmacy: **Pharmacy Links**, then **New**. The files carry every resident when the link's pharmacy is the house's pharmacy (**House Pharmacy** in the Care settings); a house that names none yet takes the pharmacy of its first link."
+msgstr "Liez la maison à sa pharmacie : **Liens pharmacies**, puis **Nouveau**. Les fichiers contiennent chaque habitant quand la pharmacie du lien est la pharmacie de la maison (**Pharmacie de la maison** dans les paramètres Soins) ; une maison qui n'en nomme encore aucune prend la pharmacie de son premier lien."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:11
 msgid "Group"
@@ -136,9 +144,9 @@ msgstr "Ce qu'il faut régler"
 msgid "**Pharmacy**"
 msgstr "**Pharmacie**"
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:11
-msgid "The pharmacy, **The House's Reference Pharmacy** (its file also covers every resident who has no pharmacy of their own), the **APB Number**, the **Residents** it serves and the **Expected Delivery Time** in days."
-msgstr "La pharmacie, **Pharmacie de référence de la maison** (son fichier couvre aussi chaque habitant qui n'a pas de pharmacie à lui), le **Numéro APB**, les **Habitants** qu'elle sert et le **Délai de livraison prévu** en jours."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:12
+msgid "The pharmacy, **House Pharmacy** (ticked by itself when it is the house's pharmacy), the **APB Number**, the **Residents** its files carry, the **Expected Delivery Time** in days and, once imported, **PMI Formulary Of**."
+msgstr "La pharmacie, **Pharmacie de la maison** (coché tout seul quand c'est la pharmacie de la maison), le **Numéro APB**, les **Habitants** que ses fichiers contiennent, le **Délai de livraison prévu** en jours et, une fois importé, **Formulaire PMI du**."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:11
 msgid "**House**"
@@ -154,7 +162,7 @@ msgstr "**Fichiers envoyés**"
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:11
 msgid "**Therapylink**, **Sent Every Day At**, the **Period** covered (in days, ten at least), the **Sort Order**; **Doselink** and the day it is **Sent On**; **Orderlink**."
-msgstr "**Therapylink**, **Envoyé tous les jours à**, la **Période** couverte (en jours, dix au moins), l'**Ordre de tri** ; **Doselink** et le jour où il est **Envoyé le** ; **Orderlink**."
+msgstr "**Therapylink**, **Envoyé tous les jours à**, la **Période** couverte (en jours, dix au moins), l’**Ordre de tri** ; **Doselink** et le jour où il est **Envoyé le** ; **Orderlink**."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:11
 msgid "**Digital Connection**"
@@ -176,13 +184,13 @@ msgstr "Pour SFTP ou FTPS : hôte, port, répertoire, et la clé du serveur (SFT
 msgid "**eHealthBox**"
 msgstr "**eHealthBox**"
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:11
-msgid "The pharmacy's box, **Encrypted**, and **Test: to the House** (sends to the house's own box, for a test)."
-msgstr "La boîte de la pharmacie, **Chiffré**, et **Test : vers la maison** (envoie vers la propre boîte de la maison, pour un test)."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:12
+msgid "The pharmacy's box, **Encrypted**, and **Test: to the House's Own Box** (in acceptance only: the files and the orders go to the house's own box, to check the chain without the pharmacy)."
+msgstr "La boîte de la pharmacie, **Chiffré**, et **Test : vers la boîte de la maison** (en acceptation seulement : les fichiers et les commandes vont dans la propre boîte de la maison, pour vérifier la chaîne sans la pharmacie)."
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:75
-msgid "**Test the Connection** checks the server or the box. The smart buttons give the medicines **Without CNK** (a file cannot name them), the **Files** sent, the **Stock** statements and the **Invoices**."
-msgstr "**Tester la connexion** vérifie le serveur ou la boîte. Les boutons intelligents donnent les médicaments **Sans CNK** (un fichier ne peut pas les nommer), les **Fichiers** envoyés, les états de **Stock** et les **Factures**."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:83
+msgid "**Test the Connection** checks the server or the box. The smart buttons give the medicines **Without CNK** (a file cannot name them), the **Files** sent, the **Stock** statements, the **Invoices** and the **PMI Formulary**."
+msgstr "**Tester la connexion** vérifie le serveur ou la boîte. Les boutons intelligents donnent les médicaments **Sans CNK** (un fichier ne peut pas les nommer), les **Fichiers** envoyés, les états de **Stock**, les **Factures** et le **Formulaire PMI**."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:81
 msgid "3. The files sent"
@@ -192,9 +200,9 @@ msgstr "3\\. Les fichiers envoyés"
 msgid "Therapylink — the medication schedule"
 msgstr "Therapylink — le schéma de médication"
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:85
-msgid "Every day at the link's hour, WideCare makes the **Therapylink** file: every active treatment of the pharmacy's residents, each intake on its date and hour over the period, the *as needed* ones as such, the medicines in the pharmacy's sachets flagged. The file is checked against the official schema before it is kept; what cannot be sent (a resident without a national number, a medicine without CNK, a dose that is not a number) is named, never guessed."
-msgstr "Chaque jour à l'heure du lien, WideCare fait le fichier **Therapylink** : chaque traitement actif des habitants de la pharmacie, chaque prise à sa date et son heure sur la période, les *si nécessaire* comme tels, les médicaments dans les sachets de la pharmacie signalés. Le fichier est vérifié par rapport au schéma officiel avant d'être gardé ; ce qui ne peut pas être envoyé (un habitant sans numéro national, un médicament sans CNK, une dose qui n'est pas un nombre) est nommé, jamais deviné."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:93
+msgid "Every day at the link's hour, WideCare makes the **Therapylink** file: every active treatment of the residents, each intake on its date and hour over the period, the *as needed* ones as such, the medicines in the pharmacy's sachets flagged. The file is checked against the official schema before it is kept; what cannot be sent (a resident without a national number, a medicine without CNK, a dose that is not a number) is named, never guessed."
+msgstr "Chaque jour à l'heure du lien, WideCare fait le fichier **Therapylink** : chaque traitement actif des habitants, chaque prise à sa date et son heure sur la période, les *si nécessaire* comme tels, les médicaments dans les sachets de la pharmacie signalés. Le fichier est vérifié par rapport au schéma officiel avant d'être gardé ; ce qui ne peut pas être envoyé (un habitant sans numéro national, un médicament sans CNK, une dose qui n'est pas un nombre) est nommé, jamais deviné."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:92
 msgid "With a connection, the file leaves by itself; **Send Today's File Now** sends it at once, **Make the File Only** makes it without sending."
@@ -224,9 +232,13 @@ msgstr "Quand **Orderlink** est coché, chaque commande à la pharmacie part aus
 msgid "Following the files"
 msgstr "Suivre les fichiers"
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:113
-msgid "**Files Sent** lists each file with its status **Made**, **Sent** or **Failed**, its journey and, by eHealthBox, when the pharmacy **received** and **opened** it. A file that fails is tried again four times, then the Medicines workstation shows **Files Not Received** and a line *The schedule did not reach the pharmacy*. **Send Again** retries it."
-msgstr "**Fichiers envoyés** liste chaque fichier avec son statut **Fait**, **Envoyé** ou **Échec**, son parcours et, par eHealthBox, quand la pharmacie l'a **reçu** et **ouvert**. Un fichier en échec est réessayé quatre fois, puis le poste Médicaments affiche **Fichiers non reçus** et une ligne *Le schéma n'est pas arrivé à la pharmacie*. **Renvoyer** le réessaie."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:121
+msgid "**Files Sent** lists each file with its status **Ready to Send**, **Sent** or **Failed**, its journey and, by eHealthBox, when the pharmacy **received** and **opened** it. A file that fails is tried again four times, then the Medicines workstation shows **Files Not Received** and a line *The schedule did not reach the pharmacy*. **Send Again** retries it."
+msgstr "**Fichiers envoyés** liste chaque fichier avec son statut **Prêt à envoyer**, **Envoyé** ou **Échec**, son parcours et, par eHealthBox, quand la pharmacie l'a **reçu** et **ouvert**. Un fichier en échec est réessayé quatre fois, puis le poste Médicaments affiche **Fichiers non reçus** et une ligne *Le schéma n'est pas arrivé à la pharmacie*. **Renvoyer** le réessaie."
+
+#: ../../content/belgique/medicaments-lien-pharmacie.md:127
+msgid "On the Medicines workstation, **Schedules Sent** shows the last Therapylink and Doselink files that left or failed, with the next one **Ready to Send** above them, and the buttons of the house's pharmacy link: **Send Today's File Now** and **Send the Doselink Now**, or **Make the Therapylink File** and **Make the Doselink File** without a connection. **All the Files Sent** opens the rest."
+msgstr "Sur le poste Médicaments, **Schémas envoyés** montre les derniers fichiers Therapylink et Doselink partis ou en échec, avec au-dessus d'eux le prochain, **Prêt à envoyer**, et les boutons du lien avec la pharmacie de la maison : **Envoyer le fichier du jour maintenant** et **Envoyer le Doselink maintenant**, ou **Faire le fichier Therapylink** et **Faire le fichier Doselink** sans connexion. **Tous les fichiers envoyés** ouvre le reste."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:119
 msgid "4. Orders by eHealthBox"
@@ -256,13 +268,29 @@ msgstr "la réponse de la pharmacie est jointe à la commande : un bandeau indiq
 msgid "When the box is not known, a banner asks to type the pharmacy's INAMI number on its contact, rather than sending by e-mail. At night and at the weekend, the order shows the number of the pharmacy on duty."
 msgstr "Quand la boîte n'est pas connue, un bandeau demande de saisir le numéro INAMI de la pharmacie sur son contact, plutôt que d'envoyer par e-mail. La nuit et le week-end, la commande affiche le numéro de la pharmacie de garde."
 
+#: ../../content/belgique/medicaments-lien-pharmacie.md:147
+msgid "A sachet found missing at the round or at the pillbox is never ordered: when the link sends by eHealthBox, a message in the pharmacy's language tells it, and the **Pharmacy** column of **Missing Sachets** on the Medicines workstation follows that message (sent, received, opened)."
+msgstr "Un sachet trouvé manquant au tour ou au pilulier n'est jamais commandé : quand le lien envoie par eHealthBox, un message dans la langue de la pharmacie le lui signale, et la colonne **Pharmacie** de **Sachets manquants** sur le poste Médicaments suit ce message (envoyé, reçu, ouvert)."
+
 #: ../../content/belgique/medicaments-lien-pharmacie.md:139
 msgid "5. What the pharmacy sends back"
 msgstr "5\\. Ce que la pharmacie renvoie"
 
-#: ../../content/belgique/medicaments-lien-pharmacie.md:141
-msgid "The pharmacy's files arrive by eHealthBox and are read by themselves. A file handed over otherwise is imported with **Import a Pharmacy File** (or **Import a File From the Pharmacy** on the link): a stock statement (`_ST.xml`) or an invoice (`_IN.xml`)."
-msgstr "Les fichiers de la pharmacie arrivent par eHealthBox et sont lus tout seuls. Un fichier remis autrement s'importe avec **Importer un fichier de pharmacie** (ou **Importer un fichier de la pharmacie** sur le lien) : un état de stock (`_ST.xml`) ou une facture (`_IN.xml`)."
+#: ../../content/belgique/medicaments-lien-pharmacie.md:154
+msgid "The pharmacy's files arrive by eHealthBox and are read by themselves. A file handed over otherwise is imported with **Import a Pharmacy File** (or **Import a File From the Pharmacy** on the link): a stock statement (`_ST.xml`), an invoice (`_IN.xml`) or the pharmacy's PMI formulary (`.csv`, `.txt` or `.xml`)."
+msgstr "Les fichiers de la pharmacie arrivent par eHealthBox et sont lus tout seuls. Un fichier remis autrement s'importe avec **Importer un fichier de pharmacie** (ou **Importer un fichier de la pharmacie** sur le lien) : un état de stock (`_ST.xml`), une facture (`_IN.xml`) ou le formulaire PMI de la pharmacie (`.csv`, `.txt` ou `.xml`)."
+
+#: ../../content/belgique/medicaments-lien-pharmacie.md:160
+msgid "The PMI formulary"
+msgstr "Le formulaire PMI"
+
+#: ../../content/belgique/medicaments-lien-pharmacie.md:168
+msgid "The PMI formulary lists the products the pharmacy prepares in its sachets. Import it from its link, or with **Import a Pharmacy File** with its **Pharmacy** picked (the file does not name its pharmacy): it replaces the previous one, and the link shows **PMI Formulary** and **PMI Formulary Of**. A treatment whose product it leaves out cannot be put in the sachets (*not in the pharmacy's PMI formulary*); a line already in them is taken out, and the link says which."
+msgstr "Le formulaire PMI liste les produits que la pharmacie prépare dans ses sachets. Importez-le depuis son lien, ou avec **Importer un fichier de pharmacie** après avoir choisi la **Pharmacie** (le fichier ne nomme pas sa pharmacie) : il remplace le précédent, et le lien affiche **Formulaire PMI** et **Formulaire PMI du**. Un traitement dont il omet le produit ne peut pas être mis dans les sachets (*absent du formulaire PMI de la pharmacie*) ; une ligne qui y est déjà en est retirée, et le lien dit laquelle."
+
+#: ../../content/belgique/medicaments-lien-pharmacie.md:169
+msgid "In the **Pharmacy** tab of the Medicines workstation, **Available in PMI** lists the running chronic treatments the formulary covers that are not in the sachets yet. **Move to PMI** puts one in them (nurses and physicians). Under a running delivery, the pharmacy reads the change in the next morning's schedule when the link sends it by itself; otherwise the head nurse is asked to tell it. Without a formulary, the page does not show."
+msgstr "Dans l'onglet **Pharmacie** du poste Médicaments, **Disponible en PMI** liste les traitements chroniques en cours que le formulaire couvre et qui ne sont pas encore dans les sachets. **Passer en PMI** en met un dans les sachets (infirmiers et médecins). Sous une livraison en cours, la pharmacie lit le changement dans le schéma du lendemain matin quand le lien l'envoie tout seul ; sinon, il est demandé à l'infirmier en chef de la prévenir. Sans formulaire, la page ne s'affiche pas."
 
 #: ../../content/belgique/medicaments-lien-pharmacie.md:146
 msgid "Pharmacy stock (Stocklink)"

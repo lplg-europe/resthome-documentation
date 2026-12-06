@@ -1,0 +1,321 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 LPLG SRL — all rights reserved
+# This file is distributed under the same license as the Resthome docs
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Resthome docs\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-08 20:51+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: nl <LL@li.org>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../content/facturation/releves-bancaires.md:6
+msgid "Bank statements"
+msgstr "Bankafschriften"
+
+#: ../../content/facturation/releves-bancaires.md:9
+msgid "Import the bank files (CAMT.053, CSV, Excel) on a bank journal in WideCare and reconcile their transactions with the invoices: proposals, automatic reconciliation of the certain ones, duplicates and undo."
+msgstr "De bankbestanden (CAMT.053, CSV, Excel) in WideCare op een bankdagboek importeren en hun transacties met de facturen afpunten: voorstellen, automatische afpunting van de zekere transacties, duplicaten en ongedaan maken."
+
+#: ../../content/facturation/releves-bancaires.md:13
+msgid "Which bank files can I import?"
+msgstr "Welke bankbestanden kan ik importeren?"
+
+#: ../../content/facturation/releves-bancaires.md:14
+msgid "CAMT.053 files, and the CSV or Excel (.xlsx) exports of the bank, one or several at once, also inside a ZIP archive. A file can weigh up to 20 MB."
+msgstr "CAMT.053-bestanden, en de CSV- of Excel-exports (.xlsx) van de bank, één of meerdere tegelijk, ook in een ZIP-archief. Een bestand mag tot 20 MB groot zijn."
+
+#: ../../content/facturation/releves-bancaires.md:16
+msgid "What happens if I import the same file twice?"
+msgstr "Wat gebeurt er als ik hetzelfde bestand twee keer importeer?"
+
+#: ../../content/facturation/releves-bancaires.md:17
+msgid "Nothing is imported twice: the transactions already there are counted as **Already imported**. The same movement read from a file in another format is flagged **Possible duplicate**, kept out of the automatic reconciliation, until you say whether it is one."
+msgstr "Niets wordt twee keer geïmporteerd: de transacties die er al zijn, worden geteld als **Al geïmporteerd**. Dezelfde beweging uit een bestand in een ander formaat wordt gemarkeerd als **Mogelijk duplicaat** en buiten de automatische afpunting gehouden, tot u zegt of het er een is."
+
+#: ../../content/facturation/releves-bancaires.md:19
+msgid "Which transactions are reconciled on their own?"
+msgstr "Welke transacties worden vanzelf afgepunt?"
+
+#: ../../content/facturation/releves-bancaires.md:20
+msgid "The **Certain** ones: their communication carries the structured reference of open documents whose total is the amount. With **Reconcile on import**, they are reconciled as soon as the file is imported."
+msgstr "Die met het voorstel **Zeker**: hun mededeling bevat de gestructureerde referentie van open documenten waarvan het totaal het bedrag is. Met **Afpunten bij import** worden ze afgepunt zodra het bestand geïmporteerd is."
+
+#: ../../content/facturation/releves-bancaires.md:22
+msgid "Does WideCare propose a match on the amount alone?"
+msgstr "Stelt WideCare een overeenkomst voor op basis van het bedrag alleen?"
+
+#: ../../content/facturation/releves-bancaires.md:23
+msgid "Never: the debtors of one resident often owe the same amount on the same day. A proposal needs a reference, a document number, a registered payment or a known payer."
+msgstr "Nooit: de schuldenaars van eenzelfde bewoner zijn vaak hetzelfde bedrag op dezelfde dag verschuldigd. Een voorstel vraagt een referentie, een documentnummer, een geregistreerde betaling of een gekende betaler."
+
+#: ../../content/facturation/releves-bancaires.md:25
+msgid "Can I undo a reconciliation?"
+msgstr "Kan ik een afpunting ongedaan maken?"
+
+#: ../../content/facturation/releves-bancaires.md:26
+msgid "Yes. **Undo the reconciliation** makes the documents of the transaction open again."
+msgstr "Ja. **Afpunting ongedaan maken** zet de documenten van de transactie opnieuw open."
+
+#: ../../content/facturation/releves-bancaires.md:28
+msgid "Why is there no file import on my bank journal?"
+msgstr "Waarom is er geen import van bestanden op mijn bankdagboek?"
+
+#: ../../content/facturation/releves-bancaires.md:29
+msgid "**Bank Feeds** must be set to **File import** on the journal. The file import is for databases without the Odoo Accounting app (Enterprise), which brings its own bank screens."
+msgstr "**Bank feeds** moet op het dagboek op **Import van bestanden** staan. De import van bestanden is bedoeld voor databases zonder de app Boekhouding van Odoo (Enterprise), die haar eigen bankschermen meebrengt."
+
+#: ../../content/facturation/releves-bancaires.md:32
+msgid "Your bank provides the movements of an account as a file. WideCare imports it on the bank journal of that account and matches each transaction with the invoices it pays: the invoices are then paid, and the billing knows what is really on the bank account. Everything starts from the card of the bank journal on the **Invoicing → Dashboard**."
+msgstr "Uw bank levert de bewegingen van een rekening als bestand. WideCare importeert het op het bankdagboek van die rekening en koppelt elke transactie aan de facturen die ze betaalt: de facturen zijn dan betaald, en de facturatie weet wat er echt op de bankrekening staat. Alles begint bij de kaart van het bankdagboek in **Facturatie → Dashboard**."
+
+#: ../../content/facturation/releves-bancaires.md:38
+msgid "Importing and reconciling are open to the invoicing users; switching the file import on, on the journal, is for the accounting administrator."
+msgstr "Importeren en afpunten staan open voor de gebruikers van de facturatie; de import van bestanden op het dagboek inschakelen is voor de beheerder van de boekhouding."
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "Note"
+msgstr "Opmerking"
+
+#: ../../content/facturation/releves-bancaires.md:42
+msgid "The file import is for databases without the Odoo Accounting app (Enterprise): with it, the bank journals use that app's own import and reconciliation screens, and the screens of this page do not show."
+msgstr "De import van bestanden is bedoeld voor databases zonder de app Boekhouding van Odoo (Enterprise): met die app gebruiken de bankdagboeken haar eigen import- en afpuntschermen, en verschijnen de schermen van deze pagina niet."
+
+#: ../../content/facturation/releves-bancaires.md:47
+msgid "Switching the file import on"
+msgstr "De import van bestanden inschakelen"
+
+#: ../../content/facturation/releves-bancaires.md:49
+msgid "Once per bank journal:"
+msgstr "Eén keer per bankdagboek:"
+
+#: ../../content/facturation/releves-bancaires.md:51
+msgid "Open **Invoicing → Configuration → Accounting → Journals**, then the bank journal of the account."
+msgstr "Open **Facturatie → Configuratie → Boekhouding → Dagboeken**, en daarna het bankdagboek van de rekening."
+
+#: ../../content/facturation/releves-bancaires.md:53
+msgid "On the **Journal Entries** tab, set **Bank Feeds** to **File import**."
+msgstr "Zet op het tabblad **Boekingen** het veld **Bank feeds** op **Import van bestanden**."
+
+#: ../../content/facturation/releves-bancaires.md:54
+msgid "Leave **Reconcile on import** ticked: a transaction that carries the structured reference of an open invoice, for its exact amount, is reconciled at import."
+msgstr "Laat **Afpunten bij import** aangevinkt: een transactie die de gestructureerde referentie van een open factuur draagt, voor het exacte bedrag, wordt bij de import afgepunt."
+
+#: ../../content/facturation/releves-bancaires.md:58
+msgid "Fill in the journal's **Bank Account Number**: a file about another account goes to the journal that has it, or is refused. A journal without a number takes the account of the first file imported, for the accounting administrator only, since the number prints on the invoices."
+msgstr "Vul het **Bankrekeningnummer** van het dagboek in: een bestand over een andere rekening gaat naar het dagboek dat ze heeft, of wordt geweigerd. Een dagboek zonder nummer neemt de rekening van het eerste geïmporteerde bestand over, alleen voor de beheerder van de boekhouding, omdat het nummer op de facturen wordt afgedrukt."
+
+#: ../../content/facturation/releves-bancaires.md:63
+msgid "As long as **Bank Feeds** is not **File import**, the journal shows none of the screens below."
+msgstr "Zolang **Bank feeds** niet op **Import van bestanden** staat, toont het dagboek geen van de schermen hieronder."
+
+#: ../../content/facturation/releves-bancaires.md:66
+msgid "Importing a bank file"
+msgstr "Een bankbestand importeren"
+
+#: ../../content/facturation/releves-bancaires.md:68
+msgid "Three ways, with the same result:"
+msgstr "Drie manieren, met hetzelfde resultaat:"
+
+#: ../../content/facturation/releves-bancaires.md:70
+msgid "on the **Invoicing → Dashboard**, the **Import** button of the bank journal's card, or the files dropped on the card;"
+msgstr "in **Facturatie → Dashboard**, de knop **Importeren** op de kaart van het bankdagboek, of de bestanden die u op de kaart neerzet;"
+
+#: ../../content/facturation/releves-bancaires.md:72
+msgid "the **Import bank files** button on the journal;"
+msgstr "de knop **Bankbestanden importeren** op het dagboek;"
+
+#: ../../content/facturation/releves-bancaires.md:73
+msgid "**Import** at the top of the **Bank transactions** list."
+msgstr "**Importeren** bovenaan de lijst **Banktransacties**."
+
+#: ../../content/facturation/releves-bancaires.md:75
+msgid "Choose one or several files — **CAMT.053**, **CSV** or **Excel** (.xlsx) — or a ZIP archive that holds them. Each file becomes an imported file, listed under **Imported files** in the menu of the card, with its status:"
+msgstr "Kies een of meer bestanden — **CAMT.053**, **CSV** of **Excel** (.xlsx) — of een ZIP-archief dat ze bevat. Elk bestand wordt een geïmporteerd bestand, vermeld onder **Geïmporteerde bestanden** in het menu van de kaart, met zijn status:"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "Status"
+msgstr "Status"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "What it means"
+msgstr "Wat het betekent"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "**Imported**"
+msgstr "**Geïmporteerd**"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "Its transactions are in. The file counts the **Transactions imported**, those **Reconciled on import**, those **Already imported** and the rows **Left out**, refused or not yet booked by the bank."
+msgstr "De transacties zijn binnen. Het bestand telt de **Geïmporteerde transacties**, de transacties **Afgepunt bij import**, de transacties **Al geïmporteerd** en de regels **Weggelaten**, geweigerd of nog niet geboekt door de bank."
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "**Columns to confirm**"
+msgstr "**Kolommen te bevestigen**"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "A CSV or Excel file whose columns were not recognised. Say what each column **Holds**, check the **Header row** and the **Order of the dates**, then click **Import**. The layout is remembered on the journal for the next files."
+msgstr "Een CSV- of Excel-bestand waarvan de kolommen niet werden herkend. Geef aan wat elke kolom **Bevat**, controleer de **Kopregel** en de **Volgorde van de datums**, en klik dan op **Importeren**. De indeling wordt op het dagboek onthouden voor de volgende bestanden."
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "**Refused**"
+msgstr "**Geweigerd**"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "The file could not be read: the message says why. Once the cause is dealt with, click **Try again**. A refused file never holds the others back."
+msgstr "Het bestand kon niet worden gelezen: de melding zegt waarom. Zodra de oorzaak is opgelost, klikt u op **Opnieuw proberen**. Een geweigerd bestand houdt de andere nooit tegen."
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "**Removed**"
+msgstr "**Verwijderd**"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "Its transactions were taken back. **Import again** brings them back."
+msgstr "De transacties werden teruggenomen. **Opnieuw importeren** brengt ze terug."
+
+#: ../../content/facturation/releves-bancaires.md:86
+msgid "Reconciling the transactions"
+msgstr "De transacties afpunten"
+
+#: ../../content/facturation/releves-bancaires.md:88
+msgid "The **Transactions** button of the card opens the **Bank transactions** of the journal, filtered on **To reconcile**; the card also counts the transactions **To reconcile**. For each transaction, WideCare proposes the open documents it pays, with a **Match** level:"
+msgstr "De knop **Transacties** van de kaart opent de **Banktransacties** van het dagboek, gefilterd op **Af te punten**; de kaart telt ook de transacties **Af te punten**. Voor elke transactie stelt WideCare de open documenten voor die ze betaalt, met een niveau van **Zekerheid**:"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "Match"
+msgstr "Zekerheid"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "When"
+msgstr "Wanneer"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "**Certain**"
+msgstr "**Zeker**"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "Every structured reference of the communication is an open document, and their total is the amount."
+msgstr "Elke gestructureerde referentie in de mededeling is een open document, en hun totaal is het bedrag."
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "**Likely**"
+msgstr "**Waarschijnlijk**"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "A structured reference with another amount, a document number, a payment registered on this journal, a known payer with one document of that amount, or the payer's name with the amount."
+msgstr "Een gestructureerde referentie met een ander bedrag, een documentnummer, een betaling die op dit dagboek is geregistreerd, een gekende betaler met één document van dat bedrag, of de naam van de betaler met het bedrag."
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "**Possible**"
+msgstr "**Mogelijk**"
+
+#: ../../content/facturation/releves-bancaires.md:41
+msgid "Several candidates, or the only combination of documents that adds up to the amount."
+msgstr "Meerdere kandidaten, of de enige combinatie van documenten die samen het bedrag vormen."
+
+#: ../../content/facturation/releves-bancaires.md:99
+msgid "A payment registered on another journal (the cash box, for instance) is never proposed, but you can pick it by hand."
+msgstr "Een betaling die op een ander dagboek is geregistreerd (de kas, bijvoorbeeld) wordt nooit voorgesteld, maar u kunt ze met de hand kiezen."
+
+#: ../../content/facturation/releves-bancaires.md:104
+msgid "Select transactions in the list, then:"
+msgstr "Selecteer transacties in de lijst, en daarna:"
+
+#: ../../content/facturation/releves-bancaires.md:106
+msgid "**Reconcile the certain ones** reconciles their **Certain** proposals;"
+msgstr "**De zekere afpunten** punt hun voorstellen op **Zeker** af;"
+
+#: ../../content/facturation/releves-bancaires.md:107
+msgid "**Validate the proposals** reconciles the **Certain** and **Likely** ones, and leaves the **Possible** ones and the possible duplicates for you to look at;"
+msgstr "**De voorstellen bevestigen** punt die op **Zeker** en **Waarschijnlijk** af, en laat die op **Mogelijk** en de mogelijke duplicaten aan u over om na te kijken;"
+
+#: ../../content/facturation/releves-bancaires.md:109
+msgid "**Undo the reconciliation** makes their documents open again."
+msgstr "**Afpunting ongedaan maken** zet hun documenten opnieuw open."
+
+#: ../../content/facturation/releves-bancaires.md:111
+msgid "On a row, **Validate** accepts its proposal, and **Reconcile** opens the reconciliation window."
+msgstr "Op een regel aanvaardt **Bevestigen** het voorstel, en opent **Afpunten** het afpuntvenster."
+
+#: ../../content/facturation/releves-bancaires.md:114
+msgid "Once reconciled, the invoice is paid: on the [billing dashboard](tableau-de-bord.md), its amount moves to **On the bank account**. WideCare also remembers the payer's account on the partner, for the next transfers."
+msgstr "Eenmaal afgepunt is de factuur betaald: op het [facturatiedashboard](tableau-de-bord.md) gaat haar bedrag naar **Op de bankrekening**. WideCare onthoudt ook de rekening van de betaler op de relatie, voor de volgende overschrijvingen."
+
+#: ../../content/facturation/releves-bancaires.md:119
+msgid "The reconciliation window"
+msgstr "Het afpuntvenster"
+
+#: ../../content/facturation/releves-bancaires.md:121
+msgid "**Reconcile**, or a click on a transaction, opens its window: the date, the **Other party**, its **Account**, the **Communication** and the amount, the **Partner** it pays for, and a **Search** on the number, reference, partner, resident or amount of a document."
+msgstr "**Afpunten**, of een klik op een transactie, opent het venster: de datum, de **Tegenpartij**, haar **Rekening**, de **Mededeling** en het bedrag, de **Relatie** voor wie ze betaalt, en een zoekveld (**Zoeken**) op het nummer, de referentie, de relatie, de bewoner of het bedrag van een document."
+
+#: ../../content/facturation/releves-bancaires.md:126
+msgid "On **Open documents**, tick the documents the transaction pays. For an invoice of a stay, the **Resident** column shows who it concerns, even when a relative pays it."
+msgstr "Vink in **Open documenten** de documenten aan die de transactie betaalt. Voor een factuur van een verblijf toont de kolom **Bewoner** wie ze betreft, ook wanneer een naaste ze betaalt."
+
+#: ../../content/facturation/releves-bancaires.md:129
+msgid "On **Other accounts**, book a part on another account: bank fees, for instance."
+msgstr "Boek in **Andere rekeningen** een deel op een andere rekening: bankkosten, bijvoorbeeld."
+
+#: ../../content/facturation/releves-bancaires.md:131
+msgid "**Remaining** shows what is not allocated yet. **What to do with the rest**: **Leave it to reconcile**, or **Keep it on the partner's account**."
+msgstr "**Rest** toont wat nog niet is toegewezen. **Wat met de rest**: **Af te punten laten**, of **Op de rekening van de relatie houden**."
+
+#: ../../content/facturation/releves-bancaires.md:134
+msgid "**Reconcile and next** reconciles and opens the next transaction, **Reconcile** stays on this one, **Undo the reconciliation** opens its documents again and **Accounting lines** shows the entry."
+msgstr "**Afpunten en volgende** punt af en opent de volgende transactie, **Afpunten** blijft op deze, **Afpunting ongedaan maken** zet de documenten opnieuw open en **Boekingsregels** toont de boeking."
+
+#: ../../content/facturation/releves-bancaires.md:140
+msgid "Duplicates"
+msgstr "Duplicaten"
+
+#: ../../content/facturation/releves-bancaires.md:142
+msgid "The same movement can come twice, in two files of different formats (a CAMT.053 and a CSV export of the same days, for instance). WideCare then flags the second one **Possible duplicate** and never reconciles it on its own. Open it: **It is a duplicate: remove this one** keeps the transaction already there, **It is not a duplicate** keeps both. The **Possible duplicates** filter lists them."
+msgstr "Dezelfde beweging kan twee keer binnenkomen, in twee bestanden van verschillende formaten (een CAMT.053 en een CSV-export van dezelfde dagen, bijvoorbeeld). WideCare markeert de tweede transactie dan als **Mogelijk duplicaat** en punt ze nooit vanzelf af. Open ze: **Het is een duplicaat: deze verwijderen** houdt de transactie die er al was, **Het is geen duplicaat** houdt beide. De filter **Mogelijke duplicaten** toont ze."
+
+#: ../../content/facturation/releves-bancaires.md:149
+msgid "Taking an import back"
+msgstr "Een import terugnemen"
+
+#: ../../content/facturation/releves-bancaires.md:151
+msgid "On an imported file, **Remove the transactions** takes its transactions and statements back, as long as none of them is reconciled: undo the reconciliations first. **Import again** brings them back, and **Download** gives the original file."
+msgstr "Op een geïmporteerd bestand neemt **De transacties verwijderen** de transacties en afschriften terug, zolang er geen enkele is afgepunt: maak eerst de afpuntingen ongedaan. **Opnieuw importeren** brengt ze terug, en **Downloaden** geeft het oorspronkelijke bestand."
+
+#: ../../content/facturation/releves-bancaires.md:156
+msgid "In Belgium"
+msgstr "In België"
+
+#: ../../content/facturation/releves-bancaires.md:159
+msgid "The bank journals also import the **CODA** files of the Belgian banks, and recognise the Belgian structured communication (+++xxx/xxxx/xxxxx+++): see [Billing a month in Belgium](../belgique/facturation.md)."
+msgstr "De bankdagboeken importeren ook de **CODA**-bestanden van de Belgische banken, en herkennen de Belgische gestructureerde mededeling (+++xxx/xxxx/xxxxx+++): zie [Een maand factureren in België](../belgique/facturation.md)."
+
+#: ../../content/facturation/releves-bancaires.md:164
+msgid "Further reading"
+msgstr "Verder"
+
+#: ../../content/facturation/releves-bancaires.md:166
+msgid "[The billing dashboard](tableau-de-bord.md) — from the invoice to the bank account."
+msgstr "[Het facturatiedashboard](tableau-de-bord.md) — van de factuur tot de bankrekening."
+
+#: ../../content/facturation/releves-bancaires.md:167
+msgid "[Billing a month, step by step](facturer-un-mois.md)"
+msgstr "[Een maand factureren, stap voor stap](facturer-un-mois.md)"
+
+#: ../../content/facturation/releves-bancaires.md:168
+msgid "[Accounting bridge](pont-comptable.md)"
+msgstr "[Boekhoudkundige brug](pont-comptable.md)"
+
+#: ../../content/facturation/releves-bancaires.md:169
+msgid "[Billing](index.md)"
+msgstr "[Facturatie](index.md)"

@@ -1,12 +1,12 @@
 ---
-modules: [l10n_health_be_medication]
+modules: [l10n_health_be_medication, l10n_health_be_pmi]
 sectors: [mr, csj]
 ---
 
 # Medication rules in Belgium
 
 :::{rh-description}
-What Belgian law adds to the medication circuit in WideCare: the CNK code, what a care assistant may give, the fourteen days of the pharmacy's sachets (PMI) and the split tablet left to the house.
+What Belgian law adds to the medication circuit in WideCare: the CNK code, what a care assistant may give, the fourteen days of the pharmacy's sachets (PMI), the split tablet left to the house and the pharmacy's PMI formulary.
 :::
 
 :::{rh-faq}
@@ -14,13 +14,13 @@ Can a care assistant give medicines in Belgium?
 : Yes, under a nurse's delegation, the medicines a nurse or a pharmacist prepared: by mouth, rectally, as eye or ear drops, on the skin, and under the skin for fractionated heparin only. Never a narcotic, and never a dose prepared at the moment.
 
 Where do I say which list a care assistant follows?
-: On the employee's record, the **Medication Acts** field: the list of 2019 (150 h of training, the default) or the list of 2006 (help with the oral intake only).
+: On the employee's record, the **Medication Acts** field: the list of 2019 (150 h of training, the default) or the list of 2006 (help with the oral intake only). The field shows only when the employee's role is a care assistant's.
 
 How long can the pharmacy's sachets be used?
 : Fourteen days from the delivery. When the last day falls on a weekend or a legal public holiday, it moves to the next working day. Past that date, the doses still to give are blocked.
 
 Why is a medicine left out of the pharmacy's sachets?
-: The treatment says why under **Out of the Sachets Because**: a split tablet, a liquid, an as-needed medicine, a dose prepared at the moment, or a product the pharmacist leaves out.
+: The treatment says why under **Out of the Sachets Because**: a split tablet, a form that is not an oral solid (a liquid, a dose prepared at the moment), a medicine not given by mouth, given when needed or at any time, a product the pharmacist leaves out, or one missing from the pharmacy's PMI formulary.
 
 Do these rules only apply to nursing homes?
 : No. They come from federal law and apply to every Belgian sector that uses the medication circuit.
@@ -69,6 +69,10 @@ follows:
 - *Prepared medicines, every route of the list of 2019 (150 h)* — the default;
 - *Help with the oral intake only (list of 2006)* — by mouth only.
 
+The field shows only when the employee's **Role** is a care assistant's: a role
+of the **Category** *Care assistant*, or one whose **Is care assistant** box is
+ticked (in developer mode).
+
 When a care assistant may not give a dose, the care app shows the reason in
 place of the buttons (*A nurse gives it: a narcotic is never given by a care
 assistant*, for instance), and WideCare refuses the record, even sent later
@@ -107,6 +111,21 @@ a **split tablet** — written as *½ tablet*, *1/2*, *half*, or as a part of a
 tablet such as *0.5 tablet* — stays the house's to prepare. The treatment says
 so under **Out of the Sachets Because**. What goes back to the pharmacy is
 never given again (annex 2.6).
+
+### The pharmacy's PMI formulary
+
+The pharmacy may give the house its **PMI Formulary**: the products it
+prepares in its sachets, imported with **Import a Pharmacy File** and shown by
+the **PMI Formulary** button of its pharmacy link (see [The pharmacy
+link](medicaments-lien-pharmacie.md)). Once it is given:
+
+- a product outside it stays out of the sachets, the treatment saying *not in
+  the pharmacy's PMI formulary*; a treatment already in the sachets with such a
+  product is taken out of them, and named on the link;
+- a chronic treatment whose product is in it shows **Available in PMI** at
+  that pharmacy, and **Add a Treatment** offers **Move to PMI** at its **How
+  Long** step. The nurse decides: WideCare never ticks **In the Pharmacy's
+  Sachets** itself.
 
 ## Going further
 

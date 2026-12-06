@@ -230,9 +230,9 @@ departure and return dates and times.
 
 Delete it or reset it to draft: WideCare **cleanly rolls back** — the allowance
 is recomputed as if the absence had not happened, and the prepared notifications
-are withdrawn as long as they have not been validated on the insurer's side. If
-the month is already posted, first reset the invoice to draft (or create a
-credit note) then refresh.
+are withdrawn as long as they have not been sent; once one has been sent,
+deleting the absence is refused. If the month is already posted, first reset
+the invoice to draft (or create a credit note) then refresh.
 → [Absences and hospitalisations](facturation/absences.md)
 
 ---
@@ -342,13 +342,17 @@ of the balance; the accommodation and the provision stay on the ordinary one.
 
 ### How do I record a repair in a resident's room?
 
-Create a ticket in a **Helpdesk** team set up for **Rooms maintenance**, choose
-the **Resident**: the room and the stay fill in. Add the products, the time
-spent and the vendor bill to get the **Ticket Cost**.
-→ [Following an intervention](interventions/suivre-une-intervention.md)
+Create a task in a project ticked **Rooms maintenance** (Project app), or a
+ticket in a **Helpdesk** team set up for **Rooms maintenance** (Enterprise
+edition), and choose the **Resident**: the room and the stay fill in. Add the
+products, the time spent and the vendor bill to get the **Intervention Cost**
+of the task, or the **Ticket Cost** of the ticket.
+→ [Interventions with the Project app](interventions/projet.md) ·
+[Following an intervention](interventions/suivre-une-intervention.md)
 
 ### Can I charge a repair to the resident?
 
-Yes, with **Bill the intervention** on the ticket: its cost is added to the
-resident's supplement envelope of the month.
-→ [Billing an intervention](interventions/facturer.md)
+Yes, with **Bill the intervention** on the task or the ticket: its cost is added
+to the resident's supplement envelope of the month.
+→ [Interventions with the Project app](interventions/projet.md) ·
+[Billing an intervention](interventions/facturer.md)

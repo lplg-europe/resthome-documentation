@@ -27,16 +27,16 @@ catalogue
 
 :::{rh-faq}
 Where do I manage medicines in WideCare?
-: Open **Nursing Care → Medicines**. One screen, the Medicines workstation, gathers the prescriptions to read, the treatments, the pharmacy orders, the pillboxes, the round, the follow-up and the catalogue, each in its own tab.
+: Open **Nursing Care → Medicines**. One screen, the Medicines workstation, gathers the prescriptions to read, the treatments, the pharmacy, the pillboxes, the round and the follow-up, each in its own tab. The medicine catalogue is in **Nursing Care → Configuration → Clinical Catalogues → Medicine Catalogue**.
 
 What does the To Do Now tab show?
-: Everything that waits for someone now: a prescription to read, a resident back from hospital, a pillbox to prepare again, missed doses, a basket for the pharmacy, mandates to have signed. Each line has a button that opens the right record.
+: Everything that waits for someone now: a prescription to read, a resident back from hospital, a pillbox to prepare again, missed doses, a basket for the pharmacy, sachets to give back to the pharmacy. Each line has a button that opens the right record.
 
 Why does a care assistant see fewer things than a nurse?
 : Each line and each tab is shown only to whoever may act on it. A care assistant sees the doses and treatments of their sectors; reading prescriptions, ordering and the pillbox gestures are for nurses and physicians.
 
 How do I see one wing only?
-: Choose the sector in the drop-down at the right of the header. The counters, the lists and the buttons then count that sector only; the Care dashboard keeps the same choice.
+: Choose the sector in the drop-down at the right of the tabs. The counters, the lists and the buttons then count that sector only; the Care dashboard keeps the same choice.
 
 Which settings act on the medication circuit?
 : In **Nursing Care → Configuration → General → Settings**, the **Prescriptions** block: receiving prescriptions by e-mail, reading their lines off the PDF, tracking the pillboxes, the house's pharmacy and the hour the pharmacy's basket leaves.
@@ -50,7 +50,7 @@ pillboxes prepared then checked, the round that gives the doses, and the
 follow-up of what did not go as planned. The **Medicines** card of the Care
 dashboard opens the same screen.
 
-<!-- screenshot to add: the Medicines workstation with its header, smart buttons and the To Do Now tab -->
+<!-- screenshot to add: the Medicines workstation with its smart buttons, the sector at the right of the tabs and the To Do Now tab -->
 
 ## Settings of the medication circuit
 
@@ -68,8 +68,8 @@ The settings live in **Nursing Care → Configuration → General → Settings**
 - **Track the pillboxes** — each dose records who prepared it and who checked
   it. Switched off, the **Pillboxes** tab, its buttons and its counters do not
   show at all. See [Pillboxes and the pharmacy's sachets](piluliers.md).
-- **The house's pharmacy** — the pharmacy that serves the residents who chose no
-  pharmacist of their own: their orders go to it.
+- **House Pharmacy** — the pharmacy that serves every resident: their orders
+  and medication schedule go to it.
 - **The pharmacy's basket leaves at** — every morning from this hour, the
   basket leaves for the pharmacy by itself, where a secure channel to the
   pharmacy exists. See [Pharmacy orders](pharmacie.md).
@@ -83,20 +83,15 @@ whose room is in those sectors. An employee with no sector assigned sees the
 whole house.
 :::
 
-## The header
+## The sector
 
-- **Prepare the Orders** — shown when boxes run low, are expired or opened too
-  long: puts them into one basket per pharmacy (nurses and physicians).
-- The **sector** drop-down, at the right — **The whole house** or one of your
-  sectors. The choice applies at once and is shared with the Care dashboard.
+The **sector** drop-down sits at the right of the tabs — **The whole house** or
+one of your sectors. The choice applies at once and is shared with the Care
+dashboard.
 
-Under the title, the day's gestures: **The Round** (today's doses still to
-give, by moment), **Tomorrow's Pillboxes** (when the pillboxes are tracked),
-**New Prescription** and **New Treatment**.
-
-Below, the day's figures: the round of the moment (or the next moment that has
-doses), tomorrow's pillboxes, the **If Needed** doses given since midnight and
-the pharmacy's basket.
+Only the smart buttons stand above the tabs: each gesture is in its tab — the
+round in **Round**, the pillboxes in **Pillboxes**, a prescription in
+**Prescriptions**, a treatment in **Treatments**, the orders in **Pharmacy**.
 
 ## The smart buttons
 
@@ -107,9 +102,9 @@ nothing to count stays hidden when it is optional.
 | --- | --- |
 | **To Read** | The prescriptions still in draft. |
 | **To Order** | The boxes running low, expired or opened too long, not yet on an order. |
-| **Baskets** | The pharmacy orders. |
-| **Mandates to Sign** | The residents without a pharmacy mandate in force. |
+| **Baskets** | The pharmacy orders not sent yet. |
 | **Doses to Give** | The round. |
+| **Treatment History** | The treatments that ended, were stopped, revised or cancelled, the latest ended first. |
 | **Pillbox Issues** | The pillbox doses with an issue found at the check (pillboxes tracked). |
 | **Back From Hospital** | The residents whose treatments wait to be reconciled. |
 | **Repeated Refusals** | The treatments refused several times in a row. |
@@ -120,13 +115,12 @@ nothing to count stays hidden when it is optional.
 | Tab | What it holds |
 | --- | --- |
 | **To Do Now** | One line per thing waiting for a hand, with **Open**; then **Waiting, nothing to do**, greyed out (a renewal asked, an order on its way, the week's sachets). |
-| **Prescriptions** | The prescriptions to read; **All the Prescriptions**, **New Prescription**. |
-| **Treatments** | The running treatments with their box; **All the Treatments**, **If Needed**, **New Treatment**. |
-| **Pharmacy** | Boxes to order, orders, the pharmacy's deliveries, residents without a mandate; **Prepare the Orders**, **All the Orders**, **Pharmacy Mandates**, **Pharmacy's Deliveries**. |
+| **Prescriptions** | The prescriptions to read; **All the Prescriptions**, **New Prescription**, **Upload a Prescription**. |
+| **Treatments** | The treatments by resident in **Regular**, **If Needed** and **Paused**, with a **+** beside each resident; **Add a Treatment**, **Print the Medication Sheet**, **All the Treatments**. |
+| **Pharmacy** | A side bar in two blocks. **Sachets (PMI)**: **Sachet Deliveries** (**All the Sachet Deliveries**) and **Missing Sachets** — never ordered. **Boxes (Outside the PMI)**: **To Order** (**Prepare the Orders**) and **Orders** (**All the Orders**) — the only boxes ordered. |
 | **Pillboxes** | Tomorrow's doses with **Prepared** and **Checked** on each line (pillboxes tracked). |
 | **Round** | The doses of the round with **Distributed**, **Given** and **Given Earlier**; **The Whole Round**, **Administrations**. |
 | **Follow-up** | Back from hospital, repeated refusals, medication review; **Incidents**, **Corrections**. |
-| **Catalogue** | The medicines in use; **The Medicines**, **Interactions**. |
 
 :::{admonition} Who sees what
 :class: tip
@@ -141,10 +135,12 @@ the head nurse.
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
 
-The workstation adds the medicines without a national product code, the SAM
-database and, with the pharmacy link, the schedules sent, the pharmacy's stock
-and invoices: see [The SAM medication database](../belgique/sam-base-medicaments.md)
-and [The pharmacy link](../belgique/medicaments-lien-pharmacie.md).
+The workstation adds the smart button **Without CNK** (the medicines without a
+national product code) and, with the pharmacy link, **Files Not Received**,
+**Pharmacy Stock** and **Pharmacy Invoices**; its **Pharmacy** tab adds
+**Schedules Sent**, **Available in PMI**, **Stock** and **Invoices**: see
+[The SAM medication database](../belgique/sam-base-medicaments.md) and
+[The pharmacy link](../belgique/medicaments-lien-pharmacie.md).
 :::
 
 ## Going further

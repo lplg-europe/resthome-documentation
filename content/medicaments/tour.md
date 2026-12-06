@@ -11,7 +11,7 @@ Follow and record the medication round from the office in WideCare: the doses of
 
 :::{rh-faq}
 Where do the doses of the round come from?
-: From the active treatments. Each night, just after midnight in the house's time, WideCare places the day's doses, one per treatment and per moment.
+: From the active treatments. Each night, just after midnight in the house's time, WideCare places the day's doses: one per treatment and per moment, on the days the treatment is given. A treatment given **At Any Time** gets its doses at no hour.
 
 What is the difference between Distributed and Given?
 : **Distributed** means the dose is in the resident's hands; **Given** means the intake was seen. Given straight away records both at once, by the same person.
@@ -35,7 +35,10 @@ you record, complete or correct them.
 
 Each night, just after midnight in the house's time, WideCare places the day's
 doses from the **active** treatments: one dose per treatment and per moment of
-the day. A suspended, cancelled or completed treatment gives no dose; an *as
+the day, on the days the treatment is given (its **Days Given**). A treatment
+given **At Any Time** gets as many doses as its **Times a Day**, at no hour:
+they are owed on every round of the day until recorded, and late only once the
+day is over. A paused, cancelled or completed treatment gives no dose; an *as
 needed* treatment has no place on the round.
 
 A dose goes through these statuses:
@@ -48,7 +51,7 @@ A dose goes through these statuses:
 | **Missed** | Its moment passed and nobody recorded it. |
 | **Refused by Resident** | The resident refused it. |
 | **Not Taken** | Given but not taken: *Spat out*, *Vomited after the intake*, *Asleep*, *Found (tray, floor, pocket)*, *Other*. |
-| **Not Available** | The medicine was missing: it enters the pharmacy's basket. |
+| **Not Available** | The medicine was missing: its box enters the pharmacy's basket; a sachet of the pharmacy is never ordered, it is reported so that the pharmacy brings it. |
 | **Resident Hospitalized**, **Away**, **Skipped** | Not given, for that reason. |
 
 ## Recording from the desk

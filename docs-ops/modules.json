@@ -35,10 +35,28 @@
   "name": "Healthcare - Accommodation Interventions (Project)",
   "suite": "platform"
  },
+ "healthcare_accommodation_project_mobile": {
+  "application": false,
+  "countries": [],
+  "name": "Technical Interventions - Field App Bridge",
+  "suite": "platform"
+ },
  "healthcare_accounting_bridge": {
   "application": true,
   "countries": [],
   "name": "Pont comptable",
+  "suite": "platform"
+ },
+ "healthcare_bank_statement": {
+  "application": false,
+  "countries": [],
+  "name": "Bank Statement Import",
+  "suite": "platform"
+ },
+ "healthcare_bank_statement_accommodation": {
+  "application": false,
+  "countries": [],
+  "name": "Bank Statement Import - Residents",
   "suite": "platform"
  },
  "healthcare_base": {
@@ -63,6 +81,12 @@
   "application": false,
   "countries": [],
   "name": "Consultations - Per-Act Billing",
+  "suite": "platform"
+ },
+ "healthcare_emergency_call": {
+  "application": false,
+  "countries": [],
+  "name": "Healthcare - Emergency Calls",
   "suite": "platform"
  },
  "healthcare_evaluation_template": {
@@ -99,6 +123,12 @@
   "application": false,
   "countries": [],
   "name": "Healthcare - Inspection Interventions",
+  "suite": "platform"
+ },
+ "healthcare_inspection_mobile": {
+  "application": false,
+  "countries": [],
+  "name": "Property Inspection - Field App Bridge",
   "suite": "platform"
  },
  "healthcare_inspection_project": {
@@ -173,6 +203,12 @@
   "name": "Healthcare - Planning (Gantt Enterprise)",
   "suite": "platform"
  },
+ "healthcare_planning_work_entry": {
+  "application": false,
+  "countries": [],
+  "name": "Healthcare - Planning (Work entries)",
+  "suite": "platform"
+ },
  "healthcare_quality": {
   "application": false,
   "countries": [],
@@ -211,6 +247,14 @@
    "be"
   ],
   "name": "Belgique - Annuaire Santé (AddressBook eHealth)",
+  "suite": "platform"
+ },
+ "l10n_health_be_bank_coda": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "Bank Statement Import - CODA",
   "suite": "platform"
  },
  "l10n_health_be_chapter4": {
@@ -411,7 +455,7 @@
    "be"
   ],
   "name": "Serviced Living - Belgium",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "l10n_health_be_serviced_living_perdiem": {
   "application": false,
@@ -419,7 +463,7 @@
    "be"
   ],
   "name": "Serviced Living - Belgium - Per-diem Homes",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "l10n_health_be_sync": {
   "application": false,
@@ -462,13 +506,13 @@
  "lplg_license": {
   "application": false,
   "countries": [],
-  "name": "LPLG License",
+  "name": "WideCare License",
   "suite": "platform"
  },
  "lplg_pool_runtime": {
   "application": false,
   "countries": [],
-  "name": "LPLG - Pool partagé",
+  "name": "WideCare - Shared Pool",
   "suite": "platform"
  },
  "resthome_be": {
@@ -476,8 +520,8 @@
   "countries": [
    "be"
   ],
-  "name": "Belgium - Resthome glue",
-  "suite": "resthome"
+  "name": "Belgium - Supplements and Sales",
+  "suite": "nursing homes"
  },
  "resthome_billing_lu": {
   "application": false,
@@ -485,15 +529,15 @@
    "lu"
   ],
   "name": "Luxembourg - Billing (CIPA)",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_billing_medication": {
   "application": false,
   "countries": [
    "be"
   ],
-  "name": "RestHome - Billing / Medication Link",
-  "suite": "resthome"
+  "name": "Billing / Medication Link",
+  "suite": "nursing homes"
  },
  "resthome_day_care": {
   "application": false,
@@ -501,7 +545,7 @@
    "be"
   ],
   "name": "Facturation centre de soins de jour (CSJ) — sans eHealth",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_day_care_ehealth": {
   "application": true,
@@ -509,7 +553,7 @@
    "be"
   ],
   "name": "Facturation centre de soins de jour (CSJ)",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_day_care_funding": {
   "application": false,
@@ -517,7 +561,7 @@
    "be"
   ],
   "name": "Belgium - Day Care Centre (CSJ) - Forfait",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_day_care_medical": {
   "application": false,
@@ -525,7 +569,7 @@
    "be"
   ],
   "name": "Belgium - Day Care Centre (CSJ) - Care board",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_day_care_mobile": {
   "application": false,
@@ -533,7 +577,7 @@
    "be"
   ],
   "name": "Belgium - Day Care Centre (CSJ) - Field App Bridge",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_day_care_reporting": {
   "application": false,
@@ -541,7 +585,7 @@
    "be"
   ],
   "name": "Belgium - Day Care Centre (CSJ) - Reporting",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_documents": {
   "application": true,
@@ -553,25 +597,25 @@
   "application": true,
   "countries": [],
   "name": "Portail famille",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_family_portal_geriatric": {
   "application": false,
   "countries": [],
   "name": "Family Portal - Geriatric Care",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_family_portal_meal": {
   "application": false,
   "countries": [],
   "name": "Family Portal - Meals",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_family_portal_medical": {
   "application": false,
   "countries": [],
   "name": "Family Portal - Care",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_family_portal_reporting": {
   "application": false,
@@ -579,7 +623,7 @@
    "be"
   ],
   "name": "Family Portal - Reporting",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_funding_be": {
   "application": true,
@@ -587,19 +631,19 @@
    "be"
   ],
   "name": "Forfait institutionnel AViQ (MR/MRS)",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_furniture": {
   "application": false,
   "countries": [],
-  "name": "RestHome - Resident Furniture",
-  "suite": "resthome"
+  "name": "Resident Furniture",
+  "suite": "nursing homes"
  },
  "resthome_geriatric": {
   "application": false,
   "countries": [],
-  "name": "RestHome - Geriatric Care",
-  "suite": "resthome"
+  "name": "Geriatric Care",
+  "suite": "nursing homes"
  },
  "resthome_geriatric_be": {
   "application": false,
@@ -607,7 +651,7 @@
    "be"
   ],
   "name": "Belgium - Geriatric Care (Katz)",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_geriatric_mda": {
   "application": false,
@@ -615,31 +659,31 @@
    "be"
   ],
   "name": "Geriatric Care - MDA Palliative Status",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_helpdesk": {
   "application": false,
   "countries": [],
-  "name": "RestHome - Bill Interventions",
-  "suite": "resthome"
+  "name": "Nursing Home - Bill Interventions",
+  "suite": "nursing homes"
  },
  "resthome_meal": {
   "application": true,
   "countries": [],
   "name": "Gestion des repas",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_meal_mobile": {
   "application": false,
   "countries": [],
   "name": "Meals - Field App Bridge",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_meal_supplements": {
   "application": false,
   "countries": [],
-  "name": "RestHome - Meal / Supplements Link",
-  "suite": "resthome"
+  "name": "Meal / Supplements Link",
+  "suite": "nursing homes"
  },
  "resthome_mr_billing": {
   "application": false,
@@ -647,7 +691,7 @@
    "be"
   ],
   "name": "Facturation maison de repos (MR/MRS) — sans eHealth",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_mr_day_care": {
   "application": false,
@@ -655,7 +699,7 @@
    "be"
   ],
   "name": "Rest Home + Day Care Centre - Internal Transfer",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_mr_ehealth": {
   "application": true,
@@ -663,7 +707,7 @@
    "be"
   ],
   "name": "Facturation maison de repos (MR/MRS)",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_mr_serviced_living": {
   "application": false,
@@ -671,31 +715,31 @@
    "be"
   ],
   "name": "Rest Home + Serviced Living - Moving In",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_pocket_money": {
   "application": false,
   "countries": [],
   "name": "Argent de poche",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_potentia": {
   "application": true,
   "countries": [],
   "name": "Potentia — observation des capacités (AViQ)",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_potentia_mobile": {
   "application": false,
   "countries": [],
   "name": "Potentia - Field App Bridge",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_project": {
   "application": false,
   "countries": [],
-  "name": "RestHome - Bill Interventions (Project)",
-  "suite": "resthome"
+  "name": "Nursing Home - Bill Interventions (Project)",
+  "suite": "nursing homes"
  },
  "resthome_reporting": {
   "application": true,
@@ -703,33 +747,33 @@
    "be"
   ],
   "name": "Reporting de gestion",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_sales": {
   "application": false,
   "countries": [],
-  "name": "RestHome - Sales (Resident Supplements)",
-  "suite": "resthome"
+  "name": "Sales (Resident Supplements)",
+  "suite": "nursing homes"
  },
  "resthome_supplements": {
   "application": true,
   "countries": [],
   "name": "Suppléments résidents",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_supplements_mobile": {
   "application": false,
   "countries": [],
   "name": "Supplements - Field App",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "resthome_supplements_pmi": {
   "application": false,
   "countries": [
    "be"
   ],
-  "name": "RestHome - Supplements / Pharmacy Invoice Link",
-  "suite": "resthome"
+  "name": "Supplements / Pharmacy Invoice Link",
+  "suite": "nursing homes"
  },
  "serviced_living": {
   "application": true,
@@ -741,13 +785,13 @@
   "application": false,
   "countries": [],
   "name": "Serviced Living Billing",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "serviced_living_call": {
   "application": false,
   "countries": [],
   "name": "Serviced Living - Calls and Requests",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "serviced_living_care": {
   "application": false,
@@ -755,17 +799,23 @@
   "name": "Serviced Living - Care",
   "suite": "serviced living"
  },
+ "serviced_living_inspection": {
+  "application": false,
+  "countries": [],
+  "name": "Serviced Living - Condition Reports",
+  "suite": "serviced living"
+ },
  "serviced_living_meal": {
   "application": false,
   "countries": [],
   "name": "Serviced Living - Meals",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "serviced_living_mobile": {
   "application": false,
   "countries": [],
   "name": "Serviced Living - Field App",
-  "suite": "resthome"
+  "suite": "nursing homes"
  },
  "widecare_ai": {
   "application": true,

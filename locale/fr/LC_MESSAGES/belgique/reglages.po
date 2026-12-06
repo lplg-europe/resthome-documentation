@@ -24,6 +24,10 @@ msgstr ""
 msgid "Belgian settings"
 msgstr "Réglages belges"
 
+#: ../../content/belgique/reglages.md:8
+msgid "The settings the Belgian pack adds to WideCare: the approvals and their INAMI numbers, the INAMI Journal, the Cc accreditation, the INAMI rates and pseudo-codes, health insurers and CPAS."
+msgstr "Les réglages que le pack belge ajoute à WideCare : les agréments et leurs numéros INAMI, le Journal INAMI, l'agrément Cc, les tarifs INAMI et pseudo-codes, les mutuelles et les CPAS."
+
 #: ../../content/belgique/reglages.md:12
 msgid "Where are the MR/MRS billing settings located?"
 msgstr "Où se trouvent les réglages de facturation MR/MRS ?"
@@ -60,6 +64,10 @@ msgstr "C'est l'utilisateur à qui WideCare attribue l'activité « Nouveau Katz
 msgid "Where do I record the INAMI number and the approvals of the home?"
 msgstr "Où enregistrer le numéro INAMI et les agréments de la maison ?"
 
+#: ../../content/belgique/reglages.md:25
+msgid "In **Healthcare → Configuration → General → Approvals** (also reachable from **Manage approvals** in the settings). One approval per INAMI number, with one line per approved sector (MR, MRS, CSJ) and the number of beds or places it covers."
+msgstr "Dans **Santé → Configuration → Général → Agréments** (accessible aussi depuis **Gérer les agréments** dans les réglages). Un agrément par numéro INAMI, avec une ligne par secteur agréé (MR, MRS, CSJ) et le nombre de lits ou de places qu'il couvre."
+
 #: ../../content/belgique/reglages.md:27
 msgid "What default values should I use for stay duration and room capacity in an MR/MRS?"
 msgstr "Quelles valeurs par défaut utiliser pour la durée de séjour et la capacité des chambres en MR/MRS ?"
@@ -84,6 +92,10 @@ msgstr "Où se trouvent les réglages belges"
 msgid "With the Belgian pack, some common screens change their name:"
 msgstr "Avec le pack belge, certains écrans communs changent de nom :"
 
+#: ../../content/belgique/reglages.md:45
+msgid "the **Billing** settings tab is called **MR/MRS Billing** — **MR/MRS/CSJ Billing** when the [day care centre](centre-de-jour/index.md) is installed;"
+msgstr "l'onglet de réglages **Facturation** s'appelle **Facturation MR/MRS** — **Facturation MR/MRS/CSJ** lorsque le [centre de soins de jour](centre-de-jour/index.md) est installé ;"
+
 #: ../../content/belgique/reglages.md:47
 msgid "the **Billing Rates** menu is called **INAMI Rates**;"
 msgstr "le menu **Tarifs de facturation** s'appelle **Tarifs INAMI** ;"
@@ -92,21 +104,73 @@ msgstr "le menu **Tarifs de facturation** s'appelle **Tarifs INAMI** ;"
 msgid "the **Nursing Home** settings tab gains an **Approvals** block;"
 msgstr "l'onglet de réglages **Maison de repos** reçoit un bloc **Agréments** ;"
 
+#: ../../content/belgique/reglages.md:49
+msgid "the billing configuration gains the **Mutuelles**, **Billing Codes** and **CPAS** menus;"
+msgstr "la configuration de la facturation reçoit les menus **Mutuelles**, **Codes de facturation** et **CPAS** ;"
+
+#: ../../content/belgique/reglages.md:51
+msgid "an **eHealth** settings tab appears — see [eHealth and eFact settings](reglages-ehealth.md)."
+msgstr "un onglet de réglages **eHealth** apparaît — voir [Réglages eHealth et eFact](reglages-ehealth.md)."
+
 #: ../../content/belgique/reglages.md:54
 msgid "The settings are only visible to the home's **managers**, and are set **once**, at start-up."
 msgstr "Les réglages ne sont visibles que pour les **responsables** de la maison et se règlent **une seule fois**, au démarrage."
 
-#: ../../content/belgique/reglages.md:101 ../../content/belgique/reglages.md:142
-msgid "Setting"
-msgstr "Réglage"
+#: ../../content/belgique/reglages.md:57
+msgid "Approvals"
+msgstr "Agréments"
 
-#: ../../content/belgique/reglages.md:101 ../../content/belgique/reglages.md:142
-msgid "What it does"
-msgstr "Ce qu'il fait"
+#: ../../content/belgique/reglages.md:59
+msgid "*Healthcare → Configuration → General → Approvals.* The home is licensed by sector: **MR** (rest home), **MRS** (rest and care home) and, for a day care centre, **CSJ**. WideCare records these sectors on the **approval** of the INAMI number they were granted to. A company holds one approval per type of establishment: a rest home and a day care centre make two; a second site of the same type is a branch or another company."
+msgstr "*Santé → Configuration → Général → Agréments.* La maison est agréée par secteur : **MR** (maison de repos), **MRS** (maison de repos et de soins) et, pour un centre de soins de jour, **CSJ**. WideCare enregistre ces secteurs sur l’**agrément** du numéro INAMI auquel ils ont été accordés. Une société détient un agrément par type d'établissement : une maison de repos et un centre de soins de jour en font deux ; un second site du même type est une succursale ou une autre société."
 
-#: ../../content/belgique/reglages.md:101 ../../content/belgique/reglages.md:142
-msgid "Recommended value"
-msgstr "Valeur recommandée"
+#: ../../content/belgique/reglages.md:66
+msgid "In the settings, the **Nursing Home** tab shows a summary under **Approvals of the establishment**, with a **Manage approvals** link, and the **Conventioned Establishment** box: tick it if the establishment adheres to the agreement with the health insurers, which decides the tariff applied."
+msgstr "Dans les réglages, l'onglet **Maison de repos** affiche un résumé sous **Agréments de l'établissement**, avec un lien **Gérer les agréments**, et la case **Établissement conventionné** : cochez-la si l'établissement adhère à la convention avec les mutuelles, ce qui détermine le tarif appliqué."
+
+#: ../../content/belgique/reglages.md:71
+msgid "On the approval itself:"
+msgstr "Sur l'agrément lui-même :"
+
+#: ../../content/belgique/reglages.md:73
+msgid "**INAMI identity**: the **INAMI Number**; the **Establishment Type**, proposed from the first three digits of the number and editable; the **Competence Code**, the last three digits of the NIHII-11 (**000** for a day care centre, **110** for a rest home, **210** for some MRS); the **NIHII-11**;"
+msgstr "**Identité INAMI** : le **N° INAMI** ; le **Type d'établissement**, proposé à partir des trois premiers chiffres du numéro et modifiable ; le **Code de compétence**, les trois derniers chiffres du NIHII-11 (**000** pour un centre de soins de jour, **110** pour une maison de repos, **210** pour certaines MRS) ; le **NIHII-11** ;"
+
+#: ../../content/belgique/reglages.md:77
+msgid "the company, the **Address** and the **Notes**;"
+msgstr "la société, l’**Adresse** et les **Notes** ;"
+
+#: ../../content/belgique/reglages.md:78
+msgid "the **Sectors** tab: one line per approved sector, with its **Beds / places**, the beds **Occupied**, the **Occupancy**, the **Approval Reference** and the **Approval Date**. A line opens its own form, where the **Approval PDF** is kept. The tab also holds the resident journal of this establishment;"
+msgstr "l'onglet **Secteurs** : une ligne par secteur agréé, avec ses **Lits / places**, les lits **Occupés**, l’**Occupation**, la **Référence agrément** et la **Date agrément**. Une ligne ouvre son propre formulaire, où l’**Agrément PDF** est conservé. L'onglet contient aussi le journal des habitants de cet établissement ;"
+
+#: ../../content/belgique/reglages.md:82
+msgid "the **eHealth** tab: the establishment's **certificate**;"
+msgstr "l'onglet **eHealth** : le **certificat** de l'établissement ;"
+
+#: ../../content/belgique/reglages.md:83
+msgid "the **eFact** tab: the Account C journal and the contact person of this INAMI number, when they differ from the settings."
+msgstr "l'onglet **eFact** : le journal du Compte C et la personne de contact de ce numéro INAMI, quand ils diffèrent des réglages."
+
+#: ../../content/belgique/reglages.md:86
+msgid "The beds recorded here are what the **occupancy** is measured against, and what decides which **sectors** an admission may offer. Archive a superseded sector line rather than deleting it: its beds are what the occupancy of those months was measured against."
+msgstr "Les lits enregistrés ici servent de base à la mesure de l’**occupation** et déterminent les **secteurs** qu'une admission peut proposer. Archivez une ligne de secteur remplacée plutôt que de la supprimer : ses lits sont ceux par rapport auxquels l'occupation de ces mois a été mesurée."
+
+#: ../../content/belgique/reglages.md:91
+msgid "The approval warns, it does not refuse"
+msgstr "L'agrément avertit, il ne refuse pas"
+
+#: ../../content/belgique/reglages.md:94
+msgid "A red banner says a sector is recorded twice; an orange one says more residents occupy a category than the approval covers, or that a sector does not match the type of its INAMI number — a day care centre has its own number, separate from the rest home's. For the daily view, see [Occupancy MR / CS / MRS](occupation-mr-mrs.md)."
+msgstr "Un bandeau rouge signale qu'un secteur est enregistré deux fois ; un orange signale que plus d'habitants occupent une catégorie que l'agrément n'en couvre, ou qu'un secteur ne correspond pas au type de son numéro INAMI — un centre de soins de jour a son propre numéro, distinct de celui de la maison de repos. Pour la vue au quotidien, voir [Occupation MR / CS / MRS](occupation-mr-mrs.md)."
+
+#: ../../content/belgique/reglages.md:101
+msgid "Two approvals in one company"
+msgstr "Deux agréments dans une même société"
+
+#: ../../content/belgique/reglages.md:104
+msgid "A company that runs a rest home and a day care centre holds **two** INAMI numbers, so **two** approvals, each with its own certificate. See [Setting up a day care centre](centre-de-jour/configuration.md)."
+msgstr "Une société qui exploite une maison de repos et un centre de soins de jour détient **deux** numéros INAMI, donc **deux** agréments, chacun avec son propre certificat. Voir [Configurer un centre de jour](centre-de-jour/configuration.md)."
 
 #: ../../content/belgique/reglages.md:109
 msgid "Billing: journal, accreditation and Katz"
@@ -124,6 +188,18 @@ msgstr "Journal INAMI"
 msgid "WideCare issues **two streams** of invoices: the **insurer share** (the dependency allowance, sent to the health insurer via [eFact](ehealth/efact.md)) and the **resident share** (accommodation and supplements). Each stream goes into its own sales journal."
 msgstr "WideCare émet **deux flux** de factures : la **part mutuelle** (le forfait de dépendance, envoyé à la mutuelle via [eFact](ehealth/efact.md)) et la **part habitant** (hébergement et suppléments). Chaque flux va dans son propre journal de ventes."
 
+#: ../../content/belgique/reglages.md:101 ../../content/belgique/reglages.md:142
+msgid "Setting"
+msgstr "Réglage"
+
+#: ../../content/belgique/reglages.md:101 ../../content/belgique/reglages.md:142
+msgid "What it does"
+msgstr "Ce qu'il fait"
+
+#: ../../content/belgique/reglages.md:101 ../../content/belgique/reglages.md:142
+msgid "Recommended value"
+msgstr "Valeur recommandée"
+
 #: ../../content/belgique/reglages.md:101
 msgid "**INAMI Journal**"
 msgstr "**Journal INAMI**"
@@ -135,6 +211,10 @@ msgstr "Journal de ventes qui reçoit les factures de la **part mutuelle** (forf
 #: ../../content/belgique/reglages.md:101
 msgid "A sales journal of your facility, **separate** from the **Resident Journal**."
 msgstr "Un journal de ventes de votre établissement, **distinct** du **Journal habitant**."
+
+#: ../../content/belgique/reglages.md:128
+msgid "Separating the two journals (INAMI on one side, resident on the other) makes reconciliation and per-payer tracking easier. A branch with no INAMI Journal of its own uses the one of its parent company; the setting says so under the empty field."
+msgstr "Séparer les deux journaux (INAMI d'un côté, habitant de l'autre) facilite le rapprochement et le suivi par payeur. Une succursale sans Journal INAMI propre utilise celui de sa société mère ; le réglage l'indique sous le champ vide."
 
 #: ../../content/belgique/reglages.md:133
 msgid "Establishment accreditation"
@@ -196,6 +276,10 @@ msgstr "Une réadmission après plus de 30 jours d'hospitalisation exige une **n
 msgid "INAMI rates and pseudo-codes"
 msgstr "Tarifs INAMI et pseudo-codes"
 
+#: ../../content/belgique/reglages.md:173
+msgid "*Billing → Configuration → Rates and Rules → INAMI Rates.* The rate grid carries the amounts of the **INAMI dependency allowance** (rate type **INAMI Forfait**) and of the accommodation, dated by **Start Date** and **End Date**."
+msgstr "*Facturation → Configuration → Tarifs et règles → Tarifs INAMI.* La grille tarifaire porte les montants du **forfait INAMI de dépendance** (type de tarif **Forfait INAMI**) et de l'hébergement, datés par **Date de début** et **Date de fin**."
+
 #: ../../content/belgique/reglages.md:177
 msgid "**Katz Category**: O, A, B, C, Cd, D and Ccoma. Under the **AViQ** rates the amount is the **same** for every category, including O; the grid stays configurable per category if a convention requires it."
 msgstr "**Catégorie Katz** : O, A, B, C, Cd, D et Ccoma. Selon les tarifs **AViQ**, le montant est le **même** pour toutes les catégories, O compris ; la grille reste configurable par catégorie si une convention l'exige."
@@ -203,6 +287,14 @@ msgstr "**Catégorie Katz** : O, A, B, C, Cd, D et Ccoma. Selon les tarifs **AVi
 #: ../../content/belgique/reglages.md:180
 msgid "**Stay Type**: the sector the rate prices (MR, MRS, CSJ). A rate left empty applies whatever the sector; the sector-specific one wins when both exist."
 msgstr "**Type de séjour** : le secteur que le tarif valorise (MR, MRS, CSJ). Un tarif laissé vide s'applique quel que soit le secteur ; le tarif propre au secteur l'emporte lorsque les deux existent."
+
+#: ../../content/belgique/reglages.md:182
+msgid "**Generate a year**, above the list, creates the rates of a whole year from the amounts you enter once; **New** adds a single row."
+msgstr "**Générer une année**, au-dessus de la liste, crée les tarifs de toute une année à partir des montants que vous saisissez une fois ; **Nouveau** ajoute une seule ligne."
+
+#: ../../content/belgique/reglages.md:185
+msgid "When an eFact is built for a year that has no rate yet, WideCare stops and offers to open or create the INAMI rates of that year."
+msgstr "Quand un eFact est constitué pour une année qui n'a pas encore de tarif, WideCare s'arrête et propose d'ouvrir ou de créer les tarifs INAMI de cette année."
 
 #: ../../content/belgique/reglages.md:188
 msgid "*Billing → Configuration → Rates and Rules → Billing Codes.* The **pseudo-codes** the health insurer is billed with. Each code carries its **Pseudo-code**, its **Category**, and, for the daily allowance:"
@@ -220,13 +312,17 @@ msgstr "**Catégorie Katz** et **Secteur** : un habitant Katz B en MR est factur
 msgid "**Partial intervention (IP)**: the variant where the patient carries part of the allowance."
 msgstr "**Intervention partielle (IP)** : la variante dans laquelle le patient prend en charge une partie du forfait."
 
+#: ../../content/belgique/reglages.md:200
+msgid "A supplement declared to the health insurer carries its **Pseudo-code** on the product, and its product category is **Declared to the OA (ET50)** (see [Applying supplements](../facturation/application-supplements.md))."
+msgstr "Un supplément déclaré à la mutuelle porte son **Pseudo-code** sur l'article, et sa catégorie d'article est **Déclaré à l'OA (ET50)** (voir [Appliquer les suppléments](../facturation/application-supplements.md))."
+
 #: ../../content/belgique/reglages.md:204
 msgid "Health insurers and CPAS"
 msgstr "Mutuelles et CPAS"
 
 #: ../../content/belgique/reglages.md:206
 msgid "**Mutuelles** (*Billing → Configuration → Payers → Mutuelles*): the list of health insurers (insurance organisations, OA), used for [insurability (MDA)](ehealth/mda.md) and [eFact](ehealth/efact.md)."
-msgstr "**Mutuelles** (*Facturation → Configuration → Payeurs → Mutuelles*) : la liste des mutuelles (organismes assureurs, OA), utilisée pour l'[assurabilité (MDA)](ehealth/mda.md) et l'[eFact](ehealth/efact.md)."
+msgstr "**Mutuelles** (*Facturation → Configuration → Payeurs → Mutuelles*) : la liste des mutuelles (organismes assureurs, OA), utilisée pour l’[assurabilité (MDA)](ehealth/mda.md) et l’[eFact](ehealth/efact.md)."
 
 #: ../../content/belgique/reglages.md:209
 msgid "**CPAS** (*Billing → Configuration → Payers → CPAS*): the public welfare centres that pay for some residents. See [CPAS coverage](cpas.md)."
@@ -240,13 +336,17 @@ msgstr "Autres réglages belges"
 msgid "**Nursing Home** tab: with the Belgian pack, the **Nursing Home** settings are those of an **MR/MRS**; the default values of the [general settings](../configuration/reglages-generaux.md) (30 days, 1 bed) suit most of them."
 msgstr "Onglet **Maison de repos** : avec le pack belge, les réglages **Maison de repos** sont ceux d'une **MR/MRS** ; les valeurs par défaut des [réglages généraux](../configuration/reglages-generaux.md) (30 jours, 1 lit) conviennent à la plupart d'entre elles."
 
-#: ../../content/belgique/reglages.md:218
-msgid "**Medical** tab: the **Hide Empty Stat Cards** setting also hides the **Katz renewals** card when it is at 0; the **SAM medicines** block connects WideCare to the Belgian medicines database (see [The SAM medication database](sam-base-medicaments.md))."
-msgstr "Onglet **Médical** : le réglage **Masquer les cartes statistiques vides** masque aussi la carte **Renouvellements Katz** lorsqu'elle est à 0 ; le bloc **Médicaments SAM** relie WideCare à la base de données belge des médicaments (voir [La base de médicaments SAM](sam-base-medicaments.md))."
+#: ../../content/belgique/reglages.md:219
+msgid "**Medical** tab: the **Hide Empty Stat Cards** setting also hides the **Katz renewals** card when it is at 0; the **SAM medicines** block holds the **Tariff**: which SAM price and reimbursement to read (see [The SAM medication database](sam-base-medicaments.md))."
+msgstr "Onglet **Médical** : le réglage **Masquer les cartes statistiques vides** masque aussi la carte **Renouvellements Katz** lorsqu'elle est à 0 ; le bloc **Médicaments SAM** contient le **Tarif** : le prix et le remboursement SAM à lire (voir [La base de médicaments SAM](sam-base-medicaments.md))."
 
 #: ../../content/belgique/reglages.md:222
 msgid "**Documents**: the ready-made tags include **Katz evaluation**, **MR/MRS agreement (eAgreement)**, **OA allocation** and **CPAS**, next to the common ones (see [Document settings](../configuration/reglages-documents.md))."
 msgstr "**Documents** : les étiquettes prêtes à l'emploi comprennent **Évaluation Katz**, **Accord MR/MRS (eAgreement)**, **Allocation OA** et **CPAS**, à côté des étiquettes communes (voir [Réglages des documents](../configuration/reglages-documents.md))."
+
+#: ../../content/belgique/reglages.md:225
+msgid "**Approvals**: the INAMI number and the certificate of each approval are those used in the eHealth exchanges (MDA, eFact, eAgreement) — see [eHealth and eFact settings](reglages-ehealth.md)."
+msgstr "**Agréments** : le numéro INAMI et le certificat de chaque agrément sont ceux utilisés dans les échanges eHealth (MDA, eFact, eAgreement) — voir [Réglages eHealth et eFact](reglages-ehealth.md)."
 
 #: ../../content/belgique/reglages.md:229
 msgid "What's next"
@@ -275,103 +375,3 @@ msgstr "[Réglages de facturation](../configuration/reglages-facturation.md)"
 #: ../../content/belgique/reglages.md:236
 msgid "[Belgium](index.md)"
 msgstr "[Belgique](index.md)"
-
-#: ../../content/belgique/reglages.md:8
-msgid "The settings the Belgian pack adds to WideCare: the approvals and their INAMI numbers, the INAMI Journal, the Cc accreditation, the INAMI rates and pseudo-codes, health insurers and CPAS."
-msgstr "Les réglages que le pack belge ajoute à WideCare : les agréments et leurs numéros INAMI, le Journal INAMI, l'agrément Cc, les tarifs INAMI et pseudo-codes, les mutuelles et les CPAS."
-
-#: ../../content/belgique/reglages.md:25
-msgid "In **Healthcare → Configuration → General → Approvals** (also reachable from **Manage approvals** in the settings). One approval per INAMI number, with one line per approved sector (MR, MRS, CSJ) and the number of beds or places it covers."
-msgstr "Dans **Santé → Configuration → Général → Agréments** (accessible aussi depuis **Gérer les agréments** dans les réglages). Un agrément par numéro INAMI, avec une ligne par secteur agréé (MR, MRS, CSJ) et le nombre de lits ou de places qu'il couvre."
-
-#: ../../content/belgique/reglages.md:45
-msgid "the **Billing** settings tab is called **MR/MRS Billing** — **MR/MRS/CSJ Billing** when the [day care centre](centre-de-jour/index.md) is installed;"
-msgstr "l'onglet de réglages **Facturation** s'appelle **Facturation MR/MRS** — **Facturation MR/MRS/CSJ** lorsque le [centre de soins de jour](centre-de-jour/index.md) est installé ;"
-
-#: ../../content/belgique/reglages.md:49
-msgid "the billing configuration gains the **Mutuelles**, **Billing Codes** and **CPAS** menus;"
-msgstr "la configuration de la facturation reçoit les menus **Mutuelles**, **Codes de facturation** et **CPAS** ;"
-
-#: ../../content/belgique/reglages.md:51
-msgid "an **eHealth** settings tab appears — see [eHealth and eFact settings](reglages-ehealth.md)."
-msgstr "un onglet de réglages **eHealth** apparaît — voir [Réglages eHealth et eFact](reglages-ehealth.md)."
-
-#: ../../content/belgique/reglages.md:57
-msgid "Approvals"
-msgstr "Agréments"
-
-#: ../../content/belgique/reglages.md:59
-msgid "*Healthcare → Configuration → General → Approvals.* The home is licensed by sector: **MR** (rest home), **MRS** (rest and care home) and, for a day care centre, **CSJ**. WideCare records these sectors on the **approval** of the INAMI number they were granted to. A company holds one approval per type of establishment: a rest home and a day care centre make two; a second site of the same type is a branch or another company."
-msgstr "*Santé → Configuration → Général → Agréments.* La maison est agréée par secteur : **MR** (maison de repos), **MRS** (maison de repos et de soins) et, pour un centre de soins de jour, **CSJ**. WideCare enregistre ces secteurs sur l'**agrément** du numéro INAMI auquel ils ont été accordés. Une société détient un agrément par type d'établissement : une maison de repos et un centre de soins de jour en font deux ; un second site du même type est une succursale ou une autre société."
-
-#: ../../content/belgique/reglages.md:66
-msgid "In the settings, the **Nursing Home** tab shows a summary under **Approvals of the establishment**, with a **Manage approvals** link, and the **Conventioned Establishment** box: tick it if the establishment adheres to the agreement with the health insurers, which decides the tariff applied."
-msgstr "Dans les réglages, l'onglet **Maison de repos** affiche un résumé sous **Agréments de l'établissement**, avec un lien **Gérer les agréments**, et la case **Établissement conventionné** : cochez-la si l'établissement adhère à la convention avec les mutuelles, ce qui détermine le tarif appliqué."
-
-#: ../../content/belgique/reglages.md:71
-msgid "On the approval itself:"
-msgstr "Sur l'agrément lui-même :"
-
-#: ../../content/belgique/reglages.md:73
-msgid "**INAMI identity**: the **INAMI Number**; the **Establishment Type**, proposed from the first three digits of the number and editable; the **Competence Code**, the last three digits of the NIHII-11 (**000** for a day care centre, **110** for a rest home, **210** for some MRS); the **NIHII-11**;"
-msgstr "**Identité INAMI** : le **N° INAMI** ; le **Type d'établissement**, proposé à partir des trois premiers chiffres du numéro et modifiable ; le **Code de compétence**, les trois derniers chiffres du NIHII-11 (**000** pour un centre de soins de jour, **110** pour une maison de repos, **210** pour certaines MRS) ; le **NIHII-11** ;"
-
-#: ../../content/belgique/reglages.md:77
-msgid "the company, the **Address** and the **Notes**;"
-msgstr "la société, l'**Adresse** et les **Notes** ;"
-
-#: ../../content/belgique/reglages.md:78
-msgid "the **Sectors** tab: one line per approved sector, with its **Beds / places**, the beds **Occupied**, the **Occupancy**, the **Approval Reference** and the **Approval Date**. A line opens its own form, where the **Approval PDF** is kept. The tab also holds the resident journal of this establishment;"
-msgstr "l'onglet **Secteurs** : une ligne par secteur agréé, avec ses **Lits / places**, les lits **Occupés**, l'**Occupation**, la **Référence agrément** et la **Date agrément**. Une ligne ouvre son propre formulaire, où l'**Agrément PDF** est conservé. L'onglet contient aussi le journal des habitants de cet établissement ;"
-
-#: ../../content/belgique/reglages.md:82
-msgid "the **eHealth** tab: the establishment's **certificate**;"
-msgstr "l'onglet **eHealth** : le **certificat** de l'établissement ;"
-
-#: ../../content/belgique/reglages.md:83
-msgid "the **eFact** tab: the Account C journal and the contact person of this INAMI number, when they differ from the settings."
-msgstr "l'onglet **eFact** : le journal du Compte C et la personne de contact de ce numéro INAMI, quand ils diffèrent des réglages."
-
-#: ../../content/belgique/reglages.md:86
-msgid "The beds recorded here are what the **occupancy** is measured against, and what decides which **sectors** an admission may offer. Archive a superseded sector line rather than deleting it: its beds are what the occupancy of those months was measured against."
-msgstr "Les lits enregistrés ici servent de base à la mesure de l'**occupation** et déterminent les **secteurs** qu'une admission peut proposer. Archivez une ligne de secteur remplacée plutôt que de la supprimer : ses lits sont ceux par rapport auxquels l'occupation de ces mois a été mesurée."
-
-#: ../../content/belgique/reglages.md:91
-msgid "The approval warns, it does not refuse"
-msgstr "L'agrément avertit, il ne refuse pas"
-
-#: ../../content/belgique/reglages.md:94
-msgid "A red banner says a sector is recorded twice; an orange one says more residents occupy a category than the approval covers, or that a sector does not match the type of its INAMI number — a day care centre has its own number, separate from the rest home's. For the daily view, see [Occupancy MR / CS / MRS](occupation-mr-mrs.md)."
-msgstr "Un bandeau rouge signale qu'un secteur est enregistré deux fois ; un orange signale que plus d'habitants occupent une catégorie que l'agrément n'en couvre, ou qu'un secteur ne correspond pas au type de son numéro INAMI — un centre de soins de jour a son propre numéro, distinct de celui de la maison de repos. Pour la vue au quotidien, voir [Occupation MR / CS / MRS](occupation-mr-mrs.md)."
-
-#: ../../content/belgique/reglages.md:101
-msgid "Two approvals in one company"
-msgstr "Deux agréments dans une même société"
-
-#: ../../content/belgique/reglages.md:104
-msgid "A company that runs a rest home and a day care centre holds **two** INAMI numbers, so **two** approvals, each with its own certificate. See [Setting up a day care centre](centre-de-jour/configuration.md)."
-msgstr "Une société qui exploite une maison de repos et un centre de soins de jour détient **deux** numéros INAMI, donc **deux** agréments, chacun avec son propre certificat. Voir [Configurer un centre de jour](centre-de-jour/configuration.md)."
-
-#: ../../content/belgique/reglages.md:128
-msgid "Separating the two journals (INAMI on one side, resident on the other) makes reconciliation and per-payer tracking easier. A branch with no INAMI Journal of its own uses the one of its parent company; the setting says so under the empty field."
-msgstr "Séparer les deux journaux (INAMI d'un côté, habitant de l'autre) facilite le rapprochement et le suivi par payeur. Une succursale sans Journal INAMI propre utilise celui de sa société mère ; le réglage l'indique sous le champ vide."
-
-#: ../../content/belgique/reglages.md:173
-msgid "*Billing → Configuration → Rates and Rules → INAMI Rates.* The rate grid carries the amounts of the **INAMI dependency allowance** (rate type **INAMI Forfait**) and of the accommodation, dated by **Start Date** and **End Date**."
-msgstr "*Facturation → Configuration → Tarifs et règles → Tarifs INAMI.* La grille tarifaire porte les montants du **forfait INAMI de dépendance** (type de tarif **Forfait INAMI**) et de l'hébergement, datés par **Date de début** et **Date de fin**."
-
-#: ../../content/belgique/reglages.md:182
-msgid "**Generate a year**, above the list, creates the rates of a whole year from the amounts you enter once; **New** adds a single row."
-msgstr "**Générer une année**, au-dessus de la liste, crée les tarifs de toute une année à partir des montants que vous saisissez une fois ; **Nouveau** ajoute une seule ligne."
-
-#: ../../content/belgique/reglages.md:185
-msgid "When an eFact is built for a year that has no rate yet, WideCare stops and offers to open or create the INAMI rates of that year."
-msgstr "Quand un eFact est constitué pour une année qui n'a pas encore de tarif, WideCare s'arrête et propose d'ouvrir ou de créer les tarifs INAMI de cette année."
-
-#: ../../content/belgique/reglages.md:200
-msgid "A supplement declared to the health insurer carries its **Pseudo-code** on the product, and its product category is **Declared to the OA (ET50)** (see [Applying supplements](../facturation/application-supplements.md))."
-msgstr "Un supplément déclaré à la mutuelle porte son **Pseudo-code** sur l'article, et sa catégorie d'article est **Déclaré à l'OA (ET50)** (voir [Appliquer les suppléments](../facturation/application-supplements.md))."
-
-#: ../../content/belgique/reglages.md:225
-msgid "**Approvals**: the INAMI number and the certificate of each approval are those used in the eHealth exchanges (MDA, eFact, eAgreement) — see [eHealth and eFact settings](reglages-ehealth.md)."
-msgstr "**Agréments** : le numéro INAMI et le certificat de chaque agrément sont ceux utilisés dans les échanges eHealth (MDA, eFact, eAgreement) — voir [Réglages eHealth et eFact](reglages-ehealth.md)."

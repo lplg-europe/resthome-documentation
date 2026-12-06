@@ -1,12 +1,12 @@
 ---
-modules: [resthome_mr_billing, l10n_health_be_perdiem_ehealth, l10n_health_be_efact, l10n_health_be_perdiem_billing, resthome_mr_ehealth, l10n_health_be_mda, resthome_be]
+modules: [resthome_mr_billing, l10n_health_be_perdiem_ehealth, l10n_health_be_efact, l10n_health_be_perdiem_billing, resthome_mr_ehealth, l10n_health_be_mda, resthome_be, l10n_health_be_bank_coda]
 sectors: [mr, csj]
 ---
 
 # Billing a month in Belgium
 
 :::{rh-description}
-What Belgium adds to the monthly billing in WideCare: the INAMI allowance and its pseudo-codes, the mutuality and resident shares, MDA and eFact at month-end, absences and departures seen by the INAMI, and the CPAS.
+What Belgium adds to the monthly billing in WideCare: the INAMI allowance and its pseudo-codes, the mutuality and resident shares, MDA and eFact at month-end, absences and departures seen by the INAMI, the CODA bank files and the CPAS.
 :::
 
 :::{rh-faq}
@@ -20,10 +20,10 @@ Can I make corrections after billing?
 : As long as the eFact has not been sent, you can set the period back to draft. After sending, correct through a credit note: on the mutuality side it waits on the eFact waiting list (**Services on hold**) and leaves with the next ordinary envoi — an insurer accepts one envoi per month.
 
 How does an absence affect the INAMI allowance?
-: The allowance is computed on presence days, so an absence reduces it for the days concerned. Presence at noon (Brussels time) determines whether a day counts: that is why the exact departure and return times matter.
+: The allowance is computed on presence days, so an absence reduces it for the days concerned. The departure and return times (Brussels time) decide whether those two days count: leaving at noon or later, or coming back before noon — before 14:00 from a hospitalisation — still counts as a present day. That is why the exact times matter.
 
 Which absences must be reported to the health insurance fund?
-: An absence of more than 72 hours, or any hospitalisation, prepares an Annexe 11 departure notification; the resident's return prepares an Annexe 7 readmission.
+: An absence of more than 72 hours, or any hospitalisation. WideCare prepares an Annexe 11 departure notification for every absence and an Annexe 7 readmission at the return: send those the rule requires.
 
 Is the health insurance fund notified of a departure or a death?
 : Yes. Closing the stay prepares an Annexe 11 departure notification to the health insurance fund.
@@ -225,20 +225,31 @@ late-payment interest it opens, run from the day the batch is sent. See
 The common page [Absences and hospitalisations](../facturation/absences.md)
 explains how to record an absence. In Belgium, two rules apply on top.
 
-**The noon rule.** The INAMI allowance is computed on the **presence days**.
-The count follows a presence-at-**noon** rule (Brussels time): presence at noon
-determines whether the day counts. The **dates and times** of departure and
-return therefore matter — WideCare relies on them for an exact count.
+**Counting the days.** The INAMI allowance is computed on the **presence days**.
+On the day of departure and the day of return, the **time** (Brussels time)
+decides whether the day counts, with the thresholds of each type of absence:
 
-**Notification to the mutuality.** Some absences must be reported:
+| Day | Counts as a present day when the resident… |
+|---|---|
+| Day of departure | leaves at **12:00** or later |
+| Day of return | is back before **12:00** — before **14:00** after a **Hospitalization** |
 
-- an absence of **more than 72 hours**, or **any hospitalisation**, prepares an
-  **Annexe 11** (departure notification);
+A **Hospitalization** shorter than 24 hours that spans midnight counts as
+**one** day of absence. The **dates and times** of departure and return
+therefore matter — WideCare relies on them for an exact count.
+
+**Notification to the mutuality.** An absence of **more than 72 hours**, or
+**any hospitalisation**, must be reported:
+
+- confirming the absence prepares an **Annexe 11** (departure notification);
 - the resident's **return** prepares an **Annexe 7** (readmission).
 
-WideCare creates these notifications **at the moment you record the absence and
-the return**; you only have to check and send them. Deleting an absence entered
-by mistake withdraws them, as long as the mutuality has not validated them.
+WideCare prepares these notifications for **every** absence, when you confirm it
+and when you record the return: check them, and send those the rule requires.
+Deleting an absence entered by mistake also deletes its notifications never
+sent. Once one of them has been sent to the mutuality, the absence can no longer
+be deleted: the sent notification is the record of the transmission, to settle
+with the mutuality; **View eAgreement** opens it.
 
 **The lost-forfait check.** Every day, WideCare looks for absences of more than
 72 hours that no agreement covers. Each one gets a to-do **Forfait risk: send
@@ -293,6 +304,21 @@ The **Billing → Dashboard** gains two Belgian cards:
 
 Each figure opens the records behind it.
 
+## CODA bank files
+
+The common page [Bank statements](../facturation/releves-bancaires.md) explains
+how to import the bank files and reconcile their transactions with the
+invoices. In Belgium, a bank journal set to **File import** also reads the
+**CODA** files of the Belgian banks (Febelfin standard):
+
+- a file can hold several days and several accounts: each account goes to the
+  bank journal that has it;
+- the balances of the file are checked against its movements;
+- a globalised movement is replaced by its details when they add up to it;
+- the Belgian structured communication (+++xxx/xxxx/xxxxx+++) is read: a
+  transfer that quotes the one of an open invoice, for its exact amount, is
+  reconciled on import.
+
 ## The CPAS in split billing
 
 A **CPAS** (Public Centre for Social Welfare) steps in on the **resident's
@@ -320,4 +346,5 @@ Recording the decision and routing the invoice are detailed in
 - [The billing journey](parcours-facturation.md) — from admission to payment.
 - [Billing](../facturation/index.md) — the common billing, valid in every country.
 - [The billing dashboard](../facturation/tableau-de-bord.md) — the months to bill, the corrections pending and the Belgian counters.
+- [Bank statements](../facturation/releves-bancaires.md) — importing the bank files, CODA included, and reconciling them with the invoices.
 - [Invoice type: in advance or in arrears](../facturation/type-de-facture.md) — including the type of a single month (yellow row, **Apply the Invoice Type**).

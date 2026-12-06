@@ -15,7 +15,7 @@ Community dans `widecare/addons`, ceux qui exigent une app Enterprise dans
 
 Ce qu'il contient, par module (rien de plus — ce dépôt est public) :
   name         libellé affiché dans Applications
-  suite        "platform" (socle WideCare) ou la suite métier (ex. "resthome")
+  suite        "platform" (socle WideCare) ou la suite métier (ex. "nursing homes")
   countries    pays dont le module dépend, [] = neutre
   application  True si le module est une application (tuile du menu)
 

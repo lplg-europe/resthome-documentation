@@ -11,7 +11,7 @@ Observations in WideCare: write what you saw, with its type, priority, body loca
 
 :::{rh-faq}
 Where do I write an observation?
-: **Nursing Care → Care → Observations → Observations**, then **New**. Or from a care task, an objective or the resident's form with the **Observation** button, or with **New → Observation** on the care dashboard.
+: **Nursing Care → Care → Observations → Observations**, then **New**. Or from a care task or an objective with the **Observation** button, or with **New → Observation** on the care dashboard.
 
 What does "To read" mean on an observation?
 : The observation waits for a head nurse to read it. A fall always does; the head nurse clicks **I have read it**. A fall written by a head nurse waits for another head nurse.
@@ -37,8 +37,8 @@ resident's history.
 - **Nursing Care → Care → Observations → Attention Required** — the observations flagged for attention.
 - **Nursing Care → Care → Observations → Observations to read** — the observations waiting for a head nurse.
 
-On the resident's form, **Observations** lists theirs and **History** shows them
-on a calendar.
+On the resident's care plan, opened with **Care Plan** at the top of their form,
+**Observations** lists theirs, as a list or on a calendar.
 
 ![List of observations with the resident, the type, the priority and the author](../assets/screenshots/soins/notes-infirmieres.png)
 <!-- screenshot to update: the list of observations with the "To read" ribbon and the current filters -->

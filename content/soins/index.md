@@ -22,6 +22,7 @@ assignation-automatique
 observations
 selles-et-urines
 evaluations-a-valider
+modeles-evaluation
 reunion-pluridisciplinaire
 registres
 hospitalisation
@@ -70,11 +71,13 @@ the [WideCare app](../soins-mobile/index.md).
   - **Registries** — the seven clinical registers.
 - **Medicines** — one entry that opens the Medicines workstation, see
   [Medicines](../medicaments/index.md) and [Prescriptions](prescriptions.md).
-- **Evaluations** — the assessment menu, in two sections:
+- **Evaluations** — the assessment menu, in three sections:
   - **Follow-up** — **Evaluations to Validate** and **Anamneses**;
   - **Scales** — the assessment scales (MMSE, Braden, MNA, OHAT, Tinetti,
-    pain), plus the country's dependency assessment; see
-    [Geriatric assessments](../residents/evaluations.md).
+    MHU, pain), plus the country's dependency assessment; see
+    [Geriatric assessments](../residents/evaluations.md);
+  - **Specific Evaluations** — **All**, then one entry per evaluation template
+    of the house; see [Evaluation templates](modeles-evaluation.md).
 - **Reports** — **Record Reviews**, **Plan Reviews** and the other care
   reports.
 - **Configuration** — settings and catalogues, among them **Clinical
@@ -90,8 +93,9 @@ The **Scales** section also lists **Katz (INAMI)**: see
 
 ## The Care Tasks menus
 
-- **Care Tasks** — **Today's Care**, **My Assigned Care**, **My Care Plans**,
-  **My Objectives**, **To Assign** and **Care Schedule**.
+- **Care Tasks** — under **All Care**: **Today's Care**, **Round Sheet**, **To
+  Assign** and **Care Schedule**; under **My Care**: **My Assigned Care**, **My
+  Care Plans** and **My Objectives**.
 - **Configuration** (managers) — the care catalogues the tasks run on.
 
 See [Care tasks](taches-de-soins.md).

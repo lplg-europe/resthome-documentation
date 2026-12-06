@@ -144,7 +144,7 @@ reminders: they avoid oversights on arrival.
 | **Read the lines off the PDF** | Fills in the lines of a received prescription: **Typed by hand** or **Local OCR**. The nurse checks each line before confirming. | Establishment-specific. |
 | **Create a missing medicine from the reference catalogue from this certainty (%)** | When a line read off the PDF names a medicine the home does not have yet, it is created from the reference catalogue only above this certainty. | **85** (default). |
 | **Track the pillboxes** | Each dose records who prepared it and who checked it; a care assistant gives only a prepared dose, a nurse prepares an unprepared one on the spot. | Establishment-specific. |
-| **The house's pharmacy** | Serves the residents who chose no pharmacist of their own: their orders go to it. | The home's usual pharmacy. |
+| **House Pharmacy** | Every resident's orders and medication schedule go to it. | The home's usual pharmacy. |
 | **The pharmacy's basket leaves at** | Every morning from this hour, what is missing leaves for the pharmacy by itself, with the medication schedule. | **8:00** (default). |
 
 ### Clinical Records

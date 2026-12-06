@@ -520,6 +520,30 @@
   ],
   "parents": []
  },
+ "healthcare_emergency_call.menu_emergency_calls": {
+  "names": [
+   "Calls"
+  ],
+  "parents": [
+   "healthcare_emergency_call.menu_emergency_calls_root"
+  ]
+ },
+ "healthcare_emergency_call.menu_emergency_calls_root": {
+  "names": [
+   "Emergency calls"
+  ],
+  "parents": [
+   "healthcare_base.menu_resthome_root"
+  ]
+ },
+ "healthcare_emergency_call.menu_emergency_duties": {
+  "names": [
+   "Duty rota"
+  ],
+  "parents": [
+   "healthcare_emergency_call.menu_emergency_calls_root"
+  ]
+ },
  "healthcare_evaluation_template.menu_evaluation_section_templates": {
   "names": [
    "Specific Evaluations"
@@ -1097,14 +1121,6 @@
    "healthcare_planning.menu_planning_app"
   ]
  },
- "healthcare_planning.menu_planning_config_periods": {
-  "names": [
-   "Critical periods"
-  ],
-  "parents": [
-   "healthcare_planning.menu_planning_config"
-  ]
- },
  "healthcare_planning.menu_planning_config_roles": {
   "names": [
    "Roles"
@@ -1116,6 +1132,14 @@
  "healthcare_planning.menu_planning_config_settings": {
   "names": [
    "Settings"
+  ],
+  "parents": [
+   "healthcare_planning.menu_planning_config"
+  ]
+ },
+ "healthcare_planning.menu_planning_config_shift_periods": {
+  "names": [
+   "Periods"
   ],
   "parents": [
    "healthcare_planning.menu_planning_config"
@@ -1180,6 +1204,14 @@
  "healthcare_planning.menu_planning_schedule": {
   "names": [
    "Schedule"
+  ],
+  "parents": [
+   "healthcare_planning.menu_planning_app"
+  ]
+ },
+ "healthcare_planning.menu_planning_time_ranges": {
+  "names": [
+   "Time ranges"
   ],
   "parents": [
    "healthcare_planning.menu_planning_app"
@@ -2045,7 +2077,7 @@
  },
  "lplg_license.menu_resthome_lplg_license_root": {
   "names": [
-   "LPLG License"
+   "WideCare License"
   ],
   "parents": []
  },
@@ -2350,6 +2382,14 @@
    "resthome_geriatric.menu_resthome_registries"
   ]
  },
+ "resthome_geriatric.menu_resthome_restraint_type": {
+  "names": [
+   "Restraint Types"
+  ],
+  "parents": [
+   "healthcare_medical.menu_care_config_general"
+  ]
+ },
  "resthome_meal.menu_meal_catalog": {
   "names": [
    "Catalog"
@@ -2478,7 +2518,7 @@
  },
  "resthome_meal.menu_resthome_meal_stats": {
   "names": [
-   "Statistics"
+   "Meal Analysis"
   ],
   "parents": [
    "resthome_meal.menu_meal_reporting"
@@ -2830,7 +2870,7 @@
  },
  "resthome_supplements.menu_supplements_convention": {
   "names": [
-   "Conventions"
+   "Supplement Conventions"
   ],
   "parents": [
    "resthome_supplements.menu_supplements_root"
@@ -2986,7 +3026,7 @@
  },
  "serviced_living_call.menu_serviced_living_calls": {
   "names": [
-   "Calls"
+   "Emergency calls"
   ],
   "parents": [
    "serviced_living.menu_serviced_living_root"

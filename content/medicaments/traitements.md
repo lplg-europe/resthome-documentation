@@ -6,7 +6,7 @@ sectors: [mr, csj]
 # Treatments
 
 :::{rh-description}
-A resident's treatment in WideCare: the medicine, the dose, the moments of the day, how it is taken, the checks against allergies and interactions, the box, and suspending, resuming or ending it.
+A resident's treatment in WideCare: the Add a Treatment window, the dose at each moment of the day, the days, how it is given, the allergy check, the box, and suspending, stopping or revising it.
 :::
 
 :::{rh-faq}
@@ -14,54 +14,140 @@ What is the difference between a prescription and a treatment?
 : The prescription is the physician's document. Each of its lines, once the prescription is confirmed, becomes a treatment: what the resident takes, every day, on the round.
 
 How do I add a treatment without a prescription document?
-: Click **New Treatment** on the Medicines workstation, or **Add a line** in the **Treatments** tab of the resident's record. Nurses and physicians can do it.
+: Click **Add a Treatment** in the **Treatments** tab of the resident's record or of the Medicines workstation, or the **+** next to a resident's name on the workstation. Nurses and physicians can do it.
 
 How do I stop a treatment?
-: Click **Complete** at the end of the treatment, **Suspend** to interrupt it for a while (then **Resume**), or **Cancel** for a treatment entered by mistake. A treatment is never deleted.
+: Open it and click **Stop**, saying why: it stops today, and what was given stays on the record. **Suspend** interrupts it from one day to another, and **Entered by Mistake** cancels a treatment of which no dose was recorded. A treatment is never deleted.
 
 What happens to the treatments when a resident goes to hospital?
 : The hospital departure suspends every active treatment. The return resumes exactly those, and asks a nurse to reconcile them with the discharge letter.
 
 Does WideCare check allergies and interactions?
-: Yes, against what the house has recorded: the resident's allergies, the allergens of the medicine and the house's list of drug interactions. A critical allergy or a contraindicated pair blocks the treatment.
+: It checks the allergies, against what the house has recorded: the resident's allergies and the allergens of the medicine, cross-reactions included. A critical allergy blocks the treatment. It does not check drug interactions: it only names another running treatment of the same class.
 :::
 
 A **treatment** is what a resident takes: one medicine, one dose, at given
 moments of the day, from a start date to an end date. The round, the
 pillboxes, the pharmacy orders and the medication sheet all read it.
 
-A treatment is created three ways:
+A treatment is created two ways:
 
 - by **confirming a prescription**: each line becomes a treatment (see
   [Prescriptions](../soins/prescriptions.md));
-- with **New Treatment** on the [Medicines workstation](index.md);
-- with **Add a line** in the **Treatments** tab of the resident's record.
+- with **Add a Treatment**, in the **Treatments** tab of the resident's record,
+  of the care plan or of the [Medicines workstation](index.md).
 
-## The resident's Treatments tab
+## The Treatments tab
 
-On the resident's record, the **Treatments** tab lists the running and
-suspended treatments: medicine, dose, frequency, the moments with their hour,
-route, dates, prescriber and state. **Active** is shown in green, **Suspended**
-in orange. Choose more columns from the column menu (the pharmacy's sachets,
-the units in the box, the stock alert).
+The resident's record, the care plan and the Medicines workstation show the
+treatments the same way, in their **Treatments** tab. On the resident's record
+and the care plan, the tab names the resident's **Documented Allergies** first.
+The treatments are sorted in three lists:
 
-The **Treatments** smart button gives the same count, and the **Documents**
-tab prints the **Medication Sheet**: what the resident takes, on one page.
+- **Regular** — the treatments given at their moments, those **Outside the
+  Sachets** first, then those **In the Pharmacy's Sachets**;
+- **If Needed** — the treatments given when needed, with what for, the maximum
+  a day, the hours between doses and what was given today;
+- **Paused** — the suspended treatments, with until when and why.
 
-## The treatment form
+Each line reads the medicine, the pathology it treats, the dose at the hour of
+each moment, the days, the instructions, the period and what to **Watch** (the
+class of the medicine, a controlled substance, an allergy, another treatment of
+the same class). Choose more columns from the column menu (why it is out of the
+sachets, the dosage, the prescriber, the prescription, the units in the box,
+the stock alert).
 
-### Medicine, dose and schedule
+Above the lists:
 
-- **Resident**, **Medication**, **Prescriber**, **Prescription Date**.
-- **Dosage** — picked from the list of dosages (a quantity and its unit:
-  *1 tablet*, *500 mg*, *5 ml*). A dosage typed with **Create** joins the list.
-- **Frequency** — *Once Daily*, *Twice Daily*, *3x Daily*, *4x Daily*, *Every
-  8/6/4 Hours*, *Weekly*, *As Needed*, *Other*.
-- **Administration Route** and **Meal Timing** (*Before Meal*, *With Meal*,
-  *After Meal*, *Anytime*, *On Empty Stomach*).
-- **Schedule** — tick the moments: **Morning**, **Noon**, **Afternoon**,
-  **Evening**, **Night**, or type **Specific Times**.
-- **Duration** — **Start Date**, **End Date**, or **Permanent Treatment**.
+- **Add a Treatment** opens the window described below;
+- **Print the Medication Sheet** prints what each resident shown takes, one
+  page each (the **Documents** tab of the resident's record prints it too);
+- **All the Treatments** opens the list of the treatments, to search, filter,
+  group or export them; its **History** filter shows those that are over.
+
+On the workstation, the lists hold the treatments of the residents of the
+sector chosen, each under the resident's name, with a **+** that adds one for
+that resident. The **Treatment History** smart button, on the workstation and
+on the care plan, opens the treatments that are over.
+
+Click a line: a nurse or a physician opens the treatment in the **Add a
+Treatment** window, its gestures on top; anyone else reads its form.
+
+## Add a treatment
+
+**Add a Treatment** asks, in order:
+
+1. **Medicine** — type the name or the active ingredient and pick the medicine
+   in the catalogue. The resident's **Known Allergies** show at the top; the
+   window warns of an allergy to the medicine, and of a treatment of it already
+   running.
+2. **Dose and Moments** — check the **Unit**, then write the quantity under
+   each moment of the day: *1*, *½*, *1/2* or *0,5*. A different quantity at
+   another moment makes a treatment of its own.
+3. **Days** — the **Days Given**: *Every Day*, *Every Few Days*, *Some Days of
+   the Week* (every so many weeks), *Some Days of the Month* (*1, 15*) or *In
+   Cycles* (so many days given, then so many days off).
+4. **How Long** — the **Start Date**, then *Chronic*, *For a Few Days* (the
+   **Number of Days**) or *Until a Date* (the **Last Day**).
+5. **Details** — the **Prescriber**, the **Administration Route**, the **Meal
+   Timing** (*Before Meal*, *With Meal*, *After Meal*, *Regardless of Meals*,
+   *On Empty Stomach*), the **Prescription Reason**, the resident's
+   **Pathology** it treats and the **Special Instructions**.
+
+Click **Add the Treatment**, or **Add and Another** to go on with the same
+resident. The treatment is on the round from its start date.
+
+<!-- screenshot to add: the Add a Treatment window with its five steps -->
+
+:::{admonition} In Belgium
+:class: rh-country rh-country-be
+
+The **Medicine** box also finds a medicine by its CNK, and its last line,
+**Search in SAM**, picks a package in SAM that joins the catalogue: see [The
+SAM medication database](../belgique/sam-base-medicaments.md).
+:::
+
+### The moments of the day
+
+The moments are the house's periods of the day, in the order of the day, each
+with its hour: **Nursing Care → Configuration → Care Catalogues → Periods of
+the Day**. A period the house adds is a moment too. Archiving a period is
+refused while it would leave a running treatment with fewer doses a day than
+prescribed: give those treatments other moments first.
+
+### If needed
+
+Switch on **If Needed** for a treatment given when needed: the window asks the
+**Dose Each Time**, **When Needed For**, **Max Doses a Day** and **Hours
+Between Doses**, and skips the days. The treatment then shows the doses
+**Given Today**.
+
+An *as needed* treatment has no place on the round: the dose is given from the
+resident's card in the care app, and refused past the daily maximum or before
+the interval.
+
+### At any time
+
+Switch on **At Any Time** for a treatment given at no moment in particular:
+the window asks the **Quantity Each Time** and the **Times a Day** instead of
+the moments. Each dose is owed on every round of the day, at no hour, until it
+is given, and is late only once the day is over. Such a treatment never goes in
+the pharmacy's sachets; the **At Any Time** filter of **All the Treatments**
+lists them.
+
+## Change a treatment
+
+Open the treatment from the **Treatments** tab: the window shows it as it is.
+
+- Change the dose, the moments, the days or how long, then click **Save**. A
+  treatment running today is **revised**: it ends, and a new line takes over
+  from the day in **Changes From**; what it gave stays on the record. A
+  treatment that starts later is changed itself.
+- What the house completes over time — **At the Moment of Giving** and **The
+  Resident's Box**, below — is written on the treatment itself, without a
+  revision.
+- A paused treatment, or one that is over, is only read there: resume a paused
+  one first to change it.
 
 ### At the moment of giving
 
@@ -80,22 +166,9 @@ What the round shows next to the dose:
 - **Glucose Before Giving** — shown for an insulin: the app asks the blood
   glucose before the dose.
 
-### If needed
-
-For a treatment **As Needed**, the **If Needed** group sets **When Needed
-For**, **Max Doses a Day** and **Hours Between Doses**, and shows **Given
-Today**. An *as needed* treatment has no place on the round: the dose is given
-from the resident's card in the care app, and refused past the daily maximum or
-before the interval.
-
 ### Checks
 
-- **Interaction Severity** — read on the house's list of drug interactions:
-  *Not Checked* (resident or medicine missing), *None*, *Minor*, *Moderate*,
-  *Major*, *Contraindicated*, with the **Interaction Warning**. A major
-  interaction warns; only a pair recorded as contraindicated refuses the
-  treatment.
-- **Same class** — a warning names another running treatment of the same class
+- **Same Class** — a warning names another running treatment of the same class
   (two anxiolytics, for instance).
 - **Allergies** — the medicine's allergens are compared with the resident's
   allergies, cross-reactions included. A **critical** allergy blocks the
@@ -105,55 +178,87 @@ before the interval.
 :::{admonition} Only what the house recorded
 :class: warning
 
-The checks read the resident's allergies, the allergens of the medicine and the
-interactions **the house entered**. WideCare does not deduce clinical
-information that nobody recorded.
+The checks read the resident's allergies and the allergens of the medicine
+**the house entered**. WideCare does not check drug interactions, and does not
+deduce clinical information that nobody recorded.
 :::
 
 ### The resident's box
 
 The **The Resident's Box** group follows the box the resident uses:
 
-- **In the Pharmacy's Sachets** — ticked when the pharmacy prepares this
-  medicine in a sachet per moment. It is proposed from the form, the dose and
-  the catalogue; **Out of the Sachets Because** says why when it is not.
-  Untick what the pharmacy leaves to the house.
+- **In the Pharmacy's Sachets** — the nurse ticks it when the pharmacy prepares
+  this medicine in a sachet per moment; WideCare never ticks it. What the
+  sachets cannot hold greys it out, and **Out of the Sachets Because** says
+  why. Once ticked, it hides the fields of the box below: the pharmacy keeps
+  the stock.
 - **Units in the Box** — counted down at each dose given (two for *2 tablets*,
   one every two doses for *½ tablet*). **Reorder Below**, **Box Expires On**,
   **Opened On** and **Discard After** set when the box must be ordered again.
 - **Stock Alert** — *To reorder*, *Expired* or *Opened too long*.
 - **At the Pharmacy** — where the box is when it was ordered.
 
-**Missing: Tell the Pharmacy** (in the box group) and **Order From the
-Pharmacy** (in the header) put the box into the pharmacy's basket — a care
-assistant can do it. See [Pharmacy orders](pharmacie.md).
+**Order From the Pharmacy**, among the treatment's gestures, puts the box into
+the pharmacy's basket — a care assistant can do it from the treatment's form. A
+treatment in the pharmacy's sachets has no such button: a missing sachet is
+never ordered; it is reported at the round or at the pillbox, and the head
+nurse on duty is asked to tell the pharmacy. See [Pharmacy orders](pharmacie.md).
 
-### Smart buttons and tabs
+:::{admonition} In Belgium
+:class: rh-country rh-country-be
+
+When the house's pharmacy prepares the product in its sachets, a chronic
+treatment shows **Available in PMI** at that pharmacy, and **Add a Treatment**
+offers **Move to PMI** at its **How Long** step: see [Medication rules in
+Belgium](../belgique/medicaments-regles.md).
+
+When the link with the pharmacy sends by the eHealthBox, WideCare tells the
+pharmacy itself of a missing sachet, by a message in its eHealthBox: see [The
+pharmacy link](../belgique/medicaments-lien-pharmacie.md).
+:::
+
+### The treatment's form
+
+**All the Treatments** opens each treatment in its form, which also shows:
 
 - **Prescription** — the prescription the treatment came from.
 - **Administrations** and **Refusals** — the doses recorded.
-- Tabs **Reason**, **Instructions** and, for a suspended treatment,
-  **Suspension**.
+- Tabs **Reason**, **Instructions**, **Suspension** for a suspended treatment,
+  and **Why Stopped** for a stopped one.
 
 <!-- screenshot to add: treatment form with the At the Moment of Giving, Checks and The Resident's Box groups -->
 
 ## The life of a treatment
 
-The states are **Active**, **Suspended**, **Completed** and **Cancelled**.
+The states are **Active**, **Paused**, **Completed** and **Cancelled**.
 
-- **Complete** — the treatment ends today.
-- **Suspend** — interrupts it for a while (before an examination, for
-  instance); write why in the **Suspension** tab.
-- **Resume** — restarts a suspended treatment; only the moments still to come
+The gestures sit on top of the window, in the header of the treatment's form
+and as icons on each line of the lists. Nurses and physicians use them:
+
+- **Stop** — asks the **Reason**: the treatment stops today, its doses still
+  planned leave the round, and what was given stays on the record.
+- **Suspend** — **From** one day **Until** another, with the **Reason**: no
+  dose on those days, and the treatment resumes by itself the day after the
+  last; without a last day, until someone resumes it. Meanwhile it is listed
+  under **Paused**. A suspension still to come is called off with **Cancel the
+  Planned Suspension**.
+- **Resume** — restarts a paused treatment now; only the moments still to come
   return on the round.
-- **Cancel** — removes a treatment entered by mistake.
+- **Revise** — in the header of the form and on each line: opens the treatment
+  in the window, to change it (see above).
+- **Entered by Mistake** — cancels a treatment of which no dose was recorded. A
+  treatment someone was given is stopped, never cancelled.
+
+A treatment that is over — stopped, cancelled, revised or past its last day —
+leaves the tab for the **Treatment History**, which says **How It Ended**:
+*Ended*, *Stopped*, *Revised* or *Cancelled*.
 
 Changing a moment, the dates or the frequency replaces the doses still to come;
 a dose already prepared in a pillbox is then flagged to take out (see
 [Pillboxes and the pharmacy's sachets](piluliers.md)).
 
-![Active prescriptions list: resident, medication, dosage, frequency, route, dates, status and the interactions indicator](../assets/screenshots/soins/05-prescriptions.png)
-<!-- screenshot to update: the list is now the Treatments tab of the Medicines workstation -->
+![Active prescriptions list: resident, medication, dosage, frequency, route, dates and status](../assets/screenshots/soins/05-prescriptions.png)
+<!-- screenshot to update: the list is now the Treatments tab (Regular, If Needed, Paused); there is no interactions indicator any more -->
 
 ## Hospitalisation: suspend, then resume
 
@@ -161,8 +266,8 @@ When a resident goes to hospital, the hospital takes over the treatment.
 
 1. On the resident's record, click **Hospital departure**, and enter the moment
    and the reason.
-2. Confirm: every **active** treatment is **suspended**, and the window says
-   how many. The **liaison pack** prints on confirmation: the document the
+2. Confirm: every **active** treatment is **paused**, and the window says how
+   many. The **liaison pack** prints on confirmation: the document the
    hospital asks for on admission (identity, treatments, allergies, dependency,
    the hospitalisation preferences of the [anamnesis](../soins/anamnese.md)).
 

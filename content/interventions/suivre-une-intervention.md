@@ -24,8 +24,9 @@ What does the Interventions button of a condition report show?
 : The interventions in that room for that resident, that is everything that happened in the room while they lived there.
 :::
 
-An intervention is a ticket of a **room maintenance** team (see
-[Technical interventions](index.md)).
+With the **Helpdesk** app (Enterprise edition), an intervention is a ticket of
+a **room maintenance** team (see [Technical interventions](index.md)). With the
+**Project** app, see [Interventions with the Project app](projet.md).
 
 ## 1. Create the ticket
 

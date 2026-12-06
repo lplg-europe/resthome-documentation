@@ -129,9 +129,10 @@ Configuration → Monitoring → Communication logs** for the eHealth managers.
 
 ## Good to know
 
-- An **absence** of more than 72 h (or any hospitalisation) triggers an
-  end-of-accommodation **Annexe 11**; the **return** generates a readmission
-  **Annexe 7**.
+- An **absence** of more than 72 h (or any hospitalisation) is notified with
+  an end-of-accommodation **Annexe 11**, and its **return** with a readmission
+  **Annexe 7**. WideCare prepares both for every absence: send those the rule
+  requires.
 - An invoice that is already **posted** "freezes" the month's billing for that
   resident: to change it, reset it to draft (or issue a credit note), then
   refresh.

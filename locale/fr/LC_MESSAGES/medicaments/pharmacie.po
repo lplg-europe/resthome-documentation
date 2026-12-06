@@ -24,33 +24,41 @@ msgstr ""
 msgid "Pharmacy orders"
 msgstr "Commandes à la pharmacie"
 
-#: ../../content/medicaments/pharmacie.md:8
-msgid "Order the residents' medicines from their pharmacy in WideCare: the resident's pharmacist, the pharmacy mandate, the basket that fills itself, and the delivery followed like a parcel."
-msgstr "Commandez les médicaments des habitants à leur pharmacie dans WideCare : le pharmacien de l'habitant, le mandat pharmaceutique, le panier qui se remplit tout seul, et la livraison suivie comme un colis."
+#: ../../content/medicaments/pharmacie.md:9
+msgid "Order the residents' medicines from the house's pharmacy in WideCare: the basket that fills itself, the delivery followed like a parcel, the pharmacy's sachets that are never ordered, and the pharmacy mandate signed at admission."
+msgstr "Commandez les médicaments des habitants à la pharmacie de la maison dans WideCare : le panier qui se remplit tout seul, la livraison suivie comme un colis, les sachets de la pharmacie qui ne sont jamais commandés, et le mandat pharmaceutique signé à l'admission."
 
 #: ../../content/medicaments/pharmacie.md:12
 msgid "Which pharmacy does an order go to?"
 msgstr "À quelle pharmacie part une commande ?"
 
-#: ../../content/medicaments/pharmacie.md:13
-msgid "To the pharmacist the resident chose, on their record; otherwise to the house's pharmacy set in the Care settings. One order per pharmacy."
-msgstr "Au pharmacien que l'habitant a choisi, sur sa fiche ; sinon à la pharmacie de la maison réglée dans les paramètres Soins. Une commande par pharmacie."
-
-#: ../../content/medicaments/pharmacie.md:15
-msgid "Why is a line of my order red?"
-msgstr "Pourquoi une ligne de ma commande est-elle rouge ?"
+#: ../../content/medicaments/pharmacie.md:14
+msgid "To the house's pharmacy, set in the Care settings, for every resident. The pharmacist a resident chose is recorded on their record, never ordered from."
+msgstr "À la pharmacie de la maison, réglée dans les paramètres Soins, pour chaque habitant. Le pharmacien qu'un habitant a choisi est noté sur sa fiche, mais rien ne lui est jamais commandé."
 
 #: ../../content/medicaments/pharmacie.md:16
-msgid "Its resident has no pharmacy mandate in force. Nobody may order their medicines until the mandate is signed: have it signed, or take the line off, before sending."
-msgstr "Son habitant n'a pas de mandat pharmaceutique en vigueur. Personne ne peut commander ses médicaments tant que le mandat n'est pas signé : faites-le signer, ou retirez la ligne, avant d'envoyer."
+msgid "Does the pharmacy mandate hold an order back?"
+msgstr "Le mandat pharmaceutique retient-il une commande ?"
+
+#: ../../content/medicaments/pharmacie.md:17
+msgid "No. The mandate is a paper of the admission, kept with the resident's documents: no order waits for it."
+msgstr "Non. Le mandat est une pièce de l'admission, gardée avec les documents de l'habitant : aucune commande ne l'attend."
 
 #: ../../content/medicaments/pharmacie.md:18
 msgid "Do I have to create the orders myself?"
 msgstr "Dois-je créer les commandes moi-même ?"
 
-#: ../../content/medicaments/pharmacie.md:19
-msgid "No. What is missing enters the basket by itself — the first box of a new treatment, a dose not available on the round, a medicine missing from a pillbox, a box running low. Where a secure channel to the pharmacy exists, the basket also leaves by itself every morning."
-msgstr "Non. Ce qui manque entre tout seul dans le panier — la première boîte d'un nouveau traitement, une dose non disponible au tour, un médicament qui manque dans un pilulier, une boîte qui s'épuise. Là où un canal sécurisé vers la pharmacie existe, le panier part aussi tout seul chaque matin."
+#: ../../content/medicaments/pharmacie.md:20
+msgid "No. What is missing enters the basket by itself — the first box of a new treatment, a dose not available on the round, a medicine missing from a pillbox, a box running low; the pharmacy's sachets never do. Where a secure channel to the pharmacy exists, the basket also leaves by itself every morning."
+msgstr "Non. Ce qui manque entre tout seul dans le panier — la première boîte d'un nouveau traitement, une dose non disponible au tour, un médicament qui manque dans un pilulier, une boîte qui s'épuise ; les sachets de la pharmacie, jamais. Là où un canal sécurisé vers la pharmacie existe, le panier part aussi tout seul chaque matin."
+
+#: ../../content/medicaments/pharmacie.md:22
+msgid "What happens when a sachet of the pharmacy is missing?"
+msgstr "Que se passe-t-il quand un sachet de la pharmacie manque ?"
+
+#: ../../content/medicaments/pharmacie.md:23
+msgid "It is never ordered: it is noted on its sachet delivery, listed under **Missing Sachets**, and the pharmacy is told."
+msgstr "Il n'est jamais commandé : il est noté sur sa livraison de sachets, listé sous **Sachets manquants**, et la pharmacie est prévenue."
 
 #: ../../content/medicaments/pharmacie.md:21
 msgid "How do I order something urgently?"
@@ -84,21 +92,25 @@ msgstr "Les pharmacies"
 msgid "A pharmacy is a company contact with **Is a Pharmacy** ticked, next to the hospital and social-service tick boxes of the contact form. Only those contacts are proposed as a resident's pharmacist, the house's pharmacy or the pharmacy of an order."
 msgstr "Une pharmacie est un contact société avec **Est une pharmacie** coché, à côté des cases hôpital et service social du formulaire de contact. Seuls ces contacts sont proposés comme pharmacien d'un habitant, pharmacie de la maison ou pharmacie d'une commande."
 
-#: ../../content/medicaments/pharmacie.md:41
-msgid "The resident's pharmacist"
-msgstr "Le pharmacien de l'habitant"
+#: ../../content/medicaments/pharmacie.md:45
+msgid "The house's pharmacy"
+msgstr "La pharmacie de la maison"
 
-#: ../../content/medicaments/pharmacie.md:43
-msgid "On the resident's record, the **Pharmacy** field (next to the physicians) names the pharmacist the resident chose. Leave it empty and **the house's pharmacy** serves the resident: set it in **Nursing Care → Configuration → General → Settings**, **The house's pharmacy**."
-msgstr "Sur la fiche de l'habitant, le champ **Pharmacie** (à côté des médecins) nomme le pharmacien que l'habitant a choisi. Laissez-le vide et **la pharmacie de la maison** sert l'habitant : réglez-la dans **Soins → Configuration → Général → Paramètres**, **La pharmacie de la maison**."
+#: ../../content/medicaments/pharmacie.md:47
+msgid "Every resident's orders and medication schedule go to the house's pharmacy: set it in **Nursing Care → Configuration → General → Settings**, **House Pharmacy**."
+msgstr "Les commandes et le schéma de médication de chaque habitant vont à la pharmacie de la maison : réglez-la dans **Soins → Configuration → Général → Paramètres**, **Pharmacie de la maison**."
+
+#: ../../content/medicaments/pharmacie.md:51
+msgid "On the resident's record, the **Pharmacy** field (next to the physicians) records the pharmacist the resident chose, as the administrative file must say. It is recorded only: nothing is ordered from it."
+msgstr "Sur la fiche de l'habitant, le champ **Pharmacie** (à côté des médecins) note le pharmacien que l'habitant a choisi, comme le dossier administratif doit l'indiquer. Il est seulement noté : rien ne lui est commandé."
 
 #: ../../content/medicaments/pharmacie.md:48
 msgid "The pharmacy mandate"
 msgstr "Le mandat pharmaceutique"
 
-#: ../../content/medicaments/pharmacie.md:50
-msgid "The resident, or their representative, signs that a staff member may **order and receive** their medicines at the pharmacy. Without a mandate in force, nobody may order for them."
-msgstr "L'habitant, ou son représentant, signe qu'un membre du personnel peut **commander et recevoir** ses médicaments à la pharmacie. Sans mandat en vigueur, personne ne peut commander pour lui."
+#: ../../content/medicaments/pharmacie.md:57
+msgid "The resident, or their representative, signs that a staff member may **order and receive** their medicines at the pharmacy. It is a paper of the admission, kept with the resident's documents: no order waits for it."
+msgstr "L'habitant, ou son représentant, signe qu'un membre du personnel peut **commander et recevoir** ses médicaments à la pharmacie. C'est une pièce de l'admission, gardée avec les documents de l'habitant : aucune commande ne l'attend."
 
 #: ../../content/medicaments/pharmacie.md:54
 msgid "At admission, the resident's admission guide asks **Have the pharmacy mandate signed** while none is in force, and opens a pre-filled mandate."
@@ -108,13 +120,9 @@ msgstr "À l'admission, le guide d'admission de l'habitant demande **Faire signe
 msgid "On the resident's record, the **Documents** tab shows a pharmacy mandate tile: *signed on …, mandatary …*, or what is still to be signed."
 msgstr "Sur la fiche de l'habitant, l'onglet **Documents** montre une tuile mandat pharmaceutique : *signé le …, mandataire …*, ou ce qui reste à signer."
 
-#: ../../content/medicaments/pharmacie.md:58
-msgid "On the [Medicines workstation](index.md), **Mandates to Sign** lists the residents without one, with **Have the Mandate Signed**."
-msgstr "Sur le [poste Médicaments](index.md), **Mandats à signer** liste les habitants qui n'en ont pas, avec **Faire signer le mandat**."
-
 #: ../../content/medicaments/pharmacie.md:61
 msgid "The mandate form holds the resident, **Signed On**, **Signed By** (*The resident* or *Their representative*), the **Signatory**, the **Mandatary** (the staff member who orders and receives) and the **Signed Copy**. Its states are **In force** and **Ended**."
-msgstr "Le formulaire du mandat contient l'habitant, **Signé le**, **Signé par** (*L'habitant* ou *Son représentant*), le **Signataire**, le **Mandataire** (le membre du personnel qui commande et reçoit) et l'**Exemplaire signé**. Ses états sont **En vigueur** et **Terminé**."
+msgstr "Le formulaire du mandat contient l'habitant, **Signé le**, **Signé par** (*L'habitant* ou *Son représentant*), le **Signataire**, le **Mandataire** (le membre du personnel qui commande et reçoit) et l’**Exemplaire signé**. Ses états sont **En vigueur** et **Terminé**."
 
 #: ../../content/medicaments/pharmacie.md:66
 msgid "Only **one** mandate is in force per resident: a new signature replaces the previous one."
@@ -148,25 +156,33 @@ msgstr "une dose est **non disponible** au tour ;"
 msgid "a medicine is **missing** from a pillbox;"
 msgstr "un médicament **manque** dans un pilulier ;"
 
-#: ../../content/medicaments/pharmacie.md:83
-msgid "someone clicks **Missing: Tell the Pharmacy** or **Order From the Pharmacy** on a treatment;"
-msgstr "quelqu'un clique sur **Il en manque : prévenir la pharmacie** ou **Commander à la pharmacie** sur un traitement ;"
+#: ../../content/medicaments/pharmacie.md:88
+msgid "someone clicks **Order From the Pharmacy** on a treatment;"
+msgstr "quelqu'un clique sur **Commander à la pharmacie** sur un traitement ;"
 
 #: ../../content/medicaments/pharmacie.md:85
 msgid "a box the house counts runs **low**, is **expired** or was **opened too long**."
 msgstr "une boîte que la maison compte s'épuise (**faible**), est **expirée** ou a été **ouverte depuis trop longtemps**."
 
-#: ../../content/medicaments/pharmacie.md:88
-msgid "From the workstation, **Prepare the Orders** puts the boxes to order into one basket per pharmacy at once. A box already on an open order is not proposed again."
-msgstr "Depuis le poste, **Préparer les commandes** met d'un coup les boîtes à commander dans un panier par pharmacie. Une boîte déjà sur une commande ouverte n'est pas proposée à nouveau."
+#: ../../content/medicaments/pharmacie.md:92
+msgid "In the **Pharmacy** tab of the [Medicines workstation](index.md), **To Order** lists the boxes running low, expired or opened too long: **Prepare the Orders** puts them into the basket at once; otherwise they join it by themselves in the morning. A box already on an open order is not proposed again."
+msgstr "Dans l'onglet **Pharmacie** du [poste Médicaments](index.md), **À commander** liste les boîtes qui s'épuisent, expirées ou ouvertes depuis trop longtemps : **Préparer les commandes** les met tout de suite dans le panier ; sinon, elles le rejoignent toutes seules le matin. Une boîte déjà sur une commande ouverte n'est pas proposée à nouveau."
+
+#: ../../content/medicaments/pharmacie.md:97
+msgid "The pharmacy's sachets are never ordered"
+msgstr "Les sachets de la pharmacie ne sont jamais commandés"
+
+#: ../../content/medicaments/pharmacie.md:99
+msgid "A medicine in the pharmacy's sachets never enters the basket, whatever the door: the pharmacy keeps their stock, and **Order From the Pharmacy** does not show on it. A sachet not available on the round or missing from a pillbox is noted on its sachet delivery and listed under **Missing Sachets**, in the **Pharmacy** tab of the workstation; the head nurse on duty gets an activity to tell the pharmacy. See [Pillboxes and the pharmacy's sachets](piluliers.md)."
+msgstr "Un médicament dans les sachets de la pharmacie n'entre jamais dans le panier, quel que soit le chemin : la pharmacie en tient le stock, et **Commander à la pharmacie** ne s'affiche pas pour lui. Un sachet non disponible au tour ou qui manque dans un pilulier est noté sur sa livraison de sachets et listé sous **Sachets manquants**, dans l'onglet **Pharmacie** du poste ; l'infirmier en chef de garde reçoit une activité pour prévenir la pharmacie. Voir [Piluliers et sachets de la pharmacie](piluliers.md)."
 
 #: ../../content/medicaments/pharmacie.md:92
 msgid "No pharmacy chosen"
 msgstr "Aucune pharmacie choisie"
 
-#: ../../content/medicaments/pharmacie.md:95
-msgid "A resident with no pharmacist and no house's pharmacy cannot be ordered for: the **Pharmacy** tab of the workstation shows **No pharmacy chosen**, with the number of residents, and opens the settings."
-msgstr "Un habitant sans pharmacien et sans pharmacie de la maison ne peut pas faire l'objet d'une commande : l'onglet **Pharmacie** du poste affiche **Aucune pharmacie choisie**, avec le nombre d'habitants, et ouvre les paramètres."
+#: ../../content/medicaments/pharmacie.md:109
+msgid "While the house names no pharmacy, what is missing goes nowhere: **To Do Now** shows **No pharmacy chosen**, with the number of residents, and **Open** leads to the settings. **Prepare the Orders** and **Order From the Pharmacy** then open **Pharmacy to Order From**: pick the pharmacy, choose **As the house's pharmacy** (a medication manager's choice) or **For this order only**, and click **Order**."
+msgstr "Tant que la maison ne nomme aucune pharmacie, ce qui manque ne part nulle part : **À faire maintenant** affiche **Aucune pharmacie choisie**, avec le nombre d'habitants, et **Ouvrir** mène aux paramètres. **Préparer les commandes** et **Commander à la pharmacie** ouvrent alors **Pharmacie à qui commander** : prenez la pharmacie, choisissez **Comme pharmacie de la maison** (un choix du responsable de la médication) ou **Pour cette commande seulement**, et cliquez sur **Commande**."
 
 #: ../../content/medicaments/pharmacie.md:100
 msgid "The order, step by step"
@@ -180,21 +196,21 @@ msgstr "Une commande passe par quatre étapes, affichées en haut : **À command
 msgid "1. Check the basket"
 msgstr "1\\. Vérifier le panier"
 
-#: ../../content/medicaments/pharmacie.md:109
-msgid "Open the basket from the workstation (**Baskets** or the **Pharmacy** tab). Each line shows the resident, the medicine, the dose, **Why** (*First box*, *Missing*, *Missing from a delivery*, *Running low*, *Expired*, *Opened too long*), **Said By**, the number of **Boxes** and **Mandate Signed**."
-msgstr "Ouvrez le panier depuis le poste (**Paniers** ou l'onglet **Pharmacie**). Chaque ligne montre l'habitant, le médicament, la dose, **Pourquoi** (*Première boîte*, *Il en manque*, *Manquait à une livraison*, *Bientôt épuisée*, *Expirée*, *Ouvert depuis trop longtemps*), **Signalé par**, le nombre de **Boîtes** et **Mandat signé**."
+#: ../../content/medicaments/pharmacie.md:126
+msgid "Open the basket from the workstation (**Baskets**, or **Orders** in the **Pharmacy** tab). Each line shows the resident, the medicine, the dose, **Why** (*First box*, *Missing*, *Missing from a delivery*, *Running low*, *Expired*, *Opened too long*), **Said By** and the number of **Boxes**."
+msgstr "Ouvrez le panier depuis le poste (**Paniers**, ou **Commandes** dans l'onglet **Pharmacie**). Chaque ligne montre l'habitant, le médicament, la dose, **Pourquoi** (*Première boîte*, *Il en manque*, *Manquait à une livraison*, *Bientôt épuisée*, *Expirée*, *Ouvert depuis trop longtemps*), **Signalé par** et le nombre de **Boîtes**."
 
-#: ../../content/medicaments/pharmacie.md:114
-msgid "A red line has no mandate: the **Mandates To Sign** smart button lists the residents concerned. Add a **note** for the pharmacist if needed (a delivery hour, a substitution refused…)."
-msgstr "Une ligne rouge n'a pas de mandat : le bouton intelligent **Mandats à faire signer** liste les habitants concernés. Ajoutez une **note** pour le pharmacien si nécessaire (une heure de livraison, une substitution refusée…)."
+#: ../../content/medicaments/pharmacie.md:131
+msgid "Add a **note** for the pharmacist if needed (a delivery hour, a substitution refused…)."
+msgstr "Ajoutez une **note** pour le pharmacien si nécessaire (une heure de livraison, une substitution refusée…)."
 
 #: ../../content/medicaments/pharmacie.md:118
 msgid "2. Send it"
 msgstr "2\\. L'envoyer"
 
-#: ../../content/medicaments/pharmacie.md:120
-msgid "Where a secure channel to the pharmacy takes the basket without a hand, the banner says when it **leaves for the pharmacy by itself**: every morning from the hour set in **The pharmacy's basket leaves at**, the lines without a mandate waiting apart. An e-mail never leaves by itself. To send the order yourself:"
-msgstr "Là où un canal sécurisé vers la pharmacie prend le panier sans intervention, le bandeau indique quand il **part tout seul pour la pharmacie** : chaque matin à partir de l'heure réglée dans **Le panier de la pharmacie part à**, les lignes sans mandat attendant à part. Un e-mail ne part jamais tout seul. Pour envoyer la commande vous-même :"
+#: ../../content/medicaments/pharmacie.md:136
+msgid "Where a secure channel to the pharmacy takes the basket without a hand, the banner says when it **leaves for the pharmacy by itself**: every morning from the hour set in **The pharmacy's basket leaves at**. An e-mail never leaves by itself. To send the order yourself:"
+msgstr "Là où un canal sécurisé vers la pharmacie prend le panier sans intervention, le bandeau indique quand il **part tout seul pour la pharmacie** : chaque matin à partir de l'heure réglée dans **Le panier de la pharmacie part à**. Un e-mail ne part jamais tout seul. Pour envoyer la commande vous-même :"
 
 #: ../../content/medicaments/pharmacie.md:125
 msgid "**Send by E-mail** — when the pharmacy has an e-mail address; the order is attached as a PDF;"
@@ -203,6 +219,10 @@ msgstr "**Envoyer par e-mail** — quand la pharmacie a une adresse e-mail ; la 
 #: ../../content/medicaments/pharmacie.md:127
 msgid "**Mark as Sent** — the order was phoned, faxed or handed over."
 msgstr "**Marquer comme envoyée** — la commande a été téléphonée, faxée ou remise en main propre."
+
+#: ../../content/medicaments/pharmacie.md:145
+msgid "Before an order leaves, the lines whose treatment has since gone into the pharmacy's sachets, or stopped with no renewal, are taken off it, and the order says so."
+msgstr "Avant qu'une commande parte, les lignes dont le traitement est entre-temps passé dans les sachets de la pharmacie, ou s'est arrêté sans renouvellement, en sont retirées, et la commande l'indique."
 
 #: ../../content/medicaments/pharmacie.md:129
 msgid "**Print** gives the order; **Medication Sheets** prints the medication sheet of the residents on the order. **Cancel** withdraws it."
@@ -231,6 +251,10 @@ msgstr "En Belgique"
 #: ../../content/medicaments/pharmacie.md:148
 msgid "The order leaves sealed by eHealthBox to the pharmacy, with the medication schedule, and the pharmacy's answer is attached to it; the pharmacy can also send its stock and its invoice: see [The pharmacy link](../belgique/medicaments-lien-pharmacie.md)."
 msgstr "La commande part scellée par eHealthBox vers la pharmacie, avec le schéma de médication, et la réponse de la pharmacie y est jointe ; la pharmacie peut aussi envoyer son stock et sa facture : voir [Le lien avec la pharmacie](../belgique/medicaments-lien-pharmacie.md)."
+
+#: ../../content/medicaments/pharmacie.md:172
+msgid "When the pharmacy link sends by eHealthBox, a missing sachet is told to the pharmacy by an eHealthBox message instead of the head nurse's activity."
+msgstr "Quand le lien avec la pharmacie envoie par eHealthBox, un sachet manquant est signalé à la pharmacie par un message eHealthBox au lieu de l'activité de l'infirmier en chef."
 
 #: ../../content/medicaments/pharmacie.md:153
 msgid "The pharmacy's sachets"

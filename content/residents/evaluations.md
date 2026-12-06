@@ -6,15 +6,15 @@ sectors: [mr, csj]
 # Geriatric assessments
 
 :::{rh-description}
-Geriatric scales in the nursing home with WideCare: MMSE, Braden, MNA, OHAT, Tinetti and pain (EVA / DOLOPLUS-2) — entry, score, interpretation, validation and follow-up.
+Geriatric scales in the nursing home with WideCare: MMSE, Braden, MNA, OHAT, Tinetti, MHU (urinary handicap) and pain (EVA / DOLOPLUS-2) — entry, score, interpretation, validation and follow-up.
 :::
 
 :::{rh-faq}
 Which geriatric scales does WideCare offer?
-: Six: MMSE (cognition), Braden (pressure ulcer risk), MNA (nutrition), OHAT (oral health), Tinetti (balance and gait) and pain, on the EVA or DOLOPLUS-2 scale.
+: Seven: MMSE (cognition), Braden (pressure ulcer risk), MNA (nutrition), OHAT (oral health), Tinetti (balance and gait), MHU (urinary handicap) and pain, on the EVA or DOLOPLUS-2 scale. The house can add its own tools as evaluation templates.
 
 Where do I enter a geriatric assessment?
-: On the resident's record, **Evaluation** tab, for the first five scales; or in **Nursing Care → Evaluations → Scales**, which has one entry per scale, pain included.
+: On the resident's record, **Evaluation** tab, for every scale but pain; or in **Nursing Care → Evaluations → Scales**, which has one entry per scale, pain included.
 
 Who can validate an assessment?
 : Anyone with access can enter and confirm it; the head nurse or the physician validates it. A validated assessment is locked.
@@ -31,8 +31,8 @@ How do I reassess a resident?
 
 Beyond the dependency assessment, which follows each country's scale,
 WideCare gathers the main **geriatric scales** of the nursing home, to measure
-cognition, pressure ulcer risk, nutrition, oral health, falls and pain. You find
-them in two places:
+cognition, pressure ulcer risk, nutrition, oral health, falls, urinary handicap
+and pain. You find them in two places:
 
 - on the **resident's record**, the **Evaluation** tab: the history of each scale
   and direct entry — shown to the care roles;
@@ -50,10 +50,20 @@ them in two places:
 | **MNA** | Nutritional status | /14 | Lower = more at risk |
 | **OHAT** | Oral health | /16 | Higher = more at risk |
 | **Tinetti** | Balance and gait (falls) | /28 | Lower = more at risk |
+| **MHU** | Urinary handicap | /28 | Higher = more symptoms |
 | **Pain** | Pain, self-reported or observed | /10 or /30 | Higher = more pain |
 
-The first five are on the resident's **Evaluation** tab; **Pain** is entered from
-**Nursing Care → Evaluations → Scales → Pain (EVA / DOLOPLUS-2)**.
+All but **Pain** are on the resident's **Evaluation** tab; **Pain** is entered
+from **Nursing Care → Evaluations → Scales → Pain (EVA / DOLOPLUS-2)**.
+
+:::{admonition} The house's own tools
+:class: tip
+
+A tool that is not in this list, such as a Montessori observation or a sleep
+grid, can be built without code as an
+[evaluation template](../soins/modeles-evaluation.md). It is filled in from
+the same **Evaluation** tab, under **Specific Evaluations**.
+:::
 
 :::{admonition} The dependency category stays separate
 :class: info
@@ -173,6 +183,31 @@ The **Morse** fall-risk scale and the **falls register** are in the [clinical
 registers](../soins/registres.md).
 :::
 
+## MHU — urinary handicap
+
+Menu: **Nursing Care → Evaluations → Scales → MHU (Urinary Handicap)**.
+
+The **MHU** (urinary handicap measure) rates **7 items** from 0 (no symptom)
+to 4 (maximal symptom), each level described in full, for a total out of
+**28**: urinary urgency, urge leakage, daytime voiding frequency, night-time
+voiding frequency, stress urinary incontinence, other incontinence and
+dysuria. Each item has a **Remark**.
+
+WideCare computes five sub-scores, in the **Sub-scores** tab, and names the
+**Dominant Component**: the sub-score closest to its maximum.
+
+| Sub-score | Items |
+|---|---|
+| **Urgency (/8)** | Urinary urgency, urge leakage |
+| **Frequency (/8)** | Daytime and night-time voiding frequency |
+| **Stress Incontinence (/4)** | Stress urinary incontinence |
+| **Other Incontinence (/4)** | Other incontinence |
+| **Dysuria (/4)** | Dysuria |
+
+An item not rated is never counted as 0: a draft can be saved half filled, but
+the assessment is only confirmed once the seven items are rated. The filter
+**Items still to rate** finds the incomplete ones.
+
 ## Pain — EVA or DOLOPLUS-2
 
 Menu: **Nursing Care → Evaluations → Scales → Pain (EVA / DOLOPLUS-2)**.
@@ -264,10 +299,10 @@ validate](../soins/evaluations-a-valider.md).
 
 ## Key takeaways
 
-- Six scales: MMSE, Braden, MNA, OHAT, Tinetti on the **Evaluation** tab, and
-  pain (EVA / DOLOPLUS-2) from the menu.
+- Seven scales: MMSE, Braden, MNA, OHAT, Tinetti and MHU on the **Evaluation**
+  tab, and pain (EVA / DOLOPLUS-2) from the menu.
 - Reading: MMSE and Tinetti, **high** = favourable; Braden and MNA, **low** = at
-  risk; OHAT and pain, **high** = concerning.
+  risk; OHAT, MHU and pain, **high** = concerning.
 - **Draft → Confirmed → Validated**; validation by the head nurse or the
   physician.
 - A validated assessment is **locked and kept**: cancel, then reset to draft to
@@ -277,6 +312,7 @@ validate](../soins/evaluations-a-valider.md).
 ## Learn more
 
 - [Evaluations to validate](../soins/evaluations-a-valider.md)
+- [Evaluation templates](../soins/modeles-evaluation.md) — the house's own evaluation tools.
 - [The clinical registers](../soins/registres.md) — falls (Morse), restraint, wounds, periodic reassessments.
 - [Care plans](../soins/plans-de-soins.md)
 - [Manage a resident](gerer-un-resident.md)

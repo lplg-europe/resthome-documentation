@@ -106,10 +106,17 @@ See [Billing settings](../configuration/reglages-facturation.md).
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
 
-Days are counted on presence at noon (Brussels time). An absence of more than
-72 hours, or any hospitalisation, prepares an Annexe 11 notification for the
-mutuality as soon as it is recorded; the return prepares an Annexe 7. Stepping
-the absence back withdraws them while they are not sent. See
+On the day of departure and the day of return, the time (Brussels time)
+decides: noon, or 14:00 for the return from a hospitalisation; a
+hospitalisation shorter than 24 hours that spans midnight counts as one day.
+Confirming the absence prepares an Annexe 11 notification for the mutuality,
+and closing it on the return an Annexe 7: send those the rule requires (more
+than 72 hours, or any hospitalisation). Stepping the absence back, or deleting
+it, withdraws a notification not sent yet. A sent one stays: deleting the
+absence is then refused, and so is **Reset to draft** once the Annexe 11 has
+left. **Cancel return** keeps working until the mutuality accepts the return:
+closing the absence again with the corrected return replaces the Annexe 7 sent
+with a new one. See
 [Billing a month in Belgium](../belgique/facturation.md) and
 [Agreements (eAgreement)](../belgique/ehealth/eagreement.md). For a day care
 user, see [Absences and hospitalisation of a day care user](../belgique/centre-de-jour/absences.md).

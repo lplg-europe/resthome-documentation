@@ -79,7 +79,7 @@ room type:
 | **Price per day** | The accommodation price of the type. |
 | **Beds** | The beds of that type in the house. |
 | **Free** | The beds free today. |
-| **Waiting list** | The people already waiting for that type. |
+| **Waiting list** | The requests in the **Waiting List** stage that plan that type. |
 
 Where the country licenses places per sector, the table also shows the places of
 each sector.

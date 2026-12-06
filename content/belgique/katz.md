@@ -164,9 +164,10 @@ A **room change is not blocked**, though: the resident can still be moved from
 one room to another while the banner below stays up.
 
 When a new assessment comes out at A while the resident occupies an MRS bed,
-WideCare says so instead of letting it pass. The banner appears **as soon as
-you validate** the assessment, and stays on the resident's record until the
-sector is changed:
+WideCare says so instead of letting it pass. The banner appears on the
+assessment and on the MRS stay **as soon as the assessment reads O or A**, even
+before it is validated; once it is validated, the banner also stays on the
+resident's record until the sector is changed:
 
 ![Banner on the resident's record: Katz A in an MRS bed, with the Internal transfer button](../assets/screenshots/katz/04-secteur-a-changer-fiche.png)
 

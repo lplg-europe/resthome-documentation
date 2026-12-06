@@ -6,7 +6,7 @@ sectors: [mr, csj]
 # Hours, balance and coverage
 
 :::{rh-description}
-Follow the staff hours in WideCare: planned hours against each contract, the hours balance, the coverage of the critical periods and, with attendances, the hours planned against the hours worked.
+Follow the staff hours in WideCare: planned hours against each contract, the hours balance, the coverage of the critical periods and, with attendances, the hours planned against the hours worked and the late alerts.
 :::
 
 :::{rh-faq}
@@ -21,6 +21,9 @@ How do I know whether there were enough staff at lunch every day last week?
 
 How do I see who did not come to a planned shift?
 : With the Attendances app installed, each past shift shows its worked hours and an Attendance badge: Worked, Partly worked or No attendance. Planning → Reporting → Planned versus attended sums it up per staff member and day.
+
+Who is told when a staff member has not clocked in?
+: With the Attendances app and the Late alerts setting on, the staff member's manager receives a message some minutes after the start of a shift nobody clocked in for, or after the end of a shift the person is still clocked in on. Planning → Reporting → Late alerts lists them.
 :::
 
 The **Reporting** menu of Planning is reserved for planning managers. It answers
@@ -33,7 +36,8 @@ Open **Planning → Reporting → Planned hours**. Per **staff member** and **da
 
 - **Planned hours** — the hours of their shifts;
 - **Contract hours** — the hours the working schedule of the contract asks for,
-  leaves deducted;
+  without deducting leaves or public holidays (the hours balance deducts
+  them): a week of leave shows a negative difference;
 - **Difference** — planned minus contract.
 
 The report opens as a pivot table by week; switch to the graph or the list.
@@ -47,10 +51,11 @@ role or sector, they fall under "None".
 
 ## Hours on the staff record
 
-The **Planning** tab of each staff record shows the person's figures:
-**Contract hours per week**, **Planned this week**, **Planned this month**,
-**Due this month** and the **Hours balance**, counted since the date shown
-beside it.
+The **Payroll/Planning** tab of each staff record shows the person's figures.
+Choose **Hours over**: the current **Week**, **Month** or **Quarter**; the
+**Planned** and **Due** hours follow it, and, with the Attendances app, the
+**Performed** hours. Below come the **Contract hours per week** and the **Hours
+balance**, counted since the date shown beside it.
 
 - The **hours balance** is the hours performed minus the hours due by the
   contract, leaves deducted, since the start of the balance period (setting
@@ -73,9 +78,10 @@ Open **Planning → Reporting → Critical period coverage**:
    count, as the staff see them).
 3. Click **Show**.
 
-Each line gives a **day**, a **Critical period**, a **Role**, the **Planned** and
-**Needed** hours, the **Gap**, the **Residents present** (for a rule per
-residents) and a **Status**:
+Each line gives a **day**, a **Critical period**, a **Role**, its **Department**
+(when the line of the time range names one), the **Planned** and **Needed**
+hours, the **Gap**, the **Residents present** (for a rule per residents) and a
+**Status**:
 
 - **Under-planned** (red) — not enough staff;
 - **As needed** (green);
@@ -84,6 +90,11 @@ residents) and a **Status**:
 Filter on **Under-planned** or **Over-planned**, or switch to the pivot table.
 The same colours appear on the schedule chart, period by period. See [Build the
 schedule](construire-le-planning.md).
+
+The **Needed** hours are those the grid of the critical period's time range
+asks for during the period. When no critical period of a time range applies to
+the dates, WideCare says so. See [Time ranges and critical
+periods](plages-horaires.md).
 
 <!-- screenshot to add: Critical period coverage list with coloured lines by day, period and role -->
 
@@ -96,7 +107,8 @@ attendances of its staff member (managers only):
   **Attendance** badge says **Upcoming**, **Worked**, **Partly worked** or **No
   attendance**; the **Attendances** button opens the attendances concerned;
 - the shift list shows the same two columns;
-- the staff record adds **Attended this month** to its hours.
+- the staff record adds **Performed** to its hours: the hours attended in the
+  week, month or quarter chosen in **Hours over**.
 
 **Planning → Reporting → Planned versus attended** sets the **Planned** hours
 against the **Attended** hours per staff member and day, with the
@@ -106,8 +118,32 @@ hour is coloured; the **With a difference** filter keeps only those lines.
 Only confirmed shifts that have already started are compared: a shift of
 tomorrow has no attendance yet.
 
+## Late alerts
+
+With the Attendances app, the **Late alerts** setting (**Planning →
+Configuration → Settings**, block **Attendances**) warns of a planned staff
+member who is late, or who forgot to clock out:
+
+- **Not clocked in** — nobody clocked in some minutes after the start of a
+  confirmed shift (15 by default);
+- **Still clocked in** — the person is still clocked in some minutes after the
+  end of their shift (15 by default).
+
+Only the shifts that start after the setting is switched on raise an alert,
+one per shift and kind; WideCare checks every five minutes. The staff member's
+manager, or else the manager of their department, receives a message naming
+the person, the day and the hours of the shift.
+
+Open **Planning → Reporting → Late alerts** (managers; the menu shows while an
+establishment has the setting on). The list opens on the alerts **To handle**;
+filter on **Not clocked in** or **Still clocked in**, or group by **Staff
+member** or **Alert**. On an alert, the **Shift** and **Attendance** buttons
+open them. Click **Handled** once it is dealt with, or **Reopen**.
+
+<!-- screenshot to add: Planning → Reporting → Late alerts list with the To handle filter, the Not clocked in and Still clocked in badges and the Handled button -->
+
 ## Learn more
 
 - [Configure the planning](configuration.md)
 - [Build the schedule](construire-le-planning.md)
-- [Work entries from attendances](prestations-presences.md)
+- [Work entries from attendances or shifts](prestations-presences.md)

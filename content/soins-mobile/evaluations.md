@@ -1,17 +1,17 @@
 ---
-modules: [healthcare_mobile_care, healthcare_base]
+modules: [healthcare_mobile_care, healthcare_base, healthcare_evaluation_template_mobile]
 sectors: [mr, csj]
 ---
 
 # Evaluations
 
 :::{rh-description}
-Filling in an evaluation scale from the WideCare app: the scales available for the resident, what the record already knows, the draft recorded at the bedside and validated at the desk.
+Filling in an evaluation from the WideCare app: the scales available for the resident, what the record already knows, the draft recorded at the bedside and validated at the desk, and the house's evaluation templates, finished at the bedside.
 :::
 
 :::{rh-faq}
 Is an evaluation filled in on the phone final?
-: No. It is saved as a draft, then confirmed and validated at the desk.
+: For a scale, no: it is saved as a draft, then confirmed and validated at the desk. An evaluation on one of the house's templates is finished as soon as it is saved.
 
 What does "To do" mean next to a scale?
 : The scale is awaited, for example by an admission or by a request of the care meeting.
@@ -27,8 +27,9 @@ I left the form before saving. Are my answers lost?
 :::
 
 The **Evaluations** button of the resident's sheet lists the evaluation scales
-available for that resident. A task that asks for a scale — **To fill in** on
-the [Tasks](soins.md) list — opens the scale directly.
+available for that resident, then, under **Specific**, the house's evaluation
+templates. A task that asks for a scale or a template — **To fill in** on the
+[Tasks](soins.md) list — opens it directly.
 
 ![The Evaluations screen on the phone: the scales of the resident, the date and result of the last one, and the To do and To validate labels](../assets/screenshots/soins-mobile/phone-11-evaluations.png)
 <!-- screenshot to update: the Evaluations list with the "Saved as a draft" line at the top -->
@@ -91,3 +92,23 @@ answers the task with it.
 
 A draft started earlier comes back with its answers. When a request of the care
 meeting takes up that draft, a line above the questions says so.
+
+## The house's evaluation templates
+
+The tools the house builds itself — see
+[Evaluation templates](../soins/modeles-evaluation.md) — are listed under
+**Specific**, after the scales: those a care asks for first, with **To do**,
+then the others by name. Each shows the date and status of the evaluation
+begun or of the last one finished, with its score.
+
+1. Tap the template.
+2. Answer its questions: a choice, several, a scale, a table row by row, a
+   number, a text, a date. A question shown after a given answer appears once
+   that answer is given.
+3. Read the score, when the template counts one.
+4. Tap **Save**.
+
+The evaluation is **finished** as soon as it is saved: there is no validation
+at the desk and no **Observations** block. An evaluation begun at the desk
+comes back with its answers. Saving it ticks the care that asked for it: the
+task it was opened from, or else the first one waiting for this template.

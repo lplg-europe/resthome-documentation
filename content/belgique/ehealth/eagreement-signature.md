@@ -6,7 +6,7 @@ sectors: [mr, csj]
 # Responsible practitioner and annex signatures
 
 :::{rh-description}
-Sign eAgreement Annexes 7/10/11 in WideCare for a nursing home (MR/MRS): responsible practitioner, NIHII resolution and paperless, rule-compliant signing.
+Sign eAgreement Annexes 10 and 11 in WideCare for a nursing home (MR/MRS): responsible practitioner, NIHII resolution and paperless, rule-compliant signing.
 :::
 
 :::{rh-faq}
@@ -16,14 +16,17 @@ Who is the responsible practitioner on an eAgreement request?
 Where do I enter a caregiver's NIHII and signature?
 : On their employee record (Employees app, Nursing Home tab). The NIHII, role and **Personal signature** live on the employee — not on a user account — so that caregivers who sign occasionally do not consume a user license.
 
-How do I sign an Annexe 10, 7 or 11 without printing or scanning?
-: Upload a **Personal signature** on the employee record (or save it from the Katz signing window), then, on the eAgreement request in Draft, click Sign Annexe 10 (or Sign Annexe 7 / Sign Annexe 11). WideCare places your signature on the PDF and marks it signed. If no image is configured, the old print / sign / scan route remains possible.
+How do I sign an Annexe 10 or 11 without printing or scanning?
+: Upload a **Personal signature** on the employee record (or save it from the Katz signing window), then, on the eAgreement request in Draft, click Sign Annexe 10 (or Sign Annexe 11). WideCare places your signature on the PDF and marks it signed. If no image is configured, the old print / sign / scan route remains possible.
+
+Is the Annexe 7 signed?
+: No. On an admission or readmission request, **Generate prefilled Annexe 7** fills it in with the resident, health insurer and stay data, and it is sent as is, without a signature: it has no signing button and no **Annex signed** switch.
 
 Who is allowed to sign an Annexe 10 (signature rules)?
-: By default, a physician OR a nurse. A physician's signature becomes mandatory for a Katz category D (or Cd) and for a quick revision (a new assessment less than 6 months after the previous one). Annexes 7 and 11 are signed by the institution's manager, with no medical rule.
+: By default, a physician OR a nurse. A physician's signature becomes mandatory for a Katz category D (or Cd) and for a quick revision (a new assessment less than 6 months after the previous one). The Annexe 11 is signed by the institution's manager, with no medical rule.
 
 Can I sign on behalf of a colleague?
-: No, unless you have eHealth manager rights. Everyone signs with their own personal signature; signing on behalf of another clinician, whose name and role appear on a legal annex, requires eHealth manager rights. The actual author remains tracked in the log.
+: No. The signer is always the logged-in user: everyone signs with their own personal signature, since the signer's name and role appear on a legal annex. The actual author remains tracked in the log.
 
 What happens for a foreign physician without a Belgian NIHII?
 : Tick "Foreign physician (no Belgian NIHII)" on their employee record (visible only for a physician). WideCare then uses the generic number provided by the eHealth specification for foreign practitioners, accepted by the insurance bodies.
@@ -35,8 +38,9 @@ two mechanisms WideCare puts in place:
 
 - **Who is identified** as the responsible practitioner on the electronic request
   — and how their **NIHII** number is determined automatically;
-- **How to sign** **Annexes 7, 10 and 11** directly in the application, from a
-  stored **signature image**, instead of printing, signing and scanning.
+- **How to sign** **Annexes 10 and 11** directly in the application, from a
+  stored **signature image**, instead of printing, signing and scanning. The
+  **Annexe 7** is sent without a signature.
 
 The signing buttons appear on the **eAgreement request** (reachable from the
 resident record or the billing period). Identities are configured on the
@@ -49,7 +53,7 @@ resident record or the billing period). Identities are configured on the
   request sent to the health insurer — the clinician who carried out the **Katz**
   assessment. WideCare **resolves it automatically** (see below).
 - **The signer**: the person whose **signature image** is placed on the annex
-  **PDF**. By default, this is **you** (the logged-in user).
+  **PDF**. It is always **you** (the logged-in user).
 
 In most cases these two roles coincide, but they are distinct: a secretary can
 send a request whose responsible practitioner is the nurse who scored the Katz.
@@ -156,18 +160,24 @@ Rather than **printing, signing by hand and then scanning**, WideCare places you
 **applicable signature rules**. The annexes concerned:
 
 - **Annexe 10** — the Katz scale (care agreement);
-- **Annexe 7** — the admission agreement (admission / readmission);
-- **Annexe 11** — the end-of-stay notification.
+- **Annexe 11** — the end-of-stay notification;
+- **Annexe 14** — in a day care centre, the admission form, signed with
+  **Sign Annexe 14**: see [The day care agreement](../centre-de-jour/accord.md).
 
-![eAgreement request in Draft, with the Sign Annexe 7 button in the action bar and the Annexes section](../../assets/screenshots/ehealth/12-eagreement-signature.webp)
+The **Annexe 7** (admission, readmission) is not signed:
+**Generate prefilled Annexe 7** fills it in and it is sent as is.
+
+![eAgreement request in Draft, with a signing button in the action bar and the Annexes section](../../assets/screenshots/ehealth/12-eagreement-signature.webp)
+
+<!-- screenshot to update: an end-of-stay request in Draft with the Sign Annexe 11 button; the current image still shows the former Sign Annexe 7 button and the former statuses -->
 
 The path, on a request in **Draft**:
 
 1. **Generate the annex** if not already done (Annexe 10 is produced from the
-   Katz; Annexe 7 or 11 from the request).
-2. Click **Sign Annexe 10** (or **Sign Annexe 7** / **Sign Annexe 11**). These
-   buttons appear only in Draft, when the annex exists and is **not yet signed**.
-3. In the **Sign annex** window, check the **Signer** (you by default), their
+   Katz; Annexe 11 from the request, with **Generate prefilled Annexe 11**).
+2. Click **Sign Annexe 10** (or **Sign Annexe 11**). These buttons appear only
+   in Draft, when the annex exists and is **not yet signed**.
+3. In the window that opens, check the **Signer** (always you), their
    **role**, the **signature date** and the signature **preview**.
 4. Click **Sign & replace PDF**. WideCare regenerates a clean PDF, places the
    signature on it and ticks the annex as **signed** (a green ✓ "Signed" appears
@@ -177,9 +187,11 @@ The path, on a request in **Draft**:
 :class: warning
 
 WideCare does **not block** the send when an annex is unsigned — it asks you to
-confirm. The **Send Request** button then displays *"The annex is not signed. In
-eAgreement Light the OA decides from the annex PDF — send anyway?"*. Cancel to
-sign first, or confirm to send as-is.
+confirm. The purple button shows what is left to do (for instance
+**Sign Annexe 10** or **Sign Annexe 11**), and the grey **Send Request** button
+displays *"This request is not ready: an annex is missing or unsigned, or the
+MDA does not cover the period. The purple button shows what is left to do. Send
+it anyway?"*. Cancel to sign first, or confirm to send as-is.
 
 If you confirm, the request leaves with an **unsigned annex** and WideCare records
 a warning in the request's thread: *"Sent with an UNSIGNED annex"*. Since the
@@ -195,8 +207,9 @@ signatures.
 
 Regenerating an annex, or uploading a new PDF over an existing one, resets the
 annex to **not signed** — even if the document you upload already carries a
-handwritten signature. Tick **Annex signed** again (Annexe 7 / 11), or re-run
-**Sign Annexe N**, otherwise the next send will ask for confirmation again.
+handwritten signature. Tick **Annex signed** again (Annexe 11), or sign again
+with **Sign Annexe 10** or **Sign Annexe 11**, otherwise the next send will ask
+for confirmation again.
 :::
 
 :::{admonition} Katz already signed during the assessment
@@ -214,11 +227,11 @@ the step above is not needed.
 | Annexe 10 — standard case | **Physician OR nurse** |
 | Annexe 10 — Katz **category D / Cd** | **Physician mandatory** (no nurse fallback) |
 | Annexe 10 — **quick revision** (new Katz less than 6 months after the previous one) | **Physician mandatory** |
-| Annexe 7 (admission) / Annexe 11 (end of stay) | **Institution manager** — no medical rule |
+| Annexe 11 (end of stay) | **Institution manager** — no medical rule |
+| Annexe 7 (admission, readmission) | Not signed: sent as generated |
 
-The signing window recalls the applicable rule in a **signature rules**
-banner. If the rule requires a physician and the signer is not one, the signature
-is refused with a clear message.
+If the rule requires a physician and the signer is not one, the signature is
+refused with a message that quotes the applicable rule.
 
 :::{admonition} Readmission after a long absence
 :class: info
@@ -230,20 +243,27 @@ by a **physician OR a nurse**.
 
 ### Everyone signs with their own signature
 
-For safety, you can only sign **with your own** personal signature. Signing **on
-behalf of another** clinician — whose name and role appear on a legal annex
-transmitted to the health insurer — requires **eHealth manager** rights. In all
-cases, the **actual author** of the action remains recorded in the audit log.
+For safety, you can only sign **with your own** personal signature: the signer
+is always the logged-in user, whose name and role appear on a legal annex
+transmitted to the health insurer. Nobody can sign **on behalf of another**
+clinician, whatever their rights. The **actual author** of the action remains
+recorded in the audit log.
 
 ### If no signature is configured
 
 If the signer has **no Personal signature** on their employee record, the window
-warns you and the **Sign & replace PDF** button is not offered. Two options:
+warns you and the **Sign & replace PDF** button is not offered. Three options:
 
+- **drop your signature** (PNG or JPG, transparent background preferred) into
+  the preview of the window: it is saved on your profile and you can sign right
+  away;
 - **upload a Personal signature** on the employee record, then start again;
 - **keep the manual route**: print the annex, have it signed, scan the signed
-  document and re-upload it on the request (for Annexe 7 / 11, tick **Annex
+  document and re-upload it on the request (for the Annexe 11, tick **Annex
   signed**).
+
+If your user is not linked to an employee record, no signature can be stored:
+ask an HR manager to create your employee record, or keep the manual route.
 
 ## Key points to remember
 
@@ -255,13 +275,14 @@ warns you and the **Sign & replace PDF** button is not offered. Two options:
 - The **NIHII**, **role** and **Personal signature** live on the **employee record**
   (*Nursing Home* tab) — no user license needed for caregivers who sign
   occasionally.
-- **Sign Annexe 10 / 7 / 11** places your personal signature on the PDF: no more
-  printing / signing / scanning. An unsigned annex can still be sent, after a
-  confirmation, but exposes you to a refusal.
+- **Sign Annexe 10 / 11** places your personal signature on the PDF: no more
+  printing / signing / scanning. The **Annexe 7** is sent unsigned. An unsigned
+  Annexe 10 or 11 can still be sent, after a confirmation, but exposes you to a
+  refusal.
 - **Signature rules**: physician OR nurse by default; **physician mandatory** in
   category D or a quick revision (< 6 months).
-- You sign **only with your own** signature, unless you have **eHealth manager**
-  rights.
+- You sign **only with your own** signature: nobody signs on behalf of a
+  colleague.
 
 ## Further reading
 

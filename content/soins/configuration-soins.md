@@ -1,5 +1,5 @@
 ---
-modules: [healthcare_medical]
+modules: [healthcare_medical, healthcare_evaluation_template]
 sectors: [mr, csj]
 ---
 
@@ -58,6 +58,10 @@ The moments a care is given: Morning (07:00), Noon (12:00), Afternoon (14:00),
 Evening (17:00), Night (22:00) by default. Set **Starts At**; the end is the
 start of the next period.
 
+They are the moments of the treatments too: a period the house adds is a moment,
+and archiving a period is refused while it would leave a running treatment with
+fewer doses a day than prescribed. See [Treatments](../medicaments/traitements.md).
+
 ### Care tags, outcome reasons, body zones
 
 - **Care Tags** — a name and a colour, to sort the care.
@@ -69,9 +73,10 @@ start of the next period.
 
 ## Clinical catalogues
 
-Under **Nursing Care → Configuration → Clinical Catalogues**: the pathologies
-(ICD-10), the dosages, the allergens and the memory of prescription reading.
-See [Prescriptions and medicines](prescriptions.md) and
+Under **Nursing Care → Configuration → Clinical Catalogues**: the medicine
+catalogue, the pathologies (ICD-10), the dosages, the allergens and the memory
+of prescription reading. See [The medicine catalogue](../medicaments/catalogue.md),
+[Prescriptions and medicines](prescriptions.md) and
 [The resident's medical record](dossier-medical.md).
 
 ## Observation types
@@ -97,6 +102,12 @@ cognitive disorders, end of life, life project — to adapt. Applying a template
 is described under [Care plans](plans-de-soins.md).
 
 <!-- screenshot to add: a care plan template with its Objectives and Cares tabs -->
+
+## Evaluation templates
+
+**Nursing Care → Configuration → Templates → Evaluation Templates** (managers):
+the house's own evaluation tools — sections, questions, a score — filled in for
+a resident like a scale. See [Evaluation templates](modeles-evaluation.md).
 
 ## Recurring meetings and life project methods
 

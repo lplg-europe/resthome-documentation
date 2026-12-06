@@ -25,15 +25,8 @@ msgid "Billing a month in Belgium"
 msgstr "Een maand factureren in België"
 
 #: ../../content/belgique/facturation.md:9
-msgid ""
-"What Belgium adds to the monthly billing in WideCare: the INAMI allowance"
-" and its pseudo-codes, the mutuality and resident shares, MDA and eFact "
-"at month-end, absences and departures seen by the INAMI, and the CPAS."
-msgstr ""
-"Wat België toevoegt aan de maandelijkse facturatie in WideCare: het "
-"RIZIV-forfait en zijn pseudocodes, het ziekenfondsaandeel en het "
-"bewonersaandeel, MDA en eFact op het einde van de maand, afwezigheden en "
-"vertrek zoals het RIZIV ze ziet, en het OCMW."
+msgid "What Belgium adds to the monthly billing in WideCare: the INAMI allowance and its pseudo-codes, the mutuality and resident shares, MDA and eFact at month-end, absences and departures seen by the INAMI, the CODA bank files and the CPAS."
+msgstr "Wat België toevoegt aan de maandelijkse facturatie in WideCare: het RIZIV-forfait en zijn pseudocodes, het ziekenfondsaandeel en het bewonersaandeel, MDA en eFact op het einde van de maand, afwezigheden en vertrek zoals het RIZIV ze ziet, de CODA-bankbestanden en het OCMW."
 
 #: ../../content/belgique/facturation.md:13
 msgid "In what order do I bill a month in Belgium?"
@@ -90,29 +83,16 @@ msgid "How does an absence affect the INAMI allowance?"
 msgstr "Welk effect heeft een afwezigheid op het RIZIV-forfait?"
 
 #: ../../content/belgique/facturation.md:23
-msgid ""
-"The allowance is computed on presence days, so an absence reduces it for "
-"the days concerned. Presence at noon (Brussels time) determines whether a"
-" day counts: that is why the exact departure and return times matter."
-msgstr ""
-"Het forfait wordt berekend op de aanwezigheidsdagen, dus een afwezigheid "
-"vermindert het voor de betrokken dagen. De aanwezigheid om 12 uur 's "
-"middags (Brusselse tijd) bepaalt of een dag meetelt: daarom zijn de "
-"exacte uren van vertrek en terugkeer belangrijk."
+msgid "The allowance is computed on presence days, so an absence reduces it for the days concerned. The departure and return times (Brussels time) decide whether those two days count: leaving at noon or later, or coming back before noon — before 14:00 from a hospitalisation — still counts as a present day. That is why the exact times matter."
+msgstr "Het forfait wordt berekend op de aanwezigheidsdagen, dus een afwezigheid vermindert het voor de betrokken dagen. De uren van vertrek en terugkeer (Brusselse tijd) bepalen of die twee dagen meetellen: om 12 uur of later vertrekken, of vóór 12 uur terugkomen — vóór 14 uur na een ziekenhuisopname — telt nog als een aanwezigheidsdag. Daarom zijn de exacte uren belangrijk."
 
 #: ../../content/belgique/facturation.md:25
 msgid "Which absences must be reported to the health insurance fund?"
 msgstr "Welke afwezigheden moeten aan de verzekeringsinstelling worden gemeld?"
 
 #: ../../content/belgique/facturation.md:26
-msgid ""
-"An absence of more than 72 hours, or any hospitalisation, prepares an "
-"Annexe 11 departure notification; the resident's return prepares an "
-"Annexe 7 readmission."
-msgstr ""
-"Een afwezigheid van meer dan 72 uur, of elke ziekenhuisopname, bereidt "
-"een vertrekmelding Bijlage 11 voor; de terugkeer van de bewoner bereidt "
-"een heropname Bijlage 7 voor."
+msgid "An absence of more than 72 hours, or any hospitalisation. WideCare prepares an Annexe 11 departure notification for every absence and an Annexe 7 readmission at the return: send those the rule requires."
+msgstr "Een afwezigheid van meer dan 72 uur, of elke ziekenhuisopname. WideCare bereidt voor elke afwezigheid een vertrekmelding Bijlage 11 voor en bij de terugkeer een heropname Bijlage 7: verzend die welke de regel vereist."
 
 #: ../../content/belgique/facturation.md:28
 msgid "Is the health insurance fund notified of a departure or a death?"
@@ -724,32 +704,44 @@ msgstr ""
 "afwezigheid registreert. In België gelden daarbovenop twee regels."
 
 #: ../../content/belgique/facturation.md:228
-msgid ""
-"**The noon rule.** The INAMI allowance is computed on the **presence "
-"days**. The count follows a presence-at-**noon** rule (Brussels time): "
-"presence at noon determines whether the day counts. The **dates and "
-"times** of departure and return therefore matter — WideCare relies on "
-"them for an exact count."
-msgstr ""
-"**De middagregel.** Het RIZIV-forfait wordt berekend op de "
-"**aanwezigheidsdagen**. De telling volgt een regel van aanwezigheid om "
-"**12 uur 's middags** (Brusselse tijd): de aanwezigheid om 12 uur bepaalt"
-" of de dag meetelt. De **data en uren** van vertrek en terugkeer zijn dus"
-" belangrijk — WideCare baseert zich erop voor een exacte telling."
+msgid "**Counting the days.** The INAMI allowance is computed on the **presence days**. On the day of departure and the day of return, the **time** (Brussels time) decides whether the day counts, with the thresholds of each type of absence:"
+msgstr "**De telling van de dagen.** Het RIZIV-forfait wordt berekend op de **aanwezigheidsdagen**. Op de dag van vertrek en de dag van terugkeer bepaalt het **uur** (Brusselse tijd) of de dag meetelt, met de drempels van elk type afwezigheid:"
 
-#: ../../content/belgique/facturation.md:233
-msgid "**Notification to the mutuality.** Some absences must be reported:"
-msgstr ""
-"**Melding aan het ziekenfonds.** Sommige afwezigheden moeten worden "
-"gemeld:"
+#: ../../content/belgique/facturation.md:161
+msgid "Day"
+msgstr "Dag"
 
-#: ../../content/belgique/facturation.md:235
-msgid ""
-"an absence of **more than 72 hours**, or **any hospitalisation**, "
-"prepares an **Annexe 11** (departure notification);"
-msgstr ""
-"een afwezigheid van **meer dan 72 uur**, of **elke ziekenhuisopname**, "
-"bereidt een **Bijlage 11** (vertrekmelding) voor;"
+#: ../../content/belgique/facturation.md:161
+msgid "Counts as a present day when the resident…"
+msgstr "Telt als aanwezigheidsdag wanneer de bewoner…"
+
+#: ../../content/belgique/facturation.md:161
+msgid "Day of departure"
+msgstr "Dag van vertrek"
+
+#: ../../content/belgique/facturation.md:161
+msgid "leaves at **12:00** or later"
+msgstr "om **12 uur** of later vertrekt"
+
+#: ../../content/belgique/facturation.md:161
+msgid "Day of return"
+msgstr "Dag van terugkeer"
+
+#: ../../content/belgique/facturation.md:161
+msgid "is back before **12:00** — before **14:00** after a **Hospitalization**"
+msgstr "vóór **12 uur** terug is — vóór **14 uur** na een **Ziekenhuisopname**"
+
+#: ../../content/belgique/facturation.md:238
+msgid "A **Hospitalization** shorter than 24 hours that spans midnight counts as **one** day of absence. The **dates and times** of departure and return therefore matter — WideCare relies on them for an exact count."
+msgstr "Een **Ziekenhuisopname** van minder dan 24 uur die over middernacht loopt, telt als **één** afwezigheidsdag. De **data en uren** van vertrek en terugkeer zijn dus belangrijk — WideCare baseert zich erop voor een exacte telling."
+
+#: ../../content/belgique/facturation.md:242
+msgid "**Notification to the mutuality.** An absence of **more than 72 hours**, or **any hospitalisation**, must be reported:"
+msgstr "**Melding aan het ziekenfonds.** Een afwezigheid van **meer dan 72 uur**, of **elke ziekenhuisopname**, moet worden gemeld:"
+
+#: ../../content/belgique/facturation.md:245
+msgid "confirming the absence prepares an **Annexe 11** (departure notification);"
+msgstr "het bevestigen van de afwezigheid bereidt een **Bijlage 11** (vertrekmelding) voor;"
 
 #: ../../content/belgique/facturation.md:237
 msgid "the resident's **return** prepares an **Annexe 7** (readmission)."
@@ -757,17 +749,9 @@ msgstr ""
 "de **terugkeer** van de bewoner bereidt een **Bijlage 7** (heropname) "
 "voor."
 
-#: ../../content/belgique/facturation.md:239
-msgid ""
-"WideCare creates these notifications **at the moment you record the "
-"absence and the return**; you only have to check and send them. Deleting "
-"an absence entered by mistake withdraws them, as long as the mutuality "
-"has not validated them."
-msgstr ""
-"WideCare maakt deze meldingen aan **op het moment dat u de afwezigheid en"
-" de terugkeer registreert**; u hoeft ze enkel te controleren en te "
-"verzenden. Een per vergissing ingevoerde afwezigheid verwijderen trekt ze"
-" in, zolang het ziekenfonds ze niet gevalideerd heeft."
+#: ../../content/belgique/facturation.md:247
+msgid "WideCare prepares these notifications for **every** absence, when you confirm it and when you record the return: check them, and send those the rule requires. Deleting an absence entered by mistake also deletes its notifications never sent. Once one of them has been sent to the mutuality, the absence can no longer be deleted: the sent notification is the record of the transmission, to settle with the mutuality; **View eAgreement** opens it."
+msgstr "WideCare bereidt deze meldingen voor bij **elke** afwezigheid, wanneer u ze bevestigt en wanneer u de terugkeer registreert: controleer ze, en verzend die welke de regel vereist. Een per vergissing ingevoerde afwezigheid verwijderen verwijdert ook haar nooit verzonden meldingen. Zodra er één naar het ziekenfonds is verzonden, kan de afwezigheid niet meer worden verwijderd: de verzonden melding is het bewijs van de verzending, te regelen met het ziekenfonds; **eAgreement bekijken** opent ze."
 
 #: ../../content/belgique/facturation.md:243
 msgid ""
@@ -912,6 +896,30 @@ msgstr ""
 msgid "Each figure opens the records behind it."
 msgstr "Elk cijfer opent de records die erachter zitten."
 
+#: ../../content/belgique/facturation.md:306
+msgid "CODA bank files"
+msgstr "CODA-bankbestanden"
+
+#: ../../content/belgique/facturation.md:308
+msgid "The common page [Bank statements](../facturation/releves-bancaires.md) explains how to import the bank files and reconcile their transactions with the invoices. In Belgium, a bank journal set to **File import** also reads the **CODA** files of the Belgian banks (Febelfin standard):"
+msgstr "De algemene pagina [Bankafschriften](../facturation/releves-bancaires.md) legt uit hoe u de bankbestanden importeert en hun transacties met de facturen afpunt. In België leest een bankdagboek dat op **Import van bestanden** staat ook de **CODA**-bestanden van de Belgische banken (Febelfin-standaard):"
+
+#: ../../content/belgique/facturation.md:313
+msgid "a file can hold several days and several accounts: each account goes to the bank journal that has it;"
+msgstr "een bestand kan meerdere dagen en meerdere rekeningen bevatten: elke rekening gaat naar het bankdagboek dat ze heeft;"
+
+#: ../../content/belgique/facturation.md:315
+msgid "the balances of the file are checked against its movements;"
+msgstr "de saldi van het bestand worden getoetst aan zijn bewegingen;"
+
+#: ../../content/belgique/facturation.md:316
+msgid "a globalised movement is replaced by its details when they add up to it;"
+msgstr "een geglobaliseerde beweging wordt vervangen door haar details wanneer die samen het bedrag vormen;"
+
+#: ../../content/belgique/facturation.md:317
+msgid "the Belgian structured communication (+++xxx/xxxx/xxxxx+++) is read: a transfer that quotes the one of an open invoice, for its exact amount, is reconciled on import."
+msgstr "de Belgische gestructureerde mededeling (+++xxx/xxxx/xxxxx+++) wordt gelezen: een overschrijving die die van een open factuur vermeldt, voor het exacte bedrag, wordt bij de import afgepunt."
+
 #: ../../content/belgique/facturation.md:296
 msgid "The CPAS in split billing"
 msgstr "Het OCMW in de gedeelde facturatie"
@@ -1032,6 +1040,10 @@ msgstr ""
 "[Het facturatiedashboard](../facturation/tableau-de-bord.md) — de te "
 "factureren maanden, de openstaande correcties en de Belgische tellers."
 
+#: ../../content/belgique/facturation.md:348
+msgid "[Bank statements](../facturation/releves-bancaires.md) — importing the bank files, CODA included, and reconciling them with the invoices."
+msgstr "[Bankafschriften](../facturation/releves-bancaires.md) — de bankbestanden importeren, CODA inbegrepen, en ze met de facturen afpunten."
+
 #: ../../content/belgique/facturation.md:323
 msgid ""
 "[Invoice type: in advance or in arrears](../facturation/type-de-"
@@ -1053,4 +1065,3 @@ msgstr ""
 
 #~ msgid "**rejected lines** — fix the cause and issue a remainder;"
 #~ msgstr "**verworpen lijnen** — corrigeer de oorzaak en maak een saldo op;"
-

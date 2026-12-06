@@ -24,15 +24,22 @@ How do I call the resident's family from the sheet?
 
 How do I give an if-needed medication?
 : On the sheet, under **If needed**, swipe the medication to the right, write the sign that called for it, and tap **Give now**.
+
+How do I warn the staff about a resident, such as a hearing loss?
+: In the back office, on the resident's record, tick **Show a Note to the Staff** in the **Notes** tab and write the **Warning**. It heads the resident's sheet in the app and follows the name on the lists.
 :::
 
 ## Residents list
 
 The **Residents** screen lists the residents of the chosen sector, with their
-photo, their room and, when they are away, where they are.
+photo, their room and, when they are away, where they are. The house's
+**warning** for the staff follows the name: see **Points of attention** below.
 
 - Type part of a **name or room** in the search field; the cross clears it.
 - Tap a resident to open the sheet.
+
+**My settings** shows the residents one per line or as cards with the photo:
+see [WideCare app](index.md).
 
 Opened from a figure of the [shift screen](service.md) — the residents away,
 the day's admissions… — the list shows only those residents, with a button
@@ -81,12 +88,19 @@ What is asked for in a hurry:
 
 ### Points of attention
 
-Under the allergies, the lines that must not be forgotten:
+Above the allergies, the lines that must not be forgotten:
 
+- the house's **warning** for the staff, always first: *hard of hearing, speak
+  on the right*…;
 - **To do:** a scale awaited — tap it to fill it in;
 - a scale **to validate at the desk** — already filled in, waiting for the desk;
 - **Back from hospital: treatments to reconcile at the desk**;
 - **Away from the house**.
+
+The warning is written in the back office, on the resident's record: in the
+**Notes** tab, tick **Show a Note to the Staff** and write the **Warning**, 60
+characters at most. It then heads the sheet and follows the resident's name on
+the lists of the app. Untick the box and it shows nowhere.
 
 ### Stools and urine
 
@@ -103,6 +117,8 @@ status, how long since the last one, the volume of urine over 24 hours. See
 - **New task** → [New task](nouvelle-tache.md)
 - **Meals** and **Drink** → [Meals](repas.md) and [Hydration](hydratation.md)
 - **Capacities**, when the capability observation is installed → [Capability observation (Potentia)](../qualite/observation-capacites.md)
+- **Technical**, last, when the house has a technical interventions project — a
+  problem in the resident's room, for the technical team → [New task](nouvelle-tache.md)
 
 Each button appears only for the accounts that may use it.
 

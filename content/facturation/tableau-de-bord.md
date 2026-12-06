@@ -20,7 +20,7 @@ What does the badge on Billing periods count?
 : The months still waiting for something: to generate, to invoice or to close. A closed month is not counted.
 
 Why are "Paid, not on the bank yet" and "On the bank account" separate?
-: Because a registered payment is not money received yet. An invoice moves to "On the bank account" only once its payment meets the bank statement line.
+: Because a registered payment is not money received yet. An invoice moves to "On the bank account" only once its payment meets the bank statement line (see [Bank statements](releves-bancaires.md)).
 :::
 
 The **Billing** app opens on a dashboard that answers the question of the day:

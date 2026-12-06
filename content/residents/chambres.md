@@ -256,6 +256,6 @@ The default capacity of a new room is set in the settings — see
 - [Manage a resident](gerer-un-resident.md)
 - [Room change and transfer](changement-chambre.md)
 - [Room housekeeping](entretien-chambres.md)
-- [Technical interventions](../interventions/index.md) — the **Interventions** button of the room lists its repair tickets.
+- [Technical interventions](../interventions/index.md) — the **Interventions** button of the room lists its interventions.
 - [The waiting list](../admissions/liste-attente.md)
 - [Configuration](../configuration/index.md)

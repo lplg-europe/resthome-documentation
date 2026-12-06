@@ -1,17 +1,17 @@
 ---
-modules: [healthcare_mobile, healthcare_mobile_care]
+modules: [healthcare_mobile, healthcare_mobile_care, healthcare_accommodation_project_mobile]
 sectors: [mr, csj]
 ---
 
 # New task
 
 :::{rh-description}
-Writing a task on the spot in the WideCare app: a care act nobody planned, an unplanned medication, or work for the rest of the staff.
+Writing a task on the spot in the WideCare app: a care act nobody planned, an unplanned medication, work for the rest of the staff, or a problem for the technical team.
 :::
 
 :::{rh-faq}
 Where do I add a task?
-: With the **+** button of the **Tasks** screen or of the **Round**, or with **New task** on a resident's sheet.
+: With the **+** in the middle of the bottom bar, the **+** button of the **Tasks** screen or of the **Round**, or with **New task** on a resident's sheet.
 
 Can I record a care I have just given without planning it first?
 : Yes. Choose **Care act**, name it and leave **Already done now** ticked: it is recorded as done, now, by you.
@@ -20,11 +20,14 @@ Who may record an unplanned medication?
 : A nurse or a physician. The choice does not appear for the other roles.
 
 Can I ask the technical team to change a bulb?
-: Yes. Choose **Other task**, write what is to be done, choose the kind and the team, and when it is due.
+: Yes. When the house has set a technical interventions project, choose **Technical**, describe the problem and tap **Send to the technical team**. Otherwise, choose **Other task** with the technical kind, the team, and when it is due.
 :::
 
 A task written on the spot covers what no plan foresaw. Open it:
 
+- with the **+** in the middle of the bottom bar: **New task**, **Care act**,
+  **Unplanned medication** or **Technical intervention** open it on that
+  choice, about the resident whose sheet is open, if any;
 - with the **+** button of the [Tasks](soins.md) screen;
 - with the **+** button of the [Round](tour-medicaments.md) — it opens on the
   unplanned medication for whoever may give one;
@@ -61,7 +64,9 @@ move-in.
 2. Name the **Resident (optional)** when the task is about somebody.
 3. Under **What**, write what is to be done.
 4. Choose the **Kind**: housekeeping, technical, administrative, move-in,
-   reception, kitchen or other.
+   reception, kitchen or other. When the house has a technical interventions
+   project, the technical kind is not offered: choose **Technical** instead
+   (see below).
 5. Choose the **Team** — any team of the house, or **Usual team**.
 6. Choose **By**: **Today** or **Tomorrow**.
 7. Tick **Already done now** if it is done, or **Assign it to me**.
@@ -69,6 +74,30 @@ move-in.
 
 The task appears in the **Tasks** list of the team concerned, and in the back
 office.
+
+## Technical
+
+A problem for the technical team: a bed remote that no longer works, a light
+out in a corridor. This choice exists when the house has set its **Technical
+interventions project** in **Nursing Home → Configuration → General → Settings**.
+
+1. Choose **Technical**, or tap **Technical** on a
+   [resident's sheet](habitants.md), or **Technical intervention** in the **+**
+   of the bottom bar.
+2. Opened from a resident's sheet, the request is about the resident's room.
+   Otherwise, choose the room under **In which room?**, or leave **For the
+   house, in no room**.
+3. Under **What is the problem?**, describe it.
+4. Add up to three photos with **Take a photo**.
+5. Tap **Send to the technical team**.
+
+The request becomes a task of the technical interventions project, in the room
+when there is one, with your words and your photos. Above the form, **Open
+technical requests** lists those already open, in the room or in the whole
+house, so that a problem is not reported twice. The technical team has its own **Technical** tile in
+**Apps**, and closes a request there with **Mark done**.
+
+<!-- screenshot to add: the Technical intervention screen, with the open technical requests, the problem described and a photo -->
 
 ## Unplanned medication
 

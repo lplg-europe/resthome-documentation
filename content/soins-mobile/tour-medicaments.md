@@ -42,6 +42,13 @@ the doses it still holds; a **red dot** says doses of that moment were missed.
 When the moment chosen has no dose, the screen says **No dose on this round**
 and names the round where doses are waiting, with **Go there**.
 
+A treatment given at any time of the day has its own moment, **At any time**.
+Its doses also show on every round, under **At any time** after the resident's
+other doses, until they are recorded; each says which dose of the day it is
+(1/2, 2/2).
+
+<!-- screenshot to add: a round with the At any time heading under a resident -->
+
 ## What a dose shows
 
 - the hour, and the day in red when the dose belongs to another day
@@ -88,8 +95,9 @@ At the top of the round and under each resident:
 
 A sheet first says how many doses and residents are concerned, and lists what is
 **Left aside** and why: a dose waiting on the phone, an insulin whose glucose is
-to read first… Confirm with the button of the sheet. A refusal or a dose not
-taken is then recorded dose by dose.
+to read first, a dose given at any time (recorded one by one)… Confirm with the
+button of the sheet. A refusal or a dose not taken is then recorded dose by
+dose.
 
 ## Recording a dose not given
 
@@ -97,17 +105,19 @@ taken is then recorded dose by dose.
 2. Choose:
    - under **Refused by the resident**, the reason of the refusal, add a remark
      under **Anything worth noting** if useful, then tap **Record refusal**;
-   - or, under **Or not given because**: **Missing: tell the pharmacy**, **In
-     hospital**, **Skipped** — and **Away** for someone who only comes by day.
+   - or, under **Or not given because**: **Not Available**, **Resident
+     Hospitalized**, **Skipped** — and **Away** for someone who only comes by
+     day.
 
-**Missing: tell the pharmacy** puts the medication in the house's next order to
-the pharmacy.
+**Not Available** tells the pharmacy of the missing dose: a box outside the
+pharmacy's sachets goes into the house's next order to the pharmacy; a sachet
+is never ordered — it is noted on its delivery and the pharmacy is told.
 
 For a dose already distributed, the sheet asks **Distributed, and not taken
 because**: choose the reason and tap **Record not taken**.
 
 ![The window of a dose not given: the refusal reasons, the remark field, Record refusal, and the reasons a dose is not given](../assets/screenshots/soins-mobile/phone-05-tour-non-donnee.png)
-<!-- screenshot to update: the not-given sheet with "Missing: tell the pharmacy" -->
+<!-- screenshot to update: the not-given sheet with Not Available, Resident Hospitalized and Skipped, and the line under them -->
 
 ## A dose given earlier
 

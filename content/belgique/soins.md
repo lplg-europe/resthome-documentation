@@ -70,9 +70,10 @@ a medication by hand, you search for it in SAM and import it with its CNK code,
 active ingredient, ATC code and leaflets. It then serves as the source for
 prescriptions.
 
-The **SAM Database** is a door in the **Catalogue** tab of the Medicines
-workstation (**Nursing Care → Medicines**); it gives read-only access to the
-reference database. A new medicine starts with **Find the medicine in SAM**. See
+A new medicine starts with **Find the medicine in SAM** in **Nursing Care →
+Configuration → Clinical Catalogues → Medicine Catalogue**, or with **Search in
+SAM** in **Add a Treatment**. WideCare keeps no copy of SAM: each search asks it
+through the house's own eHealth connection. See
 [The SAM medication database](sam-base-medicaments.md).
 
 ## Physicians and care staff: the INAMI number

@@ -20,13 +20,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../content/planning/prestations-presences.md:5
-msgid "Work entries from attendances"
-msgstr "Prestations calculées sur les présences"
+#: ../../content/planning/prestations-presences.md:6
+msgid "Work entries from attendances or shifts"
+msgstr "Prestations calculées sur les présences ou les postes"
 
-#: ../../content/planning/prestations-presences.md:8
-msgid "Draw each employee's work entries from their attendances instead of their working schedule, with approved extra hours as a work entry of their own."
-msgstr "Calculez les prestations de chaque employé sur ses présences plutôt que sur son horaire de travail, avec les heures supplémentaires approuvées comme prestation à part."
+#: ../../content/planning/prestations-presences.md:9
+msgid "Draw each employee's work entries from their attendances or from their confirmed shifts instead of their working schedule, with approved extra hours and public holidays worked as work entries of their own."
+msgstr "Calculez les prestations de chaque employé sur ses présences ou sur ses postes confirmés plutôt que sur son horaire de travail, avec les heures supplémentaires approuvées et les jours fériés prestés comme prestations à part."
 
 #: ../../content/planning/prestations-presences.md:12
 msgid "What does \"work entries from attendances\" change?"
@@ -56,9 +56,17 @@ msgstr "Les heures supplémentaires de l'app Présences sont retirées de la pre
 msgid "What happens to time off and public holidays?"
 msgstr "Que deviennent les congés et les jours fériés ?"
 
-#: ../../content/planning/prestations-presences.md:22
-msgid "They keep the hours of the working schedule, as before."
-msgstr "Ils gardent les heures de l'horaire de travail, comme avant."
+#: ../../content/planning/prestations-presences.md:23
+msgid "With work entries from attendances, they keep the hours of the working schedule, as before. With work entries from shifts, the hours of a shift on a public holiday get a type of their own."
+msgstr "Avec les prestations calculées sur les présences, ils gardent les heures de l'horaire de travail, comme avant. Avec les prestations calculées sur les postes, les heures d'un poste un jour férié reçoivent un type à part."
+
+#: ../../content/planning/prestations-presences.md:25
+msgid "Can the work entries come from the schedule?"
+msgstr "Les prestations peuvent-elles venir du planning ?"
+
+#: ../../content/planning/prestations-presences.md:26
+msgid "Yes, with the Planning app: choose Planning shifts as the employee's work entry source. Their confirmed shifts become their work entries, and the hours of a shift on a public holiday are typed Public holiday worked by default."
+msgstr "Oui, avec l'app Planning : choisissez Postes du planning comme source des prestations de l'employé. Ses postes confirmés deviennent ses prestations, et les heures d'un poste un jour férié reçoivent par défaut le type Jour férié presté."
 
 #: ../../content/planning/prestations-presences.md:24
 msgid "Can I change the attendances of a day already validated?"
@@ -68,25 +76,25 @@ msgstr "Puis-je modifier les présences d'une journée déjà validée ?"
 msgid "The work entries of a day that holds a validated work entry are not regenerated."
 msgstr "Les prestations d'une journée qui contient une prestation validée ne sont pas régénérées."
 
-#: ../../content/planning/prestations-presences.md:28
-msgid "By default, an employee's **work entries** follow their **working schedule**: the hours they are supposed to work. For staff whose hours vary from day to day, WideCare can draw the work entries from the **attendances** they clock instead."
-msgstr "Par défaut, les **prestations** d'un employé suivent son **horaire de travail** : les heures qu'il est censé prester. Pour le personnel dont les heures varient d'un jour à l'autre, WideCare peut calculer les prestations sur les **présences** qu'il pointe."
+#: ../../content/planning/prestations-presences.md:32
+msgid "By default, an employee's **work entries** follow their **working schedule**: the hours they are supposed to work. For staff whose hours vary from day to day, WideCare can draw the work entries from the **attendances** they clock, or from their **confirmed shifts** in the Planning app, instead."
+msgstr "Par défaut, les **prestations** d'un employé suivent son **horaire de travail** : les heures qu'il est censé prester. Pour le personnel dont les heures varient d'un jour à l'autre, WideCare peut calculer plutôt les prestations sur les **présences** qu'il pointe, ou sur ses **postes confirmés** dans l'app Planning."
 
 #: ../../content/planning/prestations-presences.md:32
 msgid "Note"
 msgstr "Remarque"
 
-#: ../../content/planning/prestations-presences.md:33
-msgid "This option is for databases on the Community edition of Odoo. The Enterprise edition has its own attendance-based work entries."
-msgstr "Cette option est destinée aux bases en édition Community d'Odoo. L'édition Enterprise a ses propres prestations basées sur les présences."
+#: ../../content/planning/prestations-presences.md:38
+msgid "Work entries from attendances are for databases on the Community edition of Odoo. The Enterprise edition has its own attendance-based work entries."
+msgstr "Les prestations calculées sur les présences sont destinées aux bases en édition Community d'Odoo. L'édition Enterprise a ses propres prestations basées sur les présences."
 
 #: ../../content/planning/prestations-presences.md:37
 msgid "Count an employee from their attendances"
 msgstr "Compter un employé sur ses présences"
 
-#: ../../content/planning/prestations-presences.md:39
-msgid "Open the employee's record, tab **Payroll** (HR managers)."
-msgstr "Ouvrez la fiche de l'employé, onglet **Paie** (responsables RH)."
+#: ../../content/planning/prestations-presences.md:44
+msgid "Open the employee's record, tab **Payroll** (**Payroll/Planning** with the Planning app; HR managers)."
+msgstr "Ouvrez la fiche de l'employé, onglet **Paie** (**Paie/Planning** avec l'app Planning ; responsables RH)."
 
 #: ../../content/planning/prestations-presences.md:40
 msgid "In **Work Entries From**, choose **Attendances**."
@@ -115,6 +123,34 @@ msgstr "les **congés** et les **jours fériés** gardent les heures de l'horair
 #: ../../content/planning/prestations-presences.md:54
 msgid "a check-in, a check-out, a corrected attendance or an approved or refused extra hour **regenerates the work entries of its day**, unless that day holds a validated work entry."
 msgstr "un pointage d'arrivée, un pointage de départ, une présence corrigée ou une heure supplémentaire approuvée ou refusée **régénère les prestations de sa journée**, sauf si cette journée contient une prestation validée."
+
+#: ../../content/planning/prestations-presences.md:66
+msgid "Count an employee from their shifts"
+msgstr "Calculer les prestations d'un employé sur ses postes"
+
+#: ../../content/planning/prestations-presences.md:68
+msgid "With the Planning app, the work entries can also come from the **confirmed shifts** of the schedule:"
+msgstr "Avec l'app Planning, les prestations peuvent aussi venir des **postes confirmés** du planning :"
+
+#: ../../content/planning/prestations-presences.md:71
+msgid "Open the employee's record, tab **Payroll/Planning** (HR managers)."
+msgstr "Ouvrez la fiche de l'employé, onglet **Paie/Planning** (responsables RH)."
+
+#: ../../content/planning/prestations-presences.md:72
+msgid "Under **Schedule**, beside the contract, set **Work Entries From** (or **Work Entry Source**) to **Planning shifts**."
+msgstr "Sous **Horaire**, à côté du contrat, réglez **Prestations calculées sur** (ou **Source de la prestation**) sur **Postes du planning**."
+
+#: ../../content/planning/prestations-presences.md:77
+msgid "the work entries of a day are the confirmed shifts of the employee; a night shift is cut at midnight between its two days;"
+msgstr "les prestations d'une journée sont les postes confirmés de l'employé ; un poste de nuit est coupé à minuit entre ses deux jours ;"
+
+#: ../../content/planning/prestations-presences.md:79
+msgid "the hours of a shift on a public holiday get the type chosen in **Planning → Configuration → Settings**, block **Work entries**, setting **Shift on a public holiday**: **Public holiday worked** by default;"
+msgstr "les heures d'un poste un jour férié reçoivent le type choisi dans **Planning → Configuration → Paramètres**, bloc **Prestations**, réglage **Poste un jour férié** : **Jour férié presté** par défaut ;"
+
+#: ../../content/planning/prestations-presences.md:82
+msgid "a shift confirmed or taken back to draft, moved or given to someone else **regenerates the work entries of the days it touches**, within the period already generated."
+msgstr "un poste confirmé ou remis en brouillon, déplacé ou attribué à quelqu'un d'autre **régénère les prestations des jours qu'il touche**, dans la période déjà générée."
 
 #: ../../content/planning/prestations-presences.md:60
 msgid "Read the work entries"

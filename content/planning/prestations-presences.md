@@ -1,12 +1,12 @@
 ---
-modules: [healthcare_work_entry_attendance]
+modules: [healthcare_work_entry_attendance, healthcare_planning_work_entry]
 sectors: [mr, csj]
 ---
 
-# Work entries from attendances
+# Work entries from attendances or shifts
 
 :::{rh-description}
-Draw each employee's work entries from their attendances instead of their working schedule, with approved extra hours as a work entry of their own.
+Draw each employee's work entries from their attendances or from their confirmed shifts instead of their working schedule, with approved extra hours and public holidays worked as work entries of their own.
 :::
 
 :::{rh-faq}
@@ -20,7 +20,10 @@ How are extra hours counted?
 : The extra hours of the Attendances app are taken out of the attendance work entry. Once approved, they come back as a work entry of the type chosen on the employee; refused or still to approve, they are not counted.
 
 What happens to time off and public holidays?
-: They keep the hours of the working schedule, as before.
+: With work entries from attendances, they keep the hours of the working schedule, as before. With work entries from shifts, the hours of a shift on a public holiday get a type of their own.
+
+Can the work entries come from the schedule?
+: Yes, with the Planning app: choose Planning shifts as the employee's work entry source. Their confirmed shifts become their work entries, and the hours of a shift on a public holiday are typed Public holiday worked by default.
 
 Can I change the attendances of a day already validated?
 : The work entries of a day that holds a validated work entry are not regenerated.
@@ -28,16 +31,18 @@ Can I change the attendances of a day already validated?
 
 By default, an employee's **work entries** follow their **working schedule**:
 the hours they are supposed to work. For staff whose hours vary from day to day,
-WideCare can draw the work entries from the **attendances** they clock instead.
+WideCare can draw the work entries from the **attendances** they clock, or from
+their **confirmed shifts** in the Planning app, instead.
 
 :::{note}
-This option is for databases on the Community edition of Odoo. The Enterprise
-edition has its own attendance-based work entries.
+Work entries from attendances are for databases on the Community edition of
+Odoo. The Enterprise edition has its own attendance-based work entries.
 :::
 
 ## Count an employee from their attendances
 
-1. Open the employee's record, tab **Payroll** (HR managers).
+1. Open the employee's record, tab **Payroll** (**Payroll/Planning** with the
+   Planning app; HR managers).
 2. In **Work Entries From**, choose **Attendances**.
 3. In **Overtime Work Entry Type**, choose the type the approved extra hours
    become. Leave it empty to count every hour attended as attendance
@@ -57,6 +62,28 @@ From then on:
   a validated work entry.
 
 <!-- screenshot to add: Payroll tab of an employee with Work Entries From set to Attendances and the Overtime Work Entry Type -->
+
+## Count an employee from their shifts
+
+With the Planning app, the work entries can also come from the **confirmed
+shifts** of the schedule:
+
+1. Open the employee's record, tab **Payroll/Planning** (HR managers).
+2. Under **Schedule**, beside the contract, set **Work Entries From** (or
+   **Work Entry Source**) to **Planning shifts**.
+
+From then on:
+
+- the work entries of a day are the confirmed shifts of the employee; a night
+  shift is cut at midnight between its two days;
+- the hours of a shift on a public holiday get the type chosen in **Planning →
+  Configuration → Settings**, block **Work entries**, setting **Shift on a
+  public holiday**: **Public holiday worked** by default;
+- a shift confirmed or taken back to draft, moved or given to someone else
+  **regenerates the work entries of the days it touches**, within the period
+  already generated.
+
+<!-- screenshot to add: Payroll/Planning tab of an employee with Work Entries From set to Planning shifts beside the contract -->
 
 ## Read the work entries
 

@@ -6,12 +6,12 @@ sectors: [mr, csj]
 # Prescriptions
 
 :::{rh-description}
-Receive, read and confirm the physicians' prescriptions in WideCare: by e-mail or typed in, lines read off the PDF, a batch of several patients, confirmation into treatments, expiry and renewal.
+Receive, read and confirm the physicians' prescriptions in WideCare: by e-mail, uploaded or typed in, lines read off the PDF, a batch of several patients, confirmation into treatments, expiry and renewal.
 :::
 
 :::{rh-faq}
 How does a prescription arrive in WideCare?
-: Each e-mail sent to the house's prescriptions address becomes a draft prescription, its PDF beside the form. You can also create one with **New Prescription** on the Medicines workstation, or drop the PDF on a draft.
+: Each e-mail sent to the house's prescriptions address becomes a draft prescription, its PDF beside the form. On the Medicines workstation, **Upload a Prescription** makes a draft from its PDF or photo, and **New Prescription** one typed in; you can also drop the PDF on a draft.
 
 What happens when I confirm a prescription?
 : Each line becomes a treatment of the resident, placed on the round from its start date. The prescription moves to **In Force**.
@@ -52,6 +52,9 @@ Two settings, in **Nursing Care → Configuration → General → Settings**, bl
 A prescription sent from a physician's eHealthBox becomes a draft the same way,
 and the renewal can be asked there: see [Prescriptions through the
 eHealthBox](../belgique/medicaments-ehealthbox.md).
+
+The reference catalogue is SAM: see [The SAM medication
+database](../belgique/sam-base-medicaments.md).
 :::
 
 ## 1. Receive the prescription
@@ -60,6 +63,11 @@ A prescription arrives as a **Draft**:
 
 - by **e-mail** to the prescriptions address — the PDF shows beside the form,
   and the message says how the resident was found, or why not;
+- with **Upload a Prescription**, in the **Prescriptions** tab of the
+  workstation or above the list of prescriptions: choose one file or more, PDF
+  or photo. Each becomes a draft, its document beside the form and, with OCR
+  reading on, its lines read; a file of several patients, chosen alone, opens
+  the batch below;
 - with **New Prescription** on the workstation, typed in;
 - by dropping the PDF on a draft's discussion: with OCR reading on, its lines
   are read and the form reloads.
@@ -91,14 +99,22 @@ the PDF** reads the attached PDF again when the draft has no line yet.
 
 Open a line to set:
 
-- **Medication** — picked from the catalogue; **Read As** shows the name read
-  when no medicine was matched;
+- **Medication** — the box of **Add a Treatment**, opened on the name read:
+  the catalogue first, then the country's reference catalogue where the house
+  has one; the medication manager can also create the medicine there. **Read
+  As** shows the name read when no medicine was matched;
 - **Dosage** — picked from the list of dosages (**Dosage Read** shows what the
   PDF said);
 - **Dosage Form**, **Meal Timing**, **End Date**;
-- **Schedule** — **Frequency**, and the moments **Morning**, **Noon**,
-  **Afternoon**, **Evening**, **Night** or **Specific Times**;
+- **Schedule** — the **Frequency**, then the **Moments** (the house's periods
+  of the day) or **Specific Times**, or **At Any Time** for a treatment given
+  at no moment in particular;
 - **Notes**.
+
+When the lines are read off the PDF, a moment the prescription names
+(*morning*, *evening*) ticks the house's period of that name, or else the
+nearest in time. With no moment ticked, a line takes the usual moments of its
+**Frequency**.
 
 At the top of the form: **Prescription Date**, **Expiry Date** and
 **Physician**.

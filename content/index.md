@@ -219,14 +219,14 @@ Automatic document folders per resident and attachment centralization.
 :link: interventions/index
 :link-type: doc
 
-Repairs in the residents' rooms: the ticket, its full cost, and billing it to the resident.
+Repairs in the residents' rooms: the task or the ticket, its full cost, and billing it to the resident.
 :::
 
 :::{grid-item-card} Staff planning
 :link: planning/index
 :link-type: doc
 
-Shifts by role and sector, critical periods, automatic planning and the schedule sent to the staff.
+Shifts by role and sector, time ranges and their critical periods, automatic planning and the schedule sent to the staff.
 :::
 
 :::{grid-item-card} Quality

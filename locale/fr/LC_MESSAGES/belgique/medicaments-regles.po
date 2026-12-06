@@ -24,9 +24,9 @@ msgstr ""
 msgid "Medication rules in Belgium"
 msgstr "Les règles de la médication en Belgique"
 
-#: ../../content/belgique/medicaments-regles.md:8
-msgid "What Belgian law adds to the medication circuit in WideCare: the CNK code, what a care assistant may give, the fourteen days of the pharmacy's sachets (PMI) and the split tablet left to the house."
-msgstr "Ce que la loi belge ajoute au circuit du médicament dans WideCare : le code CNK, ce qu'un aide-soignant peut donner, les quatorze jours des sachets de la pharmacie (PMI) et le comprimé coupé laissé à la maison."
+#: ../../content/belgique/medicaments-regles.md:9
+msgid "What Belgian law adds to the medication circuit in WideCare: the CNK code, what a care assistant may give, the fourteen days of the pharmacy's sachets (PMI), the split tablet left to the house and the pharmacy's PMI formulary."
+msgstr "Ce que la loi belge ajoute au circuit du médicament dans WideCare : le code CNK, ce qu'un aide-soignant peut donner, les quatorze jours des sachets de la pharmacie (PMI), le comprimé coupé laissé à la maison et le formulaire PMI de la pharmacie."
 
 #: ../../content/belgique/medicaments-regles.md:12
 msgid "Can a care assistant give medicines in Belgium?"
@@ -40,9 +40,9 @@ msgstr "Oui, sur délégation d'un infirmier, les médicaments qu'un infirmier o
 msgid "Where do I say which list a care assistant follows?"
 msgstr "Où indiquer quelle liste suit un aide-soignant ?"
 
-#: ../../content/belgique/medicaments-regles.md:16
-msgid "On the employee's record, the **Medication Acts** field: the list of 2019 (150 h of training, the default) or the list of 2006 (help with the oral intake only)."
-msgstr "Sur la fiche de l'employé, le champ **Actes de médication** : la liste de 2019 (150 h de formation, par défaut) ou la liste de 2006 (aide à la prise orale uniquement)."
+#: ../../content/belgique/medicaments-regles.md:17
+msgid "On the employee's record, the **Medication Acts** field: the list of 2019 (150 h of training, the default) or the list of 2006 (help with the oral intake only). The field shows only when the employee's role is a care assistant's."
+msgstr "Sur la fiche de l'employé, le champ **Actes de médication** : la liste de 2019 (150 h de formation, par défaut) ou la liste de 2006 (aide à la prise orale uniquement). Le champ ne s'affiche que lorsque le rôle de l'employé est celui d'un aide-soignant."
 
 #: ../../content/belgique/medicaments-regles.md:18
 msgid "How long can the pharmacy's sachets be used?"
@@ -56,9 +56,9 @@ msgstr "Quatorze jours à partir de la livraison. Quand le dernier jour tombe un
 msgid "Why is a medicine left out of the pharmacy's sachets?"
 msgstr "Pourquoi un médicament est-il laissé hors des sachets de la pharmacie ?"
 
-#: ../../content/belgique/medicaments-regles.md:22
-msgid "The treatment says why under **Out of the Sachets Because**: a split tablet, a liquid, an as-needed medicine, a dose prepared at the moment, or a product the pharmacist leaves out."
-msgstr "Le traitement en donne la raison sous **Hors sachets parce que** : un comprimé coupé, un liquide, un médicament si nécessaire, une dose préparée au moment, ou un produit que le pharmacien laisse de côté."
+#: ../../content/belgique/medicaments-regles.md:23
+msgid "The treatment says why under **Out of the Sachets Because**: a split tablet, a form that is not an oral solid (a liquid, a dose prepared at the moment), a medicine not given by mouth, given when needed or at any time, a product the pharmacist leaves out, or one missing from the pharmacy's PMI formulary."
+msgstr "Le traitement en donne la raison sous **Hors sachets parce que** : un comprimé coupé, une forme qui n'est pas un solide oral (un liquide, une dose préparée au moment), un médicament qui n'est pas donné par la bouche, donné si nécessaire ou à tout moment, un produit que le pharmacien laisse de côté, ou un produit absent du formulaire PMI de la pharmacie."
 
 #: ../../content/belgique/medicaments-regles.md:24
 msgid "Do these rules only apply to nursing homes?"
@@ -86,7 +86,7 @@ msgstr "Il apparaît sur la fiche du médicament, après le dosage, dans la list
 
 #: ../../content/belgique/medicaments-regles.md:41
 msgid "The **BCFI URL** sits next to the SmPC and the leaflet, in the **Official Documents** tab."
-msgstr "L'**URL CBIP** se trouve à côté du RCP et de la notice, dans l'onglet **Documents officiels**."
+msgstr "L’**URL CBIP** se trouve à côté du RCP et de la notice, dans l'onglet **Documents officiels**."
 
 #: ../../content/belgique/medicaments-regles.md:43
 msgid "The stock product made from a medicine carries its CNK as internal reference."
@@ -132,6 +132,10 @@ msgstr "*Médicaments préparés, toutes les voies de la liste de 2019 (150 h)* 
 msgid "*Help with the oral intake only (list of 2006)* — by mouth only."
 msgstr "*Aide à la prise orale uniquement (liste de 2006)* — par la bouche uniquement."
 
+#: ../../content/belgique/medicaments-regles.md:72
+msgid "The field shows only when the employee's **Role** is a care assistant's: a role of the **Category** *Care assistant*, or one whose **Is care assistant** box is ticked (in developer mode)."
+msgstr "Le champ ne s'affiche que lorsque le **Rôle** de l'employé est celui d'un aide-soignant : un rôle de la **Catégorie** *Aide-soignant*, ou un rôle dont la case **Est aide-soignant** est cochée (en mode développeur)."
+
 #: ../../content/belgique/medicaments-regles.md:71
 msgid "When a care assistant may not give a dose, the care app shows the reason in place of the buttons (*A nurse gives it: a narcotic is never given by a care assistant*, for instance), and WideCare refuses the record, even sent later from the phone."
 msgstr "Quand un aide-soignant ne peut pas donner une dose, l'app de soins affiche la raison à la place des boutons (*Un infirmier la donne : un stupéfiant n'est jamais donné par un aide-soignant*, par exemple), et WideCare refuse l'enregistrement, même envoyé plus tard depuis le téléphone."
@@ -171,6 +175,22 @@ msgstr "Ce qui reste à la maison"
 #: ../../content/belgique/medicaments-regles.md:104
 msgid "The pharmacy's sachets leave out what the guideline keeps out of them (2.1): a **split tablet** — written as *½ tablet*, *1/2*, *half*, or as a part of a tablet such as *0.5 tablet* — stays the house's to prepare. The treatment says so under **Out of the Sachets Because**. What goes back to the pharmacy is never given again (annex 2.6)."
 msgstr "Les sachets de la pharmacie laissent de côté ce que la directive en exclut (2.1) : un **comprimé coupé** — écrit *½ comprimé*, *1/2*, *demi*, ou comme une partie de comprimé telle que *0.5 comprimé* — reste à préparer par la maison. Le traitement l'indique sous **Hors sachets parce que**. Ce qui retourne à la pharmacie n'est jamais redonné (annexe 2.6)."
+
+#: ../../content/belgique/medicaments-regles.md:115
+msgid "The pharmacy's PMI formulary"
+msgstr "Le formulaire PMI de la pharmacie"
+
+#: ../../content/belgique/medicaments-regles.md:117
+msgid "The pharmacy may give the house its **PMI Formulary**: the products it prepares in its sachets, imported with **Import a Pharmacy File** and shown by the **PMI Formulary** button of its pharmacy link (see [The pharmacy link](medicaments-lien-pharmacie.md)). Once it is given:"
+msgstr "La pharmacie peut donner à la maison son **Formulaire PMI** : les produits qu'elle prépare dans ses sachets, importés avec **Importer un fichier de pharmacie** et montrés par le bouton **Formulaire PMI** du lien avec cette pharmacie (voir [Le lien avec la pharmacie](medicaments-lien-pharmacie.md)). Une fois qu'il est donné :"
+
+#: ../../content/belgique/medicaments-regles.md:122
+msgid "a product outside it stays out of the sachets, the treatment saying *not in the pharmacy's PMI formulary*; a treatment already in the sachets with such a product is taken out of them, and named on the link;"
+msgstr "un produit qui n'y figure pas reste hors des sachets, le traitement indiquant *absent du formulaire PMI de la pharmacie* ; un traitement déjà dans les sachets avec un tel produit en est retiré, et nommé sur le lien ;"
+
+#: ../../content/belgique/medicaments-regles.md:125
+msgid "a chronic treatment whose product is in it shows **Available in PMI** at that pharmacy, and **Add a Treatment** offers **Move to PMI** at its **How Long** step. The nurse decides: WideCare never ticks **In the Pharmacy's Sachets** itself."
+msgstr "un traitement chronique dont le produit y figure affiche **Disponible en PMI** chez cette pharmacie, et **Ajouter un traitement** propose **Passer en PMI** à son étape **Durée**. L'infirmier décide : WideCare ne coche jamais lui-même **Dans les sachets de la pharmacie (PMI)**."
 
 #: ../../content/belgique/medicaments-regles.md:110
 msgid "Going further"

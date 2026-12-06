@@ -1,5 +1,5 @@
 ---
-modules: []
+modules: [serviced_living]
 sectors: [rs]
 ---
 
@@ -14,7 +14,10 @@ What is the Serviced Living application for?
 : For a residence where independent people rent a flat and buy services around it. There is no bed and no care allowance: each unit has a contract, and the contract is billed every month.
 
 Where do I find it?
-: In the **Serviced Living** application, with its own tile. Its menus are **Residents**, **Units**, **Contracts**, **Calls**, **Requests**, **Registers** and **Configuration**.
+: In the **Serviced Living** application, with its own tile. Its menus are **Residents**, **Units**, **Contracts**, **Emergency calls**, **Requests**, **Registers** and **Configuration**.
+
+Why does the Serviced Living tile not show?
+: In a group of several branches, the tile only shows in the branches ticked **This branch is a serviced living residence**, in the **Settings** app, **Serviced living** section. At installation, the branches that already run a residence are ticked, or every branch when none does yet.
 
 Can a nursing home and a residence share the same database?
 : Yes. The residence's units stay apart from the nursing home's rooms, its residents are billed in the same monthly period, and a resident can move from one to the other.
@@ -52,7 +55,7 @@ for each unit and sends an ordinary **invoice** every month.
 The **Serviced Living** application follows that work, from the first unit to
 the day the unit is handed back.
 
-<!-- screenshot to add: the Serviced Living application home, with its menus Residents, Units, Contracts, Calls, Requests, Registers and Configuration -->
+<!-- screenshot to add: the Serviced Living application home, with its menus Residents, Units, Contracts, Emergency calls, Requests, Registers and Configuration -->
 
 ## The journey
 
@@ -86,7 +89,7 @@ Around the contract, the application also keeps the **call register** and the
 ([Service requests](demandes.md)), the **complaints** and the **residents'
 council** ([Complaints and council](registres.md)), and the **meals** taken at
 the residence ([Meals in a residence](repas.md)). Whoever is on duty works from
-the phone: see [The Residence tab of the care app](app-terrain.md).
+the phone: see [The serviced living residence in the app](app-terrain.md).
 
 ## The menus
 
@@ -95,10 +98,10 @@ the phone: see [The Residence tab of the care app](app-terrain.md).
 | **Residents** | The people living in a unit. **New** opens a new contract. |
 | **Units** | The flats of every residence, as a board by status. |
 | **Contracts** | The contracts still running, to sign, under notice or to release. |
-| **Calls** | The call register (when calls are installed). |
+| **Emergency calls** | The call register (when calls are installed). |
 | **Requests** | The service requests to do (when calls are installed). |
 | **Registers** | **Duty rota**, **Complaints** and **Council**. |
-| **Configuration** | **Residences**, **Regimes**, **Unit types** and **Pieces of the file**. |
+| **Configuration** | **Settings**, **Residences**, **Regimes**, **Unit types** and **Pieces of the file**. |
 
 ## Who sees what
 
@@ -109,6 +112,12 @@ Two roles give access to the application:
 - **Serviced Living / Manager** — also sets up the residences, their units and
   their rules, and changes prices. The **Configuration** menu only shows to this
   role. A nursing home manager has it automatically.
+
+In a group of several branches, the application only shows in the branches
+ticked **This branch is a serviced living residence**. An administrator ticks
+them in **Serviced Living → Configuration → Settings**, block **Branch** — or in
+the **Settings** app, **Serviced living** section, from a branch where the tile
+is hidden.
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be

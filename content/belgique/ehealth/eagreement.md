@@ -101,13 +101,15 @@ Each agreement goes through clear **statuses**:
 2. **Sent (platform)** — received by the platform, not yet proven to reach the
    mutuality.
 3. **Awaiting the OA** — the mutuality's legal acknowledgement is back; its
-   decision comes by post.
+   decision comes by post, or electronically with **eAgreement Light v2**.
 4. **Accepted** or **Refused** — the decision you record from the mutuality's
-   letter (or a tacit agreement after 15 days).
+   letter, the one WideCare records from an electronic decision, or a tacit
+   agreement after 15 days.
 
 Other outcomes: **Rejected** — the mutuality returned the request
 electronically, with a **reason**, to correct and resend; **Transmitted** — an
-end of stay, which is declared and never answered; **Cancelled**. See
+end of stay, which is declared: it stays **Transmitted**, and with **eAgreement
+Light v2** shows whether the mutuality agreed with it; **Cancelled**. See
 [Following a request](eagreement-suivi.md) and
 [Refused agreement](eagreement-refus.md).
 
@@ -141,8 +143,10 @@ know what to fix (often: NISS, mutuality, or dates) before resending.
 ## Useful special cases
 
 - **Short absence**: an absence of more than **72 h** (or any
-  **hospitalisation**) triggers the departure **Annexe 11**; the **return**
-  generates the readmission **Annexe 7**. See [Absences and
+  **hospitalisation**) is notified with the departure **Annexe 11**, and its
+  **return** with the readmission **Annexe 7**. WideCare prepares both for
+  **every** absence, when you confirm it and when you record the return: send
+  those the rule requires. See [Absences and
   hospitalisations](../../facturation/absences.md).
 - **Billing already closed**: if the invoice of the month concerned is **already
   posted** for this resident, WideCare **does not recreate** a duplicate

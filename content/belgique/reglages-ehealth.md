@@ -20,7 +20,7 @@ Where is the eHealth certificate set?
 : On the approval: each INAMI number has its own certificate, on the **eHealth** tab of its approval. Import the .p12 file under **eHealth → Configuration → Identity and Certificates → Certificates**, then choose it on the approval.
 
 Where do I get the CIN package licence?
-: From the software publisher: the **Contact LPLG** button under **Get a License** prepares the request. The licence (username and password) is issued by the CIN/NIC for the accredited software.
+: From the software publisher: the **Contact WideCare support** button under **Get a License** prepares the request. The licence (username and password) is issued by the CIN/NIC for the accredited software.
 
 Should stub mode be disabled?
 : Stub mode simulates eHealth responses so you can test without a real call. Leave it on during the test phase; turn it off in production, which requires a valid eHealth certificate and a configured package licence.
@@ -115,7 +115,7 @@ are billed. The platform it implies is shown under the field.
 | Setting | What it is for | Recommended value |
 |---|---|---|
 | **Auto MDA Check** | Checks each resident's insurability before the eFact billing is generated, to avoid rejections for invalid insurability. | **On** once the MDA is in production. |
-| **Waiting list check** | Every month, asks the health insurance funds about every open admission request, so that a candidate who died in the meantime is closed before anyone phones them. | On if your waiting list is long. |
+| **Waiting list check** | Every month, asks the health insurance funds about every admission request on the waiting list (open, in a stage ticked **Is waiting list**), so that a candidate who died in the meantime is closed before anyone phones them. | On if your waiting list is long. |
 
 See [Insurability (MDA)](ehealth/mda.md) and [Admitting a resident in
 Belgium](admission.md).
@@ -142,6 +142,11 @@ the request borrows the identity of the people set here, in this order.
 See [Responsible practitioner and annex
 signatures](ehealth/eagreement-signature.md).
 
+The same block holds **eAgreement Light v2**, off by default: switched on, the
+insurer's decision comes back electronically (phase 2, from 1 April 2027), and
+an agreement still asks you to transcribe its PDF. See [Following a request:
+deadlines and decision](ehealth/eagreement-suivi.md).
+
 ## Communication logs
 
 **Log Retention** sets how many days the eHealth communication and audit logs
@@ -152,8 +157,9 @@ proof of each eFact sending.
 ## Software Service Desk
 
 **Service Desk Contact** is the first point of contact when a problem occurs
-with an exchange. Its name, e-mail, phone and logo are used by the **Contact
-LPLG** button on eAgreement requests. Leave the default contact.
+with an exchange. Its name, e-mail, phone and logo are used by the
+**Contact WideCare support** button on eAgreement requests. Leave the default
+contact.
 
 ## CIN Package License
 
@@ -163,7 +169,7 @@ The credentials that allow WideCare to send eFact and MDA requests.
 |---|---|
 | **Package License Username** | The username of the software licence, required for eFact and MDA. |
 | **Package License Password** | Its password (masked field). Secret: never share it. |
-| **Get a License** | **Contact LPLG** prepares the request to the software publisher. |
+| **Get a License** | **Contact WideCare support** prepares the request to the software publisher. |
 
 :::{admonition} No licence, no real sending
 :class: info

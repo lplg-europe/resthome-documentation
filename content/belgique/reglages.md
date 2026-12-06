@@ -217,8 +217,8 @@ product, and its product category is **Declared to the OA (ET50)** (see
   [general settings](../configuration/reglages-generaux.md) (30 days, 1 bed)
   suit most of them.
 - **Medical** tab: the **Hide Empty Stat Cards** setting also hides the
-  **Katz renewals** card when it is at 0; the **SAM medicines** block connects
-  WideCare to the Belgian medicines database (see
+  **Katz renewals** card when it is at 0; the **SAM medicines** block holds the
+  **Tariff**: which SAM price and reimbursement to read (see
   [The SAM medication database](sam-base-medicaments.md)).
 - **Documents**: the ready-made tags include **Katz evaluation**, **MR/MRS
   agreement (eAgreement)**, **OA allocation** and **CPAS**, next to the common

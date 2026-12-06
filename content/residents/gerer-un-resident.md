@@ -70,11 +70,13 @@ At the top: the photo, the name, the resident code, the age, the sex and the
 stay type. Ribbons flag an **Expected** resident (arrival booked), a resident
 **In hospital**, and a banner a **deceased** resident. The smart buttons open
 the resident's **Tasks**, their **Supplements** and supplements **Envelopes**
-and, depending on the apps installed, their care, their **Pocket money**
+and, depending on the apps installed, their **Pocket money**
 balance (a red **Pocket money overdrawn** banner warns when it is negative),
-their **Interventions** (as soon as a ticket exists, see
+their **Interventions** (as soon as one exists, see
 [Technical interventions](../interventions/index.md)) and the **Family Portal**
-accesses (see [Family portal](../portail-famille/index.md)).
+accesses (see [Family portal](../portail-famille/index.md)). Their care is read
+on their care plan, opened with **Care Plan** at the top of the record (see
+[The resident's medical record](../soins/dossier-medical.md)).
 
 When the care records are installed, a hospital stay goes through the
 **Hospital departure** button of the resident's record, then **Return from

@@ -1,6 +1,6 @@
 ---
 howto_auto: true
-modules: [healthcare_inspection, healthcare_inspection_helpdesk]
+modules: [healthcare_inspection, healthcare_inspection_project, healthcare_inspection_helpdesk]
 sectors: [mr]
 ---
 
@@ -179,10 +179,12 @@ The PDF report is printed in French, whatever the user's language.
 
 ## Interventions in the room
 
-Where the helpdesk is installed, an **Interventions** smart button on the report
-lists the technical interventions made in that room during the resident's
-occupancy — the history the move-out report is checked against. See
-[Following an intervention](../interventions/suivre-une-intervention.md).
+Where the technical interventions are followed, as Project tasks or as Helpdesk
+tickets, an **Interventions** smart button on the report lists the interventions
+made in that room during the resident's occupancy — the history the move-out
+report is checked against. With Project, it shows to the Project users once a
+project is ticked **Rooms maintenance**, even at 0. See
+[Technical interventions](../interventions/index.md).
 
 ## Key takeaways
 

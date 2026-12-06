@@ -21,7 +21,7 @@ Can I cancel a request already billed?
 : Not directly. Take the line off the resident's supplement envelope first, then cancel the request.
 
 Can I mark a request done from my phone?
-: Yes. In the care app, the **Residence** tab lists the requests to do, each with a **Done** button.
+: Yes. In the WideCare app, the **Serviced living residence** screen lists the requests to do, each with a **Done** button.
 :::
 
 A resident asks for a service: a cleaning, a small repair, a light bulb changed.
@@ -69,4 +69,4 @@ smart button opens the requests still to do there.
 
 - [Calls and duty rota](appels.md)
 - [Billing a residence](facturation.md)
-- [The Residence tab of the care app](app-terrain.md)
+- [The serviced living residence in the app](app-terrain.md)

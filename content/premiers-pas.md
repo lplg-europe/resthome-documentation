@@ -14,7 +14,7 @@ Why don't I see every app?
 : Each role sees the apps it works with. A caregiver does not see Billing, a cook does not see Admissions. Ask your administrator if an app you need is missing.
 
 Where are the dashboards?
-: In the **Nursing Care** and **Billing** apps, which open on their own dashboard. The **Nursing Home** app opens on its menus: residents, accommodation, configuration and reports.
+: In the **Nursing Care**, **Billing** and **Meals** apps, which open on their own dashboard. The **Nursing Home** app opens on its menus: residents, accommodation, configuration and reports.
 
 How do I restart a guided tour?
 : Click the **?** menu at the top of the screen and choose the tour. The tours appear only when your establishment has switched them on.
@@ -31,6 +31,15 @@ dashboards, the guided tours and the parts of a screen.
 1. Open your browser at the address provided by your facility.
 2. Enter your **email address** and your **password**.
 3. Click **Log in**.
+
+:::{admonition} Sign in with WideCare
+:class: tip
+
+On a space registered with the WideCare portal, the login page also offers
+**Sign in with WideCare**: the owners of the space on the portal enter with
+their portal account, without another password. It opens the WideCare user
+with the same login; no user is ever created that way.
+:::
 
 :::{admonition} Forgot your password?
 :class: note
@@ -73,8 +82,8 @@ Directory** and the **Day care centre**. See [Belgium](belgique/index.md).
 
 ## The dashboards
 
-The **Nursing Care** and **Billing** apps open on a dashboard, laid out like the
-home screen of a phone:
+The **Nursing Care**, **Billing** and **Meals** apps open on a dashboard, laid
+out like the home screen of a phone:
 
 - each **tile** is a door: it opens the list or the screen its menu opens;
 - a tile carries a **badge** only when a number calls for an action — no badge
@@ -83,13 +92,16 @@ home screen of a phone:
 - click the **star** of a tile to keep it at the top, in **Favourites**;
 - drag a tile to move it within its section; the **reset** button puts the cards
   back the way the house arranged them;
-- the **side panel** (the sliders button next to the title) lists the records
-  you opened recently and, on some dashboards, shortcuts;
-- the **+** button creates what the dashboard is about (an observation, a
-  prescription…).
+- the **side panel** (the sliders button next to the title) holds short lists —
+  in Nursing Care the residents to keep an eye on, today's agenda and the
+  residents you opened recently, in Billing the last months and the month's
+  arrivals and departures, in Meals the coming days — and, on some dashboards,
+  shortcuts;
+- the **New** button creates what the dashboard is about (an observation, a
+  prescription, a menu…).
 
-Where the dashboard follows the sectors of the house, choose a sector at the top
-to narrow it; **The whole house** shows everything.
+Where the dashboard follows the sectors of the house, choose a sector in the side
+panel to narrow it; **The whole house** shows everything.
 
 Each user's favourites and order are their own: arranging your dashboard
 changes nothing for your colleagues.
@@ -173,8 +185,8 @@ filter lists the WideCare sector packs available for the database, and
 **Activate** installs one.
 
 :::{note}
-The **Apps** app is reserved for the technical administrator. Ask LPLG support
-before adding a pack to a live database.
+The **Apps** app is reserved for the technical administrator. Contact
+[WideCare support](support.md) before adding a pack to a live database.
 :::
 
 ## What's next?

@@ -82,7 +82,7 @@ msgid ""
 "Yes. When you write a message, pick the **Resident** it concerns: the "
 "message shows it, and opens the resident in one click."
 msgstr ""
-"Oui. Quand vous écrivez un message, choisissez l'**Habitant** qu'il concerne"
+"Oui. Quand vous écrivez un message, choisissez l’**Habitant** qu'il concerne"
 " : le message l'affiche, et ouvre l'habitant en un clic."
 
 #: ../../content/belgique/ehealth/ehealthbox.md:25
@@ -106,7 +106,7 @@ msgid ""
 "home's box in a familiar mail screen: you read, answer and write without "
 "going to the eHealth website."
 msgstr ""
-"L'**eHealthBox** est la boîte aux lettres sécurisée de la plateforme "
+"L’**eHealthBox** est la boîte aux lettres sécurisée de la plateforme "
 "eHealth. Médecins, pharmacies, hôpitaux et maisons de repos s'y envoient des"
 " messages chiffrés, adressés par **numéro INAMI** ou numéro d'entreprise. "
 "WideCare ouvre la boîte de la maison dans un écran de messagerie familier : "
@@ -205,7 +205,7 @@ msgstr "**Marquer non lu** pour y revenir plus tard ;"
 
 #: ../../content/belgique/ehealth/ehealthbox.md:71
 msgid "**Pin** it to keep it at the top;"
-msgstr "l'**Épingler** pour le garder en haut ;"
+msgstr "l’**Épingler** pour le garder en haut ;"
 
 #: ../../content/belgique/ehealth/ehealthbox.md:72
 msgid "**Delete** it — it goes to **Deleted**."
@@ -217,7 +217,7 @@ msgid ""
 "and whether it is **Encrypted end to end**. **Metadata** shows the technical"
 " details the sender attached, when you need them."
 msgstr ""
-"Le message affiche l'**Habitant** qu'il concerne, quand l'expéditeur en a "
+"Le message affiche l’**Habitant** qu'il concerne, quand l'expéditeur en a "
 "nommé un, et s'il est **Chiffré de bout en bout**. **Métadonnées** montre "
 "les détails techniques que l'expéditeur a joints, quand vous en avez besoin."
 
@@ -285,12 +285,12 @@ msgstr ""
 #: ../../content/belgique/ehealth/ehealthbox.md:98
 msgid "Fill in the **Subject** and the text, and attach files if needed."
 msgstr ""
-"Renseignez l'**Objet** et le texte, et joignez des fichiers si nécessaire."
+"Renseignez l’**Objet** et le texte, et joignez des fichiers si nécessaire."
 
 #: ../../content/belgique/ehealth/ehealthbox.md:99
 msgid "Pick the **Resident** the message concerns, when it concerns one."
 msgstr ""
-"Choisissez l'**Habitant** que le message concerne, quand il en concerne un."
+"Choisissez l’**Habitant** que le message concerne, quand il en concerne un."
 
 #: ../../content/belgique/ehealth/ehealthbox.md:100
 msgid ""
@@ -348,14 +348,36 @@ msgid "Simulation mode"
 msgstr "Mode simulation"
 
 #: ../../content/belgique/ehealth/ehealthbox.md:121
-msgid ""
-"While the eHealth connection is in simulation, a banner says so on the "
-"mailbox: the messages shown are examples, nothing leaves for the platform. "
-"Switch to the real platform in the eHealth settings."
-msgstr ""
-"Tant que la connexion eHealth est en simulation, un bandeau l'indique sur la"
-" boîte aux lettres : les messages affichés sont des exemples, rien ne part "
-"vers la plateforme. Passez à la plateforme réelle dans les réglages eHealth."
+msgid "While the eHealth connection is in simulation, the mailbox says **Simulation mode: nothing reaches the platform.** under its folders; on eHealth's test platform, it says **Acceptance: eHealth's test platform.** Switch to the real platform in the eHealth settings."
+msgstr "Tant que la connexion eHealth est en simulation, la messagerie affiche **Mode simulation : rien n'atteint la plateforme.** sous ses dossiers ; sur la plateforme de test d'eHealth, elle affiche **Acceptation : la plateforme de test d'eHealth.** Passez à la plateforme réelle dans les réglages eHealth."
+
+#: ../../content/belgique/ehealth/ehealthbox.md:126
+msgid "In simulation, nothing arrives by itself. In simulation or acceptance, never in production, buttons under that line make a message arrive in the box, read as a real one is, to show the medication flow:"
+msgstr "En simulation, rien n'arrive tout seul. En simulation ou en acceptation, jamais en production, des boutons sous cette ligne font arriver un message dans la boîte, lu comme l'est un vrai, pour montrer le circuit du médicament :"
+
+#: ../../content/belgique/ehealth/ehealthbox.md:130
+msgid "**Simulate the Receipts** — the messages sent from the box and not read yet get their receipts, **Listed** then **Read**, a few minutes after their sending; what waits on them follows, such as a pharmacy order then **Seen by the Pharmacy**."
+msgstr "**Simuler les accusés de réception** — les messages envoyés depuis la boîte et pas encore lus reçoivent leurs accusés, **Listé** puis **Lu**, quelques minutes après leur envoi ; ce qui les attend suit, comme une commande à la pharmacie qui passe alors **Vue par la pharmacie**."
+
+#: ../../content/belgique/ehealth/ehealthbox.md:134
+msgid "**Simulate a Physician's Prescription** — a physician's box sends a resident's prescription as a PDF: it becomes a prescription to read, its lines read off the PDF. When a renewal asked from the box waits for its answer, the physician answers it instead."
+msgstr "**Simuler une ordonnance d'un médecin** — la boîte d'un médecin envoie l'ordonnance d'un habitant en PDF : elle devient une ordonnance à lire, ses lignes lues dans le PDF. Quand un renouvellement demandé depuis la boîte attend sa réponse, le médecin y répond à la place."
+
+#: ../../content/belgique/ehealth/ehealthbox.md:138
+msgid "**Simulate a Pharmacy Stock Statement** — the house's pharmacy sends its stock statement, which updates the residents' boxes."
+msgstr "**Simuler un relevé de stock de la pharmacie** — la pharmacie de la maison envoie son relevé de stock, qui met à jour les boîtes des habitants."
+
+#: ../../content/belgique/ehealth/ehealthbox.md:140
+msgid "**Simulate the Pharmacy's Answer** — the pharmacy answers the last order sent to it; the answer lands on the order."
+msgstr "**Simuler la réponse de la pharmacie** — la pharmacie répond à la dernière commande qui lui a été envoyée ; la réponse arrive sur la commande."
+
+#: ../../content/belgique/ehealth/ehealthbox.md:142
+msgid "**Simulate a Pharmacy Invoice** — the pharmacy's invoice of the day, made of the residents present and their treatments, becomes a pharmacy invoice."
+msgstr "**Simuler une facture de la pharmacie** — la facture du jour de la pharmacie, faite des habitants présents et de leurs traitements, devient une facture de pharmacie."
+
+#: ../../content/belgique/ehealth/ehealthbox.md:145
+msgid "**Simulate a Physician's Prescription** comes with the prescriptions by eHealthBox, the three pharmacy buttons with the pharmacy link."
+msgstr "**Simuler une ordonnance d'un médecin** vient avec les ordonnances par eHealthBox, les trois boutons de la pharmacie avec le lien avec la pharmacie."
 
 #: ../../content/belgique/ehealth/ehealthbox.md:125
 msgid "For the eHealth managers"

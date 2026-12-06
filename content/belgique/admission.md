@@ -1,5 +1,5 @@
 ---
-modules: [l10n_health_be_perdiem_ehealth, l10n_health_be_perdiem_billing, resthome_mr_ehealth, l10n_health_be_mda, l10n_health_be_eagreement_light, l10n_health_be, l10n_health_be_eid_accommodation]
+modules: [l10n_health_be_perdiem_ehealth, l10n_health_be_perdiem_billing, resthome_mr_ehealth, resthome_mr_billing, l10n_health_be_mda, l10n_health_be_eagreement_light, l10n_health_be, l10n_health_be_eid_accommodation]
 sectors: [mr, csj]
 ---
 
@@ -52,8 +52,12 @@ required to fill in the file, but it is required to admit: it determines the
 bed and **Annexe 7**, the admission document sent to the mutuality.
 
 - An **MRS** bed only takes Katz categories **B and above**; a resident at
-  **O or A** belongs in an **MR** bed. Keep the candidate's dependency in mind
-  when choosing the sector — see [The Katz assessment](katz.md).
+  **O or A** belongs in an **MR** bed. When **MRS** is asked for a candidate
+  whose Katz reads O or A — even a Katz still to validate — a banner says so on
+  the request; the admission dialog says it again for the type chosen there,
+  and the MRS stay from its draft. **Apply the suggested type** switches the
+  **Desired stay type** to the sector a validated Katz points to — see [The
+  Katz assessment](katz.md).
 - A day care user is admitted with a **CSJ** stay in a day place — see
   [Admitting a day care user](centre-de-jour/admission.md).
 
@@ -142,19 +146,21 @@ assessment**: WideCare flags it.
 A long waiting list ages: some candidates die before a place frees up. Rather
 than phoning them, ask their mutualities.
 
-1. In the admission list, filter on **Waiting list** (requests not admitted, not
-   refused or withdrawn, not given up).
+1. In the admission list, filter on **Waiting list**: the open requests in the
+   waiting-list stage. Any other open request can be selected too.
 2. Select the requests and choose **Check insurability (MDA)** in the
    **Actions** menu. One request is checked at once; several open the batch
    wizard, pre-filled with the current month. Requests without a NISS are
    counted and listed.
-3. When a mutuality reports a **death**, the request is closed with the reason
-   **Died before admission**, a dated note and an activity for the person in
-   charge. An admitted request is never touched; an error or a "not insured"
-   answer closes nothing.
+3. When a mutuality reports a **death**, every open request of the candidate is
+   closed — on the waiting list or not — with the reason **Died before
+   admission**, a dated note and an activity for the person in charge. An
+   admitted request is never touched; an error or a "not insured" answer closes
+   nothing.
 
 To run this check every month on its own, turn on **Waiting list check** in the
-[eHealth settings](reglages-ehealth.md).
+[eHealth settings](reglages-ehealth.md): it asks about the requests on the
+waiting list only, not the other open requests.
 
 ## When the stay starts: the admission agreement
 
@@ -168,8 +174,8 @@ extra to enter. It needs a valid **NISS**, the **mutuality** and an active
 **eHealth certificate**; the request then follows **Draft → Sent → Accepted**
 or **Rejected**.
 
-- Annexe 7 is signed by the institution manager — see [Responsible practitioner and
-  annex signatures](ehealth/eagreement-signature.md).
+- Annexe 7 is sent as is, without a signature — see [Responsible practitioner
+  and annex signatures](ehealth/eagreement-signature.md).
 - A rejected request shows its reason on the agreement — see [Agreements
   (eAgreement)](ehealth/eagreement.md).
 

@@ -9,6 +9,8 @@ relit **une seule langue** ; FR et NL sont générés.
 1. Éditer / créer une page dans `content/` (en anglais).
 2. `python build_docs.py --gettext` → met à jour les catalogues `locale/{fr,nl}`.
 3. Traduire les nouvelles chaînes dans les `.po` (ou via l'outillage de seed).
+   En français, une apostrophe collée à du gras, du code ou un lien s'écrit `’`
+   (`L’**Annexe 7**`) : une apostrophe droite y devient « ” » au rendu (« L”Annexe 7 »).
 4. `python build_docs.py` → construit `site/` (FR racine, `/nl`, `/en`) + statiques + sitemap.
 5. Pousser sur `main` → la CI publie sur GitHub Pages (`docs.lplg.eu`).
 
@@ -208,7 +210,7 @@ maison de repos, résidence-services, médecin généraliste) + un **pack pays**
   changement de modules :
 
   ```bash
-  python docs-ops/sync-modules.py ../widecare-odoo/resthome-odoo
+  python docs-ops/sync-modules.py   # lit par défaut les deux dossiers de modules voisins
   ```
 
 - `check_docs.py` refuse une page sans `modules:`, un module inconnu, et une

@@ -24,17 +24,25 @@ msgstr ""
 msgid "The waiting list"
 msgstr "La liste d'attente"
 
-#: ../../content/admissions/liste-attente.md:8
-msgid "The waiting list in WideCare: the open admission requests, the rooms that free up on a known date, and the waiting-list rooms that hold a family's place until a bed is free."
-msgstr "La liste d'attente dans WideCare : les demandes d'admission ouvertes, les chambres qui se libèrent à une date connue, et les chambres de liste d'attente qui gardent la place d'une famille jusqu'à ce qu'un lit soit libre."
+#: ../../content/admissions/liste-attente.md:9
+msgid "The waiting list in WideCare: the admission requests put in the waiting-list stage, the rooms that free up on a known date, and the waiting-list rooms that hold a family's place until a bed is free."
+msgstr "La liste d'attente dans WideCare : les demandes d'admission placées à l'étape de liste d'attente, les chambres qui se libèrent à une date connue, et les chambres de liste d'attente qui gardent la place d'une famille jusqu'à ce qu'un lit soit libre."
 
 #: ../../content/admissions/liste-attente.md:12
 msgid "Which requests are on the waiting list?"
 msgstr "Quelles demandes sont sur la liste d'attente ?"
 
-#: ../../content/admissions/liste-attente.md:13
-msgid "Every admission request still open: not admitted, not refused or withdrawn, not given up. The **Waiting list** filter of the pipeline shows them."
-msgstr "Toute demande d'admission encore ouverte : ni admise, ni refusée ou retirée, ni abandonnée. Le filtre **Liste d'attente** du pipeline les montre."
+#: ../../content/admissions/liste-attente.md:14
+msgid "The open admission requests in a stage ticked **Is waiting list**: the **Waiting List** stage. The **Waiting list** filter of the pipeline shows them; a request at another stage is not on the list."
+msgstr "Les demandes d'admission ouvertes dans une étape où **Est liste d'attente** est coché : l'étape **Liste d'attente**. Le filtre **Liste d'attente** du pipeline les montre ; une demande à une autre étape n'est pas sur la liste."
+
+#: ../../content/admissions/liste-attente.md:16
+msgid "How do I put a request on the waiting list?"
+msgstr "Comment mettre une demande sur la liste d'attente ?"
+
+#: ../../content/admissions/liste-attente.md:17
+msgid "Click **Put on the waiting list** on the request, next to **Give up**, or drag its card to the **Waiting List** column."
+msgstr "Cliquez sur **Mettre sur liste d'attente** sur la demande, à côté d’**Abandonner**, ou glissez sa carte dans la colonne **Liste d'attente**."
 
 #: ../../content/admissions/liste-attente.md:15
 msgid "Can I admit someone into a room that is still occupied?"
@@ -72,13 +80,17 @@ msgstr "Quand un vrai lit se libère, ouvrez son séjour et utilisez **Changer d
 msgid "A family asks for a place months before a bed is free. WideCare keeps those requests in the pipeline, shows which rooms free up and when, and lets you record an admission before the bed exists."
 msgstr "Une famille demande une place des mois avant qu'un lit soit libre. WideCare garde ces demandes dans le pipeline, montre quelles chambres se libèrent et quand, et vous permet d'enregistrer une admission avant que le lit existe."
 
-#: ../../content/admissions/liste-attente.md:32
-msgid "The open requests"
-msgstr "Les demandes ouvertes"
+#: ../../content/admissions/liste-attente.md:36
+msgid "The requests on the waiting list"
+msgstr "Les demandes sur la liste d'attente"
 
-#: ../../content/admissions/liste-attente.md:34
-msgid "In **Admissions**, the **Waiting list** filter shows the requests still open — not admitted, not refused or withdrawn, not given up. Group them by **Room type** to see who waits for which price."
-msgstr "Dans **Admissions**, le filtre **Liste d'attente** montre les demandes encore ouvertes — ni admises, ni refusées ou retirées, ni abandonnées. Regroupez-les par **Type de chambre** pour voir qui attend quel prix."
+#: ../../content/admissions/liste-attente.md:38
+msgid "A request joins the waiting list in the **Waiting List** stage, between **File Complete** and **Admitted**. **Put on the waiting list**, next to **Give up** on the request, moves it there; the button shows on the open requests that are not on the list yet. **Is waiting list** is a box of the stage's settings: another stage can be ticked too."
+msgstr "Une demande rejoint la liste d'attente à l'étape **Liste d'attente**, entre **Dossier complet** et **Admis**. **Mettre sur liste d'attente**, à côté d’**Abandonner** sur la demande, l'y place ; le bouton s'affiche sur les demandes ouvertes qui ne sont pas encore sur la liste. **Est liste d'attente** est une case des réglages de l'étape : une autre étape peut aussi être cochée."
+
+#: ../../content/admissions/liste-attente.md:44
+msgid "In **Admissions**, the **Waiting list** filter shows the requests of that stage still open — not admitted, not refused or withdrawn, not given up. Group them by **Room type** to see who waits for which price. The other open requests, from the first contact to the complete file, are not on the list: the **Waiting list** column of the **Places available** table does not count them either — see [The candidate's file](dossier-candidat.md)."
+msgstr "Dans **Admissions**, le filtre **Liste d'attente** montre les demandes de cette étape encore ouvertes — ni admises, ni refusées ou retirées, ni abandonnées. Regroupez-les par **Type de chambre** pour voir qui attend quel prix. Les autres demandes ouvertes, du premier contact au dossier complet, ne sont pas sur la liste : la colonne **Liste d'attente** du tableau **Places disponibles** ne les compte pas non plus — voir [Le dossier du candidat](dossier-candidat.md)."
 
 #: ../../content/admissions/liste-attente.md:38
 msgid "A request leaves the waiting list on its own when the person is admitted, or when you click **Give up** — see [Admissions](index.md)."
@@ -88,9 +100,9 @@ msgstr "Une demande quitte la liste d'attente d'elle-même quand la personne est
 msgid "In Belgium"
 msgstr "En Belgique"
 
-#: ../../content/admissions/liste-attente.md:44
-msgid "The insurability of the whole waiting list can be checked with the mutualities in one go (**Check insurability (MDA)** on the selected requests); a death reported by the mutuality closes the request. See [Admitting a resident in Belgium](../belgique/admission.md)."
-msgstr "L'assurabilité de toute la liste d'attente peut être vérifiée auprès des mutuelles en une fois (**Vérifier l'assurabilité (MDA)** sur les demandes sélectionnées) ; un décès signalé par la mutuelle clôture la demande. Voir [Admettre un habitant en Belgique](../belgique/admission.md)."
+#: ../../content/admissions/liste-attente.md:57
+msgid "The insurability of the whole waiting list can be checked with the mutualities in one go (**Check insurability (MDA)** on the selected requests); a death reported by the mutuality closes every open request of the candidate, on the waiting list or not. See [Admitting a resident in Belgium](../belgique/admission.md)."
+msgstr "L'assurabilité de toute la liste d'attente peut être vérifiée auprès des mutuelles en une fois (**Vérifier l'assurabilité (MDA)** sur les demandes sélectionnées) ; un décès signalé par la mutuelle clôture toutes les demandes ouvertes du candidat, sur la liste d'attente ou non. Voir [Admettre un habitant en Belgique](../belgique/admission.md)."
 
 #: ../../content/admissions/liste-attente.md:50
 msgid "Rooms that free up on a known date"

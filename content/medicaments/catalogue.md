@@ -6,15 +6,15 @@ sectors: [mr, csj]
 # The medicine catalogue
 
 :::{rh-description}
-The house's medicine catalogue in WideCare: the medicine record and what the round reads from it, allergens, drug interactions, the list of dosages and what the reading of prescriptions has learned.
+The house's medicine catalogue in WideCare: the medicine record and what the round reads from it, allergens, the list of dosages and what the reading of prescriptions has learned.
 :::
 
 :::{rh-faq}
 Where is the medicine catalogue?
-: On the Medicines workstation (**Nursing Care → Medicines**), **Catalogue** tab: **The Medicines** opens the whole catalogue, **Interactions** the house's drug interactions. The tab itself lists the medicines in use.
+: In **Nursing Care → Configuration → Clinical Catalogues → Medicine Catalogue**. A nurse or a physician also picks a medicine from it in **Add a Treatment**.
 
 Who can add a medicine to the catalogue?
-: The medication manager. A nurse picks a medicine from the catalogue; a medicine missing from it is added by the manager, or created from the reference catalogue when the reading of a prescription is sure enough.
+: The medication manager. A nurse picks a medicine from the catalogue; a medicine missing from it is added by the manager, or created from the country's reference catalogue where the house has one: picked there by a nurse or a physician from **Add a Treatment**, or when the reading of a prescription is sure enough.
 
 Where are the allergens and dosages?
 : In **Nursing Care → Configuration → Clinical Catalogues**: **Allergens**, **Dosages**, **Pathologies (ICD-10)** and, for the head nurse, **Prescription Reading Memory**.
@@ -30,15 +30,15 @@ The **catalogue** lists the medicines the house uses. Every treatment points at
 one of its medicines, and the round, the pillboxes and the pharmacy's sachets
 read what the medicine record says.
 
-Open it from the [Medicines workstation](index.md), **Catalogue** tab: the tab
-lists the **Medicines in Use**; **The Medicines** opens the whole catalogue and
-**Interactions** the house's list of drug interactions.
+Open it from **Nursing Care → Configuration → Clinical Catalogues → Medicine
+Catalogue**. A nurse or a physician picks a medicine from it in **Add a
+Treatment** (see [Treatments](traitements.md)).
 
 ## The medicine record
 
 At the top: the name, the **Active Ingredient**, the **Form** (*Tablet*,
 *Capsule*, *Liquid/Syrup*, *Injectable*, *Cream/Ointment*, *Patch*, *Drops*,
-*Inhaler*, *Suppository*, *Other*), the **Strength**, the **Category**
+*Inhaler*, *Suppository*, *Sachet*, *Other*), the **Strength**, the **Category**
 (*Analgesic*, *Antibiotic*, *Anxiolytic*, *Antipsychotic*, *Hypnotic/Sedative*…)
 and the **Manufacturer**.
 
@@ -73,7 +73,8 @@ Filters: **Controlled Substances**, **Prescription Required**, **Billable**,
 :class: rh-country rh-country-be
 
 A new medicine starts with a search in SAM, the Belgian medicines database,
-which fills the whole record and its national product code: see [The SAM
+which fills the whole record and its national product code; a medicine picked
+in SAM from **Add a Treatment** joins the catalogue the same way: see [The SAM
 medication database](../belgique/sam-base-medicaments.md). A billable medicine
 is billed on the resident's monthly invoice: see [Billing medicines in
 Belgium](../belgique/medicaments-facturation.md).
@@ -96,19 +97,9 @@ The **Cross-Reactivity** tab names the allergens that react together. The
 medicines contain the allergen. A resident's allergies are recorded on their
 medical record (see [The resident's medical record](../soins/dossier-medical.md)).
 
-## Drug interactions
-
-**Interactions**, in the **Catalogue** tab, opens the house's list of drug
-interactions. An interaction names two medicines (**Medication 1**,
-**Medication 2**) or two active ingredients, with:
-
-- the **Severity** — *Minor*, *Moderate*, *Major*, *Contraindicated*;
-- the **Interaction Type** and the **Evidence Level**;
-- the tabs **Clinical Information** (clinical effect, mechanism, management),
-  **Active Ingredients** and **References**.
-
-Each treatment is checked against this list: a major interaction warns, a
-contraindicated pair refuses the treatment. See [Treatments](traitements.md).
+WideCare keeps no list of drug interactions and does not check them: besides
+the allergies, a treatment only warns of another running treatment of the same
+class (see [Treatments](traitements.md)).
 
 ## Dosages
 

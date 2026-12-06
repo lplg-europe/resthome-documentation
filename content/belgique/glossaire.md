@@ -249,9 +249,12 @@ See: [The Katz assessment](katz.md)
 
 ## Noon rule
 
-Day-counting convention: it is **presence at noon** (Brussels time) that determines
-whether a day counts toward the package, hence the importance of departure and return
-dates and times.
+Day-counting convention: on the day of departure and the day of return, the **time**
+(Brussels time) determines whether the day counts toward the package. Leaving at
+**12:00** or later, or coming back before **12:00** — before **14:00** from a
+hospitalization — still counts as a present day; a hospitalization shorter than 24
+hours that spans midnight counts as **one** day of absence. Hence the importance of
+departure and return dates and times.
 See: [Billing a month in Belgium](facturation.md)
 
 ## PMI
@@ -280,7 +283,7 @@ See: [Serviced residences in Belgium](residences-services.md)
 ## SAM
 
 The Belgian **authentic-source medication database**, with the ATC code, the BCFI class,
-the Black Triangle and the SmPC / leaflet. A new medicine is searched in it with **Find the medicine in SAM**; the **SAM Database** door of the Medicines workstation opens it read-only.
+the Black Triangle and the SmPC / leaflet. A new medicine is searched in it with **Find the medicine in SAM** in the catalogue, or with **Search in SAM** in **Add a Treatment**; WideCare keeps no copy of it.
 See: [The SAM medication database](sam-base-medicaments.md)
 
 ## Sends to check

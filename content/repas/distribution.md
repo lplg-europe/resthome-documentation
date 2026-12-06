@@ -150,8 +150,7 @@ amount: note them before the end of the shift.
 
 ## 5. Close the meal
 
-On the menu, click **Mark as Served** (or **Complete** on the dashboard card):
-the menu moves to **Served**.
+On the menu, click **Mark as Served**: the menu moves to **Served**.
 
 :::{admonition} Traceability
 :class: note

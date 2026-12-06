@@ -23,6 +23,7 @@ absences
 depart-deces
 indexation-des-prix
 pont-comptable
+releves-bancaires
 /belgique/parcours-facturation
 /belgique/facturation
 /belgique/forfait-inami
@@ -132,6 +133,8 @@ check; absences and departures are notified through eAgreement. See
 - [Pocket money](../argent-de-poche/index.md) — the money held for a resident.
 - [Accounting bridge](pont-comptable.md) — sending the invoices to an
   accounting kept elsewhere.
+- [Bank statements](releves-bancaires.md) — importing the bank files and
+  reconciling their transactions with the invoices.
 - [Split billing](../facturation-partagee/index.md) — the resident's share divided
   among several debtors, one invoice each.
 - [Managing a resident](../residents/gerer-un-resident.md)

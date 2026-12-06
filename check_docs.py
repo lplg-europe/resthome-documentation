@@ -43,7 +43,7 @@ COUNTRY_SPACES = {c["space"]: c["code"] for c in _conf()["rh_countries"]}
 SECTORS = [s["code"] for s in _conf()["rh_sectors"] if s.get("status") != "soon"]
 # Suites du graphe documentées par CE site : un seul site, un sélecteur de
 # secteur dans l'en-tête (conf.py : rh_sectors, front-matter `sectors:`).
-SITE_SUITES = {"platform", "resthome", "serviced living", "general practice"}
+SITE_SUITES = {"platform", "nursing homes", "serviced living", "general practice"}
 MODULES = json.loads((CONTENT.parent / "docs-ops" / "modules.json").read_text(encoding="utf-8"))
 documented = {}     # module → pages qui le documentent (rapport de couverture)
 warnings = []

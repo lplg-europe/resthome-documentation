@@ -1,5 +1,5 @@
 ---
-modules: [l10n_health_be_ehealthbox]
+modules: [l10n_health_be_ehealthbox, l10n_health_be_ehealthbox_medication, l10n_health_be_pmi]
 sectors: [mr, csj]
 ---
 
@@ -118,9 +118,32 @@ box; an empty one does not mean the message was lost.
 
 ## Simulation mode
 
-While the eHealth connection is in simulation, a banner says so on the mailbox:
-the messages shown are examples, nothing leaves for the platform. Switch to the
-real platform in the eHealth settings.
+While the eHealth connection is in simulation, the mailbox says **Simulation
+mode: nothing reaches the platform.** under its folders; on eHealth's test
+platform, it says **Acceptance: eHealth's test platform.** Switch to the real
+platform in the eHealth settings.
+
+In simulation, nothing arrives by itself. In simulation or acceptance, never in
+production, buttons under that line make a message arrive in the box, read as
+a real one is, to show the medication flow:
+
+- **Simulate the Receipts** — the messages sent from the box and not read yet
+  get their receipts, **Listed** then **Read**, a few minutes after their
+  sending; what waits on them follows, such as a pharmacy order then **Seen by
+  the Pharmacy**.
+- **Simulate a Physician's Prescription** — a physician's box sends a
+  resident's prescription as a PDF: it becomes a prescription to read, its
+  lines read off the PDF. When a renewal asked from the box waits for its
+  answer, the physician answers it instead.
+- **Simulate a Pharmacy Stock Statement** — the house's pharmacy sends its
+  stock statement, which updates the residents' boxes.
+- **Simulate the Pharmacy's Answer** — the pharmacy answers the last order sent
+  to it; the answer lands on the order.
+- **Simulate a Pharmacy Invoice** — the pharmacy's invoice of the day, made of
+  the residents present and their treatments, becomes a pharmacy invoice.
+
+**Simulate a Physician's Prescription** comes with the prescriptions by
+eHealthBox, the three pharmacy buttons with the pharmacy link.
 
 ## For the eHealth managers
 

@@ -25,14 +25,8 @@ msgid "Build the schedule"
 msgstr "Construire le planning"
 
 #: ../../content/planning/construire-le-planning.md:10
-msgid ""
-"Build the care staff schedule in WideCare: lay the shifts from a template, "
-"plan them automatically, correct by hand, then confirm and send the schedule"
-" to the staff concerned."
-msgstr ""
-"Construisez le planning du personnel soignant dans WideCare : posez les "
-"postes à partir d'un modèle, planifiez-les automatiquement, corrigez à la "
-"main, puis confirmez et envoyez le planning au personnel concerné."
+msgid "Build the care staff schedule in WideCare: lay the shifts from a time range or a template, plan them automatically, correct by hand, then confirm and send the schedule to the staff concerned."
+msgstr "Construisez le planning du personnel soignant dans WideCare : posez les postes depuis une plage horaire ou à partir d'un modèle, planifiez-les automatiquement, corrigez à la main, puis confirmez et envoyez le planning au personnel concerné."
 
 #: ../../content/planning/construire-le-planning.md:14
 msgid "Where do I build the schedule?"
@@ -53,15 +47,8 @@ msgid "Does applying a template overwrite the shifts already planned?"
 msgstr "Appliquer un modèle écrase-t-il les postes déjà planifiés ?"
 
 #: ../../content/planning/construire-le-planning.md:18
-msgid ""
-"No. The template only creates the shifts that are missing, in draft and "
-"without anyone. A shift identical to one of the template (same role, sector,"
-" label, start and end) counts as already there, whoever holds it."
-msgstr ""
-"Non. Le modèle crée seulement les postes qui manquent, en brouillon et sans "
-"personne. Un poste identique à l'un de ceux du modèle (même rôle, secteur, "
-"libellé, début et fin) compte comme déjà présent, quelle que soit la "
-"personne qui le tient."
+msgid "No. The template only creates the shifts that are missing, in draft, with the staff member of its line or without anyone. A shift identical to one of the template (same role, sector, period, start and end) counts as already there, whoever holds it."
+msgstr "Non. Le modèle crée seulement les postes qui manquent, en brouillon, avec le membre du personnel de sa ligne ou sans personne. Un poste identique à l'un de ceux du modèle (même rôle, secteur, période, début et fin) compte comme déjà présent, quelle que soit la personne qui le tient."
 
 #: ../../content/planning/construire-le-planning.md:20
 msgid "Does Auto plan change the shifts I assigned by hand?"
@@ -76,6 +63,14 @@ msgid ""
 msgstr ""
 "Non. Elle remplit seulement les postes qui n'ont personne. Un poste que vous"
 " avez attribué vous-même n'est jamais repris."
+
+#: ../../content/planning/construire-le-planning.md:23
+msgid "How do I cut a shift in two?"
+msgstr "Comment couper un poste en deux ?"
+
+#: ../../content/planning/construire-le-planning.md:24
+msgid "Open the shift and click Split. Choose the time in Split at and who takes the second part in Second part for; left empty, the second part is an open shift."
+msgstr "Ouvrez le poste et cliquez sur Scinder. Choisissez l'heure dans Scinder à et qui prend la seconde partie dans Seconde partie pour ; laissé vide, la seconde partie est un poste ouvert."
 
 #: ../../content/planning/construire-le-planning.md:23
 msgid "What does a red shift mean?"
@@ -127,26 +122,18 @@ msgstr ""
 
 #: ../../content/planning/construire-le-planning.md:32
 msgid "Who receives the open shifts email?"
-msgstr "Qui reçoit l'e-mail des shifts ouverts ?"
+msgstr "Qui reçoit l'e-mail des postes ouverts ?"
 
 #: ../../content/planning/construire-le-planning.md:33
 msgid ""
 "The staff holding the role each open shift asks for, and only for the shifts"
 " they can actually take: not busy at that time, with enough rest, the shift "
 "not started yet."
-msgstr ""
-"Le personnel qui a le rôle demandé par chaque shift ouvert, et seulement "
-"pour les shifts qu'il peut vraiment prendre : pas occupé à cette heure-là, "
-"assez de repos, le shift pas encore commencé."
+msgstr "Le personnel qui a le rôle demandé par chaque poste ouvert, et seulement pour les postes qu'il peut vraiment prendre : pas occupé à cette heure-là, assez de repos, le poste pas encore commencé."
 
-#: ../../content/planning/construire-le-planning.md:36
-msgid ""
-"The schedule is built by a **planning manager**, usually one week at a time:"
-" lay the empty shifts, fill them, check, confirm, then tell the staff."
-msgstr ""
-"Le planning est construit par un **responsable du planning**, en général une"
-" semaine à la fois : poser les postes vides, les remplir, vérifier, "
-"confirmer, puis prévenir le personnel."
+#: ../../content/planning/construire-le-planning.md:39
+msgid "The schedule is built by a **planning manager**, usually one week at a time: lay the shifts, fill the open ones, check, confirm, then tell the staff."
+msgstr "Le planning est construit par un **responsable du planning**, en général une semaine à la fois : poser les postes, remplir les postes ouverts, vérifier, confirmer, puis prévenir le personnel."
 
 #: ../../content/planning/construire-le-planning.md:39
 msgid "The schedule chart"
@@ -177,6 +164,10 @@ msgstr ""
 msgid "the person's **leaves** grey their row;"
 msgstr "les **congés** de la personne grisent sa ligne ;"
 
+#: ../../content/planning/construire-le-planning.md:50
+msgid "each shift takes the colour of its **period** (of its role when it has none);"
+msgstr "chaque poste prend la couleur de sa **période** (de son rôle quand il n'en a pas) ;"
+
 #: ../../content/planning/construire-le-planning.md:47
 msgid ""
 "a **draft** shift is hatched, an **open** shift has a dashed outline, a "
@@ -185,19 +176,9 @@ msgstr ""
 "un poste en **brouillon** est hachuré, un poste **ouvert** a un contour en "
 "pointillé, un poste **à vérifier** est rouge."
 
-#: ../../content/planning/construire-le-planning.md:50
-msgid ""
-"Use the arrows and **Today** to move in time. The scale button chooses "
-"**Day**, **Week** or **Month**, or a period of your own (**From** → **To**, "
-"then **Apply**). Over a week or a day each shift is drawn at its hours; over"
-" a month, as a mark per half day. The button next to it folds or unfolds "
-"every group."
-msgstr ""
-"Utilisez les flèches et **Aujourd'hui** pour vous déplacer dans le temps. Le"
-" bouton d'échelle choisit **Jour**, **Semaine** ou **Mois**, ou une période "
-"à vous (**Du** → **Au**, puis **Appliquer**). Sur une semaine ou un jour, "
-"chaque poste est dessiné à ses heures ; sur un mois, comme une marque par "
-"demi-journée. Le bouton à côté replie ou déplie tous les groupes."
+#: ../../content/planning/construire-le-planning.md:55
+msgid "Use the arrows and **Today** to move in time. The scale button chooses **Day**, **Week**, **Month** or **Quarter**, or a period of your own (**From** → **To**, then **Apply**). Over a week or a day each shift is drawn at its hours; over a month or a quarter, as a mark per half day. The button next to it folds or unfolds every group."
+msgstr "Utilisez les flèches et **Aujourd'hui** pour vous déplacer dans le temps. Le bouton d'échelle choisit **Jour**, **Semaine**, **Mois** ou **Trimestre**, ou une période à vous (**De** → **À**, puis **Appliquer**). Sur une semaine ou un jour, chaque poste est dessiné à ses heures ; sur un mois ou un trimestre, comme une marque par demi-journée. Le bouton à côté replie ou déplie tous les groupes."
 
 #: ../../content/planning/construire-le-planning.md:55
 msgid "On the chart:"
@@ -215,14 +196,17 @@ msgstr ""
 "**faites glisser un poste** vers un autre membre du personnel du même rôle, "
 "ou vers un autre moment ;"
 
-#: ../../content/planning/construire-le-planning.md:59
-msgid "**drag its right edge** to stretch or shorten it;"
-msgstr "**faites glisser son bord droit** pour l'allonger ou le raccourcir ;"
+#: ../../content/planning/construire-le-planning.md:65
+msgid "over a day or a week, **drag its right edge** to stretch or shorten it;"
+msgstr "sur un jour ou une semaine, **faites glisser son bord droit** pour l'allonger ou le raccourcir ;"
 
-#: ../../content/planning/construire-le-planning.md:60
-msgid "**click an empty cell** to create a shift (07:00–15:00 by default)."
-msgstr ""
-"**cliquez sur une case vide** pour créer un poste (07:00–15:00 par défaut)."
+#: ../../content/planning/construire-le-planning.md:66
+msgid "**click an empty cell** to create a shift (07:00–15:00 by default);"
+msgstr "**cliquez sur une case vide** pour créer un poste (07:00–15:00 par défaut) ;"
+
+#: ../../content/planning/construire-le-planning.md:67
+msgid "over a week, a month or a quarter, **drag across empty cells** of one or more rows: WideCare asks the hours once (**From**, **To**) and creates one shift per row and per day."
+msgstr "sur une semaine, un mois ou un trimestre, **faites glisser la souris sur des cases vides** d'une ou de plusieurs lignes : WideCare demande les heures une seule fois (**De**, **À**) et crée un poste par ligne et par jour."
 
 #: ../../content/planning/construire-le-planning.md:62
 msgid ""
@@ -236,13 +220,9 @@ msgstr ""
 msgid "Note"
 msgstr "Remarque"
 
-#: ../../content/planning/construire-le-planning.md:68
-msgid ""
-"On databases with the Enterprise edition of Odoo, the schedule opens on "
-"Odoo's own Gantt chart, with the same buttons and the same banner."
-msgstr ""
-"Sur les bases en édition Enterprise d'Odoo, le planning s'ouvre sur le "
-"diagramme de Gantt propre à Odoo, avec les mêmes boutons et le même bandeau."
+#: ../../content/planning/construire-le-planning.md:77
+msgid "On databases with the Enterprise edition of Odoo, the schedule opens on Odoo's own Gantt chart, with the same buttons and the same banner. There, dragging across empty cells selects them: click **Add**, give the hours and, if you wish, the **Period**, and one shift is created per row and per day."
+msgstr "Sur les bases en édition Enterprise d'Odoo, le planning s'ouvre sur le diagramme de Gantt propre à Odoo, avec les mêmes boutons et le même bandeau. Là, faire glisser la souris sur des cases vides les sélectionne : cliquez sur **Ajouter**, donnez les heures et, si vous le souhaitez, la **Période**, et un poste est créé par ligne et par jour."
 
 #: ../../content/planning/construire-le-planning.md:72
 msgid "The banner above the chart"
@@ -283,23 +263,13 @@ msgstr "Quand il ne reste rien : *Tout est planifié, confirmé et envoyé.*"
 msgid "Critical periods on the chart"
 msgstr "Les plages critiques sur le diagramme"
 
-#: ../../content/planning/construire-le-planning.md:86
-msgid ""
-"Over a week or a day, each role row shows **one square per critical "
-"period**, in the colour of its coverage: **red** = not enough staff, "
-"**orange** = more than needed, **green** = covered. Click a square to read "
-"the period, its hours, the role, the **planned / needed** staff and, for a "
-"rule per residents, the **residents present**. Over a month, open **Critical"
-" periods** in the banner to read the same figures as a table by role and "
-"day."
-msgstr ""
-"Sur une semaine ou un jour, chaque ligne de rôle montre **un carré par plage"
-" critique**, dans la couleur de sa couverture : **rouge** = pas assez de "
-"personnel, **orange** = plus que nécessaire, **vert** = couvert. Cliquez sur"
-" un carré pour lire la plage, ses heures, le rôle, le personnel **planifié /"
-" nécessaire** et, pour une règle selon les habitants, les **habitants "
-"présents**. Sur un mois, ouvrez **Plages critiques** dans le bandeau pour "
-"lire les mêmes chiffres en tableau par rôle et par jour."
+#: ../../content/planning/construire-le-planning.md:95
+msgid "The critical periods come from the time ranges. See [Time ranges and critical periods](plages-horaires.md)."
+msgstr "Les plages critiques viennent des plages horaires. Voir [Plages horaires et plages critiques](plages-horaires.md)."
+
+#: ../../content/planning/construire-le-planning.md:98
+msgid "Over a week or a day, each role row shows **one square per critical period**, in the colour of its coverage: **red** = not enough staff, **orange** = more than needed, **green** = covered. Click a square to read the period, its hours, the role, the department when its line names one, the **Planned / needed** hours and, for a rule per residents, the **Residents present**. Over a month or a quarter, the role's cell of each day takes the colour of its critical periods; hover it to read the figures. Over a month, open **Critical periods** in the banner to read them as a table by role and day."
+msgstr "Sur une semaine ou un jour, chaque ligne de rôle montre **un carré par plage critique**, dans la couleur de sa couverture : **rouge** = pas assez de personnel, **orange** = plus que nécessaire, **vert** = couvert. Cliquez sur un carré pour lire la plage, ses heures, le rôle, le département quand sa ligne en nomme un, les heures **Planifié / nécessaire** et, pour une règle selon les habitants, les **Habitants présents**. Sur un mois ou un trimestre, la case du rôle de chaque jour prend la couleur de ses plages critiques ; survolez-la pour lire les chiffres. Sur un mois, ouvrez **Plages critiques** dans le bandeau pour les lire en tableau par rôle et par jour."
 
 #: ../../content/planning/construire-le-planning.md:93
 msgid "A staff member's preferences"
@@ -316,9 +286,25 @@ msgstr ""
 "période affichée : travail de nuit et de week-end, préférence horaire, "
 "maximum hebdomadaire personnel et ses préférences de planning."
 
-#: ../../content/planning/construire-le-planning.md:99
-msgid "1. Lay the shifts from a template"
-msgstr "1\\. Poser les postes à partir d'un modèle"
+#: ../../content/planning/construire-le-planning.md:113
+msgid "1. Lay the shifts"
+msgstr "1\\. Poser les postes"
+
+#: ../../content/planning/construire-le-planning.md:115
+msgid "Lay the shifts of the period from a **time range**, which also gives them to the staff, or from a **schedule template**."
+msgstr "Posez les postes de la période depuis une **plage horaire**, qui les attribue aussi au personnel, ou à partir d'un **modèle de planning**."
+
+#: ../../content/planning/construire-le-planning.md:118
+msgid "From a time range"
+msgstr "Depuis une plage horaire"
+
+#: ../../content/planning/construire-le-planning.md:120
+msgid "In the chart, click **Plan**, then **From a time range**. The window offers the days on screen: check the **Time range**, tick **Replace its drafts** to plan these days again, then click **Plan**. WideCare creates in draft the shifts that cover the staff the time range asks for, hour by hour, each given to someone the rules allow; the hours nobody can take become open shifts of 4 to 8 hours. See [Time ranges and critical periods](plages-horaires.md)."
+msgstr "Dans le diagramme, cliquez sur **Planifier**, puis sur **Depuis une plage horaire**. La fenêtre propose les jours affichés : vérifiez la **Plage horaire**, cochez **Remplacer ses brouillons** pour planifier à nouveau ces jours, puis cliquez sur **Planifier**. WideCare crée en brouillon les postes qui couvrent le personnel demandé par la plage horaire, heure par heure, chacun attribué à une personne que les règles autorisent ; les heures que personne ne peut prendre deviennent des postes ouverts de 4 à 8 heures. Voir [Plages horaires et plages critiques](plages-horaires.md)."
+
+#: ../../content/planning/construire-le-planning.md:127
+msgid "From a template"
+msgstr "À partir d'un modèle"
 
 #: ../../content/planning/construire-le-planning.md:101
 msgid "In the chart, click **Plan**, then **Apply a template**."
@@ -326,21 +312,13 @@ msgstr ""
 "Dans le diagramme, cliquez sur **Planifier**, puis sur **Appliquer un "
 "modèle**."
 
-#: ../../content/planning/construire-le-planning.md:102
-msgid ""
-"Choose the **Template** and a day in the week or month to fill (**Week or "
-"month of**)."
-msgstr ""
-"Choisissez le **Modèle** et un jour de la semaine ou du mois à remplir "
-"(**Semaine ou mois du**)."
+#: ../../content/planning/construire-le-planning.md:130
+msgid "Choose the **Template** and a day in the week, month or quarter to fill (**Week, month or quarter of**)."
+msgstr "Choisissez le **Modèle** et un jour de la semaine, du mois ou du trimestre à remplir (**Semaine, mois ou trimestre du**)."
 
-#: ../../content/planning/construire-le-planning.md:104
-msgid ""
-"Read the summary: the shifts that already exist stay as they are; the "
-"missing ones will be created **in draft and without anyone**."
-msgstr ""
-"Lisez le résumé : les postes qui existent déjà restent tels quels ; ceux qui"
-" manquent seront créés **en brouillon et sans personne**."
+#: ../../content/planning/construire-le-planning.md:132
+msgid "Read the summary: the shifts that already exist stay as they are; the missing ones will be created **in draft**, with the staff member kept on the template line, or without anyone."
+msgstr "Lisez le résumé : les postes qui existent déjà restent tels quels ; ceux qui manquent seront créés **en brouillon**, avec le membre du personnel gardé sur la ligne du modèle, ou sans personne."
 
 #: ../../content/planning/construire-le-planning.md:106
 msgid "Click **Apply**."
@@ -355,18 +333,9 @@ msgstr ""
 msgid "2. Plan the open shifts automatically"
 msgstr "2\\. Planifier automatiquement les postes ouverts"
 
-#: ../../content/planning/construire-le-planning.md:112
-msgid ""
-"Click **Plan**, then **Auto plan the open shifts**. WideCare fills the open "
-"shifts of the period on screen, earliest first. A message says how many "
-"shifts were planned and, for those left open, why (nobody holds the role, on"
-" leave, weekly maximum reached…)."
-msgstr ""
-"Cliquez sur **Planifier**, puis sur **Planifier automatiquement les postes "
-"ouverts**. WideCare remplit les postes ouverts de la période affichée, les "
-"plus tôt d'abord. Un message indique combien de postes ont été planifiés et,"
-" pour ceux restés ouverts, pourquoi (personne ne détient le rôle, en congé, "
-"maximum hebdomadaire atteint…)."
+#: ../../content/planning/construire-le-planning.md:141
+msgid "Click **Plan**, then **Auto plan**. WideCare fills the open shifts of the period on screen, earliest first. A message says how many shifts were planned and, for those left open, why (nobody holds the role, on leave, weekly maximum reached…)."
+msgstr "Cliquez sur **Planifier**, puis sur **Planification auto**. WideCare remplit les postes ouverts de la période affichée, les plus tôt d'abord. Un message indique combien de postes ont été planifiés et, pour ceux restés ouverts, pourquoi (personne ne détient le rôle, en congé, maximum hebdomadaire atteint…)."
 
 #: ../../content/planning/construire-le-planning.md:117
 msgid "The automatic planning **never** breaks:"
@@ -424,22 +393,9 @@ msgstr "« pas de nuit » et « pas de week-end » sur la fiche du personnel ;"
 msgid "the hard preferences."
 msgstr "les préférences dures."
 
-#: ../../content/planning/construire-le-planning.md:132
-msgid ""
-"Among the people allowed, it **prefers** the person assigned to the shift's "
-"sector, the one whose preferred shift matches, the soft preferences, the "
-"person with the most hours left in the week and the one behind on their "
-"contract hours. These are preferences, not obligations: when nobody suitable"
-" is free, the shift goes to another person holding the role, even from "
-"another sector."
-msgstr ""
-"Parmi les personnes autorisées, elle **préfère** la personne assignée au "
-"secteur du poste, celle dont la préférence horaire correspond, les "
-"préférences souples, la personne à qui il reste le plus d'heures dans la "
-"semaine et celle qui est en retard sur les heures de son contrat. Ce sont "
-"des préférences, pas des obligations : quand personne de convenable n'est "
-"libre, le poste va à une autre personne qui détient le rôle, même d'un autre"
-" secteur."
+#: ../../content/planning/construire-le-planning.md:161
+msgid "Among the people allowed, it **prefers** the person assigned to the shift's sector, the one whose preferred shift matches, the soft preferences, the person with the most hours left in the week and the one behind on their contract hours. It also shares out the less wanted shifts (weekends, nights, a start before 07:00, an end after 20:00) among the people of the role over each calendar quarter: a person who already holds more of them than a colleague steps back. These are preferences, not obligations: when nobody suitable is free, the shift goes to another person holding the role, even from another sector."
+msgstr "Parmi les personnes autorisées, elle **préfère** la personne assignée au secteur du poste, celle dont la préférence horaire correspond, les préférences souples, la personne à qui il reste le plus d'heures dans la semaine et celle qui est en retard sur les heures de son contrat. Elle répartit aussi les postes moins prisés (week-ends, nuits, début avant 07:00, fin après 20:00) entre les personnes du rôle sur chaque trimestre civil : une personne qui en tient déjà plus qu'un collègue passe après. Ce sont des préférences, pas des obligations : quand personne de convenable n'est libre, le poste va à une autre personne qui détient le rôle, même d'un autre secteur."
 
 #: ../../content/planning/construire-le-planning.md:138
 msgid ""
@@ -472,15 +428,29 @@ msgstr ""
 "*rôle non détenu*, *enfreint une préférence dure*). Utilisez le filtre **À "
 "vérifier** pour les retrouver tous."
 
-#: ../../content/planning/construire-le-planning.md:149
-msgid ""
-"The shift form holds the **Sector**, the **Dates**, the **Hours**, a "
-"**Label** (AM, PM, Night…), **Notes** for the handover, the **Role**, the "
-"**Staff member** and the **Team**."
-msgstr ""
-"Le formulaire du poste contient le **Secteur**, les **Dates**, les "
-"**Heures**, un **Libellé** (AM, PM, Nuit…), des **Notes** pour la "
-"transmission, le **Rôle**, le **Membre du personnel** et l'**Équipe**."
+#: ../../content/planning/construire-le-planning.md:181
+msgid "The shift form holds the **Sector**, the **Dates**, the **Hours**, the **Period**, **Notes** for the handover, the **Role**, the **Staff member** and the **Team**. A shift that falls on a public holiday says so at the top of its form."
+msgstr "Le formulaire du poste contient le **Secteur**, les **Dates**, les **Heures**, la **Période**, des **Notes** pour la transmission, le **Rôle**, le **Membre du personnel** et l’**Équipe**. Un poste qui tombe un jour férié l'indique en haut de son formulaire."
+
+#: ../../content/planning/construire-le-planning.md:186
+msgid "To cut a shift in two, open it and click **Split** (planning managers):"
+msgstr "Pour couper un poste en deux, ouvrez-le et cliquez sur **Scinder** (responsables du planning) :"
+
+#: ../../content/planning/construire-le-planning.md:188
+msgid "In **Split at**, choose the time; halfway by default."
+msgstr "Dans **Scinder à**, choisissez l'heure ; le milieu du poste par défaut."
+
+#: ../../content/planning/construire-le-planning.md:189
+msgid "In **Second part for**, choose who takes the second part: the shift's staff member by default; empty, the second part is an **open shift**."
+msgstr "Dans **Seconde partie pour**, choisissez qui prend la seconde partie : le membre du personnel du poste par défaut ; vide, la seconde partie est un **poste ouvert**."
+
+#: ../../content/planning/construire-le-planning.md:191
+msgid "Click **Split**."
+msgstr "Cliquez sur **Scinder**."
+
+#: ../../content/planning/construire-le-planning.md:193
+msgid "When the person chosen would overlap another shift, be on leave, lack the role or break a hard preference, the window says so before the split, and the second part is then marked on the schedule. The second part keeps the status of the shift: split a confirmed shift, and an empty second part is published at once as an open shift."
+msgstr "Quand la personne choisie chevaucherait un autre poste, serait en congé, n'aurait pas le rôle ou enfreindrait une préférence dure, la fenêtre le dit avant de scinder, et la seconde partie est alors signalée dans le planning. La seconde partie garde le statut du poste : scindez un poste confirmé, et une seconde partie vide est aussitôt publiée comme poste ouvert."
 
 #: ../../content/planning/construire-le-planning.md:153
 msgid "4. Confirm"
@@ -563,13 +533,9 @@ msgstr ""
 "brouillon** reçoit aussi l'e-mail, même sans poste restant sur la période "
 "(**Changement de planning à annoncer**)."
 
-#: ../../content/planning/construire-le-planning.md:180
-msgid ""
-"Staff without a work email are listed in a warning: they do not receive the "
-"schedule and their shifts stay \"not sent\"."
-msgstr ""
-"Le personnel sans e-mail professionnel est listé dans un avertissement : il "
-"ne reçoit pas le planning et ses postes restent « non envoyés »."
+#: ../../content/planning/construire-le-planning.md:226
+msgid "The email goes to the person's work email, or to their private email when the record has no work email. Staff with neither are listed in a warning: they do not receive the schedule and their shifts stay \"not sent\"."
+msgstr "L'e-mail part vers l'e-mail professionnel de la personne, ou vers son e-mail privé quand la fiche n'a pas d'e-mail professionnel. Le personnel qui n'a ni l'un ni l'autre est listé dans un avertissement : il ne reçoit pas le planning et ses postes restent « non envoyés »."
 
 #: ../../content/planning/construire-le-planning.md:183
 msgid "A confirmed shift not sent yet shows a blue notice on its form."
@@ -578,38 +544,24 @@ msgstr ""
 
 #: ../../content/planning/construire-le-planning.md:187
 msgid "6. Send the open shifts"
-msgstr "6\\. Envoyer les shifts ouverts"
+msgstr "6\\. Envoyer les postes ouverts"
 
-#: ../../content/planning/construire-le-planning.md:189
-msgid ""
-"When shifts are still open, offer them to the staff instead of calling "
-"round. Click **Send the open shifts (n)**. The button appears when the "
-"period on screen has confirmed shifts with nobody that have not started yet,"
-" and when the establishment lets the staff take open shifts."
-msgstr ""
-"Quand des shifts restent ouverts, proposez-les au personnel au lieu de "
-"téléphoner à tout le monde. Cliquez sur **Envoyer les shifts ouverts (n)**. "
-"Le bouton apparaît quand la période affichée a des shifts confirmés, sans "
-"personne et pas encore commencés, et quand l'établissement laisse le "
-"personnel prendre des postes ouverts."
+#: ../../content/planning/construire-le-planning.md:236
+msgid "When shifts are still open, offer them to the staff instead of calling round. Click **Send the open shifts (n)**. The button appears when the period on screen has confirmed shifts with nobody, not started yet, that someone can take and has not received yet, and when the establishment lets the staff take open shifts. Each open shift is offered once to each person: the count and the email leave out what they already received. A shift whose hours or role change, or that is freed again, is offered anew."
+msgstr "Quand des postes restent ouverts, proposez-les au personnel au lieu de téléphoner à tout le monde. Cliquez sur **Envoyer les postes ouverts (n)**. Le bouton apparaît quand la période affichée a des postes confirmés, sans personne, pas encore commencés, que quelqu'un peut prendre et n'a pas encore reçus, et quand l'établissement laisse le personnel prendre des postes ouverts. Chaque poste ouvert est proposé une seule fois à chaque personne : le compteur et l'e-mail laissent de côté ce qu'elle a déjà reçu. Un poste dont les heures ou le rôle changent, ou qui se libère à nouveau, est proposé de nouveau."
 
 #: ../../content/planning/construire-le-planning.md:194
 msgid ""
 "![The schedule chart of a week with three open Infirmier shifts and one open"
 " Kinésithérapeute shift, and the Send the open shifts (4) "
 "button](../assets/screenshots/planning/envoyer-shifts-ouverts-bouton.webp)"
-msgstr ""
-"![Le planning d'une semaine avec trois shifts Infirmier et un shift "
-"Kinésithérapeute ouverts, et le bouton Envoyer les shifts ouverts "
-"(4)](../assets/screenshots/planning/envoyer-shifts-ouverts-bouton.webp)"
+msgstr "![Le planning d'une semaine avec trois postes Infirmier et un poste Kinésithérapeute ouverts, et le bouton Envoyer les postes ouverts (4)](../assets/screenshots/planning/envoyer-shifts-ouverts-bouton.webp)"
 
 #: ../../content/planning/construire-le-planning.md:194
 msgid ""
 "The schedule chart of a week with three open Infirmier shifts and one open "
 "Kinésithérapeute shift, and the Send the open shifts (4) button"
-msgstr ""
-"Le planning d'une semaine avec trois shifts Infirmier et un shift "
-"Kinésithérapeute ouverts, et le bouton Envoyer les shifts ouverts (4)"
+msgstr "Le planning d'une semaine avec trois postes Infirmier et un poste Kinésithérapeute ouverts, et le bouton Envoyer les postes ouverts (4)"
 
 #: ../../content/planning/construire-le-planning.md:196
 msgid ""
@@ -617,11 +569,7 @@ msgid ""
 " shift (any planning role when the shift asks for none). Choose a person in "
 "**Preview for** to read the email as they will receive it, then click "
 "**Send**."
-msgstr ""
-"La fenêtre liste les **Destinataires** : le personnel qui a le rôle de "
-"chaque shift ouvert (n'importe quel rôle de planning quand le shift n'en "
-"demande pas). Choisissez une personne dans **Aperçu pour** pour lire "
-"l'e-mail tel qu'elle le recevra, puis cliquez sur **Envoyer**."
+msgstr "La fenêtre liste les **Destinataires** : le personnel qui a le rôle de chaque poste ouvert (n'importe quel rôle de planning quand le poste n'en demande pas). Choisissez une personne dans **Aperçu pour** pour lire l'e-mail tel qu'elle le recevra, puis cliquez sur **Envoyer**."
 
 #: ../../content/planning/construire-le-planning.md:200
 msgid ""
@@ -629,74 +577,52 @@ msgid ""
 "receive the email, and the preview of the email for one nurse with her three"
 " open shifts](../assets/screenshots/planning/envoyer-shifts-ouverts-"
 "fenetre.webp)"
-msgstr ""
-"![La fenêtre Envoyer les shifts ouverts : les infirmiers et "
-"kinésithérapeutes qui reçoivent l'e-mail, et l'aperçu de l'e-mail d'une "
-"infirmière avec ses trois shifts "
-"ouverts](../assets/screenshots/planning/envoyer-shifts-ouverts-fenetre.webp)"
+msgstr "![La fenêtre Envoyer les postes ouverts : les infirmiers et kinésithérapeutes qui reçoivent l'e-mail, et l'aperçu de l'e-mail d'une infirmière avec ses trois postes ouverts](../assets/screenshots/planning/envoyer-shifts-ouverts-fenetre.webp)"
 
 #: ../../content/planning/construire-le-planning.md:200
 msgid ""
 "The Send the open shifts window: the nurses and physiotherapists who receive"
 " the email, and the preview of the email for one nurse with her three open "
 "shifts"
-msgstr ""
-"La fenêtre Envoyer les shifts ouverts : les infirmiers et kinésithérapeutes "
-"qui reçoivent l'e-mail, et l'aperçu de l'e-mail d'une infirmière avec ses "
-"trois shifts ouverts"
+msgstr "La fenêtre Envoyer les postes ouverts : les infirmiers et kinésithérapeutes qui reçoivent l'e-mail, et l'aperçu de l'e-mail d'une infirmière avec ses trois postes ouverts"
 
 #: ../../content/planning/construire-le-planning.md:202
 msgid ""
 "Each person receives only the open shifts **they can take**: the same check "
 "as **Take** — their role, no other shift at that time, enough rest."
-msgstr ""
-"Chacun ne reçoit que les shifts ouverts **qu'il peut prendre** : la même "
-"vérification que **Prendre** — son rôle, pas d'autre poste à cette heure-là,"
-" assez de repos."
+msgstr "Chacun ne reçoit que les postes ouverts **qu'il peut prendre** : la même vérification que **Prendre** — son rôle, pas d'autre poste à cette heure-là, assez de repos."
 
 #: ../../content/planning/construire-le-planning.md:204
 msgid ""
 "The email has a **Take an open shift** button to their personal page, where "
 "one tap assigns the shift. → [Shifts for the staff](postes-du-personnel.md)"
-msgstr ""
-"L'e-mail a un bouton **Prendre un shift ouvert** vers sa page personnelle, "
-"où un geste lui attribue le shift. → [Les postes du personnel](postes-du-"
-"personnel.md)"
+msgstr "L'e-mail a un bouton **Prendre un poste ouvert** vers sa page personnelle, où un geste lui attribue le poste. → [Les postes du personnel](postes-du-personnel.md)"
 
 #: ../../content/planning/construire-le-planning.md:206
 msgid ""
 "First come, first served: a shift taken by someone disappears from the page "
 "of the others."
-msgstr ""
-"Premier arrivé, premier servi : un shift pris par quelqu'un disparaît de la "
-"page des autres."
+msgstr "Premier arrivé, premier servi : un poste pris par quelqu'un disparaît de la page des autres."
 
-#: ../../content/planning/construire-le-planning.md:208
-msgid ""
-"Staff without a work email are listed in a warning: they do not receive the "
-"email."
-msgstr ""
-"Le personnel sans e-mail professionnel est listé dans un avertissement : il "
-"ne reçoit pas l'e-mail."
+#: ../../content/planning/construire-le-planning.md:258
+msgid "When someone takes a shift, the planner who sent it (or created it) is notified: who took which shift, on which day and at what time."
+msgstr "Quand quelqu'un prend un poste, le planificateur qui l'a envoyé (ou créé) est notifié : qui a pris quel poste, quel jour et à quelle heure."
+
+#: ../../content/planning/construire-le-planning.md:260
+msgid "The email goes to the work email, or to the private email when the record has no work email. Staff with neither are listed in a warning: they do not receive the email."
+msgstr "L'e-mail part vers l'e-mail professionnel, ou vers l'e-mail privé quand la fiche n'a pas d'e-mail professionnel. Le personnel qui n'a ni l'un ni l'autre est listé dans un avertissement : il ne reçoit pas l'e-mail."
 
 #: ../../content/planning/construire-le-planning.md:211
 msgid "Useful filters"
 msgstr "Filtres utiles"
 
-#: ../../content/planning/construire-le-planning.md:213
-msgid ""
-"In the search bar: **My shifts**, **Open shifts**, **Draft**, **Confirmed**,"
-" **Not sent yet**, **To check**, **Upcoming**, and groupings by **Role**, "
-"**Sector**, **Staff member**, **Team**, **Status** and **Day**. The "
-"**Actions** menu of the list also offers **Confirm**, **Send the schedule**,"
-" **Send the open shifts** and **Auto plan** on the selected shifts."
-msgstr ""
-"Dans la barre de recherche : **Mes postes**, **Postes ouverts**, "
-"**Brouillon**, **Confirmé**, **Pas encore envoyé**, **À vérifier**, **À "
-"venir**, et les regroupements par **Rôle**, **Secteur**, **Membre du "
-"personnel**, **Équipe**, **Statut** et **Jour**. Le menu **Actions** de la "
-"liste propose aussi **Confirmer**, **Envoyer le planning**, **Envoyer les "
-"shifts ouverts** et **Planification auto** sur les postes sélectionnés."
+#: ../../content/planning/construire-le-planning.md:266
+msgid "In the search bar: **My shifts**, **Open shifts**, **Draft**, **Confirmed**, **Not sent yet**, **To check**, **Upcoming**, **Public holidays**, and groupings by **Role**, **Sector**, **Period**, **Staff member**, **Team**, **Status** and **Day**. The **Actions** menu of the list also offers **Confirm**, **Send the schedule**, **Send the open shifts** and **Auto plan** on the selected shifts."
+msgstr "Dans la barre de recherche : **Mes postes**, **Postes ouverts**, **Brouillon**, **Confirmé**, **Pas encore envoyé**, **À vérifier**, **À venir**, **Jours fériés**, et les regroupements par **Rôle**, **Secteur**, **Période**, **Membre du personnel**, **Équipe**, **Statut** et **Jour**. Le menu **Actions** de la liste propose aussi **Confirmer**, **Envoyer le planning**, **Envoyer les postes ouverts** et **Planification auto** sur les postes sélectionnés."
+
+#: ../../content/planning/construire-le-planning.md:272
+msgid "The **Actions** menu (gear) of the schedule chart acts on every shift of the period on screen: **Confirm the shifts (n)**, **Send the schedule (n)** (to everyone planned in the period, whether their shifts changed or not), **Send the open shifts (n)** (again, as a reminder) and **Turn into a schedule template (n)**."
+msgstr "Le menu **Actions** (roue dentée) du diagramme du planning agit sur tous les postes de la période affichée : **Confirmer les postes (n)**, **Envoyer le planning (n)** (à toutes les personnes planifiées sur la période, que leurs postes aient changé ou non), **Envoyer les postes ouverts (n)** (à nouveau, comme rappel) et **Transformer en modèle de planning (n)**."
 
 #: ../../content/planning/construire-le-planning.md:219
 msgid "Learn more"
@@ -705,6 +631,10 @@ msgstr "Pour aller plus loin"
 #: ../../content/planning/construire-le-planning.md:221
 msgid "[Configure the planning](configuration.md)"
 msgstr "[Configurer le planning](configuration.md)"
+
+#: ../../content/planning/construire-le-planning.md:281
+msgid "[Time ranges and critical periods](plages-horaires.md)"
+msgstr "[Plages horaires et plages critiques](plages-horaires.md)"
 
 #: ../../content/planning/construire-le-planning.md:222
 msgid "[Shifts for the staff](postes-du-personnel.md)"

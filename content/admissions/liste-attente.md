@@ -6,12 +6,15 @@ sectors: [mr, csj, rs]
 # The waiting list
 
 :::{rh-description}
-The waiting list in WideCare: the open admission requests, the rooms that free up on a known date, and the waiting-list rooms that hold a family's place until a bed is free.
+The waiting list in WideCare: the admission requests put in the waiting-list stage, the rooms that free up on a known date, and the waiting-list rooms that hold a family's place until a bed is free.
 :::
 
 :::{rh-faq}
 Which requests are on the waiting list?
-: Every admission request still open: not admitted, not refused or withdrawn, not given up. The **Waiting list** filter of the pipeline shows them.
+: The open admission requests in a stage ticked **Is waiting list**: the **Waiting List** stage. The **Waiting list** filter of the pipeline shows them; a request at another stage is not on the list.
+
+How do I put a request on the waiting list?
+: Click **Put on the waiting list** on the request, next to **Give up**, or drag its card to the **Waiting List** column.
 
 Can I admit someone into a room that is still occupied?
 : Yes, when the room frees up on a known date. The admission offers it with that date, and moves the stay start to the first free day.
@@ -30,11 +33,20 @@ A family asks for a place months before a bed is free. WideCare keeps those
 requests in the pipeline, shows which rooms free up and when, and lets you
 record an admission before the bed exists.
 
-## The open requests
+## The requests on the waiting list
 
-In **Admissions**, the **Waiting list** filter shows the requests still open —
-not admitted, not refused or withdrawn, not given up. Group them by **Room
-type** to see who waits for which price.
+A request joins the waiting list in the **Waiting List** stage, between **File
+Complete** and **Admitted**. **Put on the waiting list**, next to **Give up** on
+the request, moves it there; the button shows on the open requests that are not
+on the list yet. **Is waiting list** is a box of the stage's settings: another
+stage can be ticked too.
+
+In **Admissions**, the **Waiting list** filter shows the requests of that stage
+still open — not admitted, not refused or withdrawn, not given up. Group them by
+**Room type** to see who waits for which price. The other open requests, from
+the first contact to the complete file, are not on the list: the **Waiting
+list** column of the **Places available** table does not count them either —
+see [The candidate's file](dossier-candidat.md).
 
 A request leaves the waiting list on its own when the person is admitted, or
 when you click **Give up** — see [Admissions](index.md).
@@ -44,7 +56,8 @@ when you click **Give up** — see [Admissions](index.md).
 
 The insurability of the whole waiting list can be checked with the mutualities
 in one go (**Check insurability (MDA)** on the selected requests); a death
-reported by the mutuality closes the request. See [Admitting a resident in
+reported by the mutuality closes every open request of the candidate, on the
+waiting list or not. See [Admitting a resident in
 Belgium](../belgique/admission.md).
 :::
 

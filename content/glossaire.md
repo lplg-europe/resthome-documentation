@@ -108,8 +108,8 @@ See: [Notebook, documents and invoices](portail-famille/carnet-documents.md)
 ## Medicines workstation
 
 The single screen of the **Medicines** entry of the care application: the
-prescriptions, treatments, pharmacy orders, pillboxes, the round and the
-catalogue, each behind a tab or a tile.
+prescriptions, treatments, pharmacy orders and sachets, pillboxes, the round
+and the follow-up, each in its own tab.
 See: [Medicines](medicaments/index.md)
 
 ## National identification number
@@ -121,9 +121,9 @@ See: [Managing a resident](residents/gerer-un-resident.md)
 
 ## Pharmacy mandate
 
-The resident's written permission for the home to **order and receive** their
-medicines at their pharmacy. Without a mandate in force, nothing is ordered for
-them.
+The resident's written permission for a staff member to **order and receive**
+their medicines at the pharmacy, signed at admission and kept with the
+resident's documents. No order waits for it.
 See: [Pharmacy orders](medicaments/pharmacie.md)
 
 ## Pillbox

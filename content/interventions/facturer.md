@@ -27,6 +27,10 @@ Billing an intervention is a **decision of the administration**: by default, an
 intervention is only valued. When the home decides the resident pays for it,
 one click adds its cost to the resident's monthly supplements.
 
+This page bills a **Helpdesk** ticket (Enterprise edition). A task of the
+**Project** app is billed the same way: see
+[Interventions with the Project app](projet.md).
+
 ## Setting
 
 In **Helpdesk → Configuration → Helpdesk Teams**, on the room maintenance team,

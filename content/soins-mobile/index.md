@@ -14,7 +14,13 @@ How do I open the WideCare app?
 : Tap the **WideCare** tile on the home menu, or the phone icon in the top bar of the back office. On a phone, open the house's address followed by `/app`, then add it to the home screen with the browser menu.
 
 Can a person land directly in the app at sign-in?
-: Yes. Tick **Open the WideCare app at login** on the user, or in the person's own preferences: signing in then opens the app instead of the back office.
+: Yes. Tick **Open the WideCare app at login** on the user, in the person's own preferences, or in **My settings** in the app: signing in then opens the app instead of the back office.
+
+How do I record something quickly, from any screen?
+: Tap the **+** in the middle of the bottom bar and choose what to record: an observation, vital signs, a care act… When a resident's sheet is open, an observation, the vital signs or a care act are about that resident.
+
+Where are the meals, the rooms or the condition reports?
+: In **Apps**, the grid button at the top of every list: one tile per space your account may open, at any hour.
 
 Who can use the app?
 : Every member of the house's staff. Each account sees only the screens its rights open: a carer sees the cares and the round, a cook the meals, a housekeeper the rooms and the house's tasks.
@@ -45,6 +51,7 @@ evaluations
 repas
 hydratation
 chambres
+etats-des-lieux
 :::
 
 The **WideCare app** is the screen made for the phone or the tablet the staff
@@ -69,8 +76,8 @@ The app serves the whole staff. Each account sees the screens its rights open:
   use the browser menu to add it to the home screen. It then opens like any
   other app, under the house's name.
 - **Directly at sign-in** — tick **Open the WideCare app at login** on the user
-  (or in the person's own **Preferences**). The person lands in the app instead
-  of the back office.
+  (or in the person's own **Preferences**, or in **My settings** in the app).
+  The person lands in the app instead of the back office.
 
 The app uses the same sign-in and the same access rights as the back office.
 
@@ -90,12 +97,40 @@ says how many things are waiting there.
   → [Medication round](tour-medicaments.md)
 - **Residents** — the list and each resident's sheet. → [Residents](habitants.md)
 
+A service provider who records supplements — a hairdresser, for example — also
+has a **Supplements** tab: see [The Supplements app](../facturation/application-supplements.md).
+
 From a resident's sheet you write an [observation](notes.md), take the
 [vital signs](signes-vitaux.md), record [stools and urine](selles-urines.md) or
 fill in an [evaluation](evaluations.md). The cards of the shift screen open the
-[meals](repas.md), the [drinks](hydratation.md) and the [rooms](chambres.md).
+[meals](repas.md), the [drinks](hydratation.md) and the [rooms](chambres.md)
+when they have something for the hour; **Apps** opens them at any hour.
 
-## Sector, team and bell
+### The + button
+
+In the middle of the bar, the **+** opens what a shift records most often, from
+any screen. Tap it, then choose under **What do you want to record?**:
+
+- **Observation**, **Vital signs** and **Stools and urine** — about a resident;
+- **Hydration** — a glass given;
+- **Care act** and **Unplanned medication** — see [New task](nouvelle-tache.md);
+- **New task** — work for the rest of the staff;
+- **Meals** — the meal in progress;
+- **Technical intervention** — a problem for the technical team;
+- **Supplements** — a supplement given to a resident;
+- **New call** and **Note a request** — in a serviced living residence: see
+  [The serviced living residence in the app](../residences-services/app-terrain.md).
+
+Each choice appears only for the accounts that may record it; with nothing to
+offer, there is no **+**. When a resident's sheet is open, the choice is about
+that resident, except **Meals**, **Supplements**, **New call** and **Note a
+request**, which open their own screen. Otherwise, an observation, the vital
+signs and stools and urine first ask who it is about: search by **Name or
+room** and tap the resident.
+
+<!-- screenshot to add: the bottom bar with the + in the middle, and the "What do you want to record?" sheet -->
+
+## Sector, team, apps and bell
 
 The same strip sits at the top of every list:
 
@@ -105,7 +140,21 @@ The same strip sits at the top of every list:
 - **The team** — narrows the cares and the tasks to one team, or **Every
   team**. On a screen the team does not narrow (the round, the residents), the
   button is dimmed.
+- **Apps** — the grid button: every space your account may open.
 - **The bell** — what asks for your attention now.
+
+### Apps
+
+The **Apps** screen shows one tile per space your account may open, at any
+hour, even when the shift screen has no card for it: **Tasks**, **Round**,
+[Pillboxes](piluliers.md), [Meals](repas.md), [Hydration](hydratation.md),
+[Rooms](chambres.md), [États des lieux](etats-des-lieux.md),
+**Technical** for the technical team, **Supplements**, **Attendance** in a day
+care centre, [Serviced living residence](../residences-services/app-terrain.md),
+**Residents** and **My settings**. A number on a tile says how many things are
+waiting there.
+
+<!-- screenshot to add: the Apps screen on the phone, with its grid of tiles -->
 
 ### The bell
 
@@ -133,8 +182,9 @@ The lines of the lists carry no buttons. Act on them with your thumb:
 
 - **Swipe right** — the usual act: **Done**, **Taken**, **Served**, **Start**…
 - **Swipe left** — its opposite: **Not done**, **Not given**, **Refused**.
-- **Press and hold** — every choice for that line, the swipes included, in a
-  menu. This is also the way with a keyboard or a screen reader.
+- **Press and hold** — every choice for that line, the swipes included: on a
+  task, its sheet; on the other lines, a menu. This is also the way with a
+  keyboard or a screen reader.
 - **Tap** — opens the line's detail.
 
 A short reminder of the gestures shows above the list until you have used them.
@@ -142,7 +192,8 @@ A short reminder of the gestures shows above the list until you have used them.
 ## Undoing an act
 
 After an act, a message at the bottom of the screen offers **Undo** for a few
-seconds. Use it to take back a wrong swipe.
+seconds. Use it to take back a wrong swipe. Later, the sheet of a task you
+closed offers **Take back** for a quarter of an hour.
 
 ## Working without a connection
 
@@ -171,12 +222,31 @@ On the **My shift** screen, the round button with your initials opens:
 
 - **Back office** — goes back to the back office, for the roles that work at a
   desk;
-- **Night mode** / **Day mode** — a dark display for the night shift; the phone
-  remembers the choice;
-- **Refresh** — reads the shift again.
+- **My settings** — your own choices: see below;
+- **Night mode** / **Day mode** — a dark display for the night shift;
+- **Refresh** — reads the shift again;
+- **Sign out of the app** — signs you out on this phone. When acts are still
+  waiting to be sent, the app says so first: they stay on the phone and leave
+  when you sign in here again. **Sign out of the app anyway** confirms.
 
 The open screens also read themselves again every half minute: what a colleague
 ticks on another phone or at the desk appears on its own.
+
+### My settings
+
+**My settings** opens from the menu behind your initials or from its tile in
+**Apps**. Each choice takes effect at once, is kept on your account and follows
+you from one phone to the next:
+
+- **Residents display** — **Residents as a list**, one per line, or **Residents
+  as cards**, with the photo, on the **Residents** and **Supplements** screens;
+- **Day or night** — **Day mode** or **Night mode**;
+- **My sector** — the sector the lists open on, or **The whole house**;
+- **At sign-in** — **Open the WideCare app at login**: signing in opens the app
+  instead of the back office.
+
+An account limited to one job, such as a hairdresser, sees only the display and
+day or night.
 
 ## Going further
 

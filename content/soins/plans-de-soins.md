@@ -24,6 +24,12 @@ How do I give the same care morning and evening?
 
 What happens when I pick a template on a plan that already has content?
 : WideCare asks first. On a draft plan you choose **Add to the plan** (what is already there is kept and duplicates are skipped) or **Replace everything** (what was written on the draft goes; care already given or noted stays). On a plan in force, a template can only be added.
+
+How do I plan a care given only once?
+: Choose the frequency **Once**: the care is planned on its start date only, and its line reads **Completed** once it is given.
+
+Where do I see the resident's observations and the care to come?
+: On the plan's buttons: **Observations** opens them as a list or on a calendar, **Care Calendar** shows the care tasks to come, **Treatment History** the treatments that ended.
 :::
 
 A **care plan** describes the care of one resident: the **objectives** the
@@ -35,7 +41,8 @@ Care Plans**.
 
 - From the resident's form: **Create the care plan** when there is none, or
   **Care Plan** to open it.
-- From the list **Care Plans**: **New**, then pick the resident.
+- From the list **Care Plans**: **New**, then pick the resident in the **About
+  the Plan** tab.
 - From a [multidisciplinary meeting](reunion-pluridisciplinaire.md): **Create
   the care plan** on the resident's card.
 
@@ -78,34 +85,41 @@ Under **Actions**: **Cancel the plan** (refused on a plan already closed) and
 **Save as template**.
 
 ![Care plan form with its header buttons, the resident and the Objectives tab](../assets/screenshots/soins/plan-de-soins-objectifs.png)
-<!-- screenshot to update: header is now Activate / Review the plan / Confirm without change / Apply a template; tabs are Care Lines, Objectives, Pathologies, Treatments, Nutrition, Notes, Info; smart buttons on top -->
+<!-- screenshot to update: header is now Activate / Review the plan / Confirm without change / Apply a template; the title names the resident; smart buttons Care Calendar, Observations, Treatment History; tabs are Care Lines, Objectives, Pathologies, Treatments, Nutrition, Notes, About the Plan -->
 
 ## The plan form
 
-At the top, the **resident** (with their dependency category), **Start from
-template**, the **Care Coordinator** and the sector; on the right the **Start
-Date**, **End Date**, **Last Reviewed On**, **Next Review**, the review status
-(**Up to date**, **Due soon**, **Overdue**) and the share of care delivered.
-A **Review overdue** ribbon marks a plan whose review is late, and a yellow
-note warns when the resident is away.
+The title gives the plan's reference and the resident, with a link to their
+form (for example *CP-00011 - Albert Peeters*). A **Review overdue** ribbon
+marks a plan whose review is late, and a yellow note warns when the resident
+is away.
 
 Smart buttons:
 
 | Button | Opens |
 |---|---|
 | **Today's tasks** | The plan's care tasks of the day |
-| **Scheduled** | The planned care tasks |
+| **Care Calendar** | The resident's care tasks on a calendar, filtered on those to come |
+| **Observations** | The resident's observations, as a list or on a calendar |
 | **Missed care** | Care nobody answered for |
 | **Care History** | Care stopped, revised or archived |
+| **Treatment History** | The resident's treatments that ended, were stopped, revised or cancelled |
 | **Objectives** | The objectives |
 | **Reviews** | The plan's past reviews |
 | **Prescriptions** | The resident's prescriptions |
 | **To consider** / **Evidence** | What assessments and registers proposed for this plan |
 
 Tabs: **Care Lines**, **Objectives**, **Pathologies** (the resident's
-diagnoses, the same list as on their record), **Treatments** (the resident's
-running treatments, given through the medication round, not through care
-lines), **Nutrition**, **Notes** and **Info**.
+diagnoses, the same list as on their record), **Treatments** (the same block
+as on the resident's record: the resident's treatments, given through the
+medication round, not through care lines), **Nutrition**, **Notes** and
+**About the Plan**.
+
+**About the Plan** holds the **Resident** (with their dependency category),
+**Start from template**, the **Care Coordinator** and **Created By**; on the
+right the **Start Date**, **End Date**, **Last Reviewed On**, **Next Review**,
+the review status (**Up to date**, **Due soon**, **Overdue**) and the share of
+care **Delivered**.
 
 ## 1. Add a care
 
@@ -115,8 +129,8 @@ Click **Add a care** in the **Care Lines** tab.
    will read fill in.
 2. Adjust **What the carer will read**.
 3. Set the **Rhythm**:
-   - **Frequency** — Daily, Weekly, Every Two Weeks, Every Second Day, Monthly
-     or Custom;
+   - **Frequency** — Once, Daily, Weekly, Every Two Weeks, Every Second Day,
+     Monthly or Custom; **Once** plans the care on its start date only;
    - **Moments of the Day** — one or several (Morning, Noon, Afternoon,
      Evening, Night…);
    - **Hour** — for a single moment, a precise hour; left empty, the care
@@ -138,6 +152,31 @@ belongs to one moment: with several moments, each starts at its own time.
 On a plan in force, lines typed by hand in the list are planned by the nightly
 run; **Generate Tasks** plans them at once.
 
+A care whose activity is an evaluation, such as **Specific Evaluation**, names
+the **Evaluation Template** to fill in: see
+[Evaluation templates](modeles-evaluation.md).
+
+### A medicine if the reading calls for it
+
+A care line can say what to give when a reading crosses a threshold: the blood
+pressure above 16, a temperature above 38.5, a fall. Open the line's own form
+with **Care Plan Line** on one of its care tasks (**See the care tasks** at the
+end of the line), then fill in **If the reading calls for it, give**:
+
+- **If** — Systolic Blood Pressure, Diastolic Blood Pressure, Heart Rate,
+  Temperature, O2 Saturation, Blood Sugar, Weight Loss, Weight Gain or Fall;
+- the **Operator** and the **Threshold**, written as it is said (16 for
+  160 mmHg); for a weight, the kilos and **Within (Days)**;
+- the **Medicine** and its **Dose**.
+
+The medicine becomes one of the resident's **If Needed** treatments. When an
+observation records a reading that meets the condition, it shows **If needed:
+the reading calls for a medicine** with a **Give** button; in the WideCare app,
+the vital signs screen offers **Give** or **Do not give**. Nothing is given by
+itself, and the treatment's daily ceiling and interval still apply. The dose
+keeps the reading that called for it: **Doses Given**, on the observation,
+lists them.
+
 ## 2. Read the care lines
 
 Each line shows the activity, care type, department, what the carer reads,
@@ -154,6 +193,7 @@ decided from) and its **Status**:
 | **Suspended** | On hold for a few days |
 | **Revised** | Replaced by a newer version |
 | **Stopped** / **Archived** | No longer carried out |
+| **Completed** | A care given **Once**, now given |
 
 ## 3. Change, suspend or stop a care
 
@@ -185,8 +225,8 @@ A care in **Care History** can be brought back from there.
 
 ## 4. Start from a template
 
-Pick a template in **Start from template**, or click **Apply a template**. The
-dialog shows the resident, their dependency category, the template, **Care
+Pick a template in **Start from template**, in the **About the Plan** tab, or
+click **Apply a template**. The dialog shows the resident, their dependency category, the template, **Care
 starts on**, **What this template assumes** and **What will be done**.
 
 - On an **empty** plan, the template is simply applied.
@@ -248,6 +288,16 @@ once a year. The plan shows the resident's Katz category. See
 [Care in Belgium](../belgique/soins.md).
 :::
 
+## Print the day's care
+
+**Round Sheet** prints the care of a day on paper, resident by resident, room
+by room: the hour, the care, what the carer reads and a box to tick. It sits at
+the head of the care dashboard, at the top of the care task list and in **Care
+Tasks → Care Tasks → All Care → Round Sheet**. Choose the **Day**, the
+**Moments of the Day** (empty: the whole day), the **Units** and the
+**Teams**, then click **Print**. The paper is a reminder: what is given is
+still recorded in the WideCare app.
+
 ## Find a plan
 
 Filters: **My Care Plans**, **No Coordinator**, **My Sectors**, **Active**,
@@ -255,6 +305,10 @@ Filters: **My Care Plans**, **No Coordinator**, **My Sectors**, **Active**,
 **Review due soon**. Group by resident, coordinator, state, sector or
 dependency. **Care Tasks → Care Tasks → My Care → My Care Plans** lists the plans you
 coordinate.
+
+Besides the list, the kanban view shows one card per plan, like the residents'
+board: the resident with their age and dependency category, the next review,
+the coordinator, the review status and the state.
 
 ## Going further
 

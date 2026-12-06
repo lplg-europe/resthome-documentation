@@ -72,7 +72,8 @@ correct.
 ## The insurer's answer
 
 The insurer answers on paper, with an **Annexe 15** (grant) or an
-**Annexe 16** (refusal). Record its decision on the request, as for any
+**Annexe 16** (refusal); with **eAgreement Light v2**, its decision also comes
+back electronically. Record its decision on the request, as for any
 agreement. See [Following up an agreement](../ehealth/eagreement-suivi.md).
 
 - **Granted**: the request records the category granted — F, Fp, Fd or D —

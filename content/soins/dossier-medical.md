@@ -1,12 +1,12 @@
 ---
-modules: [healthcare_medical, resthome_geriatric]
+modules: [healthcare_medical, healthcare_medication, resthome_geriatric]
 sectors: [mr, csj]
 ---
 
 # The resident's medical record
 
 :::{rh-description}
-The resident's clinical record in WideCare: the Care tab (measurements, clinical status, devices, stools and urine, ICD-10 diagnoses, allergies, contacts), the Wishes tab, the care buttons and the medical record PDF.
+The resident's clinical record in WideCare: the Care tab (measurements, clinical status, devices, stools and urine, ICD-10 diagnoses, allergies, contacts), the Treatments and Wishes tabs, the buttons to the care plan and the vital signs, and the medical record PDF.
 :::
 
 :::{rh-faq}
@@ -15,6 +15,9 @@ Where is a resident's medical record in WideCare?
 
 How do I record a resident's weight?
 : Weight is read-only in the record: it comes from the vital signs. Use the **Vital Signs** button at the top of the form, or the small **+** next to the Weight field. The BMI is then calculated from height and weight.
+
+Where are a resident's observations and planned care?
+: On their care plan, opened with **Care Plan** at the top of the form: **Observations** lists them, as a list or on a calendar, and **Care Calendar** shows the care tasks to come.
 
 How do I flag a do-not-resuscitate (DNR) order?
 : In the **Wishes** tab, under **Advance Directives**, tick **DNR Order (Do Not Resuscitate)**. An orange banner appears at the top of the resident's form, a DNR badge on their card and in the list, and a **DNR** filter finds the residents concerned.
@@ -52,16 +55,12 @@ In the header:
 - **Hospital departure** (or **Return from hospital** while the resident is in
   hospital) — see [Hospital departure and return](hospitalisation.md).
 
-The smart buttons count and open:
-
-| Button | Opens |
-|---|---|
-| **Treatments** | The resident's treatments |
-| **Pharmacy's Deliveries** | The pharmacy's sachets received for the resident |
-| **Observations** | The resident's observations, as a list |
-| **History** | The same observations on a calendar |
-| **Scheduled** | The care tasks still planned |
-| **Care (2 yrs)** | What was planned, done and missed over this year and the previous one |
+The form carries no care counters: they are on the resident's care plan,
+opened with **Care Plan**. Its buttons open the **Care Calendar** (the care
+tasks to come), the **Observations** (as a list or on a calendar) and the
+**Treatment History**. The sachets the pharmacy delivers are listed on the
+**Pharmacy** tab of **Nursing Care → Medicines**, under **Sachet Deliveries**.
+See [Care plans](plans-de-soins.md) and [Medicines](../medicaments/index.md).
 
 ## The Care tab
 
@@ -169,14 +168,29 @@ concerned; **High**, **Medium** or **Low** shows a warning. See
 - **Specialist Doctors** — one or more doctors.
 - **Medical Notes** — anything important that fits nowhere else.
 
-The **Attending Physician** and the resident's pharmacist are set on the
-**Identity** tab, with the administrative record.
+The **Attending Physician**, the resident's **Pharmacy** and what to do **In
+Case of Hospitalisation** (preferred and refused hospitals, room type,
+complementary insurance) are set on the **Identity** tab, with the
+administrative record.
 
 ## The Treatments tab
 
-The resident's running treatments, the same as in the medicines workstation.
-**Add a line** opens a new treatment; a treatment is stopped, never deleted.
-See [Prescriptions and medicines](prescriptions.md).
+The resident's treatments, read like a medication schedule: the same block as
+on the care plan and on the **Treatments** tab of the medicines workstation.
+
+- The **Documented Allergies** come first, in a red banner.
+- **Add a Treatment** (for prescribers) opens the window that adds one;
+  **Print the Medication Sheet** prints what the resident takes; **All the
+  Treatments** opens the full list, to search, filter or export it.
+- Three tabs sort the lines: **Regular** (outside the pharmacy's sachets, then
+  in them), **If Needed** and **Paused**, with a column per moment of the day.
+
+A line opens in the treatment's own window, with its gestures at the top:
+**Stop**, **Suspend**, **Resume**, **Doses**, **Prescription**… A treatment is
+stopped, never deleted: **Entered by Mistake** is only offered while no dose of
+it was recorded. Ended and stopped treatments are on the care plan, under
+**Treatment History**. See [Treatments](../medicaments/traitements.md) and
+[Prescriptions and medicines](prescriptions.md).
 
 ## The Wishes tab
 
@@ -184,11 +198,9 @@ What the resident wants for a hospitalisation and for the end of life:
 
 - **Advance Directives** — **Has Advance Directive** (with its content) and
   **DNR Order (Do Not Resuscitate)**.
-- **Special Attentions** — **Active Restraint**, **Ongoing Care Plan**,
-  **Critical Allergy** and **End-of-life Wishes Documented**: flags taken from
-  the record.
-- **In Case of Hospitalisation** — preferred and refused hospitals, room type,
-  complementary insurance.
+- **Special Attentions** — **Active Restraint**, **Ongoing Care Plan** (or
+  **Care Plan to Activate** while it is a draft), **Critical Allergy** and
+  **End-of-life Wishes Documented**: flags taken from the record.
 - **End-of-life Wishes** — funeral preference, will, burial concession,
   funeral contract, funeral home, notary.
 - **Palliative** — palliative status, its start date, and whether the
@@ -216,7 +228,8 @@ As soon as **DNR Order (Do Not Resuscitate)** is ticked:
 ## Badges on the resident's card
 
 On the residents' kanban, care staff also see: **Restraint**, **Critical
-allergy**, **Advance directives**, **No care plan** and **Undernutrition**.
+allergy**, **Advance directives**, **No care plan** (or **Care plan to
+activate** while the plan is a draft) and **Undernutrition**.
 
 ## The Documents tab
 
@@ -234,6 +247,8 @@ The care tiles of the **Documents** tab:
 
 - The medical record is the **Care** tab, with **Treatments**, **Wishes** and
   **Documents**; it is reserved for care staff and logged.
+- The care calendar, the observations and the treatment history are read on
+  the **care plan**.
 - The **weight** comes from the vital signs; the **BMI** is calculated.
 - **ICD-10** diagnoses and allergies carry a severity specific to the
   resident; drug allergens protect prescribing.
