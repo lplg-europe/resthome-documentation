@@ -20,6 +20,10 @@ Usage, from a script run with the docs venv (Playwright lives there only):
                      title={"fr": "...", "nl": "...", "en": "..."},
                      notes=[Note(fr=("Titre", "Une phrase."), nl=(...), en=(...))])
 
+Phone screens (the WideCare app, `/app`): `Studio(..., phone=True)` opens a
+440 px wide touch viewport at DPR 3; a narrow shot puts its notes in a column
+beside the screen instead of under it.
+
 The session id comes from a session minted server side (admin of a local test
 base): no password is ever typed. The scene function is called once per
 language, after the user's language has been switched; it navigates, prepares
@@ -67,11 +71,14 @@ class Shot:
 
 
 class Studio:
-    def __init__(self, base, sid, out_dir, width=1680, height=1050, langs=("fr", "nl", "en"), uid=2):
+    def __init__(self, base, sid, out_dir, width=1680, height=1050, langs=("fr", "nl", "en"), uid=2,
+                 phone=False):
         self.base = base.rstrip("/")
         self.sid = sid
         self.out = Path(out_dir)
-        self.size = (width, height)
+        self.phone = phone
+        self.size = (440, 956) if phone else (width, height)
+        self.dpr = 3 if phone else 2
         self.langs = langs
         self.uid = uid   # the user the session belongs to: its language is switched
         self.errors = []
@@ -82,9 +89,14 @@ class Studio:
         self._pw = sync_playwright().start()
         self.browser = self._pw.chromium.launch()
         host = self.base.split("//", 1)[1].split(":")[0].split("/")[0]
+        extra = {}
+        if self.phone:
+            extra = {"is_mobile": True, "has_touch": True, "user_agent": (
+                "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36")}
         self.ctx = self.browser.new_context(
             viewport={"width": self.size[0], "height": self.size[1]},
-            device_scale_factor=2)
+            device_scale_factor=self.dpr, **extra)
         self.ctx.add_cookies([{"name": "session_id", "value": self.sid,
                                "domain": host, "path": "/"}])
         self.page = self.ctx.new_page()
@@ -181,10 +193,16 @@ class Studio:
                          f'<div><div class="ct">{t}</div><div class="cx">{txt}</div></div></div>')
         cols = min(3, max(1, len(notes)))
         w = shot.width
+        # A narrow screen (a phone) keeps its notes in a column at its side.
+        side = w < 700 and bool(cards)
+        notes_w = 420
+        wrap_w = w + 64 + (notes_w + 32 if side else 0)
         html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
         * {{ box-sizing: border-box; }}
         body {{ margin:0; background:{PAGE_BG}; font-family:"Segoe UI", system-ui, sans-serif; }}
-        .wrap {{ width:{w + 64}px; padding:28px 32px 32px; }}
+        .wrap {{ width:{wrap_w}px; padding:28px 32px 32px; }}
+        .body {{ display:{'flex' if side else 'block'}; gap:32px; align-items:flex-start; }}
+        .body .notes {{ {'width:%dpx; margin-top:0; grid-template-columns:1fr;' % notes_w if side else ''} }}
         .head {{ display:flex; align-items:center; gap:18px; margin-bottom:22px; }}
         .step {{ background:#FDF0C4; border:1.5px solid #FBBC05; color:{INK}; border-radius:999px;
                  padding:5px 16px; font-weight:600; font-size:22px; white-space:nowrap; }}
@@ -205,10 +223,10 @@ class Studio:
         .cx {{ color:{GREY}; font-size:16.5px; line-height:1.45; }}
         </style></head><body><div class="wrap">
         <div class="head"><div class="step">{STEP_WORD[lang]} {step}</div><div class="title">{title[lang]}</div></div>
-        <div class="screen"><img src="data:image/png;base64,{img64}">
+        <div class="body"><div class="screen"><img src="data:image/png;base64,{img64}">
         <svg width="{w}" height="{shot.height}">{''.join(svg)}</svg>{''.join(badges)}</div>
         {'<div class="notes">' + ''.join(cards) + '</div>' if cards else ''}
-        </div></body></html>"""
+        </div></div></body></html>"""
         c = self.composer
         c.set_content(html)
         c.wait_for_timeout(150)
