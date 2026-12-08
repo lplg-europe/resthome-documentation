@@ -114,12 +114,12 @@ The schedule plans **staff members** (employees). On each staff record:
   schedule of the contract asks for) and, with the Attendances app,
   **Performed**. Then come the **Contract hours per week**, **Part time** and
   the **Hours balance** with the date it is counted from.
-- **Payroll/Planning** tab, **Scheduling preferences** — the person's
+- **Payroll/Planning** tab, **Scheduling preferences** — **Preferred Shift**,
+  **Personal weekly maximum** (the most hours this person may be planned in one
+  week; 00:00 = the contract plus the weekly flexibility for a full time), **Can
+  Work Night Shifts** (a night: a shift with three hours, or half of its hours,
+  between 22:00 and 06:00), **Can Work Weekends**, then the person's
   preferences (see below).
-- **Nursing Home** tab, **Scheduling** — **Preferred Shift**, **Personal weekly
-  maximum** (the most hours this person may be planned in one week; empty = the
-  contract plus the weekly flexibility for a full time), **Can Work Night
-  Shifts**, **Can Work Weekends**.
 - **Nursing Home** tab, **Sectors** — the **Assigned Sectors**: the automatic
   planning prefers a person in the sector they are assigned to.
 
