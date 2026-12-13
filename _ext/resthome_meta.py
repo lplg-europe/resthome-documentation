@@ -26,6 +26,11 @@ class rh_hidden(nodes.General, nodes.Element):
     """Conteneur présent dans le doctree (donc extrait par gettext) mais non rendu."""
 
 
+# The site's one WideCare entity (website 1's « wc-org-ld » block, 13/12/2026):
+# every page of the documentation points at it instead of describing LPLG.
+WIDECARE_ORG = "https://widecare.eu/#organization"
+WIDECARE_LOGO = "https://widecare.eu/web/image/website/1/logo"
+
 def visit_rh_hidden(self, node):
     raise nodes.SkipNode
 
@@ -177,16 +182,17 @@ def html_page_context(app, pagename, templatename, context, doctree):
         "@context": "https://schema.org", "@type": "TechArticle",
         "headline": title, "description": desc, "url": page_url,
         "inLanguage": lang_tag,
-        "author": {"@type": "Organization", "name": "LPLG", "url": "https://www.lplg.eu/"},
-        "isPartOf": {"@type": "WebSite", "name": "WideCare", "url": base},
+        "author": {"@type": "Organization", "@id": WIDECARE_ORG, "name": "WideCare",
+                   "url": "https://widecare.eu/", "logo": WIDECARE_LOGO},
+        "isPartOf": {"@type": "WebSite", "@id": "https://widecare.eu/#website",
+                     "name": "WideCare", "url": "https://widecare.eu/"},
         "about": {"@type": "SoftwareApplication", "name": "WideCare",
-                  "applicationCategory": "BusinessApplication",
+                  "applicationCategory": "HealthApplication",
                   "applicationSubCategory":
                       "Logiciel de gestion pour maisons de repos et de soins",
                   "operatingSystem": "Web"},
-        "publisher": {"@type": "Organization", "name": "LPLG",
-                      "url": "https://www.lplg.eu/",
-                      "logo": base + "assets/logo.svg"},
+        "publisher": {"@type": "Organization", "@id": WIDECARE_ORG, "name": "WideCare",
+                   "url": "https://widecare.eu/", "logo": WIDECARE_LOGO},
     }))
 
     # BreadcrumbList (Accueil → section → page)
@@ -233,7 +239,7 @@ def html_page_context(app, pagename, templatename, context, doctree):
         out.append(_ld({
             "@context": "https://schema.org", "@type": "SoftwareApplication",
             "name": "WideCare",
-            "applicationCategory": "BusinessApplication",
+            "applicationCategory": "HealthApplication",
             "applicationSubCategory":
                 "Logiciel de gestion pour maisons de repos et de soins",
             "operatingSystem": "Web", "url": "https://widecare.eu/",
@@ -246,16 +252,8 @@ def html_page_context(app, pagename, templatename, context, doctree):
                 "Dossier de soins et prescriptions",
                 "Gestion des repas et régimes"],
             "offers": {"@type": "Offer", "category": "SaaS"},
-            "publisher": {"@type": "Organization", "name": "LPLG",
-                          "url": "https://www.lplg.eu/",
-                          "logo": base + "assets/logo.svg",
-                          "sameAs": [
-                              "https://widecare.eu/",
-                              "https://www.linkedin.com/company/lplg-europe/",
-                              "https://x.com/LPLGEurope",
-                              "https://www.facebook.com/profile.php?id=61583440537827",
-                              "https://www.instagram.com/lplg.official/",
-                              "https://github.com/lplg-europe"]},
+            "publisher": {"@type": "Organization", "@id": WIDECARE_ORG, "name": "WideCare",
+                          "url": "https://widecare.eu/", "logo": WIDECARE_LOGO},
         }))
 
     context["metatags"] = (context.get("metatags") or "") + "\n".join(out)
