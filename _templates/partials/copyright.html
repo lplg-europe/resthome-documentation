@@ -2,6 +2,8 @@
     dans la langue de la page (build_docs.py passe -D language=fr|nl|en).
     Remplace le « © Copyright … » du thème (le © dit déjà « copyright »). -#}
 {%- set legal_url = "https://www.lplg.eu/mentions-legales" %}
+{#- Bande de liens vers widecare.eu : sa propre ligne, au-dessus des mentions. -#}
+{% include "partials/cta.html" %}
 <div class="md-copyright">
   {% if show_copyright %}
     <div class="md-footer-copyright__highlight">
