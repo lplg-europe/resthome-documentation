@@ -46,19 +46,15 @@ check:
 gettext:
 	$(PY) build_docs.py --gettext
 
-# L'index que l'assistant de `widecare_ai` interroge dans Odoo. Le site doit
-# etre construit AVANT : l'index est decoupe dans le HTML publie, traductions
-# comprises. La copie vers le module est faite ici, pas par le script : un
-# script de construction n'ecrit pas dans un autre depot sans qu'on le demande.
-AI_MODULE ?= ../resthome/resthome-odoo/widecare_ai/data/doc-index
+# L'index que l'assistant WideCare AI (module `ai`) interroge dans Odoo. Le
+# site doit etre construit AVANT : l'index est decoupe dans le HTML publie,
+# traductions comprises. A relancer apres chaque publication : sans cela
+# l'assistant repond avec une documentation perimee. La copie vers le module
+# est demandee ici (--copy-to) ; sans cette option le script n'ecrit que dans
+# _publish/doc-index/.
+AI_MODULE ?= ../widecare-odoo/widecare/addons/ai/data/doc-index
 ai-index:
-	$(PY) docs-ops/gen_doc_index.py
-	@if [ -d "$(AI_MODULE)" ]; then \
-		cp _publish/doc-index/*.json "$(AI_MODULE)/" ; \
-		echo "Index copie dans $(AI_MODULE) — deployer avec : make update module=widecare_ai db=<base>" ; \
-	else \
-		echo "Module widecare_ai introuvable ($(AI_MODULE)) : index laisse dans _publish/doc-index/" ; \
-	fi
+	$(PY) docs-ops/gen_doc_index.py --copy-to "$(AI_MODULE)"
 
 pdf:
 	$(PY) build_pdf.py fr

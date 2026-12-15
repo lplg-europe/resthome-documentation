@@ -1,4 +1,60 @@
 {
+ "ai": {
+  "application": true,
+  "countries": [],
+  "name": "IA",
+  "suite": "platform"
+ },
+ "ai_healthcare_accommodation": {
+  "application": false,
+  "countries": [],
+  "name": "AI - Admission requests",
+  "suite": "platform"
+ },
+ "ai_healthcare_accommodation_billing": {
+  "application": false,
+  "countries": [],
+  "name": "AI - Accommodation billing",
+  "suite": "platform"
+ },
+ "ai_healthcare_base": {
+  "application": false,
+  "countries": [],
+  "name": "AI - Residents and their documents",
+  "suite": "platform"
+ },
+ "ai_l10n_health_be_eagreement_light": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "AI - eAgreement Light",
+  "suite": "platform"
+ },
+ "ai_l10n_health_be_efact": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "AI - eFact",
+  "suite": "platform"
+ },
+ "ai_l10n_health_be_perdiem_billing": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "AI - Katz scale",
+  "suite": "platform"
+ },
+ "ai_l10n_health_be_perdiem_ehealth": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "AI - Per-diem eHealth",
+  "suite": "platform"
+ },
  "gp_practice": {
   "application": true,
   "countries": [],
@@ -203,16 +259,34 @@
   "name": "Healthcare - Planning (Gantt Enterprise)",
   "suite": "platform"
  },
+ "healthcare_planning_holidays": {
+  "application": false,
+  "countries": [],
+  "name": "Healthcare - Planning (Time Off)",
+  "suite": "platform"
+ },
  "healthcare_planning_work_entry": {
   "application": false,
   "countries": [],
   "name": "Healthcare - Planning (Work entries)",
   "suite": "platform"
  },
+ "healthcare_planning_work_entry_premium": {
+  "application": false,
+  "countries": [],
+  "name": "Healthcare - Planning (Premium hours)",
+  "suite": "platform"
+ },
  "healthcare_quality": {
   "application": false,
   "countries": [],
   "name": "Healthcare - Quality Registers",
+  "suite": "platform"
+ },
+ "healthcare_sign": {
+  "application": true,
+  "countries": [],
+  "name": "Signature",
   "suite": "platform"
  },
  "healthcare_split_billing": {
@@ -231,6 +305,12 @@
   "application": false,
   "countries": [],
   "name": "Healthcare - Work Entries (Attendances)",
+  "suite": "platform"
+ },
+ "healthcare_work_entry_premium": {
+  "application": false,
+  "countries": [],
+  "name": "Healthcare - Work Entries (Premium Hours)",
   "suite": "platform"
  },
  "l10n_health_be": {
@@ -385,6 +465,14 @@
   "name": "Belgium - MDA (insurability)",
   "suite": "platform"
  },
+ "l10n_health_be_medical_adviser": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "Belgium - Medical Adviser Agreements",
+  "suite": "platform"
+ },
  "l10n_health_be_medication": {
   "application": false,
   "countries": [
@@ -425,6 +513,14 @@
   "name": "Belgium - Per-diem eHealth",
   "suite": "platform"
  },
+ "l10n_health_be_planning": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "Healthcare - Planning (Belgium)",
+  "suite": "platform"
+ },
  "l10n_health_be_pmi": {
   "application": false,
   "countries": [
@@ -447,6 +543,14 @@
    "be"
   ],
   "name": "Belgium - SAM medicines",
+  "suite": "platform"
+ },
+ "l10n_health_be_sdworx": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "Belgium - Work entries export to SD Worx",
   "suite": "platform"
  },
  "l10n_health_be_serviced_living": {
@@ -479,6 +583,14 @@
    "be"
   ],
   "name": "Belgium - Therapeutic Link (TherLink)",
+  "suite": "platform"
+ },
+ "l10n_health_be_work_entry_premium": {
+  "application": false,
+  "countries": [
+   "be"
+  ],
+  "name": "Belgium - Work Entries (Premium Hours)",
   "suite": "platform"
  },
  "l10n_health_fr": {
@@ -653,6 +765,12 @@
   "name": "Belgium - Geriatric Care (Katz)",
   "suite": "nursing homes"
  },
+ "resthome_geriatric_evaluation_template": {
+  "application": false,
+  "countries": [],
+  "name": "Geriatric Care - Evaluations on the Support Plan",
+  "suite": "nursing homes"
+ },
  "resthome_geriatric_mda": {
   "application": false,
   "countries": [
@@ -816,11 +934,5 @@
   "countries": [],
   "name": "Serviced Living - Field App",
   "suite": "nursing homes"
- },
- "widecare_ai": {
-  "application": true,
-  "countries": [],
-  "name": "WideCare - AI assistant",
-  "suite": "platform"
  }
 }

@@ -1,5 +1,5 @@
 ---
-modules: [widecare_ai]
+modules: [ai]
 sectors: [mr, csj, rs, gp]
 ---
 

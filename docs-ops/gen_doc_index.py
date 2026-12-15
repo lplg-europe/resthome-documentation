@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère l'index documentaire que l'assistant de `widecare_ai` interroge.
+"""Génère l'index documentaire que l'assistant WideCare AI (module `ai`) interroge.
 
 Un enregistrement par SECTION (titre de niveau 2), pas par page : c'est l'unité
 qui a un sens tout seul, et c'est aussi la seule qui donne une URL citable —
@@ -13,16 +13,20 @@ aucune liste à tenir à jour ici — celle de l’ancien gen-llms-full.py avait
 sections de retard.
 
 Sortie : _publish/doc-index/<lang>.json, repris par le module Odoo.
-Appelé par build_docs.py, ou à la main :
+Rien ne l'appelle tout seul : à lancer après chaque publication, par
+`make ai-index` (qui recopie aussi l'index dans le module), ou à la main :
     .venv/Scripts/python.exe docs-ops/gen_doc_index.py
+    .venv/Scripts/python.exe docs-ops/gen_doc_index.py --copy-to <dossier du module>
 """
+import argparse
 import json
 import re
+import shutil
 import sys
 from pathlib import Path
 from urllib.parse import urljoin
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 from markdownify import markdownify
 
 REPO = Path(__file__).resolve().parent.parent
@@ -45,10 +49,44 @@ NAVIGATION_ANCHORS = {
 
 
 def _clean(article) -> None:
-    """Retire le bruit : ancres ¶, boutons, gabarits, scripts."""
+    """Retire le bruit : ancres ¶, boutons, gabarits, scripts, commentaires."""
     for sel in ("a.headerlink", ".md-content__button", "template", "script", "style"):
         for el in article.select(sel):
             el.decompose()
+    # Les notes d'auteur (« screenshot to add: … ») sont des commentaires HTML :
+    # invisibles sur le site, elles entraient telles quelles dans le texte lu
+    # par l'assistant, en anglais dans les trois langues.
+    for comment in article.find_all(string=lambda text: isinstance(text, Comment)):
+        comment.extract()
+
+
+FRONT_MATTER = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
+FRONT_LIST = r"^%s:\s*\[(.*?)\]\s*$"
+
+
+def _front_matter(slug: str) -> dict:
+    """`modules` et `sectors` de la page source : ce que l'écran demande.
+
+    L'assistant ne propose pas à une maison la page d'une application qu'elle
+    n'a pas : il lui faut savoir quels modules portent l'écran décrit.
+    """
+    content = REPO / "content"
+    for path in (content / f"{slug}.md", content / slug / "index.md"):
+        if slug and path.is_file():
+            break
+    else:
+        path = content / "index.md"
+        if slug or not path.is_file():
+            return {}
+    found = FRONT_MATTER.match(path.read_text(encoding="utf-8"))
+    if not found:
+        return {}
+    out = {}
+    for key in ("modules", "sectors"):
+        values = re.search(FRONT_LIST % key, found[1], re.M)
+        if values:
+            out[key] = [v.strip().strip("'\"") for v in values[1].split(",") if v.strip()]
+    return out
 
 
 LINK = re.compile(r"(\]\()([^)\s]+)(\))")
@@ -115,15 +153,18 @@ def _sections(html: str, url: str):
     return title, out
 
 
-def build(site: Path, lang: str, subdir: str) -> list[dict]:
+def build(site: Path, lang: str, subdir: str, version: str = "") -> list[dict]:
     root = site / subdir if subdir else site
-    base = BASE + (f"{subdir}/" if subdir else "")
+    # L'adresse porte la version : sans elle, le lien passe par une page
+    # d'aiguillage qui perd l'ancre, et « Source » ouvrait le haut de la page.
+    base = BASE + (f"{version}/" if version else "") + (f"{subdir}/" if subdir else "")
     records = []
     for slug, path in _pages(root):
         url = base + (f"{slug}/" if slug else "")
         title, sections = _sections(path.read_text(encoding="utf-8"), url)
         if not sections:
             continue
+        front = _front_matter(slug)
         for section in sections:
             if section["url"].partition("#")[2] in NAVIGATION_ANCHORS:
                 continue
@@ -138,12 +179,19 @@ def build(site: Path, lang: str, subdir: str) -> list[dict]:
                 "heading": section["heading"],
                 "url": section["url"],
                 "text": section["text"],
+                "modules": front.get("modules", []),
+                "sectors": front.get("sectors", []),
             })
     return records
 
 
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument(
+        "--copy-to", metavar="DOSSIER",
+        help="recopie aussi l'index dans ce dossier (data/doc-index du module ai)")
+    args = parser.parse_args()
     ns = {"__file__": str(REPO / "conf.py")}
     exec(compile((REPO / "conf.py").read_text(encoding="utf-8"), "conf.py", "exec"), ns)
     site = REPO / "site" / ns["rh_version"]
@@ -153,17 +201,30 @@ def main() -> None:
     out_dir = REPO / "_publish" / "doc-index"
     out_dir.mkdir(parents=True, exist_ok=True)
     for lang, subdir in LANGS.items():
-        records = build(site, lang, subdir)
+        records = build(site, lang, subdir, ns["rh_version"])
         out = out_dir / f"{lang}.json"
         out.write_text(
             json.dumps(records, ensure_ascii=False, indent=1),
             encoding="utf-8",
         )
         chars = sum(len(r["text"]) for r in records)
+        pages = len({r["id"].partition("#")[0] for r in records})
         print(
-            f"{lang} : {len(records)} sections, {chars} caracteres, "
+            f"{lang} : {len(records)} sections, {pages} pages, {chars} caracteres, "
             f"{out.stat().st_size // 1024} Ko -> {out.relative_to(REPO)}"
         )
+
+    # Un script de construction n'écrit dans un autre dépôt que si on le lui
+    # demande : c'est l'objet de --copy-to.
+    if args.copy_to:
+        target = Path(args.copy_to)
+        if not target.is_dir():
+            raise SystemExit(
+                f"Dossier du module introuvable ({target}) : index laisse dans "
+                f"{out_dir.relative_to(REPO)}")
+        for lang in LANGS:
+            shutil.copyfile(out_dir / f"{lang}.json", target / f"{lang}.json")
+        print(f"Index copie dans {target} - mettre a jour le module ai sur la base (-u ai)")
 
 
 if __name__ == "__main__":
