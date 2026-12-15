@@ -22,6 +22,7 @@ catalogue
 /belgique/medicaments-regles
 /belgique/medicaments-lien-pharmacie
 /belgique/medicaments-ehealthbox
+/belgique/accords-medecin-conseil
 /belgique/medicaments-facturation
 :::
 

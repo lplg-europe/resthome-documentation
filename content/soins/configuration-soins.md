@@ -109,11 +109,11 @@ is described under [Care plans](plans-de-soins.md).
 the house's own evaluation tools — sections, questions, a score — filled in for
 a resident like a scale. See [Evaluation templates](modeles-evaluation.md).
 
-## Recurring meetings and life project methods
+## Recurring meetings and PSP observation methods
 
 - **Recurring Meetings** — see
   [Multidisciplinary meetings](reunion-pluridisciplinaire.md).
-- **Life Project Methods** — see [The life project](projet-de-vie.md).
+- **PSP Observation Methods** — see [The personalised support plan (PSP)](projet-de-vie.md).
 
 ## Going further
 

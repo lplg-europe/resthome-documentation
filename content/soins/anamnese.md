@@ -106,7 +106,7 @@ this conversation took place.
 :::
 
 The resident's life story, habits, likes and projects are written in the
-[life project](projet-de-vie.md), not in the anamnesis.
+[personalised support plan (PSP)](projet-de-vie.md), not in the anamnesis.
 
 ## 5. Notes and clinical context
 
@@ -153,6 +153,6 @@ groups by resident, discipline or state.
 
 ## Further reading
 
-- [The life project](projet-de-vie.md)
+- [The personalised support plan (PSP)](projet-de-vie.md)
 - [The resident's medical record](dossier-medical.md)
 - [Care plans](plans-de-soins.md)

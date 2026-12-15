@@ -118,8 +118,8 @@ The schedule plans **staff members** (employees). On each staff record:
   **Personal weekly maximum** (the most hours this person may be planned in one
   week; 00:00 = the contract plus the weekly flexibility for a full time), **Can
   Work Night Shifts** (a night: a shift with three hours, or half of its hours,
-  between 22:00 and 06:00), **Can Work Weekends**, then the person's
-  preferences (see below).
+  between 22:00 and 06:00), **Can Work Weekends**, **Can Work Split Shifts**
+  (see below), then the person's preferences.
 - **Nursing Home** tab, **Sectors** — the **Assigned Sectors**: the automatic
   planning prefers a person in the sector they are assigned to.
 
@@ -154,6 +154,22 @@ everyone in **Planning → Staff preferences**, grouped by staff member.
 A hard **Available** preference restricts that day to the shifts that start
 within its hours. A hard unavailability shows in red in the list, an
 availability in green.
+
+## Split shifts
+
+A **split shift** is two shifts the same working day with a break between them —
+07:00 to 11:00, then 16:00 to 20:00. Nobody gets one unless their record allows
+it: tick **Can Work Split Shifts** on the staff record (**Payroll/Planning** tab,
+**Scheduling preferences**). The box is unticked by default.
+
+- The automatic planning gives a split shift only to a person whose box is
+  ticked; for the others, it leaves the shift open and says why: **does not
+  work split shifts**.
+- Two pieces of one shift cut by a leave — two hours at the doctor — are not a
+  split shift. Neither are two shifts that follow each other without a break,
+  nor a night.
+- The box shows on the person's card in the schedule chart: **Can work split
+  shifts:** yes or no.
 
 ## Critical periods
 

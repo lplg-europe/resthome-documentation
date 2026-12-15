@@ -3,7 +3,7 @@ modules: [resthome_helpdesk]
 sectors: [mr]
 ---
 
-# Billing an intervention
+# Billing a Helpdesk intervention (Enterprise)
 
 :::{rh-description}
 Billing the cost of a technical intervention to the resident in WideCare: the Bill the intervention button, the line added to the supplement envelope, and the price kept up to date.
@@ -21,6 +21,12 @@ What if the cost changes after billing?
 
 Can an intervention be billed twice?
 : No. Once billed, the button disappears and a **Billed** button opens the envelope it was billed on.
+:::
+
+:::{note}
+This page is for the **Helpdesk** app, which only exists in the Enterprise
+edition of Odoo. In the Community edition, interventions are tasks of the
+**Project** app: see [Interventions with the Project app](projet.md).
 :::
 
 Billing an intervention is a **decision of the administration**: by default, an

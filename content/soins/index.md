@@ -25,6 +25,7 @@ evaluations-a-valider
 modeles-evaluation
 reunion-pluridisciplinaire
 registres
+activites-de-groupe
 hospitalisation
 prescriptions
 configuration-soins
@@ -61,7 +62,7 @@ the [WideCare app](../soins-mobile/index.md).
 
 - **Dashboard** — the care board, see [The care dashboard](tableau-de-bord.md).
 - **Residents** — **All Residents**, **Absences** (when billing is installed)
-  and **Life Projects**.
+  and **Personalised Support Plans (PSP)**.
 - **Care** — the clinical menu, in three sections:
   - **Observations** — **Observations**, **Attention Required**,
     **Observations to read**, **Stools and Urine** and **Stool and Urine
@@ -102,7 +103,7 @@ See [Care tasks](taches-de-soins.md).
 
 ## How the pieces fit together
 
-1. The **anamnesis** and the **life project** describe who the resident is
+1. The **anamnesis** and the **personalised support plan (PSP)** describe who the resident is
    and what they want.
 2. The **care plan** turns this into **objectives** and **care lines**, each
    with its rhythm.

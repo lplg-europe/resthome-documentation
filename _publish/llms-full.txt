@@ -2519,7 +2519,7 @@ Source : https://widecare.eu/documentation/2026/belgique/centre-de-jour/accord/
 
 Un centre de jour n’est payé de son forfait que pour un usager pour lequel la mutuelle a donné son accord. L’accord se demande par une demande propre, **csj-in**, et son **Annexe 14** ; la fin de prise en charge se déclare par un **csj-out**. Les deux suivent les mêmes étapes que les demandes de la maison de repos : voir [Accords (eAgreement)](https://widecare.eu/documentation/2026/belgique/ehealth/eagreement/).
 
-Les demandes sont listées sous **eHealth → eAgreement → eAgreement Light**, avec les filtres **Centre de soins de jour — admission**, **Centre de soins de jour — fin de prise en charge** et **Centre de soins de jour — prolongation à faire**.
+Les demandes sont listées sous **eHealth → eAgreement Light → eAgreement Light**, avec les filtres **Centre de soins de jour — admission**, **Centre de soins de jour — fin de prise en charge** et **Centre de soins de jour — prolongation à faire**.
 
 ## Prérequis
 
@@ -2886,7 +2886,7 @@ Source : https://widecare.eu/documentation/2026/belgique/centre-de-jour/norme-pe
 
 Un centre de jour ne reçoit son forfait en entier que s’il emploie la **norme de personnel**. Une fois par an, le contrôle compare le personnel réellement présent à ce que la norme demande pour le nombre d’usagers, et donne le verdict pour **toute l’année de facturation**, du 1er janvier au 31 décembre.
 
-Le contrôle se trouve sous **Forfait → Norme de personnel CSJ** — ou sous **Facturation → Norme de personnel CSJ** quand l’application Forfait n’est pas installée. Il est réservé aux responsables.
+Le contrôle se trouve sous **Forfait → Norme de personnel CSJ**. Quand l’application Forfait n’est pas installée, il est dans l’application de facturation : **Facturation CSJ → Norme de personnel CSJ**, ou **Facturation MR/MRS/CSJ → Norme de personnel CSJ** dans une maison de repos qui gère aussi un centre de jour. Il est réservé aux responsables.
 
 ## 1. Ouvrir le contrôle
 
@@ -4515,7 +4515,7 @@ Le bouton **DMG** de la fiche ouvre les questions posées au registre DMG pour c
 
 Source : https://widecare.eu/documentation/2026/belgique/medecins/assurabilite/
 
-# Assurabilité (MDA)
+# Assurabilité des patients (MDA)
 
 La **vérification d’assurabilité** (MyCareNet *Member Data*, MDA) demande à la mutualité du patient s’il est couvert le jour de la consultation, et avec quel statut.
 
@@ -4767,7 +4767,7 @@ Les deux apps sont réservées au personnel soignant. En déplacement, le même 
 ## Les menus de Soins
 
 - **Tableau de bord** — le tableau de bord des soins, voir [Le tableau de bord Soins](https://widecare.eu/documentation/2026/soins/tableau-de-bord/).
-- **Habitants** — **Tous les habitants**, **Absences** (quand la facturation est installée) et **Projets de vie**.
+- **Habitants** — **Tous les habitants**, **Absences** (quand la facturation est installée) et **Plans d’accompagnement personnalisés (PAP)**.
 - **Soins** — le menu clinique, en trois sections :
 
   - **Observations** — **Observations**, **Attention requise**, **Observations à lire**, **Selles et urines** et **Observations des selles et des urines** ;
@@ -4795,7 +4795,7 @@ Voir [Tâches de soins](https://widecare.eu/documentation/2026/soins/taches-de-s
 
 ## Comment les pièces s’assemblent
 
-1. L’**anamnèse** et le **projet de vie** décrivent qui est l’habitant et ce qu’il souhaite.
+1. L’**anamnèse** et le **plan d’accompagnement personnalisé (PAP)** décrivent qui est l’habitant et ce qu’il souhaite.
 2. Le **plan de soins** traduit cela en **objectifs** et en **lignes de soins**, chacune avec son rythme.
 3. Chaque nuit, les lignes de soins deviennent des **tâches de soins** pour les jours suivants ; le poste enregistre chacune comme faite, non faite ou reportée.
 4. Les **observations**, les **évaluations** et les **registres** consignent ce qui se passe ; ils alimentent la **réunion pluridisciplinaire**, qui relit le plan et l’ajuste.
@@ -5104,7 +5104,7 @@ Recueillies une fois, respectées partout
 
 Un ordre DNR ou une directive anticipée saisi ici apparaît sur la fiche de l’habitant, où l’équipe soignante le voit. Recueillez ces volontés avec l’habitant, et avec son représentant le cas échéant : les deux cases d’accord consignent que cette conversation a eu lieu.
 
-L’histoire de vie, les habitudes, les goûts et les projets de l’habitant s’écrivent dans le [projet de vie](https://widecare.eu/documentation/2026/soins/projet-de-vie/), pas dans l’anamnèse.
+L’histoire de vie, les habitudes, les goûts et les projets de l’habitant s’écrivent dans le [plan d’accompagnement personnalisé (PAP)](https://widecare.eu/documentation/2026/soins/projet-de-vie/), pas dans l’anamnèse.
 
 ## 5. Notes et contexte clinique
 
@@ -5141,7 +5141,7 @@ La liste filtre par état (**Brouillon**, **Terminée**) et par discipline, et r
 
 ## Pour aller plus loin
 
-- [Le projet de vie](https://widecare.eu/documentation/2026/soins/projet-de-vie/)
+- [Le plan d’accompagnement personnalisé (PAP)](https://widecare.eu/documentation/2026/soins/projet-de-vie/)
 - [Le dossier médical de l’habitant](https://widecare.eu/documentation/2026/soins/dossier-medical/)
 - [Plans de soins](https://widecare.eu/documentation/2026/soins/plans-de-soins/)
 
@@ -5150,20 +5150,20 @@ La liste filtre par état (**Brouillon**, **Terminée**) et par discipline, et r
 
 Source : https://widecare.eu/documentation/2026/soins/projet-de-vie/
 
-# Le projet de vie
+# Le plan d’accompagnement personnalisé (PAP)
 
-Le **projet de vie** dit qui est l’habitant et ce qu’il souhaite, avec ses propres mots. Il complète l’[anamnèse](https://widecare.eu/documentation/2026/soins/anamnese/), qui consigne les faits et les volontés en cas d’hospitalisation et pour la fin de vie.
+Le **plan d’accompagnement personnalisé (PAP)** — autrefois appelé projet de vie — dit qui est l’habitant et ce qu’il souhaite, avec ses propres mots. Il complète l’[anamnèse](https://widecare.eu/documentation/2026/soins/anamnese/), qui consigne les faits et les volontés en cas d’hospitalisation et pour la fin de vie.
 
-## Trouver les projets de vie
+## Trouver les plans
 
-- **Soins → Habitants → Projets de vie** liste le projet de vie de chaque habitant avec son statut, son référent et son nombre d’objectifs. Filtres : **Dans la maison**, **À faire**, **En cours**, **Terminée**, **Mes projets de vie** ; regroupement par **Statut** ou **Référent**.
-- Sur la fiche de l’habitant, l’onglet **Projet de vie** montre le statut, le référent, les dates et ce qui a été écrit, avec **Commencer le projet de vie** ou **Ouvrir le projet de vie**.
+- **Soins → Habitants → Plans d’accompagnement personnalisés (PAP)** liste le plan de chaque habitant avec son statut, son référent et son nombre d’objectifs. Filtres : **Dans la maison**, **À faire**, **En cours**, **Terminée**, **Mes PAP** ; regroupement par **Statut** ou **Référent**.
+- Sur la fiche de l’habitant, l’onglet **Plan d’accompagnement personnalisé (PAP)** montre le statut, le référent, les dates et ce qui a été écrit, avec **Commencer le PAP** ou **Ouvrir le PAP**.
 
-## 1. Commencer le projet de vie
+## 1. Commencer le plan
 
-1. Ouvrez le projet de vie de l’habitant.
+1. Ouvrez le PAP de l’habitant.
 2. Renseignez le **Référent** — le membre du personnel qui le suit.
-3. Choisissez les méthodes avec lesquelles il est **Construit avec** — par exemple Potentia, Montessori, un entretien avec l’habitant ou la famille, l’observation au quotidien.
+3. Choisissez les méthodes d’observation avec lesquelles il est **Construit avec** — par exemple Potentia, Montessori, un entretien avec l’habitant ou la famille, l’observation au quotidien.
 4. Cliquez sur **Commencer** : le statut passe de **À faire** à **En cours**.
 
 ## 2. Écrire ce que l’équipe apprend
@@ -5180,19 +5180,23 @@ Un onglet par thème, rempli au fil des semaines :
 | **Valeurs et convictions** | Les convictions, la spiritualité, ce qui doit être respecté |
 | **Souhaits et projets** | Ce qu’il veut continuer à faire, apprendre ou réaliser |
 
-Renseignez la date de **Prochaine révision** : quand le projet doit être relu avec l’habitant.
+Renseignez la date de **Prochaine révision** : quand le plan doit être relu avec l’habitant.
 
 ## 3. Transformer les souhaits en objectifs
 
-Cliquez sur **Nouvel objectif** (une fois le projet commencé). L’objectif est écrit pour l’habitant et rejoint son [plan de soins](https://widecare.eu/documentation/2026/soins/plans-de-soins/), ouvert en brouillon s’il n’en a pas. L’onglet et le bouton intelligent **Objectifs** les listent, avec la personne à qui ils sont assignés, leur date cible, leurs observations et s’ils sont atteints.
+Cliquez sur **Nouvel objectif** (une fois le plan commencé). L’objectif est écrit pour l’habitant et rejoint son [plan de soins](https://widecare.eu/documentation/2026/soins/plans-de-soins/), ouvert en brouillon s’il n’en a pas. L’onglet et le bouton intelligent **Objectifs** les listent, avec la personne à qui ils sont assignés, leur date cible, leurs observations et s’ils sont atteints.
 
-## 4. Terminer ou rouvrir
+## 4. Lire les évaluations
 
-Cliquez sur **Marquer comme complet** quand le projet est écrit : la date d’achèvement est enregistrée. **Rouvrir** le ramène à **En cours**.
+Le bouton **Évaluations** du PAP liste les évaluations de l’habitant qui ont été remplies — les échelles et, quand la maison s’en sert, ses propres modèles d’évaluation — chacune s’ouvrant en un clic.
 
-## Configurer les méthodes
+## 5. Terminer ou rouvrir
 
-**Soins → Configuration → Général → Méthodes du projet de vie** (responsables) liste les méthodes proposées dans **Construit avec**.
+Cliquez sur **Marquer comme complet** quand le plan est écrit : la date d’achèvement est enregistrée. **Rouvrir** le ramène à **En cours**.
+
+## Configurer les méthodes d’observation
+
+**Soins → Configuration → Général → Méthodes d’observation du PAP** (responsables) liste les méthodes proposées dans **Construit avec**.
 
 ## Pour aller plus loin
 
@@ -5354,7 +5358,7 @@ Un objectif ouvert sur sa propre fiche a :
 - **Ouvrir le plan de soins** ;
 - les onglets **Interventions**, **Soins planifiés** (avec **Planifier les soins**, qui ajoute au plan les soins qui servent l’objectif), **Observations** et **Évaluation**.
 
-**Soins → Soins → Plans et réunions → Objectifs** liste tous les objectifs (filtres **Mes objectifs**, **Non assigné**, **En cours**, **Atteint**). Un objectif écrit depuis le [projet de vie](https://widecare.eu/documentation/2026/soins/projet-de-vie/) arrive ici aussi.
+**Soins → Soins → Plans et réunions → Objectifs** liste tous les objectifs (filtres **Mes objectifs**, **Non assigné**, **En cours**, **Atteint**). Un objectif écrit depuis le [plan d’accompagnement personnalisé (PAP)](https://widecare.eu/documentation/2026/soins/projet-de-vie/) arrive ici aussi.
 
 ## 6. Éléments à prendre en compte
 
@@ -6029,6 +6033,46 @@ Le **Type de précautions** (Contact, Gouttelettes, Air, Isolement protecteur), 
 
 ---
 
+Source : https://widecare.eu/documentation/2026/soins/activites-de-groupe/
+
+# Activités de groupe
+
+Une **activité de groupe** est un soin donné à plusieurs habitants à la fois. WideCare rassemble les soins des habitants de la même activité et de la même heure en une **séance** ; celui qui l’anime prend les présences une seule fois.
+
+## 1. Marquer une activité comme activité de groupe
+
+Dans **Tâches de soins → Configuration → Activités de soins**, ouvrez l’activité et cochez **Activité de groupe**. Dès lors, les soins de cette activité planifiés à la même heure sont rassemblés en une séance.
+
+## 2. Les séances planifiées
+
+Les plans de soins génèrent les soins de chaque habitant comme d’habitude. Un soin d’une activité de groupe rejoint la séance de son activité et de son heure, créée avec le premier.
+
+**Tâches de soins → Tâches de soins → Tous les soins → Activités de groupe** liste les séances avec leur heure, leur activité, leur lieu, leur animateur, et leurs nombres de participants, de présents et d’absents. Filtres : **Aujourd’hui**, **À venir**, **Planifiée**, **Présences prises**, **Annulée** ; regroupement par **Activité** ou **Jour de soin**.
+
+## 3. Prendre les présences
+
+Sur la séance :
+
+1. Vérifiez le **Lieu** et **Animée par**.
+2. Dans **Participants**, cliquez sur **Présent** ou **Marquer absents** sur chaque ligne, ou sur **Tous présents** pour tout le monde.
+3. Écrivez comment cela s’est passé dans l’onglet **Note**, si besoin.
+
+**Ajouter des participants** ajoute des habitants venus sans être planifiés : chacun reçoit son propre soin, fait. La séance passe de **Planifiée** à **Présences prises**. **Annuler la séance** l’annule.
+
+## Sur le téléphone
+
+L’écran **Activités de groupe** de l’app WideCare liste les séances du jour. Ouvrez-en une : **Qui est venu ?** liste les participants ; cochez **Venus** ou **Pas venu(e)**, ajoutez un habitant venu par son nom ou sa chambre, puis **Enregistrer les présences**.
+
+**Nouvelle activité de groupe** note une séance qui n’était pas planifiée : l’activité, l’heure de début (maintenant si vide) et le lieu. Une activité de groupe se fait en ligne.
+
+## Pour aller plus loin
+
+- [Tâches de soins](https://widecare.eu/documentation/2026/soins/taches-de-soins/)
+- [Plans de soins](https://widecare.eu/documentation/2026/soins/plans-de-soins/)
+
+
+---
+
 Source : https://widecare.eu/documentation/2026/soins/hospitalisation/
 
 # Départ et retour d’hôpital
@@ -6245,10 +6289,10 @@ WideCare est livré avec des plans types d’exemple — chutes, dénutrition, e
 
 **Soins → Configuration → Modèles → Modèles d’évaluation** (responsables) : les outils d’évaluation propres à la maison — sections, questions, un score — remplis pour un habitant comme une échelle. Voir [Modèles d’évaluation](https://widecare.eu/documentation/2026/soins/modeles-evaluation/).
 
-## Réunions récurrentes et méthodes du projet de vie
+## Réunions récurrentes et méthodes d’observation du PAP
 
 - **Réunions récurrentes** — voir [Réunions pluridisciplinaires](https://widecare.eu/documentation/2026/soins/reunion-pluridisciplinaire/).
-- **Méthodes du projet de vie** — voir [Le projet de vie](https://widecare.eu/documentation/2026/soins/projet-de-vie/).
+- **Méthodes d’observation du PAP** — voir [Le plan d’accompagnement personnalisé (PAP)](https://widecare.eu/documentation/2026/soins/projet-de-vie/).
 
 ## Pour aller plus loin
 
@@ -7338,6 +7382,57 @@ La réponse du médecin, la nouvelle ordonnance jointe, arrive comme le brouillo
 - [Le lien avec la pharmacie](https://widecare.eu/documentation/2026/belgique/medicaments-lien-pharmacie/)
 - [L’eHealthBox](https://widecare.eu/documentation/2026/belgique/ehealth/ehealthbox/) — la boîte elle-même, au-delà des ordonnances.
 - [eHealth](https://widecare.eu/documentation/2026/belgique/ehealth/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/belgique/accords-medecin-conseil/
+
+# Accords du médecin conseil
+
+Certains médicaments et produits de soin ne sont remboursés qu’avec l’accord du **médecin conseil** de la mutuelle, demandé sur papier ou par e-mail. WideCare garde ces accords à côté des traitements de l’habitant, avec la lettre et la date de fin, et prévient l’équipe avant leur fin.
+
+Les accords pour le forfait journalier ne se notent pas ici : ils passent par [eAgreement Light](https://widecare.eu/documentation/2026/belgique/ehealth/eagreement/).
+
+## 1. Ajouter un accord
+
+1. Ouvrez la fiche de l’habitant, onglet **Traitements**.
+2. Sous **Accords médecin conseil**, cliquez sur **Ajouter un accord**.
+3. Remplissez :
+
+   - **Explication** — pour quoi l’accord est demandé, en quelques mots ;
+   - **Envoyé le** — le jour où la demande est partie chez le médecin conseil ;
+   - **Date de fin** — quand l’accord se termine, une fois qu’on le sait ;
+   - **Document** — la demande ou la réponse du médecin conseil. Un PDF ou une image s’affiche à l’écran.
+4. Enregistrez.
+
+Le personnel soignant n’écrit pas dans la fiche de l’habitant : la liste est en lecture seule, et les accords s’ajoutent et s’ouvrent avec les boutons.
+
+## 2. Suivre les accords
+
+Chaque ligne montre son **Statut** :
+
+| Statut | Ce que ça veut dire |
+| --- | --- |
+| **En cours** | L’accord est en vigueur. |
+| **Bientôt échu** | Il se termine dans les trois semaines. |
+| **Terminé** | Sa date de fin est passée. |
+
+**Ouvrir** sur une ligne ouvre l’accord, pour changer sa date de fin ou son document.
+
+## 3. Le rappel avant la fin
+
+Trois semaines avant la **Date de fin**, WideCare laisse un « À faire » sur la fiche de l’habitant : « L’accord du médecin conseil se termine le … ». Il va à l’**Assigné de l’activité Katz** de la maison, comme les rappels eAgreement Light, ou à défaut à un membre de l’équipe soignante. Une nouvelle date de fin reçoit son propre rappel ; un habitant parti n’en reçoit plus.
+
+## 4. Archiver un accord
+
+Un accord n’est jamais supprimé par le personnel soignant : **Archiver** sur l’accord le retire de la liste et retire son rappel ouvert. Un responsable peut le supprimer.
+
+## Pour aller plus loin
+
+- [Traitements](https://widecare.eu/documentation/2026/medicaments/traitements/)
+- [eAgreement Light](https://widecare.eu/documentation/2026/belgique/ehealth/eagreement/)
+- [L’évaluation Katz](https://widecare.eu/documentation/2026/belgique/katz/)
 
 
 ---
@@ -11222,7 +11317,7 @@ Chaque appel à la plateforme, avec sa réponse, est conservé dans **eHealth �
 
 Source : https://widecare.eu/documentation/2026/belgique/ehealth/mda/
 
-# Assurabilité (MDA)
+# Assurabilité des habitants (MDA)
 
 Avant de facturer, il faut s’assurer que l’habitant est **en ordre d’assurabilité** et connaître sa **mutuelle** exacte. Le **MDA** interroge pour vous **MyCareNet / WalCareNet** et récupère l’information à jour, pour une **période** donnée. C’est le préalable indispensable à l’envoi [eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact/).
 
@@ -11628,56 +11723,11 @@ Un envoi refusé, c’est la fonction qui marche
 
 Si l’envoi est refusé, c’est délibéré. Chaque transmission consomme un **numéro d’envoi**, et un lot envoyé avec un défaut connu revient en rejet après avoir brûlé ce numéro pour rien. Corrigez la cause, régénérez le message, renvoyez.
 
-### Ce que les contrôles cherchent
-
-| Problème | Pourquoi l’organisme assureur le rejetterait | Que faire |
-| --- | --- | --- |
-| **Message non généré** | Il n’y a pas de fichier à envoyer. | Cliquez **Générer le message**. |
-| **Période ≠ jours facturés** | La période facturée couvre plus de jours qu’elle n’en facture (rejet **302240**). | Régénérez la **période de facturation**, pas le lot — le forfait est alors découpé autour de l’absence. |
-| **Forfait au-delà de la fin d’intervention** | La ligne facture au-delà de la date de décès ou de départ. | Régénérez la période, ou émettez une note de crédit. |
-| **Facturation dans le futur** | Le dernier jour facturé n’est pas encore écoulé (rejet **300610 / 500610**). | Transmettez une fois le mois écoulé (M+1). |
-| **Code union au lieu d’une mutualité** | Facturé sous un code de fédération ; l’organisme assureur attend la mutuelle membre. | Relancez le MDA, ou assignez une mutuelle membre à l’habitant. |
-| **Assurabilité non confirmée** | Aucun MDA exploitable ne couvre la période facturée. | Cliquez sur **Refaire la MDA** sur le lot. |
-| **Non assuré selon la MDA** | L’organisme assureur a répondu *« non assuré »* pour la période. | Utilisez **Mettre les non assurés sur la liste d’attente** (voir plus bas). |
-| **Le CT1/CT2 partirait vide** | Les codes titulaire se résolvent en zéros (rejet **202703**). | Relancez le MDA pour la période facturée, puis régénérez le message. |
-| **L’assurabilité provient d’un run STUB** | Un MDA simulé **fabrique** les codes titulaire. | Lancez un vrai MDA, puis régénérez le message. |
-| **Assurabilité issue de l’environnement de test** | La MDA a été obtenue en acceptation ; les réponses de test portent des données fictives. | Relancez la MDA en production, puis régénérez le message. |
-| **La réponse d’assurabilité date de N jours pour une période encore en cours** *(avertissement)* | Facturation anticipée : la titularité peut avoir changé depuis. | Relancez la MDA avant l’envoi. |
-| **La dernière MDA a échoué — assurabilité périmée** *(avertissement)* | Ce qui s’affiche est le reliquat d’un succès plus ancien. | Réglez la cause avec l’organisme assureur, puis relancez le MDA. |
-| **Résident rattaché à une autre fédération** | La mutuelle de l’habitant appartient à une autre union que celle du lot. | Vérifiez la mutuelle de l’habitant et relancez une vraie MDA pour la période facturée, puis régénérez le message. |
-| **Aucun point de contact CM (PUC) pour ce résident** | La CM achemine ses factures par deux points de contact (134 FR, 120 NL) ; celui de l’habitant n’est pas renseigné. | Renseignez **Point de contact CM (PUC)** sur l’habitant, ou la valeur par défaut de l’établissement sur son profil régional. |
-| **Même prestation facturée N fois** | La même prestation apparaît deux fois pour le même habitant et les mêmes jours. | Régénérez le lot ; supprimez tout doublon ajouté à la main. |
-| **Facture corrective sans rien à référencer** | Une ligne de crédit doit nommer la facture et l’envoi qu’elle corrige ; rien n’est trouvé. | Régénérez le lot. Une vraie correction se fait depuis l’envoi qui portait la facture d’origine. |
-| **Suppléments sans forfait — non facturés** *(avertissement)* | Les suppléments ET50 ne peuvent pas partir sans le forfait de l’habitant : ils sont laissés hors du fichier. | Facturez le forfait de l’habitant pour la période (vérifiez sa mutuelle et son séjour), puis régénérez le message. |
-| **Aucun accord OA en vigueur pour la période facturée** *(avertissement)* | L’organisme assureur n’a rien accordé pour la période : la cause habituelle d’un rejet **300448**. | Faites enregistrer la décision d’accord, ou retenez la prestation. Facturer quand même est légitime quand l’accord est encore en cours. |
-| **Catégorie facturée différente de l’accord OA** | L’accord en vigueur accorde une autre catégorie Katz que celle facturée. | Régénérez l’eFact : il refacture à la catégorie accordée. Ne demandez un changement de catégorie que si votre catégorie est la bonne. |
-| **La période facturée commence avant l’admission déclarée** | Des jours sont réclamés avant la date d’admission déclarée à l’organisme assureur. | Vérifiez le séjour : sa date de début est peut-être fausse, ou le mois ne devrait pas être facturé. Puis régénérez l’eFact. |
-| **Secteur non agréé pour ce numéro INAMI** | Le secteur de la prestation (MR, MRS…) est facturé sous un agrément qui ne l’autorise pas. | Enregistrez le secteur sur l’agrément dont le numéro INAMI l’autorise (onglet **Secteurs**), puis régénérez l’eFact. |
-| **Fenêtre facturée en contradiction avec une absence enregistrée** | La ligne réclame des jours que les absences enregistrées excluent (rejets **300545 / 302240**). | Corrigez la ligne (crayon, prérempli depuis l’absence) ou corrigez l’absence, puis régénérez le message. |
-| **Prestation non rattachée à un séjour** *(avertissement)* / **Aucun code de forfait pour cette catégorie dans son secteur** | Sans séjour, ou pour une catégorie que son secteur ne facture pas, l’envoi utiliserait le pseudo-code d’un autre secteur. | Rattachez la prestation au séjour de l’habitant ; pour la catégorie, vérifiez l’évaluation et l’accord, puis régénérez. |
-| **Note de crédit et refacturation séparées entre deux envois** / **Refacturation sans sa note de crédit** | Les deux moitiés d’une correction doivent voyager ensemble. | Libérez les deux moitiés pour le même mois, ou sortez celle-ci jusqu’à ce que l’autre soit prête. |
-| **Notes de crédit écartées de cet envoi** *(information)* | Certaines lignes de crédit ne sont pas dans l’envoi ; les envoyer ferait rejeter tout le fichier. | Rien, sauf si le motif indiqué est faux. |
-| **Prestations exclues de l’eFact** *(information)* | Des prestations sorties volontairement qui ne seront plus réclamées. | Rien, sauf si l’une d’elles a été exclue par erreur. |
-
-Le libellé ci-dessus est le **Problème** du contrôle ; sa colonne **À faire** à l’écran donne l’action exacte pour votre cas.
+Les contrôles, un par un, avec ce que chacun vous demande de faire, et les gestes qui mettent en attente les prestations que la mutuelle refuserait, sont sur une page à part : [Les contrôles eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-controles/).
 
 ## 7. Couverture d’assurabilité et prestations retenues
 
-Chaque lot porte une pastille **Couverture MDA** — **OK**, **Partiel (non assurés)**, **Manquant** ou **En attente** — avec le nombre d’habitants réellement envoyables (*« 5/7 envoyables »*). Le même indicateur figure dans l’onglet eHealth de la période.
-
-Le bouton **Envoyer** reste masqué tant que la couverture n’est pas **OK**. Quand une partie du lot rendrait l’envoi rejetable, vous n’avez pas à choisir entre retarder tout le monde et envoyer un fichier que vous savez rejeté :
-
-- **Mettre en attente ce qui bloque l’envoi** — le bouton principal dès qu’une prestation bloque. Il place sur la liste d’attente chaque prestation que l’organisme assureur rejetterait (MDA ayant répondu *« non assuré »*, ou accord de l’OA toujours attendu), chacune avec le motif qui la libérera. Le reste de l’envoi peut alors partir.
-- **Mettre les non assurés sur la liste d’attente** — le geste plus étroit : seulement les prestations pour lesquelles la MDA a répondu *« non assuré »*.
-- **Refaire la MDA** (gestionnaires eHealth) — interroge à nouveau les organismes assureurs pour les habitants qui en ont besoin. Les demandes sont mises en file et envoyées une à une : un bandeau **Rafraîchissement de l’assurabilité en cours** compte les habitants encore en file. Cliquez sur **Actualiser** pour le mettre à jour, puis régénérez le message une fois la file vide.
-
-![Envoi eFact brouillon bloqué par un habitant non assuré, avec les boutons Retenir ce qui bloque l'envoi et Mettre les non-assurés en liste d'attente](https://widecare.eu/documentation/2026/_images/efact-retenir-bloquant.fr.webp)
-
-Les prestations retenues partent avec un envoi ultérieur, avec leurs propres dates, une fois que l’organisme assureur a répondu — voir [Prestations en attente (liste d’attente eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact-attente/).
-
-Les lots retenus d’avant la liste d’attente
-
-Un lot retenu en entier (état signalé par le bandeau **Envoi retenu**) date d’avant la liste d’attente. **Débloquer le batch** le remet en circulation une fois la couverture **OK** ; les lignes d’un habitant dont la mutuelle a changé sont réacheminées vers le lot du bon organisme assureur. Les nouvelles générations ne créent plus de lots retenus.
+Chaque lot porte un badge **Couverture MDA** — **OK**, **Partiel (non assurés)**, **Manquant** ou **En attente**. Le bouton **Envoyer** reste caché tant que la couverture n’est pas **OK** : **Mettre en attente ce qui bloque l’envoi** déplace ce que la mutuelle refuserait vers la liste d’attente, et le reste part — voir [Les contrôles eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-controles/).
 
 ## 8. Envoyer et suivre les réponses
 
@@ -11747,6 +11797,72 @@ Dans l’application **eHealth** :
 - L’échéance d’envoi a été **supprimée**, mais envoyez dès que le mois est facturé : l’échéance de paiement de l’organisme assureur court à partir de l’envoi.
 - Un **rejet** se corrige puis se **renvoie** — le compteur Renvois évite les doublons.
 - **Un envoi par mois par organisme assureur** : ce qui ne peut pas partir maintenant attend sur **Prestations en attente** et part avec le prochain envoi ordinaire.
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/belgique/ehealth/efact-controles/
+
+# Les contrôles eFact
+
+Avant qu’un lot parte, WideCare l’inspecte contre tout ce qu’il peut vérifier sans interroger la mutuelle : le bouton **Contrôles** d’un lot en Brouillon ou Prêt est vert (**Contrôles OK**) ou rouge avec le nombre de problèmes trouvés. Cette page liste ces problèmes. Le mois entier, de la période aux réponses, est dans [Facturation électronique (eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact/).
+
+## Ce que les contrôles cherchent
+
+| Problème | Pourquoi l’organisme assureur le rejetterait | Que faire |
+| --- | --- | --- |
+| **Message non généré** | Il n’y a pas de fichier à envoyer. | Cliquez **Générer le message**. |
+| **Période ≠ jours facturés** | La période facturée couvre plus de jours qu’elle n’en facture (rejet **302240**). | Régénérez la **période de facturation**, pas le lot — le forfait est alors découpé autour de l’absence. |
+| **Forfait au-delà de la fin d’intervention** | La ligne facture au-delà de la date de décès ou de départ. | Régénérez la période, ou émettez une note de crédit. |
+| **Facturation dans le futur** | Le dernier jour facturé n’est pas encore écoulé (rejet **300610 / 500610**). | Transmettez une fois le mois écoulé (M+1). |
+| **Code union au lieu d’une mutualité** | Facturé sous un code de fédération ; l’organisme assureur attend la mutuelle membre. | Relancez le MDA, ou assignez une mutuelle membre à l’habitant. |
+| **Assurabilité non confirmée** | Aucun MDA exploitable ne couvre la période facturée. | Cliquez sur **Refaire la MDA** sur le lot. |
+| **Non assuré selon la MDA** | L’organisme assureur a répondu *« non assuré »* pour la période. | Utilisez **Mettre les non assurés sur la liste d’attente** (voir plus bas). |
+| **Le CT1/CT2 partirait vide** | Les codes titulaire se résolvent en zéros (rejet **202703**). | Relancez le MDA pour la période facturée, puis régénérez le message. |
+| **L’assurabilité provient d’un run STUB** | Un MDA simulé **fabrique** les codes titulaire. | Lancez un vrai MDA, puis régénérez le message. |
+| **Assurabilité issue de l’environnement de test** | La MDA a été obtenue en acceptation ; les réponses de test portent des données fictives. | Relancez la MDA en production, puis régénérez le message. |
+| **La réponse d’assurabilité date de N jours pour une période encore en cours** *(avertissement)* | Facturation anticipée : la titularité peut avoir changé depuis. | Relancez la MDA avant l’envoi. |
+| **La dernière MDA a échoué — assurabilité périmée** *(avertissement)* | Ce qui s’affiche est le reliquat d’un succès plus ancien. | Réglez la cause avec l’organisme assureur, puis relancez le MDA. |
+| **Résident rattaché à une autre fédération** | La mutuelle de l’habitant appartient à une autre union que celle du lot. | Vérifiez la mutuelle de l’habitant et relancez une vraie MDA pour la période facturée, puis régénérez le message. |
+| **Aucun point de contact CM (PUC) pour ce résident** | La CM achemine ses factures par deux points de contact (134 FR, 120 NL) ; celui de l’habitant n’est pas renseigné. | Renseignez **Point de contact CM (PUC)** sur l’habitant, ou la valeur par défaut de l’établissement sur son profil régional. |
+| **Même prestation facturée N fois** | La même prestation apparaît deux fois pour le même habitant et les mêmes jours. | Régénérez le lot ; supprimez tout doublon ajouté à la main. |
+| **Facture corrective sans rien à référencer** | Une ligne de crédit doit nommer la facture et l’envoi qu’elle corrige ; rien n’est trouvé. | Régénérez le lot. Une vraie correction se fait depuis l’envoi qui portait la facture d’origine. |
+| **Suppléments sans forfait — non facturés** *(avertissement)* | Les suppléments ET50 ne peuvent pas partir sans le forfait de l’habitant : ils sont laissés hors du fichier. | Facturez le forfait de l’habitant pour la période (vérifiez sa mutuelle et son séjour), puis régénérez le message. |
+| **Aucun accord OA en vigueur pour la période facturée** *(avertissement)* | L’organisme assureur n’a rien accordé pour la période : la cause habituelle d’un rejet **300448**. | Faites enregistrer la décision d’accord, ou retenez la prestation. Facturer quand même est légitime quand l’accord est encore en cours. |
+| **Catégorie facturée différente de l’accord OA** | L’accord en vigueur accorde une autre catégorie Katz que celle facturée. | Régénérez l’eFact : il refacture à la catégorie accordée. Ne demandez un changement de catégorie que si votre catégorie est la bonne. |
+| **La période facturée commence avant l’admission déclarée** | Des jours sont réclamés avant la date d’admission déclarée à l’organisme assureur. | Vérifiez le séjour : sa date de début est peut-être fausse, ou le mois ne devrait pas être facturé. Puis régénérez l’eFact. |
+| **Secteur non agréé pour ce numéro INAMI** | Le secteur de la prestation (MR, MRS…) est facturé sous un agrément qui ne l’autorise pas. | Enregistrez le secteur sur l’agrément dont le numéro INAMI l’autorise (onglet **Secteurs**), puis régénérez l’eFact. |
+| **Fenêtre facturée en contradiction avec une absence enregistrée** | La ligne réclame des jours que les absences enregistrées excluent (rejets **300545 / 302240**). | Corrigez la ligne (crayon, prérempli depuis l’absence) ou corrigez l’absence, puis régénérez le message. |
+| **Prestation non rattachée à un séjour** *(avertissement)* / **Aucun code de forfait pour cette catégorie dans son secteur** | Sans séjour, ou pour une catégorie que son secteur ne facture pas, l’envoi utiliserait le pseudo-code d’un autre secteur. | Rattachez la prestation au séjour de l’habitant ; pour la catégorie, vérifiez l’évaluation et l’accord, puis régénérez. |
+| **Note de crédit et refacturation séparées entre deux envois** / **Refacturation sans sa note de crédit** | Les deux moitiés d’une correction doivent voyager ensemble. | Libérez les deux moitiés pour le même mois, ou sortez celle-ci jusqu’à ce que l’autre soit prête. |
+| **Notes de crédit écartées de cet envoi** *(information)* | Certaines lignes de crédit ne sont pas dans l’envoi ; les envoyer ferait rejeter tout le fichier. | Rien, sauf si le motif indiqué est faux. |
+| **Prestations exclues de l’eFact** *(information)* | Des prestations sorties volontairement qui ne seront plus réclamées. | Rien, sauf si l’une d’elles a été exclue par erreur. |
+
+Le libellé ci-dessus est le **Problème** du contrôle ; sa colonne **À faire** à l’écran donne l’action exacte pour votre cas.
+
+## Quand la couverture MDA bloque
+
+Chaque lot porte une pastille **Couverture MDA** — **OK**, **Partiel (non assurés)**, **Manquant** ou **En attente** — avec le nombre d’habitants réellement envoyables (*« 5/7 envoyables »*). Le même indicateur figure dans l’onglet eHealth de la période.
+
+Le bouton **Envoyer** reste masqué tant que la couverture n’est pas **OK**. Quand une partie du lot bloque l’envoi, vous n’avez pas à choisir entre retarder tout le monde et envoyer un fichier que la mutuelle renverra :
+
+- **Mettre en attente ce qui bloque l’envoi** — le bouton principal dès qu’une prestation bloque. Il place sur la liste d’attente chaque prestation que l’organisme assureur rejetterait (MDA ayant répondu *« non assuré »*, ou accord de l’OA toujours attendu), chacune avec le motif qui la libérera. Le reste de l’envoi peut alors partir.
+- **Mettre les non assurés sur la liste d’attente** — le geste plus étroit : seulement les prestations pour lesquelles la MDA a répondu *« non assuré »*.
+- **Refaire la MDA** (gestionnaires eHealth) — interroge à nouveau les organismes assureurs pour les habitants qui en ont besoin. Les demandes sont mises en file et envoyées une à une : un bandeau **Rafraîchissement de l’assurabilité en cours** compte les habitants encore en file. Cliquez sur **Actualiser** pour le mettre à jour, puis régénérez le message une fois la file vide.
+
+![Envoi eFact brouillon bloqué par un habitant non assuré, avec les boutons Retenir ce qui bloque l'envoi et Mettre les non-assurés en liste d'attente](https://widecare.eu/documentation/2026/_images/efact-retenir-bloquant.fr.webp)
+
+Les prestations retenues partent avec un envoi ultérieur, avec leurs propres dates, une fois que l’organisme assureur a répondu — voir [Prestations en attente (liste d’attente eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact-attente/).
+
+Les lots retenus d’avant la liste d’attente
+
+Un lot retenu en entier (état signalé par le bandeau **Envoi retenu**) date d’avant la liste d’attente. **Débloquer le batch** le remet en circulation une fois la couverture **OK** ; les lignes d’un habitant dont la mutuelle a changé sont réacheminées vers le lot du bon organisme assureur. Les nouvelles générations ne créent plus de lots retenus.
+
+## Pour aller plus loin
+
+- [Facturation électronique (eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact/)
+- [Prestations en attente (liste d’attente eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact-attente/)
+- [Rejets eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-rejets/)
 
 
 ---
@@ -12018,6 +12134,51 @@ Selon le message renvoyé par l’OA, vous pouvez apercevoir, dans les statuts o
 - [Assurabilité (MDA)](https://widecare.eu/documentation/2026/belgique/ehealth/mda/) · [Erreurs MDA](https://widecare.eu/documentation/2026/belgique/ehealth/mda-erreurs/)
 - [Départ et décès](https://widecare.eu/documentation/2026/facturation/depart-deces/)
 - [FAQ](https://widecare.eu/documentation/2026/faq/) · [Glossaire](https://widecare.eu/documentation/2026/glossaire/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/belgique/ehealth/efact-assistant/
+
+# Les refus expliqués par l’assistant
+
+Quand la mutuelle refuse des lignes d’un envoi eFact, le code de refus seul dit rarement quoi faire. Sur les écrans eFact, **WideCare AI** lit vos données et le dit, habitant par habitant.
+
+## 1. Demander pourquoi des lignes ont été refusées
+
+1. Ouvrez un écran eFact — l’envoi, le lot ou la période.
+2. Ouvrez l’assistant depuis la barre du haut. Sous **Vérifier dans vos données**, cliquez sur **Pourquoi la mutuelle a-t-elle refusé ces lignes ?**, ou tapez la question.
+3. La carte liste chaque habitant avec la cause lue dans la base et le bouton qui corrige.
+
+| Cause trouvée | Bouton |
+| --- | --- |
+| Aucune demande d’accord pour l’habitant, ou une demande pas encore envoyée | Créer ou ouvrir la demande d’accord |
+| Un accord qui commence trop tard, ou d’une autre catégorie | Corriger la ligne |
+| Une hospitalisation connue de la mutuelle et pas notée, ou notée à d’autres dates | Noter ou ouvrir l’hospitalisation |
+| Sinon | Le texte officiel du code de refus et son conseil, avec l’envoi à ouvrir |
+
+Après une correction, la carte relit les données. Elle est gardée dans la conversation sans les noms : **Relancer** la relit.
+
+## 2. Vérifier avant l’envoi
+
+Demandez **Qu’est-ce que la mutuelle refuserait ?** L’assistant relit les forfaits des deux derniers mois pas encore partis et liste, pour chaque habitant :
+
+- un jour facturé sans accord ;
+- une hospitalisation dans des jours facturés, ou une hospitalisation signalée par la MDA et notée par personne ;
+- un changement de mutuelle signalé par la MDA ;
+- un NISS ou une mutuelle manquants.
+
+Corrigez chaque ligne depuis son bouton, puis envoyez l’envoi comme d’habitude — voir [Facturation électronique (eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact/).
+
+## L’agent
+
+L’agent **eFact : refus et contrôle avant envoi** (**IA → Agents → Agents**, livré désactivé) passe les mêmes vérifications selon un horaire et laisse un « À faire » sur la fiche de l’habitant. Voir [Agents et vérifications](https://widecare.eu/documentation/2026/assistant/agents/).
+
+## Pour aller plus loin
+
+- [Rejets eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-rejets/)
+- [Les contrôles eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-controles/)
+- [Assistant IA WideCare](https://widecare.eu/documentation/2026/assistant/)
 
 
 ---
@@ -12909,11 +13070,14 @@ Ouvrez **eHealth → eHealthBox → Messagerie**. L’écran comporte les dossie
 - **Boîte de réception** — les messages reçus ;
 - **Messages envoyés** — ce que la maison a envoyé, avec ses accusés ;
 - **Brouillons** — les messages commencés et non envoyés ;
-- **Supprimés** — les messages retirés des autres dossiers.
+- **Archives** — les messages rangés, toujours à portée de main ;
+- **Corbeille** — les messages supprimés, restaurés en un clic.
+
+Au-dessus de la liste, les filtres **Toutes**, **Non lus**, **Important** et **Avec pièces jointes**, et une zone de recherche : **Chercher un titre, un expéditeur, un habitant, un mot…**
 
 WideCare relève les nouveaux messages **toutes les 10 minutes** en arrière-plan. Quand la messagerie est ouverte à l’écran, elle lit la boîte **chaque minute**, et **10 secondes** après l’envoi d’un message — inutile de cliquer sur **Relever**. Chaque nouveau message déclenche une notification dans la **cloche Odoo** de chaque utilisateur de la boîte : personne n’a besoin de surveiller le dossier.
 
-Un bandeau vous avertit quand la boîte est presque **pleine** : supprimez les messages dont vous n’avez plus besoin, la plateforme refuse les nouveaux au-delà de la limite.
+Un bandeau vous avertit quand la boîte est presque **pleine** : archivez ou supprimez les messages dont vous n’avez plus besoin, la plateforme refuse les nouveaux au-delà de la limite.
 
 ## Lire un message
 
@@ -12922,31 +13086,38 @@ Cliquez sur un message pour l’ouvrir. Ses pièces jointes s’ouvrent ou se t�
 - **Répondre** ou le **Transférer** ;
 - **Marquer non lu** pour y revenir plus tard ;
 - l’**Épingler** pour le garder en haut ;
-- le **Supprimer** — il va dans **Supprimés**.
+- l’**Archiver**, ou le **Supprimer** — il va dans la **Corbeille** ;
+- l’**Imprimer**.
 
-Le message affiche l’**Habitant** qu’il concerne, quand l’expéditeur en a nommé un, et s’il est **Chiffré de bout en bout**. **Métadonnées** montre les détails techniques que l’expéditeur a joints, quand vous en avez besoin.
+Le message affiche l’**Habitant** qu’il concerne, quand l’expéditeur en a nommé un, et s’il est **Chiffré de bout en bout**. **Lier à un habitant…** le lie à un habitant quand l’expéditeur n’en a nommé aucun ; **Ne concerne pas cet habitant** retire un mauvais lien. **Métadonnées** montre les détails techniques que l’expéditeur a joints, quand vous en avez besoin.
 
-## Supprimer plusieurs messages
+## Archiver, supprimer, restaurer
 
-Chaque ligne de la liste a une case à cocher (sauf dans **Supprimés**), et la case en tête de liste les coche toutes (**Tout sélectionner**).
+Un message archivé ou supprimé reste dans WideCare : **Archives** le garde à portée de main, la **Corbeille** le garde jusqu’à ce que vous le restauriez. Chaque geste affiche **Annuler** quelques secondes. **Restaurer**, sur un message de ces deux dossiers, le remet où il était. La copie sur la plateforme eHealth est effacée à la relève suivante de la boîte. Un brouillon, jamais envoyé, est supprimé définitivement après une confirmation.
+
+## Agir sur plusieurs messages
+
+Chaque ligne de la liste a une case à cocher, et la case en tête de liste les coche toutes (**Tout sélectionner**).
 
 - **Maj + clic** sur une case coche ou décoche tous les messages jusqu’à celui-là.
 - **Ctrl** ou **Maj** + **↑ ↓** étend ou réduit la sélection au clavier.
 
-L’en-tête de la liste affiche alors **N sélectionné(s)**, avec **Supprimer** et **Désélectionner**. Avant la suppression, une seule confirmation dit ce que devient chaque sorte de message : les messages reçus quittent définitivement la boîte sur la plateforme et restent lisibles sous **Supprimés**, les brouillons sont supprimés définitivement, et les messages envoyés sont rangés.
+L’en-tête de la liste affiche alors **N sélectionnés**, avec **Archiver**, **Supprimer** (ou **Restaurer** dans **Archives** et la **Corbeille**), **Marquer lu** ou **Marquer non lu**, et **Désélectionner**. La touche **Suppr** du clavier envoie les messages cochés, ou celui qui est ouvert, dans la **Corbeille**. Marquer des messages lus solde aussi les activités et notifications qu’ils avaient créées.
 
 ## Écrire un message
 
 1. Cliquez sur **Nouveau message**.
 2. Ajoutez les destinataires : tapez un numéro de boîte (numéro INAMI, numéro national, numéro d’entreprise ou numéro eHealth), ou cliquez sur **Chercher dans l’annuaire eHealth** pour rechercher le soignant ou l’institution par nom. Vous pouvez ajouter plusieurs destinataires.
-3. Renseignez l’**Objet** et le texte, et joignez des fichiers si nécessaire.
+3. Renseignez l’**Objet** et le texte. Votre signature, tirée de vos préférences, est ajoutée sous le texte d’un nouveau message, d’une réponse ou d’un transfert. Joignez des fichiers avec **Joindre des fichiers**, ou déposez-les sur le message.
 4. Choisissez l’**Habitant** que le message concerne, quand il en concerne un.
 5. Cochez **Chiffré** pour des données de santé — seuls les destinataires peuvent l’ouvrir — et **Important** pour un message urgent. Choisissez les accusés que vous voulez recevoir : **Accusé : déposé**, **Accusé : listé**, **Accusé : lu**.
 6. Cliquez sur **Envoyer**.
 
+Pendant que vous écrivez, le message est gardé sous **Brouillons** toutes les 30 secondes : **Enregistrer le brouillon** le garde tout de suite.
+
 Depuis un message déjà envoyé, **Renvoyer une copie** l’envoie à nouveau tel qu’il est parti, aux destinataires que vous choisissez. Si un destinataire a annoncé une **absence**, le message est tout de même déposé et la ligne **Absent** montre les dates.
 
-Un message que la plateforme refuse reste avec le motif, et son expéditeur reçoit une activité pour le traiter.
+Un message que la plateforme refuse reste avec le motif, et son expéditeur reçoit une activité pour le traiter. **Corriger et renvoyer** le rouvre comme un nouveau message, rempli, pour corriger le destinataire ou le contenu et l’envoyer.
 
 ## Accusés
 
@@ -12975,7 +13146,8 @@ Deux menus supplémentaires aident quand quelque chose semble anormal :
 
 ## Points clés à retenir
 
-- **eHealth → eHealthBox → Messagerie** ouvre la boîte aux lettres sécurisée de la maison.
+- **eHealth → eHealthBox → Messagerie** ouvre la boîte aux lettres sécurisée de la maison ; le bouton **eHealthBox** de la fiche d’un habitant ouvre ses messages.
+- **Archives** et la **Corbeille** gardent les messages rangés ; **Restaurer** les remet en place.
 - Les nouveaux messages arrivent toutes les **10 minutes** — chaque minute quand la messagerie est ouverte — et font sonner la cloche Odoo.
 - Liez un message à son **Habitant** ; cochez **Chiffré** pour des données de santé.
 - Les **Accusés** indiquent quand un message a été déposé, listé et lu.
@@ -14478,7 +14650,11 @@ L’équipe technique — le personnel de maintenance, les responsables et les u
 
 Source : https://widecare.eu/documentation/2026/interventions/suivre-une-intervention/
 
-# Suivre une intervention
+# Les interventions avec l’application Assistance (Enterprise)
+
+Remarque
+
+Cette page concerne l’application **Assistance**, qui n’existe que dans l’édition Enterprise d’Odoo. Dans l’édition Community, les interventions sont des tâches de l’application **Projet** : voir [Les interventions avec l’application Projet](https://widecare.eu/documentation/2026/interventions/projet/).
 
 Avec l’application **Assistance** (édition Enterprise), une intervention est un ticket d’une équipe de **maintenance des chambres** (voir [Interventions techniques](https://widecare.eu/documentation/2026/interventions/)). Avec l’application **Projet**, voir [Les interventions avec l’application Projet](https://widecare.eu/documentation/2026/interventions/projet/).
 
@@ -14539,7 +14715,11 @@ Sur un [état des lieux](https://widecare.eu/documentation/2026/residents/etat-d
 
 Source : https://widecare.eu/documentation/2026/interventions/facturer/
 
-# Facturer une intervention
+# Facturer une intervention de l’Assistance (Enterprise)
+
+Remarque
+
+Cette page concerne l’application **Assistance**, qui n’existe que dans l’édition Enterprise d’Odoo. Dans l’édition Community, les interventions sont des tâches de l’application **Projet** : voir [Les interventions avec l’application Projet](https://widecare.eu/documentation/2026/interventions/projet/).
 
 Facturer une intervention est une **décision de l’administration** : par défaut, une intervention est seulement valorisée. Quand la maison décide que l’habitant la paie, un clic ajoute son coût aux suppléments mensuels de l’habitant.
 
@@ -14608,7 +14788,7 @@ Le personnel lit ses postes dans **Mes postes** ou sur sa page personnelle, et p
 
 ## Menus principaux
 
-- **Horaires** — tous les postes, ouverts sur le diagramme du planning, avec les vues calendrier, liste, kanban, pivot et graphique.
+- **Planning** — tous les postes, ouverts sur le diagramme du planning, avec les vues calendrier, liste, kanban, pivot et graphique.
 - **Mes postes** — vos propres postes publiés.
 - **Postes ouverts** — les postes confirmés qui n’ont encore personne.
 - **Plages horaires** — le personnel nécessaire heure par heure et les plages critiques (responsables). → [Plages horaires et plages critiques](https://widecare.eu/documentation/2026/planning/plages-horaires/)
@@ -14706,8 +14886,7 @@ Le planning planifie des **membres du personnel** (employés). Sur chaque fiche 
 - Onglet **Paie/Planning**, **Horaire** (responsables RH) — à côté de l’aperçu du contrat, les **Heures de travail** du contrat, avec son **Temps de travail min./j** et son **Temps de travail max./j** : la journée de travail la plus courte et la plus longue que la planification automatique donne à la personne.
 - Onglet **Paie/Planning**, **Rôles** — **Autres rôles de planning** : les rôles que la personne peut aussi remplacer, en plus du sien.
 - Onglet **Paie/Planning**, **Heures** — choisissez **Heures sur** : **Semaine**, **Mois** ou **Trimestre** (votre choix est conservé pour les fiches suivantes). Les chiffres en lecture seule le suivent : **Planifié**, **Dû** (les heures que demande l’horaire de travail du contrat) et, avec l’app Présences, **Presté**. Viennent ensuite les **Heures du contrat par semaine**, **Temps partiel** et le **Solde d’heures** avec la date depuis laquelle il est compté.
-- Onglet **Paie/Planning**, **Préférences de planning** — les préférences de la personne (voir ci-dessous).
-- Onglet **Maison de repos**, **Planning** — **Préférence horaire**, **Maximum hebdomadaire personnel** (le plus d’heures que cette personne peut être planifiée en une semaine ; vide = le contrat plus la souplesse hebdomadaire pour un temps plein), **Peut travailler la nuit**, **Peut travailler le week-end**.
+- Onglet **Paie/Planning**, **Préférences de planning** — **Préférence horaire**, **Maximum hebdomadaire personnel** (le plus d’heures que cette personne peut être planifiée en une semaine ; 00:00 = le contrat plus la souplesse hebdomadaire pour un temps plein), **Peut travailler de nuit** (une nuit : un poste dont trois heures, ou la moitié des heures, tombent entre 22:00 et 06:00), **Peut travailler le week-end**, **Peut travailler en postes coupés** (voir plus bas), puis les préférences de la personne.
 - Onglet **Maison de repos**, **Secteurs** — les **Secteurs assignés** : la planification automatique préfère une personne dans le secteur auquel elle est assignée.
 
 Un bouton **Postes** en haut de la fiche ouvre les postes de la personne.
@@ -14731,6 +14910,14 @@ Les préférences se saisissent sur la fiche du personnel (onglet **Paie/Plannin
 | **Note** | Un commentaire libre. |
 
 Une préférence dure **Disponible** limite ce jour aux postes qui commencent dans ses heures. Une indisponibilité dure s’affiche en rouge dans la liste, une disponibilité en vert.
+
+## Postes coupés
+
+Un **poste coupé**, ce sont deux postes le même jour de travail avec une pause entre eux — de 7:00 à 11:00, puis de 16:00 à 20:00. Personne n’en reçoit si sa fiche ne le permet pas : cochez **Peut travailler en postes coupés** sur la fiche du membre du personnel (onglet **Paie/Planning**, **Préférences de planning**). La case est décochée par défaut.
+
+- Le planning automatique ne donne un poste coupé qu’à une personne dont la case est cochée ; pour les autres, il laisse le poste ouvert et dit pourquoi : **ne travaille pas en postes coupés**.
+- Deux morceaux d’un même poste coupés par un congé — deux heures chez le médecin — ne sont pas un poste coupé. Deux postes qui se suivent sans pause non plus, ni une nuit.
+- La case s’affiche sur la carte de la personne dans le graphique du planning : **Peut travailler en postes coupés :** oui ou non.
 
 ## Plages critiques
 
@@ -14845,7 +15032,7 @@ Le planning est construit par un **responsable du planning**, en général une s
 
 ## Le diagramme du planning
 
-Ouvrez **Planning → Horaires**. Le diagramme montre la semaine en cours :
+Ouvrez **Planning → Planning**. Le diagramme montre la semaine en cours :
 
 - **une ligne par rôle**, puis **une ligne par membre du personnel** qui détient ce rôle ; les **postes ouverts** (sans personne) viennent en premier dans chaque rôle ;
 - sur chaque ligne du personnel, les **heures planifiées en regard des heures du contrat** ;
@@ -15008,7 +15195,7 @@ Le personnel ne voit que les postes **confirmés** : ce que le planificateur pr�
 
 Ouvrez **Planning → Mes postes**. Vos postes publiés s’ouvrent sur le diagramme du planning ; passez au **calendrier**, aux **cartes** ou à la **liste**. Ouvrez-en un pour lire son secteur, ses heures, sa période et les **Notes** de transmission.
 
-Selon son niveau d’accès, un utilisateur voit aussi les postes confirmés de son équipe (**Utilisateur — son équipe, postes publiés**), et peut donc lire qui travaille avec lui dans **Planning → Horaires**, ou seulement ses propres postes et les postes ouverts de son rôle (**Utilisateur — ses postes publiés et les postes ouverts de son rôle**).
+Selon son niveau d’accès, un utilisateur voit aussi les postes confirmés de son équipe (**Utilisateur — son équipe, postes publiés**), et peut donc lire qui travaille avec lui dans **Planning → Planning**, ou seulement ses propres postes et les postes ouverts de son rôle (**Utilisateur — ses postes publiés et les postes ouverts de son rôle**).
 
 ## L’e-mail du planning
 
@@ -15188,6 +15375,113 @@ L’app **Employés** reçoit un menu **Prestations** (agents RH), avec :
 
 - [Heures, solde et couverture](https://widecare.eu/documentation/2026/planning/heures-et-couverture/)
 - [Planning du personnel](https://widecare.eu/documentation/2026/planning/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/planning/heures-a-supplement/
+
+# Heures à supplément
+
+Certaines heures sont mieux payées que d’autres : le samedi, le dimanche, un jour férié, la nuit, le soir. Avec les **heures à supplément**, WideCare découpe une journée prestée en prestations que la paie paie avec leur supplément — six heures de samedi et deux heures de nuit, plutôt que huit heures de présence.
+
+## 1. Activer les heures à supplément
+
+1. Ouvrez **Employés → Configuration → Paramètres**.
+2. Cochez **Heures à supplément** et enregistrez.
+
+Désactivé, rien ne change et rien ne se voit. Activé, les responsables RH voient les plages.
+
+## 2. Régler les plages
+
+**Employés → Configuration → Heures à supplément** liste les plages, dans l’ordre que vous leur donnez. Chaque plage a :
+
+| Champ | Ce que ça veut dire |
+| --- | --- |
+| **Nom** | Le nom de la plage. |
+| **Jours** | Les jours de la semaine et **Jour férié** ; vide = tous les jours. Un jour férié est à la fois son jour de la semaine et **Jour férié**. |
+| **De** / **À** | Les heures. Une plage qui finit avant de commencer passe minuit (20:00 → 06:00) ; deux fois la même heure couvre toute la journée. |
+| **Type de prestation** | Le type que reçoivent ses heures. |
+| **Taux de rémunération** | Le taux de rémunération de ce type, en lecture seule. |
+| **Type de structure salariale** | Seulement les contrats de cette structure ; vide = tous. |
+| **Rôles** | Avec l’application Planning : seulement les heures des postes de ces rôles ; vide = tous les rôles. |
+| **Société** | Vide = toutes les sociétés. |
+
+Quand deux plages couvrent une heure, la **mieux payée** l’emporte (le taux de rémunération de son type), puis l’ordre de la liste. Le jour d’une heure est le sien : la nuit du dimanche au lundi est un dimanche jusqu’à minuit, un lundi après.
+
+Les jours fériés sont ceux de l’horaire de travail de la maison, plus ceux de son pays.
+
+Les plages d’un type de structure salariale s’affichent aussi sur la structure, **Employés → Configuration → Types de structure salariale**, dans son onglet **Heures inconfortables**.
+
+## 3. Ce qui est découpé
+
+Seuls les types de prestation cochés **Découper en heures à supplément** sur leur fiche sont découpés — **Présences** par défaut. Un congé, jamais. Le découpage se fait quand les prestations sont générées, d’où qu’elles viennent : l’horaire de travail, les présences ou les postes du planning. Les prestations déjà générées changent à leur prochaine régénération.
+
+Un poste un jour férié tiré du planning est déjà typé **Jour férié presté** : il n’est pas découpé une seconde fois.
+
+| Poste | Prestations |
+| --- | --- |
+| Samedi 14:00 → 22:00 | 6 h samedi, 2 h nuit |
+| Mercredi 21:00 → jeudi 07:00 | Mercredi 3 h nuit ; jeudi 6 h nuit, 1 h présence |
+| Vendredi 12:00 → 20:00 | 6 h présence, 2 h soir |
+
+En Belgique
+
+Les plages de la commission paritaire 330 viennent avec le pack belge : dimanche ou jour férié la nuit, jour férié, dimanche, nuit (20:00 → 07:00), samedi, soir (19:00 → 20:00) et matin (07:00 → 08:00), chacune avec son type de prestation. Vérifiez les taux avec votre secrétariat social. Avec l’export vers SD Worx, chaque type porte son code SD Worx : voir [Export des prestations vers SD Worx](https://widecare.eu/documentation/2026/belgique/export-sdworx/).
+
+## Pour aller plus loin
+
+- [Prestations calculées sur les présences ou les postes](https://widecare.eu/documentation/2026/planning/prestations-presences/)
+- [Heures, solde et couverture](https://widecare.eu/documentation/2026/planning/heures-et-couverture/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/belgique/export-sdworx/
+
+# Export des prestations vers SD Worx
+
+Quand la paie est faite par **SD Worx**, WideCare exporte les prestations d’un mois dans le fichier texte que SD Worx importe : une ligne par employé, jour et code SD Worx, avec les heures en centièmes.
+
+## 1. Renseigner les identifiants une fois
+
+| Où | Champ | Règle |
+| --- | --- | --- |
+| La société (**Paramètres → Sociétés**) | **Identifiant SD Worx de la société** | Le numéro d’affiliation, 7 lettres ou chiffres. |
+| L’employé, onglet **Paie/Planning** | **Identifiant SD Worx de l’employé** | 7 lettres ou chiffres ; un numéro plus court reçoit ses zéros de tête. Deux employés de la même société ne peuvent pas le partager. |
+| Le type de prestation | **Code SD Worx** | 4 lettres ou chiffres. |
+
+Les types de prestation belges courants viennent avec leur code SD Worx (présence `7010`, congé payé `T010`, maladie `T900`…), tout comme les heures à supplément (samedi `7011`, nuit `7012`, dimanche `7014`, jour férié `7015`). Vérifiez-les avec votre secrétariat social : **Employés → Prestations → Types de prestation** montre la colonne **Code SD Worx**. Un type créé par la maison reçoit son code à la main.
+
+## 2. Exporter le mois
+
+1. Ouvrez **Employés → Prestations** (la liste des prestations).
+2. Filtrez sur le mois et sélectionnez les prestations — celles des employés à envoyer. Un employé archivé est caché par le filtre **Actif** : retirez-le pour l’inclure.
+3. Cliquez sur **Actions → Exporter vers SD Worx**.
+
+Le navigateur télécharge `SD.<dernier jour du mois><heure>.txt`. Le fichier prend, pour chaque employé sélectionné, **toutes ses prestations du mois**, cochées ou non.
+
+## Le fichier
+
+- Pour chaque employé, chaque jour calendrier du mois couvert par son contrat : une ligne par code SD Worx avec ses heures, ou une ligne de zéros un jour sans aucune prestation.
+- Heures en centièmes, tronquées : `0750` vaut 7,50 h.
+- Les prestations annulées ou archivées sont laissées de côté.
+- Un fichier par identifiant de société ; une succursale sans identifiant prend celui de sa société mère.
+
+## Quand l’export est refusé
+
+Un message liste tout ce qu’il faut corriger :
+
+- une sélection sur plusieurs mois ;
+- une prestation en conflit ou sans type ;
+- plusieurs identifiants de société dans la sélection ;
+- une société, un employé ou un type de prestation sans identifiant ou sans code ;
+- le même identifiant SD Worx sur deux employés de la même société.
+
+## Pour aller plus loin
+
+- [Heures à supplément](https://widecare.eu/documentation/2026/planning/heures-a-supplement/)
+- [Prestations calculées sur les présences ou les postes](https://widecare.eu/documentation/2026/planning/prestations-presences/)
 
 
 ---
@@ -16928,43 +17222,261 @@ Source : https://widecare.eu/documentation/2026/assistant/
 
 # Assistant IA WideCare
 
-L’assistant **WideCare AI** répond à « comment faire ceci ? » depuis WideCare. Il ne connaît qu’une chose : la documentation WideCare publiée. Chaque réponse montre les pages dont elle vient.
+**WideCare AI** est l’assistant de WideCare. Il s’ouvre depuis la barre du haut de chaque écran et fait quatre choses :
+
+- il **répond** à « comment faire ceci ? » à partir de la documentation WideCare publiée, avec les pages d’où vient la réponse ;
+- il **prépare une fiche** à partir de ce que vous dites ou tapez — une demande d’admission, par exemple — que vous vérifiez et créez vous-même : voir [Actions et dictée](https://widecare.eu/documentation/2026/assistant/actions/) ;
+- il **lit un document que vous déposez** dans la fenêtre et le range là où il doit aller : voir [Documents déposés dans l’assistant](https://widecare.eu/documentation/2026/assistant/documents/) ;
+- il **vérifie vos données** et explique ce qu’il trouve, avec le bouton qui corrige : voir [Agents et vérifications](https://widecare.eu/documentation/2026/assistant/agents/).
 
 ## Poser une question
 
-1. Cliquez sur l’icône de l’assistant (une étincelle) dans la barre du haut, disponible pour tous les utilisateurs.
+1. Cliquez sur l’icône de l’assistant dans la barre du haut, disponible pour tous les utilisateurs. La fenêtre s’ouvre sur **Comment puis-je vous aider ?** et quelques exemples.
 2. Tapez votre question avec vos mots — le nom de l’écran ou de l’étape fonctionne le mieux.
-3. Appuyez sur **Entrée** ou cliquez sur le bouton de recherche.
+3. Appuyez sur **Entrée** ou cliquez sur **Envoyer**.
 
-La fenêtre montre alors :
+La fenêtre affiche alors la réponse et, repliées dessous, ses **Sources** : les pages de la documentation d’où elle vient, chacune avec son lien. Quand la documentation ne répond pas, l’assistant le dit et liste les pages les plus proches sous **Voir aussi** : essayez d’autres mots.
 
-- **la réponse** — le meilleur passage, avec son titre, sa page et un lien pour ouvrir la page entière ; ou, quand un modèle de langage est connecté, une réponse rédigée ;
-- **les autres passages** — d’autres pistes, ou les sources de la réponse rédigée, chacune avec son lien.
+Une réponse rédigée par un modèle de langage porte l’étiquette **Rédigé par l’IA** avec le nom du modèle. **Copier la réponse et ses sources** la met dans le presse-papiers, avec la même mention.
 
-Quand rien ne correspond, l’assistant le dit : essayez d’autres mots.
+Les petites phrases — « merci », « ok », « qui es-tu ? » — reçoivent une réponse à elles, sans chercher dans la documentation ni compter dans la limite du jour.
 
-## Parcourir l’index de la documentation
+## Longueur des réponses et modèle
 
-**WideCare AI → Documentation** liste les sections dans lesquelles l’assistant cherche, par langue, page et titre, avec le lien vers chaque page. Cherchez-y par mot, et regroupez par langue ou par page.
+Le bouton **Modèle, longueur des réponses, consommation** en haut de la fenêtre règle :
+
+- la **longueur** des réponses : **Concis** (l’essentiel, en quelques lignes — par défaut), **Standard** (les étapes, complètes) ou **Détaillé** (plus de passages lus, chaque détail) ;
+- le **Modèle** qui rédige les réponses, parmi ceux que l’administrateur propose ; le modèle de la maison lit toujours les fiches et les documents ;
+- la **Consommation du jour** : les appels du jour face à la limite quotidienne, les vôtres et ceux de la maison, sur 7 jours, et le temps moyen d’un appel.
+
+Un clic hors de la fenêtre ou **Échap** la réduit en un bouton rond en bas à droite : la conversation est gardée, et un point bleu signale l’arrivée d’une réponse.
 
 ## Configurer l’assistant
 
-Les administrateurs système ouvrent **WideCare AI → Configuration** (ou l’app **Paramètres**, section **WideCare AI**) :
+Les administrateurs système ouvrent **IA → Configuration** (ou l’app **Paramètres**, section **WideCare AI**) :
 
-- **Answer engine** (moteur de réponse) — la recherche dans la documentation seule (par défaut : pas de clé, pas de réseau), ou un modèle de langage, hébergé ou sur un serveur local, qui rédige une réponse à partir des mêmes passages et les cite.
-- **Key** (clé) — pour un modèle hébergé, collez la clé du fournisseur et enregistrez. Elle n’est plus jamais affichée ; laissez le champ vide pour la garder, ou supprimez-la pour revenir à la recherche seule. Enregistrez, puis utilisez le bouton de test pour la vérifier.
-- **Model** (modèle) — laissez vide pour utiliser le modèle habituel du moteur choisi.
+- **Moteur de réponse** — **Recherche dans la documentation seule** (par défaut : ni clé, ni réseau), un **Serveur local (Ollama)** — recommandé pour les données de santé — ou un moteur hébergé (**Mistral**, dans l’Union européenne ; **Groq** ou **OpenRouter**, aux États-Unis). Un moteur hors du réseau de la maison demande à l’administrateur de confirmer qu’il ne s’entraîne pas sur les données et qu’un contrat de sous-traitance est signé.
+- **Clé** — pour un moteur hébergé, collez la clé du fournisseur et enregistrez, puis testez-la. Elle n’est plus jamais affichée ; supprimez-la pour revenir à la recherche seule.
+- **Modèle** — le modèle du moteur ; pour un serveur local, **Lister les modèles installés** montre ceux qu’il a. Plusieurs modèles peuvent être proposés dans la fenêtre.
 - **Written answers per day** (réponses rédigées par jour) — la limite pour toute la base ; au-delà, l’assistant se replie sur la recherche dans la documentation.
-- **Documentation index** (index de la documentation) — montre la documentation chargée ; rechargez-la après une mise à jour de l’application.
+- **Index documentaire** — la documentation chargée ; rechargez-la après une mise à jour de l’application.
+
+**IA → Documentation** liste les sections dans lesquelles l’assistant cherche, par langue, page et titre, avec le lien vers chaque page. L’assistant ne propose que les pages des applications installées dans votre base.
 
 Confidentialité
 
-L’assistant ne lit que la documentation publiée. La question posée et les passages trouvés sont les seules choses envoyées à un fournisseur de modèle de langage — jamais les données d’un habitant.
+Les noms et numéros d’identification sont retirés d’une question avant qu’elle parte vers un modèle de langage. Les fiches, dictées et documents ne sont lus que par le serveur local de la maison ou par un moteur de l’Union européenne. Voir [Confidentialité de l’assistant](https://widecare.eu/documentation/2026/assistant/confidentialite/).
 
 ## Pour aller plus loin
 
+- [Conversations](https://widecare.eu/documentation/2026/assistant/conversations/)
+- [Actions et dictée](https://widecare.eu/documentation/2026/assistant/actions/)
+- [Documents déposés dans l’assistant](https://widecare.eu/documentation/2026/assistant/documents/)
+- [Agents et vérifications](https://widecare.eu/documentation/2026/assistant/agents/)
+- [Confidentialité de l’assistant](https://widecare.eu/documentation/2026/assistant/confidentialite/)
 - [Prise en main](https://widecare.eu/documentation/2026/premiers-pas/)
-- [FAQ](https://widecare.eu/documentation/2026/faq/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/assistant/conversations/
+
+# Conversations
+
+Chaque question posée à WideCare AI est gardée dans une **conversation**, pour que vous puissiez y revenir. Une conversation prend le nom de sa première vraie question, ou du fichier déposé quand il n’y avait pas de question.
+
+## Retrouver une conversation
+
+1. Cliquez sur **Conversations** en haut de la fenêtre de l’assistant.
+2. Le panneau liste vos conversations par **Aujourd’hui**, **Hier**, **7 derniers jours**, **30 derniers jours** et **Plus ancien**.
+3. Cliquez sur l’une pour l’ouvrir, ou sur **Nouvelle conversation** pour en commencer une autre.
+
+Quand il n’y en a encore aucune, le panneau dit **Aucune conversation pour l’instant. Vos questions s’afficheront ici.**
+
+## Renommer ou supprimer
+
+- **Renommer**, à côté de la conversation : tapez son nouveau nom.
+- **Supprimer**, à côté d’elle, puis confirmez **Supprimer cette conversation ?**
+- **Tout supprimer** — en bas du panneau, puis confirmez **Supprimer toutes vos conversations ?**
+
+## Exporter
+
+**Export**, en bas du panneau, télécharge toutes vos conversations dans un seul fichier : les questions, les réponses avec leurs sources et la mention du modèle qui les a rédigées, et les fiches préparées depuis la fenêtre avec leurs champs et ce qui a été créé.
+
+## Combien de temps elles sont gardées
+
+Vous seul voyez vos conversations. Chaque message est supprimé **30 jours** après avoir été écrit ; ce délai ne peut pas être allongé. Un administrateur système répond à la demande d’une personne sur ses conversations depuis [Confidentialité de l’assistant](https://widecare.eu/documentation/2026/assistant/confidentialite/).
+
+## Pour aller plus loin
+
+- [Assistant IA WideCare](https://widecare.eu/documentation/2026/assistant/)
+- [Confidentialité de l’assistant](https://widecare.eu/documentation/2026/assistant/confidentialite/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/assistant/actions/
+
+# Actions et dictée
+
+En plus des questions, WideCare AI accepte des demandes : « ajoute une demande d’admission, M. Roger Dubois, qui vient de l’hôpital, le téléphone de sa fille est… ». Il reconnaît une demande, prépare la fiche et l’affiche sur une **carte** que vous vérifiez.
+
+## 1. Dire ou taper la demande
+
+1. Ouvrez l’assistant depuis la barre du haut.
+2. Tapez la demande, ou cliquez sur le micro et dites-la : **J’écoute… cliquez sur le micro pour arrêter.** Le texte s’affiche dans la zone.
+3. Envoyez-la.
+
+Une question (« comment faire… ») va toujours à la documentation ; une demande (« ajoute… », « peux-tu… ») prépare une carte. Quand une demande ne donne encore aucun détail — « peux-tu créer une demande d’admission ? » — l’assistant répond **Oui.** et votre phrase suivante remplit la carte.
+
+## 2. Vérifier la carte
+
+La carte montre les champs qu’il a remplis, d’après ce qui a été dit seulement : un champ dont personne n’a parlé reste vide. **Autres champs** montre le reste. Sous la carte, une ligne dit qui a lu la phrase — le moteur de la maison, ou des règles simples — et vous demande de vérifier avant de créer.
+
+- Corrigez ou complétez n’importe quel champ de la carte.
+- Cliquez sur **Créer** (ou **Ctrl + Entrée**) : la fiche est créée avec vos droits, et la carte affiche **Créé :** avec un lien vers elle.
+- **Ignorer** abandonne la carte.
+
+## Ouvrir un écran ou un dossier
+
+Tapez ou dites « ouvre… » suivi du nom d’un écran ou d’une personne :
+
+- « ouvre le planning » ouvre cet écran depuis vos menus ;
+- « ouvre le dossier de Mme Dupont » ouvre la fiche de l’habitant, ou la demande d’admission ouverte d’un futur habitant.
+
+Quand plusieurs écrans ou dossiers correspondent, l’assistant les liste (**Plusieurs dossiers correspondent. Lequel ?**) ; quand aucun ne porte le nom exact, il propose les plus proches. Rien ne s’ouvre que vos droits ne permettent pas.
+
+## Dictée
+
+La dictée utilise le micro de votre ordinateur ou de votre tablette. Le navigateur demande une fois de l’autoriser pour WideCare. Selon les réglages, la parole est transcrite sur votre ordinateur ou par le moteur de la maison ; elle n’est jamais envoyée hors du réseau de la maison ni hors de l’Union européenne.
+
+## Pour aller plus loin
+
+- [Assistant IA WideCare](https://widecare.eu/documentation/2026/assistant/)
+- [Documents déposés dans l’assistant](https://widecare.eu/documentation/2026/assistant/documents/)
+- [Admettre un habitant](https://widecare.eu/documentation/2026/admissions/admettre/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/assistant/documents/
+
+# Documents déposés dans l’assistant
+
+WideCare AI lit les documents que vous **déposez** dans sa fenêtre — un PDF ou l’image d’une lettre scannée — et les range là où ils doivent aller. Le document est joint une fois, jamais copié, et un document déposé à nouveau est reconnu.
+
+## 1. Déposer le document
+
+1. Ouvrez l’assistant depuis la barre du haut.
+2. Cliquez sur **Ajouter un document (PDF ou image)** — le trombone — ou faites glisser le fichier sur la fenêtre.
+3. Dites quoi en faire, ou envoyez simplement : **le document dit ce qu’il est**.
+
+L’assistant affiche **Je lis le document…**, puis une carte avec ce qu’il a lu.
+
+## 2. Vérifier la carte et ranger
+
+La carte dit ce qu’est le document, qui il concerne et ce qu’il y a lu. Vérifiez chaque valeur sur le document, corrigez ce qui doit l’être, puis cliquez sur le bouton de la carte. Rien n’est rangé avant ce clic.
+
+| Pièce | Ce que fait l’assistant |
+| --- | --- |
+| Tout document qui concerne un habitant | **Joindre un document à un habitant** : l’habitant nommé dans votre phrase, la fiche ouverte à l’écran ou le nom lu sur le document. Il vous avertit quand le document nomme quelqu’un d’autre. Bouton **Joindre**, puis **Joint à :** avec l’habitant. |
+| Une lettre de sortie d’hôpital | **Retour d’hôpital** : retrouve l’hospitalisation en cours de l’habitant et note le retour à l’heure de la maison ; la lettre est épinglée à l’absence, qui s’ouvre. Clôturer l’absence reste à vous. |
+
+En Belgique
+
+Deux autres documents sont reconnus :
+
+- **une décision papier de la mutuelle** (octroi ou refus d’un accord) : la décision, la catégorie, la période, le numéro d’accord, CT1/CT2, la date de la lettre et le NISS sont lus ; la lettre est épinglée à la demande eAgreement Light qui l’attend, et **Décision papier reçue** s’ouvre rempli. Voir [eAgreement Light](https://widecare.eu/documentation/2026/belgique/ehealth/eagreement-suivi/).
+- **une échelle de Katz** : les scores sont lus ; l’échelle va à la demande d’admission ouverte de la personne, à l’habitant, ou à une nouvelle demande d’admission, et l’évaluation Katz est préparée en brouillon — jamais validée.
+
+## Quand rien ne correspond
+
+Quand aucune demande n’attend le document, la carte propose de le joindre à l’habitant à la place. Un document sans texte ni image le dit sur la carte.
+
+## Pour aller plus loin
+
+- [Assistant IA WideCare](https://widecare.eu/documentation/2026/assistant/)
+- [Actions et dictée](https://widecare.eu/documentation/2026/assistant/actions/)
+- [Confidentialité de l’assistant](https://widecare.eu/documentation/2026/assistant/confidentialite/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/assistant/agents/
+
+# Agents et vérifications
+
+Un **agent** est un ensemble de vérifications que WideCare AI passe dans vos données — les périodes de facturation non facturées, les demandes d’admission restées sans suite, les accords auxquels personne n’a répondu. Il liste ce qu’il trouve, laisse un « À faire » à la bonne personne et propose le bouton qui corrige chaque constat.
+
+## Les agents
+
+**IA → Agents → Agents** liste les agents de la base. WideCare est livré avec des agents pour la facturation, les admissions et les accords, **livrés désactivés** : un administrateur active ceux que la maison veut.
+
+Sur un agent :
+
+- quand il tourne — **À la demande**, **Tous les jours** ou **Chaque semaine**, avec sa **Prochaine exécution** ;
+- **Tourne pour** — l’utilisateur avec les droits duquel il lit — et **« À faire » pour** — qui reçoit les « À faire » qu’il laisse ;
+- l’onglet **Outils** — les vérifications qu’il passe, chacune avec une courte explication.
+
+**Lancer maintenant** le lance tout de suite. **Exécutions** ouvre ses exécutions passées ; **IA → Agents → Exécutions** les liste toutes, chacune avec ses constats.
+
+## Corriger un constat
+
+Chaque constat nomme la fiche et ce qui ne va pas. **Ouvrir** ouvre la fiche ; **Corriger**, quand la vérification connaît le remède, l’applique avec vos droits — ouvre la demande à envoyer, la ligne à corriger, l’absence à noter.
+
+## Les vérifications dans la fenêtre de l’assistant
+
+Certaines vérifications sont aussi proposées dans la fenêtre, sur les écrans qu’elles concernent, sous **Vérifier dans vos données**. Posez la question ou cliquez-la : l’assistant lit vos données avec vos droits — sans modèle de langage — et affiche une carte avec une ligne par constat et son bouton. La carte est gardée dans la conversation sans les noms ; **Relancer** relit les données.
+
+En Belgique
+
+Sur les écrans eFact, deux vérifications expliquent les refus des mutuelles et ce qu’elles refuseraient avant l’envoi : voir [Les refus expliqués par l’assistant](https://widecare.eu/documentation/2026/belgique/ehealth/efact-assistant/).
+
+## Pour aller plus loin
+
+- [Assistant IA WideCare](https://widecare.eu/documentation/2026/assistant/)
+- [Confidentialité de l’assistant](https://widecare.eu/documentation/2026/assistant/confidentialite/)
+
+
+---
+
+Source : https://widecare.eu/documentation/2026/assistant/confidentialite/
+
+# Confidentialité de l’assistant
+
+WideCare AI fonctionne sans aucun modèle de langage : il cherche alors seulement dans la documentation. Quand un administrateur en connecte un, WideCare décide de ce qui peut quitter la base, et note chaque appel.
+
+## Ce qui part, et où
+
+| Quoi | Où cela peut aller |
+| --- | --- |
+| Une question sur la documentation | Le moteur choisi, sans les noms, numéros nationaux, numéros de téléphone ni adresses e-mail |
+| Une dictée, une phrase qui prépare une fiche | Le serveur local de la maison ou un moteur de l’Union européenne seulement |
+| Un document déposé | De même ; une image n’est jamais envoyée ailleurs, et le texte d’un PDF perd ses noms et numéros avant de partir |
+| Les vérifications et les agents | Rien : ils lisent la base avec des règles écrites |
+
+Un moteur hors du réseau de la maison demande la confirmation de l’administrateur dans les réglages ; elle tombe quand le moteur ou son adresse change. Un appel qui ne respecte pas ces règles est **Refusé par WideCare** et noté.
+
+## Le journal des envois
+
+**IA → Confidentialité → Journal des envois** liste chaque appel à un modèle de langage : la date, l’utilisateur, le moteur et le modèle, la **Finalité** (**Réponse rédigée**, **Brouillon d’action**, **Transcription**, **Test de la clé**…), son issue (**Envoyé**, **Refusé par WideCare**, **Erreur**…) et le volume envoyé — jamais le texte. Filtres : **Envoyé**, **Refusé par WideCare**, **Hors de votre réseau**, **30 derniers jours** ; regroupement par **Jour**, **Modèle**, **Moteur**, **Finalité** ou **Usager**.
+
+**IA → Consommation** montre les mêmes appels en graphique et en tableau croisé.
+
+## La demande d’une personne
+
+Un utilisateur peut demander une copie de ses conversations ou leur suppression.
+
+1. Ouvrez **IA → Confidentialité → Demande d’une personne**.
+2. Renseignez **Conversations de** (l’utilisateur) et, si besoin, le **Nom ou texte** à chercher.
+3. Cliquez sur **Export** pour télécharger ses conversations dans un fichier, ou sur **Effacer** pour les supprimer tout de suite.
+
+Chaque demande est notée dans le journal des envois. Chaque utilisateur peut aussi exporter ou supprimer ses propres conversations depuis la fenêtre : voir [Conversations](https://widecare.eu/documentation/2026/assistant/conversations/).
+
+## Pour aller plus loin
+
+- [Assistant IA WideCare](https://widecare.eu/documentation/2026/assistant/)
+- [Conversations](https://widecare.eu/documentation/2026/assistant/conversations/)
 
 
 ---

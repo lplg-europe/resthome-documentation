@@ -1,4 +1,82 @@
 {
+ "ai.menu_widecare_ai_agent": {
+  "names": [
+   "Agents"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_agents"
+  ]
+ },
+ "ai.menu_widecare_ai_agent_run": {
+  "names": [
+   "Runs"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_agents"
+  ]
+ },
+ "ai.menu_widecare_ai_agents": {
+  "names": [
+   "Agents"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_root"
+  ]
+ },
+ "ai.menu_widecare_ai_config": {
+  "names": [
+   "Configuration"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_root"
+  ]
+ },
+ "ai.menu_widecare_ai_documentation": {
+  "names": [
+   "Documentation"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_root"
+  ]
+ },
+ "ai.menu_widecare_ai_privacy": {
+  "names": [
+   "Privacy"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_root"
+  ]
+ },
+ "ai.menu_widecare_ai_privacy_log": {
+  "names": [
+   "Privacy log"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_privacy"
+  ]
+ },
+ "ai.menu_widecare_ai_privacy_request": {
+  "names": [
+   "Request from a person"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_privacy"
+  ]
+ },
+ "ai.menu_widecare_ai_root": {
+  "names": [
+   "AI"
+  ],
+  "parents": []
+ },
+ "ai.menu_widecare_ai_usage": {
+  "names": [
+   "Usage"
+  ],
+  "parents": [
+   "ai.menu_widecare_ai_root"
+  ]
+ },
  "crm.crm_menu_root": {
   "names": [
    "Admissions"
@@ -704,6 +782,14 @@
    "healthcare_medical.menu_resthome_medical_config"
   ]
  },
+ "healthcare_medical.menu_healthcare_care_group_session": {
+  "names": [
+   "Group Activities"
+  ],
+  "parents": [
+   "healthcare_medical.menu_care_tasks_section_all"
+  ]
+ },
  "healthcare_medical.menu_healthcare_care_meeting": {
   "names": [
    "Multidisciplinary Meetings"
@@ -1107,6 +1193,14 @@
   ],
   "parents": []
  },
+ "healthcare_planning.menu_hr_payroll_structure_type": {
+  "names": [
+   "Salary Structure Types"
+  ],
+  "parents": [
+   "hr.menu_config_employee"
+  ]
+ },
  "healthcare_planning.menu_planning_app": {
   "names": [
    "Planning"
@@ -1177,6 +1271,14 @@
    "healthcare_planning.menu_planning_app"
   ]
  },
+ "healthcare_planning.menu_planning_my_preferences": {
+  "names": [
+   "My preferences"
+  ],
+  "parents": [
+   "healthcare_planning.menu_planning_app"
+  ]
+ },
  "healthcare_planning.menu_planning_open": {
   "names": [
    "Open shifts"
@@ -1231,6 +1333,60 @@
   ],
   "parents": [
    "healthcare_planning.menu_planning_reporting"
+  ]
+ },
+ "healthcare_sign.menu_sign_config": {
+  "names": [
+   "Configuration"
+  ],
+  "parents": [
+   "healthcare_sign.menu_sign_root"
+  ]
+ },
+ "healthcare_sign.menu_sign_requests": {
+  "names": [
+   "Documents"
+  ],
+  "parents": [
+   "healthcare_sign.menu_sign_root"
+  ]
+ },
+ "healthcare_sign.menu_sign_roles": {
+  "names": [
+   "Roles"
+  ],
+  "parents": [
+   "healthcare_sign.menu_sign_config"
+  ]
+ },
+ "healthcare_sign.menu_sign_root": {
+  "names": [
+   "Sign"
+  ],
+  "parents": []
+ },
+ "healthcare_sign.menu_sign_settings": {
+  "names": [
+   "Settings"
+  ],
+  "parents": [
+   "healthcare_sign.menu_sign_config"
+  ]
+ },
+ "healthcare_sign.menu_sign_tags": {
+  "names": [
+   "Tags"
+  ],
+  "parents": [
+   "healthcare_sign.menu_sign_config"
+  ]
+ },
+ "healthcare_sign.menu_sign_templates": {
+  "names": [
+   "Templates"
+  ],
+  "parents": [
+   "healthcare_sign.menu_sign_root"
   ]
  },
  "healthcare_sync.menu_sync_config": {
@@ -1349,6 +1505,12 @@
   ],
   "parents": [
    "healthcare_work_entry_attendance.menu_hr_work_entry_root"
+  ]
+ },
+ "healthcare_work_entry_premium.menu_hr_work_entry_premium_band": {
+  "names": [],
+  "parents": [
+   "hr.menu_human_resources_configuration"
   ]
  },
  "l10n_health_be.menu_evaluation_katz": {
@@ -1670,6 +1832,14 @@
  "l10n_health_be_efact.menu_efact_app_queue_recover": {
   "names": [
    "Recover eFact queue"
+  ],
+  "parents": [
+   "l10n_health_be_efact.menu_efact_app_tools"
+  ]
+ },
+ "l10n_health_be_efact.menu_efact_app_reject_codes": {
+  "names": [
+   "eFact Reject Codes"
   ],
   "parents": [
    "l10n_health_be_efact.menu_efact_app_tools"
@@ -2043,6 +2213,14 @@
    "l10n_health_be_connector.menu_ehealth_be_root"
   ]
  },
+ "l10n_health_be_sdworx.menu_hr_work_entry_sdworx": {
+  "names": [
+   "Work Entries"
+  ],
+  "parents": [
+   "hr.menu_hr_root"
+  ]
+ },
  "l10n_health_be_serviced_living.menu_serviced_health_index": {
   "names": [
    "Health index"
@@ -2248,6 +2426,14 @@
    "resthome_funding_be.menu_forfait_root"
   ]
  },
+ "resthome_funding_be.menu_forfait_dashboard": {
+  "names": [
+   "Dashboard"
+  ],
+  "parents": [
+   "resthome_funding_be.menu_forfait_root"
+  ]
+ },
  "resthome_funding_be.menu_forfait_live": {
   "names": [
    "Live tracking"
@@ -2304,7 +2490,7 @@
  },
  "resthome_geriatric.menu_resthome_life_project": {
   "names": [
-   "Life Projects"
+   "Personalised Support Plans (PSP)"
   ],
   "parents": [
    "healthcare_medical.menu_resthome_care_residents"
@@ -2312,7 +2498,7 @@
  },
  "resthome_geriatric.menu_resthome_life_project_method": {
   "names": [
-   "Life Project Methods"
+   "PSP Observation Methods"
   ],
   "parents": [
    "healthcare_medical.menu_care_config_general"
@@ -2639,6 +2825,14 @@
  "resthome_mr_ehealth.menu_efact_queue_recover": {
   "names": [
    "Recover eFact queue"
+  ],
+  "parents": [
+   "resthome_mr_ehealth.menu_ehealth_tools"
+  ]
+ },
+ "resthome_mr_ehealth.menu_efact_reject_codes": {
+  "names": [
+   "eFact Reject Codes"
   ],
   "parents": [
    "resthome_mr_ehealth.menu_ehealth_tools"
@@ -3047,27 +3241,5 @@
   "parents": [
    "serviced_living.menu_serviced_living_root"
   ]
- },
- "widecare_ai.menu_widecare_ai_config": {
-  "names": [
-   "Configuration"
-  ],
-  "parents": [
-   "widecare_ai.menu_widecare_ai_root"
-  ]
- },
- "widecare_ai.menu_widecare_ai_documentation": {
-  "names": [
-   "Documentation"
-  ],
-  "parents": [
-   "widecare_ai.menu_widecare_ai_root"
-  ]
- },
- "widecare_ai.menu_widecare_ai_root": {
-  "names": [
-   "WideCare AI"
-  ],
-  "parents": []
  }
 }

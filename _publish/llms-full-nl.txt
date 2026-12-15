@@ -2886,7 +2886,7 @@ Bron: https://widecare.eu/documentation/2026/nl/belgique/centre-de-jour/norme-pe
 
 Een dagverzorgingscentrum krijgt zijn forfait alleen volledig als het de **personeelsnorm** tewerkstelt. Eén keer per jaar vergelijkt de controle het werkelijk aanwezige personeel met wat de norm vraagt voor het aantal gebruikers, en geeft ze het oordeel voor **het hele facturatiejaar**, van 1 januari tot 31 december.
 
-De controle staat onder **Forfait → Personeelsnorm CSJ** — of onder **Facturatie → Personeelsnorm CSJ** wanneer de toepassing Forfait niet geïnstalleerd is. Ze is voorbehouden aan verantwoordelijken.
+De controle staat onder **Forfait → Personeelsnorm CSJ**. Als de toepassing Forfait niet geïnstalleerd is, staat ze in de facturatieapp: **DVC-facturering → Personeelsnorm CSJ**, of **MR/MRS/CSJ-facturering → Personeelsnorm CSJ** in een woonzorgcentrum dat ook een dagverzorgingscentrum heeft. Ze is voorbehouden aan de verantwoordelijken.
 
 ## 1. De controle openen
 
@@ -4515,7 +4515,7 @@ De knop **GMD** van de fiche opent de vragen die voor deze patiënt aan het GMD-
 
 Bron: https://widecare.eu/documentation/2026/nl/belgique/medecins/assurabilite/
 
-# Verzekerbaarheid (MDA)
+# Verzekerbaarheid van de patiënten (MDA)
 
 De **controle van de verzekerbaarheid** (MyCareNet *Member Data*, MDA) vraagt het ziekenfonds van de patiënt of hij op de dag van de raadpleging gedekt is, en met welke status.
 
@@ -4767,7 +4767,7 @@ Beide apps zijn voorbehouden aan het zorgpersoneel. Onderweg gebeurt hetzelfde w
 ## De menu’s van Zorg
 
 - **Dashboard** — het zorgbord, zie [Het zorgdashboard](https://widecare.eu/documentation/2026/nl/soins/tableau-de-bord/).
-- **Bewoners** — **Alle bewoners**, **Afwezigheden** (wanneer de facturatie geïnstalleerd is) en **Levensprojecten**.
+- **Bewoners** — **Alle bewoners**, **Afwezigheden** (als de facturatie geïnstalleerd is) en **Persoonlijke begeleidingsplannen (PBP)**.
 - **Zorg** — het klinische menu, in drie secties:
 
   - **Observaties** — **Observaties**, **Aandacht vereist**, **Te lezen observaties**, **Stoelgang en urine** en **Observaties van stoelgang en urine**;
@@ -4795,7 +4795,7 @@ Zie [Zorgtaken](https://widecare.eu/documentation/2026/nl/soins/taches-de-soins/
 
 ## Hoe de onderdelen samenhangen
 
-1. De **anamnese** en het **levensproject** beschrijven wie de bewoner is en wat hij wil.
+1. De **anamnese** en het **persoonlijk begeleidingsplan (PBP)** beschrijven wie de bewoner is en wat hij wil.
 2. Het **zorgplan** zet dit om in **doelstellingen** en **zorglijnen**, elk met zijn ritme.
 3. Elke nacht worden de zorglijnen **zorgtaken** voor de komende dagen; de dienst registreert elke taak als gedaan, niet gedaan of uitgesteld.
 4. De **observaties**, de **evaluaties** en de **registers** leggen vast wat er gebeurt; ze voeden het **multidisciplinair overleg**, dat het plan herleest en bijstuurt.
@@ -5104,7 +5104,7 @@ Eén keer verzameld, overal gerespecteerd
 
 Een DNR-code of een voorafgaande wilsverklaring die hier ingevoerd wordt, verschijnt op de bewonersfiche, waar het zorgteam ze ziet. Verzamel deze wensen met de bewoner, en in voorkomend geval met zijn vertegenwoordiger: de twee akkoordvakjes leggen vast dat dit gesprek plaatsvond.
 
-Het levensverhaal, de gewoonten, de voorkeuren en de plannen van de bewoner worden in het [levensproject](https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/) geschreven, niet in de anamnese.
+De levensgeschiedenis, gewoonten, voorkeuren en plannen van de bewoner worden geschreven in het [persoonlijk begeleidingsplan (PBP)](https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/), niet in de anamnese.
 
 ## 5. Notities en klinische context
 
@@ -5141,7 +5141,7 @@ De lijst filtert op status (**Concept**, **Voltooid**) en op discipline, en groe
 
 ## Meer weten
 
-- [Het levensproject](https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/)
+- [Het persoonlijk begeleidingsplan (PBP)](https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/)
 - [Het medisch dossier van de bewoner](https://widecare.eu/documentation/2026/nl/soins/dossier-medical/)
 - [Zorgplannen](https://widecare.eu/documentation/2026/nl/soins/plans-de-soins/)
 
@@ -5150,20 +5150,20 @@ De lijst filtert op status (**Concept**, **Voltooid**) en op discipline, en groe
 
 Bron: https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/
 
-# Het levensproject
+# Het persoonlijk begeleidingsplan (PBP)
 
-Het **levensproject** zegt wie de bewoner is en wat hij wil, in zijn eigen woorden. Het vult de [anamnese](https://widecare.eu/documentation/2026/nl/soins/anamnese/) aan, die de feiten en de wensen bij ziekenhuisopname en voor het levenseinde vastlegt.
+Het **persoonlijk begeleidingsplan (PBP)** — vroeger het levensproject genoemd — zegt wie de bewoner is en wat hij wil, in zijn eigen woorden. Het vult de [anamnese](https://widecare.eu/documentation/2026/nl/soins/anamnese/) aan, die de feiten en de wensen bij ziekenhuisopname en voor het levenseinde vastlegt.
 
-## De levensprojecten vinden
+## De plannen vinden
 
-- **Zorg → Bewoners → Levensprojecten** toont het levensproject van elke bewoner met zijn status, zijn referent en zijn aantal doelstellingen. Filters: **In huis**, **Te doen**, **Bezig**, **Voltooid**, **Mijn levensprojecten**; groeperen per **Status** of **Referent**.
-- Op de bewonersfiche toont het tabblad **Levensproject** de status, de referent, de data en wat er geschreven werd, met **Het levensproject starten** of **Het levensproject openen**.
+- **Zorg → Bewoners → Persoonlijke begeleidingsplannen (PBP)** somt het plan van elke bewoner op met zijn status, referent en aantal doelstellingen. Filters: **In huis**, **Te doen**, **Bezig**, **Voltooid**, **Mijn PBP’s**; groeperen op **Status** of **Referent**.
+- Op de bewonersfiche toont het tabblad **Persoonlijk begeleidingsplan (PBP)** de status, de referent, de data en wat er geschreven werd, met **Het PBP starten** of **Het PBP openen**.
 
-## 1. Het levensproject starten
+## 1. Het plan starten
 
-1. Open het levensproject van de bewoner.
+1. Open het PBP van de bewoner.
 2. Vul de **Referent** in — het personeelslid dat het opvolgt.
-3. Kies de methodes in **Opgebouwd met** — bijvoorbeeld Potentia, Montessori, een gesprek met de bewoner of de familie, dagelijkse observatie.
+3. Kies de observatiemethoden waarmee het **Opgebouwd met** is — bijvoorbeeld Potentia, Montessori, een gesprek met de bewoner of de familie, de dagelijkse observatie.
 4. Klik op **Starten**: de status gaat van **Te doen** naar **Bezig**.
 
 ## 2. Noteren wat het team te weten komt
@@ -5180,19 +5180,23 @@ Eén tabblad per thema, in de loop van de weken ingevuld:
 | **Waarden en overtuigingen** | Overtuigingen, spiritualiteit, wat gerespecteerd moet worden |
 | **Wensen en plannen** | Wat hij wil blijven doen, leren of bereiken |
 
-Vul de datum van de **Volgende herziening** in: wanneer het project opnieuw met de bewoner doorgenomen moet worden.
+Vul de datum van de **Volgende herziening** in: wanneer het plan met de bewoner herlezen moet worden.
 
 ## 3. Wensen omzetten in doelstellingen
 
-Klik op **Nieuwe doelstelling** (zodra het project gestart is). De doelstelling wordt voor de bewoner geschreven en komt in zijn [zorgplan](https://widecare.eu/documentation/2026/nl/soins/plans-de-soins/) terecht, dat als concept geopend wordt als hij er geen heeft. Het tabblad en de slimme knop **Doelstellingen** tonen ze, met aan wie ze toegewezen zijn, hun streefdatum, hun observaties en of ze bereikt zijn.
+Klik op **Nieuwe doelstelling** (zodra het plan gestart is). De doelstelling wordt voor de bewoner geschreven en komt in zijn [zorgplan](https://widecare.eu/documentation/2026/nl/soins/plans-de-soins/) terecht, dat als concept geopend wordt als hij er geen heeft. Het tabblad en de slimme knop **Doelstellingen** sommen ze op, met aan wie ze toegewezen zijn, hun streefdatum, hun observaties en of ze bereikt zijn.
 
-## 4. Afronden of heropenen
+## 4. De evaluaties lezen
 
-Klik op **Als volledig markeren** wanneer het project geschreven is: de voltooiingsdatum wordt vastgelegd. **Heropenen** zet het terug op **Bezig**.
+De knop **Evaluaties** van het PBP somt de ingevulde evaluaties van de bewoner op — de schalen en, als het huis ze gebruikt, zijn eigen evaluatiemodellen — die elk met één klik opengaan.
 
-## De methodes instellen
+## 5. Afronden of heropenen
 
-**Zorg → Configuratie → Algemeen → Methodes voor het levensproject** (verantwoordelijken) toont de methodes die in **Opgebouwd met** aangeboden worden.
+Klik op **Als volledig markeren** wanneer het plan geschreven is: de datum van afronding wordt geregistreerd. **Heropenen** zet het terug op **Bezig**.
+
+## De observatiemethoden instellen
+
+**Zorg → Configuratie → Algemeen → Observatiemethoden van het PBP** (verantwoordelijken) somt de methoden op die in **Opgebouwd met** aangeboden worden.
 
 ## Verder
 
@@ -5354,7 +5358,7 @@ Een doelstelling die op haar eigen fiche geopend wordt, heeft:
 - **Het zorgplan openen**;
 - de tabbladen **Interventies**, **Geplande zorg** (met **De zorg plannen**, dat de zorg die de doelstelling dient aan het plan toevoegt), **Observaties** en **Evaluatie**.
 
-**Zorg → Zorg → Plannen en overleg → Doelstellingen** toont alle doelstellingen (filters **Mijn doelstellingen**, **Niet toegewezen**, **In uitvoering**, **Bereikt**). Een doelstelling die vanuit het [levensproject](https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/) geschreven werd, komt hier ook terecht.
+**Zorg → Zorg → Plannen en vergaderingen → Doelstellingen** somt alle doelstellingen op (filters **Mijn doelstellingen**, **Niet toegewezen**, **Bezig**, **Bereikt**). Een doelstelling die vanuit het [persoonlijk begeleidingsplan (PBP)](https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/) geschreven wordt, komt hier ook terecht.
 
 ## 6. Onderbouwing om in aanmerking te nemen
 
@@ -6029,6 +6033,46 @@ Het **Type voorzorgen** (Contact, Druppels, Aerogeen, Beschermende isolatie), ee
 
 ---
 
+Bron: https://widecare.eu/documentation/2026/nl/soins/activites-de-groupe/
+
+# Groepsactiviteiten
+
+Een **groepsactiviteit** is een zorg die aan meerdere bewoners tegelijk gegeven wordt. WideCare brengt de zorgen van de bewoners met dezelfde activiteit en hetzelfde uur samen in één **sessie**; wie ze leidt, neemt de aanwezigheden één keer op.
+
+## 1. Een activiteit als groepsactiviteit markeren
+
+In **Zorgtaken → Configuratie → Zorgactiviteiten**, open de activiteit en vink **Groepsactiviteit** aan. Vanaf dan worden de zorgen van deze activiteit die op hetzelfde uur gepland zijn, in één sessie samengebracht.
+
+## 2. De geplande sessies
+
+De zorgplannen genereren de zorgen van elke bewoner zoals gewoonlijk. Een zorg van een groepsactiviteit komt in de sessie van zijn activiteit en zijn uur, die met de eerste aangemaakt wordt.
+
+**Zorgtaken → Zorgtaken → Alle zorg → Groepsactiviteiten** somt de sessies op met hun uur, activiteit, plaats, leider, en hun aantallen deelnemers, aanwezigen en afwezigen. Filters: **Vandaag**, **Komend**, **Gepland**, **Aanwezigheden opgenomen**, **Geannuleerd**; groeperen op **Activiteit** of **Zorgdag**.
+
+## 3. De aanwezigheden opnemen
+
+Op de sessie:
+
+1. Controleer de **Plaats** en **Geleid door**.
+2. In **Deelnemers**, klik op **Aanwezig** of **Markeer afwezig** op elke regel, of op **Iedereen aanwezig** voor iedereen.
+3. Schrijf indien nodig hoe het verliep in het tabblad **Notitie**.
+
+**Deelnemers toevoegen** voegt bewoners toe die kwamen zonder gepland te zijn: elk krijgt een eigen zorg, uitgevoerd. De sessie gaat van **Gepland** naar **Aanwezigheden opgenomen**. **Sessie annuleren** annuleert ze.
+
+## Op de telefoon
+
+Het scherm **Groepsactiviteiten** van de WideCare-app somt de sessies van vandaag op. Open er een: **Wie is gekomen?** somt de deelnemers op; vink **Gekomen** of **Niet gekomen** aan, voeg een bewoner die kwam toe op naam of kamer, en dan **Aanwezigheden opslaan**.
+
+**Nieuwe groepsactiviteit** noteert een sessie die niet gepland was: de activiteit, het beginuur (nu als leeg) en de plaats. Een groepsactiviteit gebeurt online.
+
+## Meer weten
+
+- [Zorgtaken](https://widecare.eu/documentation/2026/nl/soins/taches-de-soins/)
+- [Zorgplannen](https://widecare.eu/documentation/2026/nl/soins/plans-de-soins/)
+
+
+---
+
 Bron: https://widecare.eu/documentation/2026/nl/soins/hospitalisation/
 
 # Vertrek naar en terugkeer uit het ziekenhuis
@@ -6245,10 +6289,10 @@ WideCare wordt geleverd met voorbeeldsjablonen — vallen, ondervoeding, doorlig
 
 **Zorg → Configuratie → Sjablonen → Evaluatiesjablonen** (verantwoordelijken): de eigen evaluatie-instrumenten van het huis — secties, vragen, een score — ingevuld voor een bewoner zoals een schaal. Zie [Evaluatiesjablonen](https://widecare.eu/documentation/2026/nl/soins/modeles-evaluation/).
 
-## Terugkerende overleggen en methodes voor het levensproject
+## Terugkerende vergaderingen en observatiemethoden van het PBP
 
 - **Terugkerende overleggen** — zie [Multidisciplinaire overleggen](https://widecare.eu/documentation/2026/nl/soins/reunion-pluridisciplinaire/).
-- **Methodes voor het levensproject** — zie [Het levensproject](https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/).
+- **Observatiemethoden van het PBP** — zie [Het persoonlijk begeleidingsplan (PBP)](https://widecare.eu/documentation/2026/nl/soins/projet-de-vie/).
 
 ## Verder
 
@@ -7338,6 +7382,57 @@ Het antwoord van de arts, met het nieuwe voorschrift als bijlage, komt binnen al
 - [De koppeling met de apotheek](https://widecare.eu/documentation/2026/nl/belgique/medicaments-lien-pharmacie/)
 - [De eHealthBox](https://widecare.eu/documentation/2026/nl/belgique/ehealth/ehealthbox/) — de box zelf, buiten de voorschriften.
 - [eHealth](https://widecare.eu/documentation/2026/nl/belgique/ehealth/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/belgique/accords-medecin-conseil/
+
+# Akkoorden van de adviserend arts
+
+Sommige geneesmiddelen en zorgproducten worden alleen terugbetaald met het akkoord van de **adviserend arts** van het ziekenfonds, gevraagd op papier of per e-mail. WideCare bewaart deze akkoorden naast de behandelingen van de bewoner, met de brief en de einddatum, en waarschuwt het team voor ze aflopen.
+
+De akkoorden voor het dagforfait worden hier niet genoteerd: ze lopen via [eAgreement Light](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement/).
+
+## 1. Een akkoord toevoegen
+
+1. Open de fiche van de bewoner, tabblad **Behandelingen**.
+2. Onder **Akkoorden adviserend arts**, klik op **Akkoord toevoegen**.
+3. Vul in:
+
+   - **Toelichting** — waarvoor het akkoord gevraagd wordt, in een paar woorden;
+   - **Verzonden op** — de dag waarop de aanvraag naar de adviserend arts vertrok;
+   - **Einddatum** — wanneer het akkoord afloopt, zodra dat bekend is;
+   - **Document** — de aanvraag of het antwoord van de adviserend arts. Een pdf of een afbeelding wordt op het scherm getoond.
+4. Sla op.
+
+Het zorgpersoneel schrijft niet in de fiche van de bewoner: de lijst is alleen-lezen, en de akkoorden worden toegevoegd en geopend met de knoppen.
+
+## 2. De akkoorden opvolgen
+
+Elke regel toont zijn **Status**:
+
+| Status | Wat het betekent |
+| --- | --- |
+| **Lopend** | Het akkoord is van kracht. |
+| **Loopt binnenkort af** | Het loopt binnen drie weken af. |
+| **Beëindigd** | De einddatum is voorbij. |
+
+**Openen** op een regel opent het akkoord, om de einddatum of het document te wijzigen.
+
+## 3. De herinnering voor het einde
+
+Drie weken voor de **Einddatum** laat WideCare een taak achter op de fiche van de bewoner: « Akkoord van de adviserend arts loopt af op … ». Ze gaat naar de **Toegewezene Katz-activiteit** van het huis, zoals de eAgreement Light-herinneringen, of anders naar een lid van het zorgteam. Een nieuwe einddatum krijgt zijn eigen herinnering; een bewoner die vertrokken is, krijgt er geen meer.
+
+## 4. Een akkoord archiveren
+
+Een akkoord wordt nooit door het zorgpersoneel verwijderd: **Archiveren** op het akkoord haalt het uit de lijst en trekt de openstaande herinnering in. Een verantwoordelijke kan het verwijderen.
+
+## Meer weten
+
+- [Behandelingen](https://widecare.eu/documentation/2026/nl/medicaments/traitements/)
+- [eAgreement Light](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement/)
+- [De Katz-evaluatie](https://widecare.eu/documentation/2026/nl/belgique/katz/)
 
 
 ---
@@ -11222,7 +11317,7 @@ Elke oproep naar het platform, met het antwoord, wordt bewaard in **eHealth → 
 
 Bron: https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/
 
-# Verzekerbaarheid (MDA)
+# Verzekerbaarheid van de bewoners (MDA)
 
 Vóór het factureren moet u zeker zijn dat de bewoner **in orde is qua verzekerbaarheid** en zijn exacte **mutualiteit** kennen. De **MDA** bevraagt voor u **MyCareNet / WalCareNet** en haalt de actuele informatie op voor een bepaalde **periode**. Het is de onmisbare voorwaarde voor de [eFact](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)-verzending.
 
@@ -11628,56 +11723,11 @@ Een geweigerde verzending betekent dat de functie werkt
 
 Als de verzending geweigerd wordt, is dat bewust. Elke transmissie verbruikt een **zendingsnummer**, en een zending die met een gekend gebrek vertrekt, keert terug als verwerping nadat dat nummer voor niets is opgebruikt. Corrigeer de oorzaak, genereer het bericht opnieuw, verzend opnieuw.
 
-### Waar de controles naar zoeken
-
-| Probleem | Waarom het ziekenfonds het zou verwerpen | Wat te doen |
-| --- | --- | --- |
-| **Bericht niet gegenereerd** | Er is geen bestand om te verzenden. | Klik op **Bericht genereren**. |
-| **Periode ≠ gefactureerde dagen** | De gefactureerde periode beslaat meer dagen dan ze factureert (verwerping **302240**). | Genereer de **facturatieperiode** opnieuw, niet de zending — de forfait wordt dan opgesplitst rond de afwezigheid. |
-| **Forfait na einde tegemoetkoming** | De regel factureert verder dan de overlijdens- of vertrekdatum. | Genereer de periode opnieuw, of maak een creditnota op. |
-| **Facturatie in de toekomst** | De laatste gefactureerde dag is nog niet verstreken (verwerping **300610 / 500610**). | Verzend zodra de maand voorbij is (M+1). |
-| **Unie-code in plaats van een ziekenfonds** | Gefactureerd onder een federatiecode; het ziekenfonds verwacht het aangesloten ziekenfonds. | Voer de MDA opnieuw uit, of wijs de bewoner een aangesloten ziekenfonds toe. |
-| **Verzekerbaarheid niet bevestigd** | Geen bruikbare MDA die de gefactureerde periode dekt. | Klik op het lot op **MDA opnieuw**. |
-| **Niet verzekerd volgens de MDA** | Het ziekenfonds antwoordde *« niet verzekerd »* voor de periode. | Gebruik **Niet-verzekerden op de wachtlijst zetten** (zie hieronder). |
-| **CT1/CT2 zou leeg verzonden worden** | De titulariscodes resulteren in nullen (verwerping **202703**). | Voer de MDA opnieuw uit voor de gefactureerde periode en genereer het bericht opnieuw. |
-| **De verzekerbaarheid komt uit een STUB-run** | Een gesimuleerde MDA **verzint** de titulariscodes. | Voer een echte MDA uit en genereer het bericht opnieuw. |
-| **Verzekerbaarheid afkomstig uit de testomgeving** | De MDA werd in acceptatie verkregen; testantwoorden bevatten fictieve gegevens. | Voer de MDA opnieuw uit in productie en genereer het bericht daarna opnieuw. |
-| **Het verzekerbaarheidsantwoord is N dagen oud voor een nog lopende periode** *(waarschuwing)* | Vooraf factureren: de titularis kan sindsdien veranderd zijn. | Voer de MDA opnieuw uit vóór de verzending. |
-| **Laatste MDA mislukt — verzekerbaarheid verouderd** *(waarschuwing)* | Wat wordt weergegeven is het overblijfsel van een oudere geslaagde poging. | Regel de oorzaak met het ziekenfonds en voer de MDA opnieuw uit. |
-| **Bewoner hoort bij een andere landsbond** | Het ziekenfonds van de bewoner behoort tot een andere landsbond dan die van het lot. | Controleer het ziekenfonds van de bewoner en voer een echte MDA uit voor de gefactureerde periode; genereer het bericht daarna opnieuw. |
-| **Geen CM-contactpunt (PUC) voor deze bewoner** | CM leidt haar facturen via twee contactpunten (134 FR, 120 NL); dat van de bewoner is niet ingevuld. | Vul **CM-contactpunt (PUC)** in op de bewoner, of de standaardwaarde van de instelling op haar regioprofiel. |
-| **Zelfde verstrekking N keer gefactureerd** | Dezelfde prestatie komt twee keer voor voor dezelfde bewoner en dezelfde dagen. | Genereer het lot opnieuw; verwijder elk met de hand toegevoegd dubbel. |
-| **Corrigerende factuur zonder referentie** | Een creditregel moet de factuur en de zending noemen die ze corrigeert; er wordt niets gevonden. | Genereer het lot opnieuw. Een echte correctie wordt aangemaakt vanuit de zending die de oorspronkelijke factuur droeg. |
-| **Supplementen zonder forfait — niet gefactureerd** *(waarschuwing)* | ET50-supplementen kunnen niet vertrekken zonder het forfait van de bewoner: ze blijven buiten het bestand. | Factureer het forfait van de bewoner voor de periode (controleer zijn ziekenfonds en verblijf) en genereer het bericht daarna opnieuw. |
-| **Geen ZF-akkoord van kracht voor de gefactureerde periode** *(waarschuwing)* | De verzekeringsinstelling heeft niets toegekend voor de periode: de gebruikelijke oorzaak van een weigering **300448**. | Laat de akkoordbeslissing registreren, of houd de prestatie tegen. Toch factureren is gerechtvaardigd wanneer het akkoord nog onderweg is. |
-| **Gefactureerde categorie wijkt af van het ZF-akkoord** | Het geldende akkoord kent een andere Katz-categorie toe dan de gefactureerde. | Genereer de eFact opnieuw: die factureert opnieuw aan de toegekende categorie. Vraag alleen een categoriewijziging aan als uw categorie de juiste is. |
-| **De gefactureerde periode begint vóór de aangegeven opname** | Er worden dagen aangerekend vóór de opnamedatum die aan de verzekeringsinstelling werd gemeld. | Controleer het verblijf: de begindatum is misschien fout, of de maand zou niet gefactureerd mogen worden. Genereer daarna de eFact opnieuw. |
-| **Sector niet erkend voor dit RIZIV-nummer** | De sector van de prestatie (ROB, RVT…) wordt gefactureerd onder een erkenning die hem niet toelaat. | Registreer de sector op de erkenning waarvan het RIZIV-nummer hem toelaat (tabblad **Sectoren**) en genereer de eFact daarna opnieuw. |
-| **Gefactureerd venster in tegenspraak met een geregistreerde afwezigheid** | De regel rekent dagen aan die de geregistreerde afwezigheden uitsluiten (weigeringen **300545 / 302240**). | Corrigeer de regel (potlood, vooraf ingevuld op basis van de afwezigheid) of corrigeer de afwezigheid, en genereer het bericht daarna opnieuw. |
-| **Verstrekking niet aan een verblijf gekoppeld** *(waarschuwing)* / **Geen forfaitcode voor deze categorie in haar sector** | Zonder verblijf, of voor een categorie die haar sector niet factureert, zou de zending de pseudocode van een andere sector gebruiken. | Koppel de prestatie aan het verblijf van de bewoner; controleer voor de categorie de evaluatie en het akkoord, en genereer daarna opnieuw. |
-| **Creditnota en herfacturatie gescheiden over twee zendingen** / **Herfacturatie zonder haar creditnota** | De twee helften van een correctie moeten samen vertrekken. | Geef beide helften vrij voor dezelfde maand, of haal deze eruit tot haar tegenhanger klaar is. |
-| **Creditnota’s niet opgenomen in deze zending** *(informatie)* | Sommige creditregels zitten niet in de zending; ze meesturen zou het hele bestand doen weigeren. | Niets, tenzij de opgegeven reden fout is. |
-| **Uit de eFact uitgesloten verstrekkingen** *(informatie)* | Bewust verwijderde prestaties die niet meer aangerekend zullen worden. | Niets, tenzij er een per vergissing werd uitgesloten. |
-
-De bovenstaande omschrijving is het **Probleem** van de controle; de kolom **Te doen** op het scherm geeft de precieze actie voor uw geval.
+De controles, één voor één, met wat elk van u vraagt, en de handelingen die de prestaties inhouden die het ziekenfonds zou weigeren, staan op een aparte pagina: [De eFact-controles](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/).
 
 ## 7. Verzekerbaarheidsdekking en tegengehouden prestaties
 
-Elke zending draagt een label **MDA-dekking** — **OK**, **Gedeeltelijk (niet verzekerd)**, **Ontbreekt** of **In behandeling** — met het aantal bewoners dat werkelijk verzendbaar is (*« 5/7 verzendbaar »*). Dezelfde indicator staat in het eHealth-tabblad van de periode.
-
-De knop **Verzenden** blijft verborgen zolang de dekking niet **OK** is. Wanneer een deel van het lot de zending weigerbaar zou maken, hoeft u niet te kiezen tussen iedereen uitstellen en een bestand verzenden waarvan u weet dat het geweigerd wordt:
-
-- **Inhouden wat de zending blokkeert** — de hoofdknop zodra een prestatie blokkeert. Hij zet elke prestatie die de verzekeringsinstelling zou weigeren (MDA antwoordde *“niet verzekerd”*, of VI-akkoord nog verwacht) op de wachtlijst, elk met de reden die ze zal vrijgeven. De rest van de zending kan dan vertrekken.
-- **Niet-verzekerden op de wachtlijst zetten** — de beperktere handeling: alleen de prestaties waarvoor de MDA *“niet verzekerd”* antwoordde.
-- **MDA opnieuw** (eHealth-beheerders) — ondervraagt de verzekeringsinstellingen opnieuw voor de bewoners die het nodig hebben. De aanvragen worden in een wachtrij gezet en een voor een verzonden: een banner **Vernieuwing van de verzekerbaarheid bezig** telt de bewoners die nog in de wachtrij staan. Klik op **Vernieuwen** om hem bij te werken en genereer het bericht opnieuw zodra de wachtrij leeg is.
-
-![eFact-zending in concept geblokkeerd door een niet-verzekerde bewoner, met de knoppen Tegenhouden wat de zending blokkeert en Niet-verzekerden op de wachtlijst zetten](https://widecare.eu/documentation/2026/nl/_images/efact-retenir-bloquant.nl.webp)
-
-De tegengehouden prestaties vertrekken met een latere zending, met hun eigen data, zodra de verzekeringsinstelling geantwoord heeft — zie [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/).
-
-Loten die vóór de wachtlijst werden tegengehouden
-
-Een lot dat in zijn geheel werd tegengehouden (aangegeven door de banner **Vastgehouden batch**) dateert van vóór de wachtlijst. **Vrijgave vastgehouden** brengt het weer in omloop zodra de dekking **OK** is; de regels van een bewoner van wie het ziekenfonds veranderde, worden naar het lot van de juiste verzekeringsinstelling omgeleid. Nieuwe generaties maken geen tegengehouden loten meer aan.
+Elke batch draagt een badge **MDA-dekking** — **OK**, **Gedeeltelijk (niet verzekerd)**, **Ontbreekt** of **In behandeling**. De knop **Verzenden** blijft verborgen zolang de dekking niet **OK** is: **Inhouden wat de zending blokkeert** verplaatst wat het ziekenfonds zou weigeren naar de wachtlijst, en de rest vertrekt — zie [De eFact-controles](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/).
 
 ## 8. Verzenden en de antwoorden opvolgen
 
@@ -11747,6 +11797,72 @@ Te controleren vóór het versturen
 - De verzendtermijn werd **afgeschaft**, maar verzend zodra de maand gefactureerd is: de betaaltermijn van de verzekeringsinstelling loopt vanaf de verzending.
 - Een **weigering** wordt gecorrigeerd en dan **opnieuw verstuurd** — de teller Herzendingen vermijdt dubbels.
 - **Eén zending per maand per verzekeringsinstelling**: wat nu niet kan vertrekken, wacht op **Prestaties in wacht** en vertrekt met de volgende gewone zending.
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/
+
+# De eFact-controles
+
+Voordat een batch vertrekt, controleert WideCare hem op alles wat het kan nagaan zonder het ziekenfonds te raadplegen: de knop **Controles** van een batch in Concept of Klaar is groen (**Controles OK**) of rood met het aantal gevonden problemen. Deze pagina somt die problemen op. De hele maand, van de periode tot de antwoorden, staat in [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/).
+
+## Waar de controles naar zoeken
+
+| Probleem | Waarom het ziekenfonds het zou verwerpen | Wat te doen |
+| --- | --- | --- |
+| **Bericht niet gegenereerd** | Er is geen bestand om te verzenden. | Klik op **Bericht genereren**. |
+| **Periode ≠ gefactureerde dagen** | De gefactureerde periode beslaat meer dagen dan ze factureert (verwerping **302240**). | Genereer de **facturatieperiode** opnieuw, niet de zending — de forfait wordt dan opgesplitst rond de afwezigheid. |
+| **Forfait na einde tegemoetkoming** | De regel factureert verder dan de overlijdens- of vertrekdatum. | Genereer de periode opnieuw, of maak een creditnota op. |
+| **Facturatie in de toekomst** | De laatste gefactureerde dag is nog niet verstreken (verwerping **300610 / 500610**). | Verzend zodra de maand voorbij is (M+1). |
+| **Unie-code in plaats van een ziekenfonds** | Gefactureerd onder een federatiecode; het ziekenfonds verwacht het aangesloten ziekenfonds. | Voer de MDA opnieuw uit, of wijs de bewoner een aangesloten ziekenfonds toe. |
+| **Verzekerbaarheid niet bevestigd** | Geen bruikbare MDA die de gefactureerde periode dekt. | Klik op het lot op **MDA opnieuw**. |
+| **Niet verzekerd volgens de MDA** | Het ziekenfonds antwoordde *« niet verzekerd »* voor de periode. | Gebruik **Niet-verzekerden op de wachtlijst zetten** (zie hieronder). |
+| **CT1/CT2 zou leeg verzonden worden** | De titulariscodes resulteren in nullen (verwerping **202703**). | Voer de MDA opnieuw uit voor de gefactureerde periode en genereer het bericht opnieuw. |
+| **De verzekerbaarheid komt uit een STUB-run** | Een gesimuleerde MDA **verzint** de titulariscodes. | Voer een echte MDA uit en genereer het bericht opnieuw. |
+| **Verzekerbaarheid afkomstig uit de testomgeving** | De MDA werd in acceptatie verkregen; testantwoorden bevatten fictieve gegevens. | Voer de MDA opnieuw uit in productie en genereer het bericht daarna opnieuw. |
+| **Het verzekerbaarheidsantwoord is N dagen oud voor een nog lopende periode** *(waarschuwing)* | Vooraf factureren: de titularis kan sindsdien veranderd zijn. | Voer de MDA opnieuw uit vóór de verzending. |
+| **Laatste MDA mislukt — verzekerbaarheid verouderd** *(waarschuwing)* | Wat wordt weergegeven is het overblijfsel van een oudere geslaagde poging. | Regel de oorzaak met het ziekenfonds en voer de MDA opnieuw uit. |
+| **Bewoner hoort bij een andere landsbond** | Het ziekenfonds van de bewoner behoort tot een andere landsbond dan die van het lot. | Controleer het ziekenfonds van de bewoner en voer een echte MDA uit voor de gefactureerde periode; genereer het bericht daarna opnieuw. |
+| **Geen CM-contactpunt (PUC) voor deze bewoner** | CM leidt haar facturen via twee contactpunten (134 FR, 120 NL); dat van de bewoner is niet ingevuld. | Vul **CM-contactpunt (PUC)** in op de bewoner, of de standaardwaarde van de instelling op haar regioprofiel. |
+| **Zelfde verstrekking N keer gefactureerd** | Dezelfde prestatie komt twee keer voor voor dezelfde bewoner en dezelfde dagen. | Genereer het lot opnieuw; verwijder elk met de hand toegevoegd dubbel. |
+| **Corrigerende factuur zonder referentie** | Een creditregel moet de factuur en de zending noemen die ze corrigeert; er wordt niets gevonden. | Genereer het lot opnieuw. Een echte correctie wordt aangemaakt vanuit de zending die de oorspronkelijke factuur droeg. |
+| **Supplementen zonder forfait — niet gefactureerd** *(waarschuwing)* | ET50-supplementen kunnen niet vertrekken zonder het forfait van de bewoner: ze blijven buiten het bestand. | Factureer het forfait van de bewoner voor de periode (controleer zijn ziekenfonds en verblijf) en genereer het bericht daarna opnieuw. |
+| **Geen ZF-akkoord van kracht voor de gefactureerde periode** *(waarschuwing)* | De verzekeringsinstelling heeft niets toegekend voor de periode: de gebruikelijke oorzaak van een weigering **300448**. | Laat de akkoordbeslissing registreren, of houd de prestatie tegen. Toch factureren is gerechtvaardigd wanneer het akkoord nog onderweg is. |
+| **Gefactureerde categorie wijkt af van het ZF-akkoord** | Het geldende akkoord kent een andere Katz-categorie toe dan de gefactureerde. | Genereer de eFact opnieuw: die factureert opnieuw aan de toegekende categorie. Vraag alleen een categoriewijziging aan als uw categorie de juiste is. |
+| **De gefactureerde periode begint vóór de aangegeven opname** | Er worden dagen aangerekend vóór de opnamedatum die aan de verzekeringsinstelling werd gemeld. | Controleer het verblijf: de begindatum is misschien fout, of de maand zou niet gefactureerd mogen worden. Genereer daarna de eFact opnieuw. |
+| **Sector niet erkend voor dit RIZIV-nummer** | De sector van de prestatie (ROB, RVT…) wordt gefactureerd onder een erkenning die hem niet toelaat. | Registreer de sector op de erkenning waarvan het RIZIV-nummer hem toelaat (tabblad **Sectoren**) en genereer de eFact daarna opnieuw. |
+| **Gefactureerd venster in tegenspraak met een geregistreerde afwezigheid** | De regel rekent dagen aan die de geregistreerde afwezigheden uitsluiten (weigeringen **300545 / 302240**). | Corrigeer de regel (potlood, vooraf ingevuld op basis van de afwezigheid) of corrigeer de afwezigheid, en genereer het bericht daarna opnieuw. |
+| **Verstrekking niet aan een verblijf gekoppeld** *(waarschuwing)* / **Geen forfaitcode voor deze categorie in haar sector** | Zonder verblijf, of voor een categorie die haar sector niet factureert, zou de zending de pseudocode van een andere sector gebruiken. | Koppel de prestatie aan het verblijf van de bewoner; controleer voor de categorie de evaluatie en het akkoord, en genereer daarna opnieuw. |
+| **Creditnota en herfacturatie gescheiden over twee zendingen** / **Herfacturatie zonder haar creditnota** | De twee helften van een correctie moeten samen vertrekken. | Geef beide helften vrij voor dezelfde maand, of haal deze eruit tot haar tegenhanger klaar is. |
+| **Creditnota’s niet opgenomen in deze zending** *(informatie)* | Sommige creditregels zitten niet in de zending; ze meesturen zou het hele bestand doen weigeren. | Niets, tenzij de opgegeven reden fout is. |
+| **Uit de eFact uitgesloten verstrekkingen** *(informatie)* | Bewust verwijderde prestaties die niet meer aangerekend zullen worden. | Niets, tenzij er een per vergissing werd uitgesloten. |
+
+De bovenstaande omschrijving is het **Probleem** van de controle; de kolom **Te doen** op het scherm geeft de precieze actie voor uw geval.
+
+## Als de MDA-dekking blokkeert
+
+Elke zending draagt een label **MDA-dekking** — **OK**, **Gedeeltelijk (niet verzekerd)**, **Ontbreekt** of **In behandeling** — met het aantal bewoners dat werkelijk verzendbaar is (*« 5/7 verzendbaar »*). Dezelfde indicator staat in het eHealth-tabblad van de periode.
+
+De knop **Verzenden** blijft verborgen zolang de dekking niet **OK** is. Wanneer een deel van de batch de zending blokkeert, hoeft u niet te kiezen tussen iedereen uitstellen en een bestand verzenden dat het ziekenfonds zal terugsturen:
+
+- **Inhouden wat de zending blokkeert** — de hoofdknop zodra een prestatie blokkeert. Hij zet elke prestatie die de verzekeringsinstelling zou weigeren (MDA antwoordde *“niet verzekerd”*, of VI-akkoord nog verwacht) op de wachtlijst, elk met de reden die ze zal vrijgeven. De rest van de zending kan dan vertrekken.
+- **Niet-verzekerden op de wachtlijst zetten** — de beperktere handeling: alleen de prestaties waarvoor de MDA *“niet verzekerd”* antwoordde.
+- **MDA opnieuw** (eHealth-beheerders) — ondervraagt de verzekeringsinstellingen opnieuw voor de bewoners die het nodig hebben. De aanvragen worden in een wachtrij gezet en een voor een verzonden: een banner **Vernieuwing van de verzekerbaarheid bezig** telt de bewoners die nog in de wachtrij staan. Klik op **Vernieuwen** om hem bij te werken en genereer het bericht opnieuw zodra de wachtrij leeg is.
+
+![eFact-zending in concept geblokkeerd door een niet-verzekerde bewoner, met de knoppen Tegenhouden wat de zending blokkeert en Niet-verzekerden op de wachtlijst zetten](https://widecare.eu/documentation/2026/nl/_images/efact-retenir-bloquant.nl.webp)
+
+De tegengehouden prestaties vertrekken met een latere zending, met hun eigen data, zodra de verzekeringsinstelling geantwoord heeft — zie [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/).
+
+Loten die vóór de wachtlijst werden tegengehouden
+
+Een lot dat in zijn geheel werd tegengehouden (aangegeven door de banner **Vastgehouden batch**) dateert van vóór de wachtlijst. **Vrijgave vastgehouden** brengt het weer in omloop zodra de dekking **OK** is; de regels van een bewoner van wie het ziekenfonds veranderde, worden naar het lot van de juiste verzekeringsinstelling omgeleid. Nieuwe generaties maken geen tegengehouden loten meer aan.
+
+## Meer weten
+
+- [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
+- [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/)
+- [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/)
 
 
 ---
@@ -12018,6 +12134,51 @@ Afhankelijk van het bericht van de VI kunt u, in de statussen of het logboek van
 - [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/) · [MDA-fouten](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda-erreurs/)
 - [Vertrek en overlijden](https://widecare.eu/documentation/2026/nl/facturation/depart-deces/)
 - [FAQ](https://widecare.eu/documentation/2026/nl/faq/) · [Woordenlijst](https://widecare.eu/documentation/2026/nl/glossaire/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-assistant/
+
+# Weigeringen uitgelegd door de assistent
+
+Als het ziekenfonds regels van een eFact-zending weigert, zegt de weigeringscode alleen zelden wat er moet gebeuren. Op de eFact-schermen leest **WideCare AI** uw gegevens en zegt het, bewoner per bewoner.
+
+## 1. Vragen waarom regels geweigerd werden
+
+1. Open een eFact-scherm — de zending, de batch of de periode.
+2. Open de assistent vanuit de bovenbalk. Onder **Controleren in uw gegevens**, klik op **Waarom weigerde het ziekenfonds deze lijnen?**, of typ de vraag.
+3. De kaart somt elke bewoner op met de oorzaak die in de databank gelezen werd en de knop die het verbetert.
+
+| Gevonden oorzaak | Knop |
+| --- | --- |
+| Geen akkoordaanvraag voor de bewoner, of een aanvraag die nog niet verzonden is | De akkoordaanvraag aanmaken of openen |
+| Een akkoord dat te laat begint, of van een andere categorie | De regel verbeteren |
+| Een ziekenhuisopname die het ziekenfonds kent en die niet genoteerd is, of op andere data genoteerd | De ziekenhuisopname noteren of openen |
+| Anders | De officiële tekst van de weigeringscode en het advies, met de zending om te openen |
+
+Na een verbetering leest de kaart de gegevens opnieuw. Ze blijft in het gesprek bewaard zonder de namen: **Opnieuw uitvoeren** leest ze opnieuw.
+
+## 2. Controleren vóór de verzending
+
+Vraag **Wat zou het ziekenfonds weigeren?** De assistent leest de forfaits van de laatste twee maanden die nog niet vertrokken zijn en somt voor elke bewoner op:
+
+- een gefactureerde dag zonder akkoord;
+- een ziekenhuisopname binnen gefactureerde dagen, of een die de MDA meldde en die niemand noteerde;
+- een verandering van ziekenfonds gemeld door de MDA;
+- een ontbrekend INSZ of ziekenfonds.
+
+Verbeter elke regel met zijn knop, en verzend de zending dan zoals gewoonlijk — zie [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/).
+
+## De agent
+
+De agent **eFact: weigeringen en controle vóór verzending** (**AI → Agents → Agents**, uitgeschakeld geleverd) voert dezelfde controles uit volgens een schema en laat een taak achter op de fiche van de bewoner. Zie [Agents en controles](https://widecare.eu/documentation/2026/nl/assistant/agents/).
+
+## Meer weten
+
+- [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/)
+- [De eFact-controles](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/)
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
 
 
 ---
@@ -12909,11 +13070,14 @@ Open **eHealth → eHealthBox → Berichten**. Het scherm heeft de gebruikelijke
 - **Inbox** — de ontvangen berichten;
 - **Verzonden berichten** — wat het woonzorgcentrum verstuurde, met de ontvangstbewijzen;
 - **Concepten** — de begonnen en niet verzonden berichten;
-- **Verwijderd** — de berichten die uit de andere mappen werden verwijderd.
+- **Gearchiveerd** — de opgeborgen berichten, nog altijd bij de hand;
+- **Prullenbak** — de verwijderde berichten, met één klik hersteld.
+
+Boven de lijst, de filters **Alle**, **Ongelezen**, **Belangrijk** en **Met bijlagen**, en een zoekveld: **Zoek een titel, een afzender, een bewoner, een woord…**
 
 WideCare haalt nieuwe berichten **om de 10 minuten** op de achtergrond op. Wanneer de mailbox op het scherm open staat, leest ze de box **elke minuut**, en **10 seconden** nadat u een bericht verzonden hebt — u hoeft niet op **Ophalen** te klikken. Elk nieuw bericht geeft een melding in de **Odoo-bel** van elke gebruiker van de mailbox, zodat niemand de map in het oog hoeft te houden.
 
-Een banner waarschuwt u wanneer de box bijna **vol** is: verwijder de berichten die u niet meer nodig hebt, want het platform weigert nieuwe berichten boven de limiet.
+Een banner waarschuwt u als de box bijna **vol** is: archiveer of verwijder de berichten die u niet meer nodig hebt, het platform weigert nieuwe berichten boven de limiet.
 
 ## Een bericht lezen
 
@@ -12922,31 +13086,38 @@ Klik op een bericht om het te openen. De bijlagen openen of downloaden vanuit he
 - **Antwoorden** of het **Doorsturen**;
 - **Als ongelezen markeren** om er later op terug te komen;
 - het **Vastpinnen** om het bovenaan te houden;
-- het **Verwijderen** — het gaat naar **Verwijderd**.
+- het **Archiveren**, of het **Verwijderen** — het gaat naar de **Prullenbak**;
+- het **Afdrukken**.
 
-Het bericht toont de **Bewoner** waarover het gaat, wanneer de afzender er een vermeldde, en of het **End-to-end versleuteld** is. **Metadata** toont de technische details die de afzender toevoegde, wanneer u ze nodig hebt.
+Het bericht toont de **Bewoner** waarover het gaat, als de afzender er een noemde, en of het **End-to-end versleuteld** is. **Koppelen aan een bewoner…** koppelt het aan een bewoner als de afzender er geen noemde; **Gaat niet over deze bewoner** verwijdert een verkeerde koppeling. **Metadata** toont de technische details die de afzender toevoegde, als u ze nodig hebt.
 
-## Meerdere berichten verwijderen
+## Archiveren, verwijderen, herstellen
 
-Elke rij van de lijst heeft een selectievakje (behalve in **Verwijderd**), en het vakje bovenaan de lijst vinkt ze allemaal aan (**Alles selecteren**).
+Een gearchiveerd of verwijderd bericht blijft in WideCare: **Gearchiveerd** houdt het bij de hand, de **Prullenbak** bewaart het tot u het herstelt. Elke handeling toont enkele seconden **Ongedaan maken**. **Herstellen**, op een bericht in een van deze twee mappen, zet het terug waar het was. De kopie op het eHealth-platform wordt bij de volgende ophaling van de box gewist. Een concept, nooit verzonden, wordt na een bevestiging definitief verwijderd.
+
+## Op meerdere berichten tegelijk werken
+
+Elke regel van de lijst heeft een selectievakje, en het vakje bovenaan de lijst vinkt ze allemaal aan (**Alles selecteren**).
 
 - **Shift + klik** op een vakje vinkt alle berichten tot dat ene aan of uit.
 - **Ctrl** of **Shift** + **↑ ↓** breidt de selectie uit of verkleint ze met het toetsenbord.
 
-Bovenaan de lijst staat dan **N geselecteerd**, met **Verwijderen** en **Deselecteren**. Vóór het verwijderen zegt één bevestiging wat er met elke soort bericht gebeurt: ontvangen berichten verlaten de box op het platform definitief en blijven leesbaar onder **Verwijderd**, concepten worden definitief verwijderd, en verzonden berichten worden opgeborgen.
+De kop van de lijst toont dan **N geselecteerd**, met **Archiveren**, **Verwijderen** (of **Herstellen** in **Gearchiveerd** en de **Prullenbak**), **Markeren als gelezen** of **Als ongelezen markeren**, en **Deselecteren**. De toets **Delete** van het toetsenbord stuurt de aangevinkte berichten, of het geopende, naar de **Prullenbak**. Berichten als gelezen markeren sluit ook de activiteiten en meldingen af die ze aanmaakten.
 
 ## Een bericht schrijven
 
 1. Klik op **Nieuw bericht**.
 2. Voeg de bestemmelingen toe: typ een boxnummer (RIZIV-nummer, rijksregisternummer, ondernemingsnummer of eHealth-nummer), of klik op **Zoeken in het eHealth-adresboek** om de zorgverlener of de instelling op naam op te zoeken. U kunt meerdere bestemmelingen toevoegen.
-3. Vul het **Onderwerp** en de tekst in, en voeg zo nodig bestanden toe.
+3. Vul het **Onderwerp** en de tekst in. Uw handtekening, uit uw voorkeuren, wordt onder de tekst van een nieuw bericht, een antwoord of een doorsturing toegevoegd. Voeg bestanden toe met **Bestanden toevoegen**, of zet ze neer op het bericht.
 4. Kies de **Bewoner** waarover het bericht gaat, wanneer het over een bewoner gaat.
 5. Vink **Versleuteld** aan voor gezondheidsgegevens — alleen de bestemmelingen kunnen het openen — en **Belangrijk** voor een dringend bericht. Kies de ontvangstbewijzen die u terug wilt: **Ontvangstbewijs: afgeleverd**, **Ontvangstbewijs: opgelijst**, **Ontvangstbewijs: gelezen**.
 6. Klik op **Verzenden**.
 
+Terwijl u schrijft, wordt het bericht elke 30 seconden onder **Concepten** bewaard: **Concept opslaan** bewaart het meteen.
+
 Vanuit een al verzonden bericht verstuurt **Een kopie verzenden** het opnieuw zoals het vertrok, naar de bestemmelingen die u kiest. Als een bestemmeling een **afwezigheid** heeft aangekondigd, wordt het bericht toch afgeleverd en toont de regel **Afwezig** de data.
 
-Een bericht dat het platform weigert, blijft staan met de reden, en de afzender krijgt een activiteit om het af te handelen.
+Een bericht dat het platform weigert, blijft staan met de reden, en de afzender krijgt een activiteit om het af te handelen. **Verbeteren en opnieuw verzenden** heropent het als een nieuw, ingevuld bericht, om de bestemmeling of de inhoud te verbeteren en het te verzenden.
 
 ## Ontvangstbewijzen
 
@@ -12975,7 +13146,8 @@ Twee extra menu’s helpen wanneer iets niet lijkt te kloppen:
 
 ## Kernpunten om te onthouden
 
-- **eHealth → eHealthBox → Berichten** opent de beveiligde brievenbus van het woonzorgcentrum.
+- **eHealth → eHealthBox → Berichten** opent de beveiligde brievenbus van het huis; de knop **eHealthBox** op de fiche van een bewoner opent zijn berichten.
+- **Gearchiveerd** en de **Prullenbak** bewaren de opgeborgen berichten; **Herstellen** zet ze terug.
 - Nieuwe berichten komen binnen om de **10 minuten** — elke minuut wanneer de mailbox open staat — en laten de Odoo-bel rinkelen.
 - Koppel een bericht aan zijn **Bewoner**; vink **Versleuteld** aan voor gezondheidsgegevens.
 - De **Ontvangstbewijzen** geven aan wanneer een bericht werd afgeleverd, opgelijst en gelezen.
@@ -14478,7 +14650,11 @@ Het technische team — het onderhoudspersoneel, de verantwoordelijken en de geb
 
 Bron: https://widecare.eu/documentation/2026/nl/interventions/suivre-une-intervention/
 
-# Een interventie opvolgen
+# Interventies met de app Helpdesk (Enterprise)
+
+Notitie
+
+Deze pagina gaat over de app **Helpdesk**, die alleen in de Enterprise-editie van Odoo bestaat. In de Community-editie zijn de interventies taken van de app **Project**: zie [Interventies met de app Project](https://widecare.eu/documentation/2026/nl/interventions/projet/).
 
 Met de app **Helpdesk** (Enterprise-editie) is een interventie een ticket van een team voor **kameronderhoud** (zie [Technische interventies](https://widecare.eu/documentation/2026/nl/interventions/)). Met de app **Project**, zie [Interventies met de app Project](https://widecare.eu/documentation/2026/nl/interventions/projet/).
 
@@ -14539,7 +14715,11 @@ Op een [plaatsbeschrijving](https://widecare.eu/documentation/2026/nl/residents/
 
 Bron: https://widecare.eu/documentation/2026/nl/interventions/facturer/
 
-# Een interventie factureren
+# Een interventie van de Helpdesk factureren (Enterprise)
+
+Notitie
+
+Deze pagina gaat over de app **Helpdesk**, die alleen in de Enterprise-editie van Odoo bestaat. In de Community-editie zijn de interventies taken van de app **Project**: zie [Interventies met de app Project](https://widecare.eu/documentation/2026/nl/interventions/projet/).
 
 Een interventie factureren is een **beslissing van de administratie**: standaard wordt een interventie alleen gewaardeerd. Wanneer het huis beslist dat de bewoner ze betaalt, voegt één klik de kostprijs toe aan de maandelijkse supplementen van de bewoner.
 
@@ -14706,8 +14886,7 @@ Het rooster plant **personeelsleden** (werknemers). Op elke personeelsfiche:
 - Tabblad **Loon/Planning**, **Werkrooster** (HR-verantwoordelijken) — naast het contractoverzicht, de **Werkuren** van het contract, met zijn **Min. arbeidstijd/dag** en **Max. arbeidstijd/dag**: de kortste en de langste werkdag die de automatische planning de persoon geeft.
 - Tabblad **Loon/Planning**, **Rollen** — **Andere planningsrollen**: de rollen die de persoon naast zijn eigen rol ook kan vervangen.
 - Tabblad **Loon/Planning**, **Uren** — kies **Uren over**: **Week**, **Maand** of **Kwartaal** (uw keuze blijft bewaard voor de volgende fiches). De alleen-lezen cijfers volgen die keuze: **Gepland**, **Verschuldigd** (de uren die de werktijden van het contract vragen) en, met de app Aanwezigheden, **Gepresteerd**. Daarna komen de **Contracturen per week**, **Deeltijds** en het **Urensaldo** met de datum vanaf wanneer het geteld wordt.
-- Tabblad **Loon/Planning**, **Planningsvoorkeuren** — de voorkeuren van de persoon (zie hieronder).
-- Tabblad **Rusthuis**, **Planning** — **Voorkeur dienst**, **Persoonlijk weekmaximum** (het hoogste aantal uren dat deze persoon in één week gepland mag worden; leeg = het contract plus de wekelijkse flexibiliteit voor een voltijdse), **Kan nachtdienst werken**, **Kan weekenddienst werken**.
+- Tabblad **Loon/Planning**, **Planningsvoorkeuren** — **Voorkeur dienst**, **Persoonlijk weekmaximum** (het hoogste aantal uren dat deze persoon in één week gepland mag worden; 00:00 = het contract plus de wekelijkse flexibiliteit voor een voltijdse), **Kan nachtdiensten doen** (een nacht: een dienst waarvan drie uur, of de helft van de uren, tussen 22:00 en 06:00 valt), **Kan weekenddienst werken**, **Kan onderbroken diensten doen** (zie hieronder), daarna de voorkeuren van de persoon.
 - Tabblad **Rusthuis**, **Sectoren** — de **Toegewezen sectoren**: de automatische planning geeft de voorkeur aan een persoon in de sector waaraan hij is toegewezen.
 
 Een knop **Diensten** bovenaan de fiche opent de diensten van de persoon.
@@ -14731,6 +14910,14 @@ De voorkeuren worden ingevoerd op de personeelsfiche (tabblad **Loon/Planning**)
 | **Notitie** | Een vrije opmerking. |
 
 Een harde voorkeur **Beschikbaar** beperkt die dag tot de diensten die binnen haar uren beginnen. Een harde onbeschikbaarheid verschijnt in het rood in de lijst, een beschikbaarheid in het groen.
+
+## Onderbroken diensten
+
+Een **onderbroken dienst** zijn twee diensten op dezelfde werkdag met een pauze ertussen — van 7:00 tot 11:00, en dan van 16:00 tot 20:00. Niemand krijgt er een als zijn fiche het niet toelaat: vink **Kan onderbroken diensten doen** aan op de fiche van het personeelslid (tabblad **Loon/Planning**, **Planningsvoorkeuren**). Het vakje is standaard niet aangevinkt.
+
+- De automatische planning geeft een onderbroken dienst alleen aan iemand van wie het vakje aangevinkt is; voor de anderen laat ze de dienst open en zegt waarom: **werkt geen onderbroken diensten**.
+- Twee stukken van één dienst, onderbroken door een verlof — twee uur bij de dokter — zijn geen onderbroken dienst. Twee diensten die elkaar zonder pauze opvolgen ook niet, en een nacht evenmin.
+- Het vakje staat op de kaart van de persoon in de planningsgrafiek: **Kan onderbroken diensten doen:** ja of nee.
 
 ## Kritieke periodes
 
@@ -15188,6 +15375,113 @@ De app **Werknemers** krijgt een menu **Werkboekingen** (HR-medewerkers), met:
 
 - [Uren, saldo en dekking](https://widecare.eu/documentation/2026/nl/planning/heures-et-couverture/)
 - [Personeelsplanning](https://widecare.eu/documentation/2026/nl/planning/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/planning/heures-a-supplement/
+
+# Toeslaguren
+
+Sommige uren worden beter betaald dan andere: op zaterdag, op zondag, op een feestdag, ‘s nachts, ‘s avonds. Met de **toeslaguren** splitst WideCare een gewerkte dag op in werkboekingen die de loonverwerking met hun toeslag betaalt — zes uur zaterdag en twee uur nacht, in plaats van acht uur aanwezigheid.
+
+## 1. Toeslaguren inschakelen
+
+1. Open **Werknemers → Configuratie → Instellingen**.
+2. Vink **Toeslaguren** aan en sla op.
+
+Uitgeschakeld verandert er niets en is er niets te zien. Ingeschakeld zien de HR-verantwoordelijken de tijdvakken.
+
+## 2. De tijdvakken instellen
+
+**Werknemers → Configuratie → Toeslaguren** somt de tijdvakken op, in de volgorde die u ze geeft. Elk tijdvak heeft:
+
+| Veld | Wat het betekent |
+| --- | --- |
+| **Naam** | De naam van het tijdvak. |
+| **Dagen** | De dagen van de week en **Feestdag**; leeg = elke dag. Een feestdag is tegelijk zijn weekdag en **Feestdag**. |
+| **Van** / **Tot** | De uren. Een tijdvak dat eindigt voor het begint, gaat over middernacht (20:00 → 06:00); twee keer hetzelfde uur dekt de hele dag. |
+| **Type prestatie** | Het type dat zijn uren krijgen. |
+| **Loontarief** | Het loontarief van dat type, alleen-lezen. |
+| **Type loonstructuur** | Alleen de contracten van deze structuur; leeg = allemaal. |
+| **Rollen** | Met de app Planning: alleen de uren van diensten van deze rollen; leeg = alle rollen. |
+| **Bedrijf** | Leeg = alle bedrijven. |
+
+Als twee tijdvakken een uur dekken, wint het **best betaalde** (het loontarief van zijn type), dan de volgorde van de lijst. De dag van een uur is zijn eigen dag: de nacht van zondag op maandag is zondag tot middernacht, maandag daarna.
+
+De feestdagen zijn die van het werkrooster van het huis, plus die van zijn land.
+
+De tijdvakken van een type loonstructuur staan ook op de structuur, **Werknemers → Configuratie → Types loonstructuur**, in het tabblad **Toeslaguren**.
+
+## 3. Wat opgesplitst wordt
+
+Alleen de werkboekingstypes waarbij **Splitsen in toeslaguren** op hun fiche aangevinkt is, worden opgesplitst — standaard **Aanwezigheden**. Een verlof nooit. Het opsplitsen gebeurt wanneer de werkboekingen gegenereerd worden, waar ze ook vandaan komen: het werkrooster, de aanwezigheden of de diensten van de planning. Reeds gegenereerde werkboekingen veranderen bij hun volgende hergeneratie.
+
+Een dienst op een feestdag uit de planning heeft al het type **Gewerkte feestdag**: hij wordt niet nog eens opgesplitst.
+
+| Dienst | Werkboekingen |
+| --- | --- |
+| Zaterdag 14:00 → 22:00 | 6 u zaterdag, 2 u nacht |
+| Woensdag 21:00 → donderdag 07:00 | Woensdag 3 u nacht; donderdag 6 u nacht, 1 u aanwezigheid |
+| Vrijdag 12:00 → 20:00 | 6 u aanwezigheid, 2 u avond |
+
+In België
+
+De tijdvakken van paritair comité 330 komen met het Belgische pakket: zondag of feestdag ‘s nachts, feestdag, zondag, nacht (20:00 → 07:00), zaterdag, avond (19:00 → 20:00) en ochtend (07:00 → 08:00), elk met zijn werkboekingstype. Controleer de tarieven met uw sociaal secretariaat. Met de export naar SD Worx draagt elk type zijn SD Worx-code: zie [Export van de werkboekingen naar SD Worx](https://widecare.eu/documentation/2026/nl/belgique/export-sdworx/).
+
+## Meer weten
+
+- [Werkboekingen op basis van aanwezigheden of diensten](https://widecare.eu/documentation/2026/nl/planning/prestations-presences/)
+- [Uren, saldo en dekking](https://widecare.eu/documentation/2026/nl/planning/heures-et-couverture/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/belgique/export-sdworx/
+
+# Export van de werkboekingen naar SD Worx
+
+Als de loonverwerking door **SD Worx** gebeurt, exporteert WideCare de werkboekingen van een maand in het tekstbestand dat SD Worx importeert: één regel per werknemer, dag en SD Worx-code, met de uren in honderdsten.
+
+## 1. De identificatiecodes één keer invullen
+
+| Waar | Veld | Regel |
+| --- | --- | --- |
+| Het bedrijf (**Instellingen → Bedrijven**) | **SD Worx-ID van het bedrijf** | Het aansluitingsnummer, 7 letters of cijfers. |
+| De werknemer, tabblad **Loon/Planning** | **SD Worx-ID van de werknemer** | 7 letters of cijfers; een korter nummer krijgt voorloopnullen. Twee werknemers van hetzelfde bedrijf kunnen het niet delen. |
+| Het werkboekingstype | **SD Worx-code** | 4 letters of cijfers. |
+
+De gebruikelijke Belgische werkboekingstypes komen met hun SD Worx-code (aanwezigheid `7010`, betaald verlof `T010`, ziekte `T900`…), net als de toeslaguren (zaterdag `7011`, nacht `7012`, zondag `7014`, feestdag `7015`). Controleer ze met uw sociaal secretariaat: **Werknemers → Werkboekingen → Werkboekingstypes** toont de kolom **SD Worx-code**. Een type dat het huis aanmaakt, krijgt zijn code met de hand.
+
+## 2. De maand exporteren
+
+1. Open **Werknemers → Werkboekingen** (de lijst van werkboekingen).
+2. Filter op de maand en selecteer de werkboekingen — die van de werknemers die u wilt verzenden. Een gearchiveerde werknemer wordt verborgen door de filter **Actief**: verwijder die om hem op te nemen.
+3. Klik op **Acties → Exporteren naar SD Worx**.
+
+De browser downloadt `SD.<laatste dag van de maand><uur>.txt`. Het bestand neemt, voor elke geselecteerde werknemer, **al zijn werkboekingen van de maand**, aangevinkt of niet.
+
+## Het bestand
+
+- Voor elke werknemer, elke kalenderdag van de maand die door zijn contract gedekt wordt: één regel per SD Worx-code met de uren, of een regel met nullen op een dag zonder enige werkboeking.
+- Uren in honderdsten, afgekapt: `0750` is 7,50 u.
+- Geannuleerde of gearchiveerde werkboekingen worden weggelaten.
+- Eén bestand per bedrijfs-ID; een vestiging zonder ID neemt dat van het moederbedrijf.
+
+## Als de export geweigerd wordt
+
+Een bericht somt alles op wat verbeterd moet worden:
+
+- een selectie over meerdere maanden;
+- een werkboeking in conflict of zonder type;
+- meerdere bedrijfs-ID’s in de selectie;
+- een bedrijf, een werknemer of een werkboekingstype zonder ID of code;
+- dezelfde SD Worx-ID bij twee werknemers van hetzelfde bedrijf.
+
+## Meer weten
+
+- [Toeslaguren](https://widecare.eu/documentation/2026/nl/planning/heures-a-supplement/)
+- [Werkboekingen op basis van aanwezigheden of diensten](https://widecare.eu/documentation/2026/nl/planning/prestations-presences/)
 
 
 ---
@@ -16928,43 +17222,261 @@ Bron: https://widecare.eu/documentation/2026/nl/assistant/
 
 # AI-assistent van WideCare
 
-De assistent **WideCare AI** beantwoordt “hoe doe ik dit?” vanuit WideCare. Hij kent maar één ding: de gepubliceerde documentatie van WideCare. Elk antwoord toont de pagina’s waaruit het komt.
+**WideCare AI** is de assistent van WideCare. Hij opent vanuit de bovenbalk van elk scherm en doet vier dingen:
+
+- hij **beantwoordt** « hoe doe ik dit? » op basis van de gepubliceerde WideCare-documentatie, met de pagina’s waar het antwoord vandaan komt;
+- hij **bereidt een fiche voor** op basis van wat u zegt of typt — een opnameaanvraag, bijvoorbeeld — die u zelf controleert en aanmaakt: zie [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/);
+- hij **leest een document dat u neerzet** in het venster en klasseert het waar het thuishoort: zie [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/);
+- hij **controleert uw gegevens** en legt uit wat hij vindt, met de knop die het verbetert: zie [Agents en controles](https://widecare.eu/documentation/2026/nl/assistant/agents/).
 
 ## Een vraag stellen
 
-1. Klik op het icoon van de assistent (een fonkeling) in de bovenste balk, beschikbaar voor alle gebruikers.
+1. Klik op het pictogram van de assistent in de bovenbalk, beschikbaar voor alle gebruikers. Het venster opent met **Hoe kan ik helpen?** en enkele voorbeelden.
 2. Typ uw vraag in gewone woorden — de naam van het scherm of van de stap werkt het best.
-3. Druk op **Enter** of klik op de zoekknop.
+3. Druk op **Enter** of klik op **Verzenden**.
 
-Het venster toont dan:
+Het venster toont dan het antwoord en, eronder ingeklapt, de **Bronnen**: de pagina’s van de documentatie waar het vandaan komt, elk met zijn link. Als de documentatie geen antwoord geeft, zegt de assistent dat en somt hij de dichtstbijzijnde pagina’s op onder **Zie ook**: probeer andere woorden.
 
-- **het antwoord** — de beste passage, met haar titel, haar pagina en een link om de volledige pagina te openen; of, wanneer een taalmodel gekoppeld is, een geschreven antwoord;
-- **de andere passages** — verdere aanknopingspunten, of de bronnen van het geschreven antwoord, elk met zijn link.
+Een antwoord dat door een taalmodel geschreven is, draagt het label **Geschreven door AI** met de naam van het model. **Het antwoord en de bronnen kopiëren** zet het op het klembord, met dezelfde vermelding.
 
-Wanneer niets overeenkomt, zegt de assistent dat: probeer andere woorden.
+Korte zinnetjes — « bedankt », « ok », « wie ben jij? » — krijgen een eigen antwoord, zonder in de documentatie te zoeken of mee te tellen voor de daglimiet.
 
-## De index van de documentatie doorbladeren
+## Lengte van de antwoorden en model
 
-**WideCare AI → Documentation** toont de secties waarin de assistent zoekt, per taal, pagina en titel, met de link naar elke pagina. Zoek erin op woord, en groepeer per taal of per pagina.
+De knop **Model, lengte van de antwoorden, verbruik** bovenaan het venster stelt in:
+
+- de **lengte** van de antwoorden: **Beknopt** (het essentiële, in een paar regels — standaard), **Standaard** (de stappen, volledig) of **Uitgebreid** (meer passages gelezen, elk detail);
+- het **Model** dat de antwoorden schrijft, uit die welke de beheerder aanbiedt; het model van het huis leest altijd de fiches en de documenten;
+- het **Verbruik vandaag**: de oproepen van de dag tegenover de daglimiet, die van u en die van het huis, over 7 dagen, en de gemiddelde duur van een oproep.
+
+Een klik buiten het venster of **Esc** verkleint het tot een ronde knop rechtsonder: het gesprek blijft bewaard, en een blauwe stip toont wanneer er een antwoord binnenkomt.
 
 ## De assistent configureren
 
-Systeembeheerders openen **WideCare AI → Configuration** (of de app **Instellingen**, sectie **WideCare AI**):
+Systeembeheerders openen **AI → Configuratie** (of de app **Instellingen**, sectie **WideCare AI**):
 
-- **Answer engine** (antwoordmotor) — alleen zoeken in de documentatie (standaard: geen sleutel, geen netwerk), of een taalmodel, gehost of op een lokale server, dat een antwoord schrijft op basis van dezelfde passages en ze vermeldt.
-- **Key** (sleutel) — plak voor een gehost model de sleutel van de leverancier en sla op. Hij wordt nooit meer getoond; laat het veld leeg om hem te behouden, of verwijder hem om terug te keren naar alleen zoeken. Sla op en gebruik daarna de testknop om hem te controleren.
-- **Model** — laat leeg om het gebruikelijke model van de gekozen motor te gebruiken.
+- **Antwoordmotor** — **Alleen zoeken in de documentatie** (standaard: geen sleutel, geen netwerk), een **Lokale server (Ollama)** — aanbevolen voor gezondheidsgegevens — of een gehoste engine (**Mistral**, in de Europese Unie; **Groq** of **OpenRouter**, in de Verenigde Staten). Een engine buiten het netwerk van het huis vraagt de beheerder te bevestigen dat hij niet op de gegevens traint en dat een verwerkersovereenkomst ondertekend is.
+- **Sleutel** — voor een gehoste engine: plak de sleutel van de leverancier, sla op en test hem. Hij wordt nooit meer getoond; verwijder hem om terug te gaan naar alleen zoeken.
+- **Model** — het model van de engine; voor een lokale server toont **De geïnstalleerde modellen tonen** welke hij heeft. Er kunnen meerdere modellen in het venster aangeboden worden.
 - **Written answers per day** (geschreven antwoorden per dag) — de limiet voor de hele database; daarboven valt de assistent terug op het zoeken in de documentatie.
-- **Documentation index** (index van de documentatie) — toont de geladen documentatie; laad ze opnieuw na een update van de app.
+- **Documentatie-index** — de geladen documentatie; laad ze opnieuw na een update van de toepassing.
+
+**AI → Documentatie** somt de secties op waarin de assistent zoekt, per taal, pagina en titel, met de link naar elke pagina. De assistent stelt alleen de pagina’s voor van de toepassingen die in uw databank geïnstalleerd zijn.
 
 Privacy
 
-De assistent leest alleen de gepubliceerde documentatie. De gestelde vraag en de gevonden passages zijn het enige dat naar een leverancier van een taalmodel verstuurd wordt — nooit de gegevens van een bewoner.
+Namen en identificatienummers worden uit een vraag verwijderd voordat ze naar een taalmodel vertrekt. Fiches, dictees en documenten worden alleen gelezen door de lokale server van het huis of door een engine in de Europese Unie. Zie [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/).
 
 ## Verder
 
+- [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/)
+- [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/)
+- [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/)
+- [Agents en controles](https://widecare.eu/documentation/2026/nl/assistant/agents/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
 - [Aan de slag](https://widecare.eu/documentation/2026/nl/premiers-pas/)
-- [FAQ](https://widecare.eu/documentation/2026/nl/faq/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/conversations/
+
+# Gesprekken
+
+Elke vraag aan WideCare AI wordt in een **gesprek** bewaard, zodat u erop kunt terugkomen. Een gesprek krijgt de naam van zijn eerste echte vraag, of van het neergezette bestand als er geen vraag was.
+
+## Een gesprek terugvinden
+
+1. Klik op **Gesprekken** bovenaan het venster van de assistent.
+2. Het paneel somt uw gesprekken op per **Vandaag**, **Gisteren**, **Afgelopen 7 dagen**, **Afgelopen 30 dagen** en **Ouder**.
+3. Klik op een gesprek om het te openen, of op **Nieuw gesprek** om er een ander te beginnen.
+
+Als er nog geen is, zegt het paneel **Nog geen gesprekken. Uw vragen verschijnen hier.**
+
+## Hernoemen of verwijderen
+
+- **Naam wijzigen**, naast het gesprek: typ de nieuwe naam.
+- **Verwijderen**, ernaast, en bevestig dan **Dit gesprek verwijderen?**
+- **Alles verwijderen** — onderaan het paneel, en bevestig dan **Al uw gesprekken verwijderen?**
+
+## Exporteren
+
+**Exporteren**, onderaan het paneel, downloadt al uw gesprekken als één bestand: de vragen, de antwoorden met hun bronnen en de vermelding van het model dat ze schreef, en de fiches die vanuit het venster werden voorbereid met hun velden en wat er aangemaakt werd.
+
+## Hoelang ze bewaard worden
+
+Alleen u ziet uw gesprekken. Elk bericht wordt **30 dagen** na het schrijven verwijderd; deze termijn kan niet verlengd worden. Een systeembeheerder beantwoordt het verzoek van een persoon over zijn gesprekken vanuit [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/).
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/actions/
+
+# Acties en dictee
+
+Naast vragen aanvaardt WideCare AI ook verzoeken: « voeg een opnameaanvraag toe, de heer Roger Dubois, komt uit het ziekenhuis, het telefoonnummer van zijn dochter is… ». Het herkent een verzoek, bereidt de fiche voor en toont ze op een **kaart** die u controleert.
+
+## 1. Het verzoek zeggen of typen
+
+1. Open de assistent vanuit de bovenbalk.
+2. Typ het verzoek, of klik op de microfoon en zeg het: **Ik luister… klik op de microfoon om te stoppen.** De tekst verschijnt in het veld.
+3. Verzend het.
+
+Een vraag (« hoe doe ik… ») gaat altijd naar de documentatie; een verzoek (« voeg toe… », « kun je… ») bereidt een kaart voor. Als een verzoek nog geen enkel detail geeft — « kun je een opnameaanvraag aanmaken? » — antwoordt de assistent **Ja.** en vult uw volgende zin de kaart.
+
+## 2. De kaart controleren
+
+De kaart toont de velden die het heeft ingevuld, alleen op basis van wat gezegd is: een veld waarover niemand iets zei, blijft leeg. **Andere velden** toont de rest. Onder de kaart zegt een regel wie de zin gelezen heeft — de engine van het huis, of eenvoudige regels — en vraagt u te controleren voordat u aanmaakt.
+
+- Verbeter of vul eender welk veld op de kaart aan.
+- Klik op **Aanmaken** (of **Ctrl + Enter**): de fiche wordt aangemaakt met uw rechten, en de kaart toont **Aangemaakt:** met een link ernaar.
+- **Verwerpen** laat de kaart vallen.
+
+## Een scherm of een dossier openen
+
+Typ of zeg « open… » gevolgd door de naam van een scherm of een persoon:
+
+- « open de planning » opent dat scherm vanuit uw menu’s;
+- « open het dossier van mevrouw Dupont » opent de fiche van de bewoner, of de lopende opnameaanvraag van een toekomstige bewoner.
+
+Als meerdere schermen of dossiers overeenkomen, somt de assistent ze op (**Meerdere dossiers komen overeen. Welk?**); als geen enkel de exacte naam draagt, stelt hij de dichtstbijzijnde voor. Er gaat niets open wat uw rechten niet toelaten.
+
+## Dictee
+
+De dictee gebruikt de microfoon van uw computer of tablet. De browser vraagt één keer om die voor WideCare toe te staan. Afhankelijk van de instellingen wordt de spraak op uw computer of door de engine van het huis uitgeschreven; ze wordt nooit buiten het netwerk van het huis of buiten de Europese Unie verzonden.
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/)
+- [Een bewoner opnemen](https://widecare.eu/documentation/2026/nl/admissions/admettre/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/documents/
+
+# Documenten neergezet in de assistent
+
+WideCare AI leest de documenten die u in zijn venster **neerzet** — een pdf of de afbeelding van een gescande brief — en klasseert ze waar ze thuishoren. Het document wordt één keer toegevoegd, nooit gekopieerd, en een opnieuw neergezet document wordt herkend.
+
+## 1. Het document neerzetten
+
+1. Open de assistent vanuit de bovenbalk.
+2. Klik op **Document toevoegen (pdf of afbeelding)** — de paperclip — of sleep het bestand naar het venster.
+3. Zeg wat ermee moet gebeuren, of verzend gewoon: **het document zegt wat het is**.
+
+De assistent toont **Ik lees het document…**, en dan een kaart met wat het gelezen heeft.
+
+## 2. De kaart controleren en klasseren
+
+De kaart zegt wat het document is, over wie het gaat en wat erop gelezen werd. Controleer elke waarde op het document, verbeter wat moet, en klik op de knop van de kaart. Er wordt niets geklasseerd vóór die klik.
+
+| Stuk | Wat de assistent doet |
+| --- | --- |
+| Elk document over een bewoner | **Een document bij een bewoner voegen**: de bewoner die in uw zin genoemd wordt, de fiche die op het scherm openstaat, of de naam die op het document gelezen wordt. Het waarschuwt u als het document iemand anders noemt. Knop **Toevoegen**, dan **Toegevoegd aan:** met de bewoner. |
+| Een ontslagbrief van het ziekenhuis | **Terugkeer uit het ziekenhuis**: vindt de lopende ziekenhuisopname van de bewoner en noteert de terugkeer op het uur van het huis; de brief wordt aan de afwezigheid vastgemaakt, die opengaat. De afwezigheid afsluiten blijft uw taak. |
+
+In België
+
+Nog twee documenten worden herkend:
+
+- **een papieren beslissing van het ziekenfonds** (toekenning of weigering van een akkoord): de beslissing, de categorie, de periode, het akkoordnummer, CT1/CT2, de datum van de brief en het INSZ worden gelezen; de brief wordt vastgemaakt aan de eAgreement Light-aanvraag die erop wacht, en **Papieren beslissing ontvangen** gaat ingevuld open. Zie [eAgreement Light](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement-suivi/).
+- **een Katz-schaal**: de scores worden gelezen; de schaal gaat naar de lopende opnameaanvraag van de persoon, naar de bewoner, of naar een nieuwe opnameaanvraag, en de Katz-evaluatie wordt als concept voorbereid — nooit gevalideerd.
+
+## Als niets overeenkomt
+
+Als geen enkele aanvraag op het document wacht, stelt de kaart voor het in plaats daarvan bij de bewoner te voegen. Een document zonder tekst of afbeelding zegt dat op de kaart.
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/agents/
+
+# Agents en controles
+
+Een **agent** is een reeks controles die WideCare AI op uw gegevens uitvoert — de factuurperiodes die niet gefactureerd zijn, de opnameaanvragen zonder opvolging, de akkoorden waarop niemand antwoordde. Hij somt op wat hij vindt, laat een taak achter voor de juiste persoon en biedt de knop aan die elke vaststelling verbetert.
+
+## De agents
+
+**AI → Agents → Agents** somt de agents van de databank op. WideCare wordt geleverd met agents voor de facturatie, de opnames en de akkoorden, **uitgeschakeld geleverd**: een beheerder activeert die welke het huis wil.
+
+Op een agent:
+
+- wanneer hij draait — **Op verzoek**, **Elke dag** of **Elke week**, met zijn **Volgende uitvoering**;
+- **Draait als** — de gebruiker met wiens rechten hij leest — en **Taken voor** — wie de taken krijgt die hij achterlaat;
+- het tabblad **Hulpmiddelen** — de controles die hij uitvoert, elk met een korte uitleg.
+
+**Nu uitvoeren** voert hem meteen uit. **Uitvoeringen** opent zijn vorige uitvoeringen; **AI → Agents → Uitvoeringen** somt ze allemaal op, elk met zijn vaststellingen.
+
+## Een vaststelling verbeteren
+
+Elke vaststelling noemt de fiche en wat er mis is. **Openen** opent de fiche; **Verbeteren**, als de controle de oplossing kent, voert die uit met uw rechten — opent de aanvraag om te verzenden, de regel om te verbeteren, de afwezigheid om te noteren.
+
+## Controles in het venster van de assistent
+
+Sommige controles worden ook in het venster aangeboden, op de schermen waarop ze betrekking hebben, onder **Controleren in uw gegevens**. Stel de vraag of klik erop: de assistent leest uw gegevens met uw rechten — zonder taalmodel — en toont een kaart met één regel per vaststelling en haar knop. De kaart blijft in het gesprek bewaard zonder de namen; **Opnieuw uitvoeren** leest de gegevens opnieuw.
+
+In België
+
+Op de eFact-schermen verklaren twee controles de weigeringen van de ziekenfondsen en wat ze vóór de verzending zouden weigeren: zie [Weigeringen uitgelegd door de assistent](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-assistant/).
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/confidentialite/
+
+# Privacy van de assistent
+
+WideCare AI werkt zonder enig taalmodel: het zoekt dan alleen in de documentatie. Als een beheerder er een koppelt, beslist WideCare wat de databank mag verlaten, en noteert elke oproep.
+
+## Wat vertrekt, en waarheen
+
+| Wat | Waar het naartoe mag |
+| --- | --- |
+| Een vraag over de documentatie | De gekozen engine, zonder namen, rijksregisternummers, telefoonnummers en e-mailadressen |
+| Een dictee, een zin die een fiche voorbereidt | Alleen de lokale server van het huis of een engine in de Europese Unie |
+| Een neergezet document | Hetzelfde; een afbeelding wordt nooit elders heen gestuurd, en de tekst van een pdf verliest zijn namen en nummers voor hij vertrekt |
+| De controles en de agents | Niets: ze lezen de databank met geschreven regels |
+
+Een engine buiten het netwerk van het huis vraagt de bevestiging van de beheerder in de instellingen; die vervalt als de engine of het adres ervan verandert. Een oproep die deze regels niet volgt, wordt **Geweigerd door WideCare** en genoteerd.
+
+## Het logboek van verzendingen
+
+**AI → Privacy → Logboek van verzendingen** somt elke oproep naar een taalmodel op: de datum, de gebruiker, de engine en het model, het **Doel** (**Geschreven antwoord**, **Concept van een actie**, **Transcriptie**, **Test van de sleutel**…), de uitkomst (**Verzonden**, **Geweigerd door WideCare**, **Fout**…) en het verzonden volume — nooit de tekst. Filters: **Verzonden**, **Geweigerd door WideCare**, **Buiten uw netwerk**, **Laatste 30 dagen**; groeperen op **Dag**, **Model**, **Engine**, **Doel** of **Gebruiker**.
+
+**AI → Verbruik** toont dezelfde oproepen als grafiek en draaitabel.
+
+## Het verzoek van een persoon
+
+Een gebruiker kan een kopie van zijn gesprekken of de verwijdering ervan vragen.
+
+1. Open **AI → Privacy → Verzoek van een persoon**.
+2. Vul **Gesprekken van** (de gebruiker) in en, indien nodig, de **Naam of tekst** om te zoeken.
+3. Klik op **Exporteren** om zijn gesprekken als bestand te downloaden, of op **Wissen** om ze meteen te verwijderen.
+
+Elk verzoek wordt in het logboek van verzendingen genoteerd. Elke gebruiker kan ook zijn eigen gesprekken exporteren of verwijderen vanuit het venster: zie [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/).
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/)
 
 
 ---

@@ -257,7 +257,7 @@ An objective opened on its own form has:
 
 **Nursing Care → Care → Plans and Meetings → Objectives** lists all objectives
 (filters **My Objectives**, **Unassigned**, **In Progress**, **Achieved**). An
-objective written from the [life project](projet-de-vie.md) lands here too.
+objective written from the [personalised support plan (PSP)](projet-de-vie.md) lands here too.
 
 ## 6. Evidence to consider
 

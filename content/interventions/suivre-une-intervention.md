@@ -4,7 +4,7 @@ modules: [healthcare_accommodation_helpdesk, healthcare_inspection_helpdesk]
 sectors: [mr]
 ---
 
-# Following an intervention
+# Interventions with the Helpdesk app (Enterprise)
 
 :::{rh-description}
 Recording a technical intervention in a resident's room with WideCare: the resident, room and stay, the products used, the time spent, the vendor bill and the total cost.
@@ -22,6 +22,12 @@ Does a product price change alter an old intervention?
 
 What does the Interventions button of a condition report show?
 : The interventions in that room for that resident, that is everything that happened in the room while they lived there.
+:::
+
+:::{note}
+This page is for the **Helpdesk** app, which only exists in the Enterprise
+edition of Odoo. In the Community edition, interventions are tasks of the
+**Project** app: see [Interventions with the Project app](projet.md).
 :::
 
 With the **Helpdesk** app (Enterprise edition), an intervention is a ticket of

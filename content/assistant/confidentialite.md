@@ -1,0 +1,69 @@
+---
+modules: [ai]
+sectors: [mr, csj, rs, gp]
+---
+
+# Privacy of the assistant
+
+:::{rh-description}
+What WideCare AI sends to a language model and what it never sends, the privacy log of every call, the usage of the day, and how to answer a person who asks for their conversations.
+:::
+
+:::{rh-faq}
+What does the assistant send to a language model?
+: For a question: the question, with the names and identification numbers removed, and the passages of the documentation found. For a dictation or a document: only to the house's local server or an engine in the European Union.
+
+How do I know what was sent?
+: **AI → Privacy → Privacy log** lists every call: when, by whom, to which engine and model, for what purpose, and whether it was sent or refused. Never its content.
+
+A person asks for a copy of their conversations or their deletion: what do I do?
+: Open **AI → Privacy → Request from a person**, choose the user, then **Export** or **Erase**.
+:::
+
+WideCare AI works with no language model at all: it then searches the
+documentation only. When an administrator connects one, WideCare decides what
+may leave the database, and writes down every call.
+
+## What leaves, and where
+
+| What | Where it may go |
+|---|---|
+| A question about the documentation | The chosen engine, with names, national numbers, phone numbers and e-mail addresses removed |
+| A dictation, a sentence that prepares a record | The house's local server or an engine in the European Union only |
+| A dropped document | The same; a picture is never sent elsewhere, and the text of a PDF has its names and numbers removed before it leaves |
+| The checks and the agents | Nothing: they read the database with written rules |
+
+An engine outside the house's network needs the administrator's confirmation in
+the settings; it lapses when the engine or its address changes. A call that
+does not meet these rules is **Refused by WideCare** and logged.
+
+## The privacy log
+
+**AI → Privacy → Privacy log** lists every call to a language model: the date,
+the user, the engine and model, the **Purpose** (**Written answer**, **Action draft**, **Transcription**,
+**Key test**…), its outcome (**Sent**, **Refused by WideCare**, **Error**…) and the
+volume sent —
+never the text. Filters: **Sent**, **Refused by WideCare**, **Outside your
+network**, **Last 30 days**; group by **Day**, **Model**, **Engine**,
+**Purpose** or **User**.
+
+**AI → Usage** shows the same calls as a chart and a pivot table.
+
+## A request from a person
+
+A user may ask for a copy of their conversations or for their deletion.
+
+1. Open **AI → Privacy → Request from a person**.
+2. Fill in **Conversations of** (the user) and, if needed, **Name or text** to
+   look for.
+3. Click **Export** to download their conversations as a file, or **Erase** to
+   delete them now.
+
+Each request is written in the privacy log. Every user can also export or
+delete their own conversations from the window: see
+[Conversations](conversations.md).
+
+## Learn more
+
+- [WideCare AI assistant](index.md)
+- [Conversations](conversations.md)

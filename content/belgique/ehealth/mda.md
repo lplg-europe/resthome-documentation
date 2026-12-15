@@ -3,7 +3,7 @@ modules: [l10n_health_be_mda, l10n_health_be_perdiem_ehealth, resthome_geriatric
 sectors: [mr, csj]
 ---
 
-# Insurability (MDA)
+# Resident insurability (MDA)
 
 :::{rh-description}
 Check a nursing home resident's insurability via MDA (MyCareNet) in WideCare — health insurance fund, BIM status, individual or batch check.

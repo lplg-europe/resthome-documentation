@@ -29,9 +29,11 @@ A day care centre is paid its forfait in full only if it employs the
 with what the norm asks for the number of users, and gives the verdict for the
 **whole billing year**, 1 January to 31 December.
 
-The check is found under **Forfait → Day care staffing norm** — or under
-**Billing → Day care staffing norm** when the Forfait application is not
-installed. It is reserved to managers.
+The check is found under **Forfait → Day care staffing norm**. When the Forfait
+application is not installed, it is in the billing application: **Day Care
+Billing → Day care staffing norm**, or **MR/MRS/CSJ Billing → Day care staffing
+norm** in a nursing home that also runs a day care centre. It is reserved to
+managers.
 
 ## 1. Open the check
 

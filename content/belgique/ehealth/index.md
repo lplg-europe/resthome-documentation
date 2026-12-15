@@ -29,8 +29,10 @@ Where do I see what was exchanged with the platform?
 mda
 mda-erreurs
 efact
+efact-controles
 efact-attente
 efact-rejets
+efact-assistant
 efact-corrections
 efact-paiements
 eagreement

@@ -35,6 +35,8 @@ construire-le-planning
 postes-du-personnel
 heures-et-couverture
 prestations-presences
+heures-a-supplement
+/belgique/export-sdworx
 :::
 
 The **Planning** application organises the **shifts of the care staff**: who

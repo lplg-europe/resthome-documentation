@@ -687,12 +687,388 @@
   ]
  },
  {
+  "id": "en:assistant/actions#",
+  "lang": "en",
+  "page": "Actions and dictation",
+  "heading": "Actions and dictation",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/actions/",
+  "text": "Besides questions, WideCare AI takes requests: « add a new admission request,\nMr Roger Dubois, coming from the hospital, his daughter’s phone is… ». It\nrecognises a request, prepares the record and shows it on a **card** that you\ncheck.",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/actions#say-or-type-the-request",
+  "lang": "en",
+  "page": "Actions and dictation",
+  "heading": "1. Say or type the request",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/actions/#say-or-type-the-request",
+  "text": "1. Open the assistant from the top bar.\n2. Type the request, or click the microphone and say it: **Listening… click\n   the microphone to stop.** The text appears in the field.\n3. Send it.\n\nA question (« how do I… ») always goes to the documentation; a request\n(« add… », « can you… ») prepares a card. When a request gives no detail yet —\n« can you create an admission request? » — the assistant answers **Yes.** and\nyour next sentence fills the card.",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/actions#check-the-card",
+  "lang": "en",
+  "page": "Actions and dictation",
+  "heading": "2. Check the card",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/actions/#check-the-card",
+  "text": "The card shows the fields it filled, from what was said only: a field nobody\nmentioned stays empty. **Other fields** shows the rest. Under the card, a line\nsays who read the sentence — the house’s engine, or simple rules — and asks you\nto check before creating.\n\n- Correct or complete any field on the card.\n- Click **Create** (or **Ctrl + Enter**): the record is created with your\n  rights, and the card shows **Created:** with a link to it.\n- **Discard** drops the card.",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/actions#open-a-screen-or-a-file",
+  "lang": "en",
+  "page": "Actions and dictation",
+  "heading": "Open a screen or a file",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/actions/#open-a-screen-or-a-file",
+  "text": "Type or say « open… » with the name of a screen or a person:\n\n- « open the planning » opens that screen from your menus;\n- « open the file of Mrs Dupont » opens the resident’s record, or the open\n  admission request of a future resident.\n\nWhen several screens or files match, the assistant lists them (**Several files\nmatch. Which one?**); when none bears the exact name, it proposes the closest\nones. Nothing opens that your rights do not allow.",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/actions#dictation",
+  "lang": "en",
+  "page": "Actions and dictation",
+  "heading": "Dictation",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/actions/#dictation",
+  "text": "Dictation uses the microphone of your computer or tablet. The browser asks\nonce to allow it for WideCare. Depending on the settings, the speech is\ntranscribed on your computer or by the house’s engine; it is never sent outside\nthe house’s network or the European Union.",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/agents#",
+  "lang": "en",
+  "page": "Agents and checks",
+  "heading": "Agents and checks",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/agents/",
+  "text": "An **agent** is a set of checks that WideCare AI runs through your data — the\nbilling periods not invoiced, the admission requests left without follow-up, the\nagreements nobody answered. It lists what it finds, leaves a to-do for the\nright person, and offers the button that fixes each finding.",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation",
+   "ai_healthcare_accommodation_billing"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/agents#the-agents",
+  "lang": "en",
+  "page": "Agents and checks",
+  "heading": "The agents",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/agents/#the-agents",
+  "text": "**AI → Agents → Agents** lists the agents of the database. WideCare comes with\nagents for billing, admissions and agreements, **delivered inactive**: an\nadministrator activates the ones the house wants.\n\nOn an agent:\n\n- when it runs — **On demand**, **Every day** or **Every week**, with its\n  **Next run**;\n- **Runs as** — the user whose rights it reads with — and **To-dos for** — who\n  receives the to-dos it leaves;\n- the **Tools** tab — the checks it runs, each with a short explanation.\n\n**Run now** runs it at once. **Runs** opens its past runs; **AI → Agents →\nRuns** lists them all, each with its findings.",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation",
+   "ai_healthcare_accommodation_billing"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/agents#fix-a-finding",
+  "lang": "en",
+  "page": "Agents and checks",
+  "heading": "Fix a finding",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/agents/#fix-a-finding",
+  "text": "Each finding names the record and what is wrong. **Open** opens the record;\n**Fix**, when the check knows the remedy, does it with your rights — opens the\nrequest to send, the line to correct, the absence to record.",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation",
+   "ai_healthcare_accommodation_billing"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/agents#checks-in-the-assistant-s-window",
+  "lang": "en",
+  "page": "Agents and checks",
+  "heading": "Checks in the assistant’s window",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/agents/#checks-in-the-assistant-s-window",
+  "text": "Some checks are also offered in the window, on the screens they concern, under\n**Check in your data**. Ask the question or click it: the assistant reads your\ndata with your rights — no language model — and shows a card with one line per\nfinding and its button. The card is kept in the conversation without the names;\n**Run again** reads the data anew.\n\nIn Belgium\n\nOn the eFact screens, two checks explain the insurers’ rejections and what they\nwould reject before the send: see\n[Rejections explained by the assistant](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-assistant/).",
+  "modules": [
+   "ai",
+   "ai_healthcare_accommodation",
+   "ai_healthcare_accommodation_billing"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/confidentialite#",
+  "lang": "en",
+  "page": "Privacy of the assistant",
+  "heading": "Privacy of the assistant",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/confidentialite/",
+  "text": "WideCare AI works with no language model at all: it then searches the\ndocumentation only. When an administrator connects one, WideCare decides what\nmay leave the database, and writes down every call.",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/confidentialite#what-leaves-and-where",
+  "lang": "en",
+  "page": "Privacy of the assistant",
+  "heading": "What leaves, and where",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/confidentialite/#what-leaves-and-where",
+  "text": "| What | Where it may go |\n| --- | --- |\n| A question about the documentation | The chosen engine, with names, national numbers, phone numbers and e-mail addresses removed |\n| A dictation, a sentence that prepares a record | The house’s local server or an engine in the European Union only |\n| A dropped document | The same; a picture is never sent elsewhere, and the text of a PDF has its names and numbers removed before it leaves |\n| The checks and the agents | Nothing: they read the database with written rules |\n\nAn engine outside the house’s network needs the administrator’s confirmation in\nthe settings; it lapses when the engine or its address changes. A call that\ndoes not meet these rules is **Refused by WideCare** and logged.",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/confidentialite#the-privacy-log",
+  "lang": "en",
+  "page": "Privacy of the assistant",
+  "heading": "The privacy log",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/confidentialite/#the-privacy-log",
+  "text": "**AI → Privacy → Privacy log** lists every call to a language model: the date,\nthe user, the engine and model, the **Purpose** (**Written answer**, **Action draft**, **Transcription**,\n**Key test**…), its outcome (**Sent**, **Refused by WideCare**, **Error**…) and the\nvolume sent —\nnever the text. Filters: **Sent**, **Refused by WideCare**, **Outside your\nnetwork**, **Last 30 days**; group by **Day**, **Model**, **Engine**,\n**Purpose** or **User**.\n\n**AI → Usage** shows the same calls as a chart and a pivot table.",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/confidentialite#a-request-from-a-person",
+  "lang": "en",
+  "page": "Privacy of the assistant",
+  "heading": "A request from a person",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/confidentialite/#a-request-from-a-person",
+  "text": "A user may ask for a copy of their conversations or for their deletion.\n\n1. Open **AI → Privacy → Request from a person**.\n2. Fill in **Conversations of** (the user) and, if needed, **Name or text** to\n   look for.\n3. Click **Export** to download their conversations as a file, or **Erase** to\n   delete them now.\n\nEach request is written in the privacy log. Every user can also export or\ndelete their own conversations from the window: see\n[Conversations](https://widecare.eu/documentation/2026/en/assistant/conversations/).",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/conversations#",
+  "lang": "en",
+  "page": "Conversations",
+  "heading": "Conversations",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/conversations/",
+  "text": "Every question you ask WideCare AI is kept in a **conversation**, so you can\ncome back to it. A conversation takes the name of its first real question, or of\nthe file dropped when there was no question.",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/conversations#find-a-conversation",
+  "lang": "en",
+  "page": "Conversations",
+  "heading": "Find a conversation",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/conversations/#find-a-conversation",
+  "text": "1. Click **Conversations** at the top of the assistant’s window.\n2. The panel lists your conversations by **Today**, **Yesterday**, **Previous 7\n   days**, **Previous 30 days** and **Older**.\n3. Click one to open it, or **New conversation** to start another.\n\nWhen there is none yet, the panel says **No conversation yet. Your questions will\nbe listed here.**",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/conversations#rename-or-delete",
+  "lang": "en",
+  "page": "Conversations",
+  "heading": "Rename or delete",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/conversations/#rename-or-delete",
+  "text": "- **Rename**, next to the conversation: type its new name.\n- **Delete**, next to it, then confirm **Delete this conversation?**\n- **Delete all** — at the bottom of the panel, then confirm **Delete all your\n  conversations?**",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/conversations#export",
+  "lang": "en",
+  "page": "Conversations",
+  "heading": "Export",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/conversations/#export",
+  "text": "**Export**, at the bottom of the panel, downloads all your conversations as one\nfile: the questions, the answers with their sources and the mention of the model\nthat wrote them, and the records prepared from the window with their fields and\nwhat was created.",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/conversations#how-long-they-are-kept",
+  "lang": "en",
+  "page": "Conversations",
+  "heading": "How long they are kept",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/conversations/#how-long-they-are-kept",
+  "text": "Only you can see your conversations. Each message is deleted **30 days** after it\nwas written; this period cannot be extended. A system administrator answers a\nperson’s request about their conversations from\n[Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/).",
+  "modules": [
+   "ai"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/documents#",
+  "lang": "en",
+  "page": "Documents dropped in the assistant",
+  "heading": "Documents dropped in the assistant",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/documents/",
+  "text": "WideCare AI reads the documents you **drop** in its window — a PDF or a picture\nof a scanned letter — and files them where they belong. The document is\nattached once, never copied, and a document you drop again is recognised.",
+  "modules": [
+   "ai",
+   "ai_healthcare_base",
+   "ai_healthcare_accommodation_billing"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/documents#drop-the-document",
+  "lang": "en",
+  "page": "Documents dropped in the assistant",
+  "heading": "1. Drop the document",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/documents/#drop-the-document",
+  "text": "1. Open the assistant from the top bar.\n2. Click **Add a document (PDF or picture)** — the paper clip — or drag the\n   file onto the window.\n3. Say what to do with it, or just send: **the document says what it is**.\n\nThe assistant shows **Reading the document…**, then a card with what it read.",
+  "modules": [
+   "ai",
+   "ai_healthcare_base",
+   "ai_healthcare_accommodation_billing"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:assistant/documents#check-the-card-and-file",
+  "lang": "en",
+  "page": "Documents dropped in the assistant",
+  "heading": "2. Check the card and file",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/documents/#check-the-card-and-file",
+  "text": "The card says what the document is, who it concerns and what it read on it.\nCheck each value against the document, correct what needs to be, then click the\ncard’s button. Nothing is filed before that click.\n\n| Document | What the assistant does |\n| --- | --- |\n| Any document about a resident | **Attach a document to a resident**: the resident named in your sentence, the record open on the screen, or the name read on the document. It warns you when the document names someone else. Button **Attach**, then **Attached to:** with the resident. |\n| A hospital discharge letter | **Return from hospital**: finds the resident’s open hospitalisation and writes the return at the house’s time; the letter is pinned to the absence, which opens. Closing the absence stays with you. |\n\nIn Belgium\n\nTwo more documents are recognised:\n\n- **a paper decision of the insurer** (grant or refusal of an agreement): the\n  decision, the category, the period, the agreement number, CT1/CT2, the date\n  of the letter and the NISS are read; the letter is pinned to the eAgreement\n  Light request that awaits it, and **Paper decision received** opens filled\n  in. See [eAgreement Light](https://widecare.eu/documentation/2026/en/belgique/ehealth/eagreement-suivi/).\n- **a Katz scale**: the scores are read; the scale goes to the open admission\n  request of the person, to the resident, or to a new admission request, and\n  the Katz evaluation is prepared as a draft — never validated.\n\nWhen nothing matches\nWhen no request awaits the document, the card offers to attach it to the\nresident instead. A document with neither text nor picture says so on the card.",
+  "modules": [
+   "ai",
+   "ai_healthcare_base",
+   "ai_healthcare_accommodation_billing"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
   "id": "en:assistant#",
   "lang": "en",
   "page": "WideCare AI assistant",
   "heading": "WideCare AI assistant",
   "url": "https://widecare.eu/documentation/2026/en/assistant/",
-  "text": "The **WideCare AI** assistant answers “how do I do this?” from inside WideCare. It\nknows one thing only: the published WideCare documentation. Every answer shows\nthe pages it comes from.",
+  "text": "**WideCare AI** is the assistant of WideCare. It opens from the top bar of every\nscreen and does four things:\n\n- it **answers** “how do I do this?” from the published WideCare documentation,\n  with the pages it comes from;\n- it **prepares a record** from what you say or type — an admission request,\n  for instance — that you check and create yourself:\n  see [Actions and dictation](https://widecare.eu/documentation/2026/en/assistant/actions/);\n- it **reads a document you drop** in the window and files it where it belongs:\n  see [Documents dropped in the assistant](https://widecare.eu/documentation/2026/en/assistant/documents/);\n- it **checks your data** and explains what it finds, with the button that\n  fixes it: see [Agents and checks](https://widecare.eu/documentation/2026/en/assistant/agents/).",
   "modules": [
    "ai"
   ],
@@ -709,7 +1085,7 @@
   "page": "WideCare AI assistant",
   "heading": "Ask a question",
   "url": "https://widecare.eu/documentation/2026/en/assistant/#ask-a-question",
-  "text": "1. Click the assistant’s icon (a sparkle) in the top bar, available to every\n   user.\n2. Type your question in plain words — the name of the screen or of the step\n   works best.\n3. Press **Enter** or click the search button.\n\nThe window then shows:\n\n- **the answer** — the best passage, with its heading, its page and a link to\n  open the full page; or, when a language model is connected, a written answer;\n- **the other passages** — further leads, or the sources of the written answer,\n  each with its link.\n\nWhen nothing matches, the assistant says so: try other words.",
+  "text": "1. Click the assistant’s icon in the top bar, available to every user. The\n   window opens with **How can I help?** and a few examples.\n2. Type your question in plain words — the name of the screen or of the step\n   works best.\n3. Press **Enter** or click **Send**.\n\nThe window then shows the answer and, folded under it, its **Sources**: the\npages of the documentation it comes from, each with its link. When the\ndocumentation does not answer, the assistant says so and lists the nearest\npages under **See also**: try other words.\n\nAn answer written by a language model carries the label **Written by AI**\nwith the name of the model. **Copy the answer and its sources** puts it on the\nclipboard, with the same mention.\n\nShort replies — “thanks”, “ok”, “who are you?” — get an answer of their own,\nwithout searching the documentation or counting towards the daily limit.",
   "modules": [
    "ai"
   ],
@@ -721,12 +1097,12 @@
   ]
  },
  {
-  "id": "en:assistant#browse-the-documentation-index",
+  "id": "en:assistant#length-of-the-answers-and-model",
   "lang": "en",
   "page": "WideCare AI assistant",
-  "heading": "Browse the documentation index",
-  "url": "https://widecare.eu/documentation/2026/en/assistant/#browse-the-documentation-index",
-  "text": "**WideCare AI → Documentation** lists the sections the assistant searches, by\nlanguage, page and heading, with the link to each page. Search it by word, and\ngroup by language or page.",
+  "heading": "Length of the answers and model",
+  "url": "https://widecare.eu/documentation/2026/en/assistant/#length-of-the-answers-and-model",
+  "text": "The button **Model, length of the answers, usage** at the top of the window\nsets:\n\n- the **length** of the answers: **Concise** (the essentials, in a few lines —\n  the default), **Standard** (the steps, complete) or **In depth** (more\n  passages read, every detail);\n- the **Model** that writes the answers, among those the administrator offers;\n  the house’s model always reads the records and the documents;\n- the **Usage today**: the calls of the day against the daily limit, yours and\n  the house’s, over 7 days, and the average time of a call.\n\nA click outside the window or **Esc** reduces it to a round button at the bottom\nright: the conversation is kept, and a blue dot shows when an answer arrives.",
   "modules": [
    "ai"
   ],
@@ -743,7 +1119,7 @@
   "page": "WideCare AI assistant",
   "heading": "Configure the assistant",
   "url": "https://widecare.eu/documentation/2026/en/assistant/#configure-the-assistant",
-  "text": "System administrators open **WideCare AI → Configuration** (or the **Settings**\napp, section **WideCare AI**):\n\n- **Answer engine** — documentation search only (the default: no key, no\n  network), or a language model, hosted or on a local server, which writes an\n  answer from the same passages and cites them.\n- **Key** — for a hosted model, paste the provider’s key and save. It is never\n  shown again; leave the field empty to keep it, or delete it to go back to\n  search only. Save, then use the test button to check it.\n- **Model** — leave empty to use the usual model of the chosen engine.\n- **Written answers per day** — the limit for the whole database; beyond it,\n  the assistant falls back to the documentation search.\n- **Documentation index** — shows the documentation loaded; reload it after an\n  update of the application.\n\nPrivacy\n\nThe assistant reads only the published documentation. The question asked and\nthe passages found are the only things sent to a language model provider —\nnever a resident’s data.",
+  "text": "System administrators open **AI → Configuration** (or the **Settings** app,\nsection **WideCare AI**):\n\n- **Answer engine** — **Documentation search only** (the default: no key, no\n  network), a **Local server (Ollama)** — recommended for health data — or a\n  hosted engine (**Mistral**, in the European Union; **Groq** or **OpenRouter**,\n  in the United States). An engine outside the house’s network asks the\n  administrator to confirm that it does not train on the data and that a data\n  processing agreement is signed.\n- **Key** — for a hosted engine, paste the provider’s key and save, then test\n  it. It is never shown again; delete it to go back to search only.\n- **Model** — the engine’s model; for a local server, **List the models\n  installed** shows the ones it has. Several models can be offered in the\n  window.\n- **Written answers per day** — the limit for the whole database; beyond it,\n  the assistant falls back to the documentation search.\n- **Documentation index** — the documentation loaded; reload it after an update\n  of the application.\n\n**AI → Documentation** lists the sections the assistant searches, by language,\npage and heading, with the link to each page. The assistant only proposes the\npages of the applications installed in your database.\n\nPrivacy\n\nNames and identification numbers are removed from a question before it leaves\nfor a language model. Records, dictations and documents are only read by the\nhouse’s local server or by an engine in the European Union. See\n[Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/).",
   "modules": [
    "ai"
   ],
@@ -752,6 +1128,66 @@
    "csj",
    "rs",
    "gp"
+  ]
+ },
+ {
+  "id": "en:belgique/accords-medecin-conseil#",
+  "lang": "en",
+  "page": "Medical adviser agreements",
+  "heading": "Medical adviser agreements",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/accords-medecin-conseil/",
+  "text": "Some medicines and care products are reimbursed only with the agreement of the\nmutuality’s **medical adviser**, asked on paper or by e-mail. WideCare keeps\nthese agreements next to the resident’s treatments, with the letter and the end\ndate, and reminds the team before they end.\n\nThe agreements for the daily allowance are not recorded here: they go through\n[eAgreement Light](https://widecare.eu/documentation/2026/en/belgique/ehealth/eagreement/).",
+  "modules": [
+   "l10n_health_be_medical_adviser"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/accords-medecin-conseil#add-an-agreement",
+  "lang": "en",
+  "page": "Medical adviser agreements",
+  "heading": "1. Add an agreement",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/accords-medecin-conseil/#add-an-agreement",
+  "text": "1. Open the resident’s record, **Treatments** tab.\n2. Under **Medical Adviser Agreements**, click **Add an Agreement**.\n3. Fill in:\n\n   - **Explanation** — what the agreement is asked for, in a few words;\n   - **Sent On** — the day the request left for the medical adviser;\n   - **End Date** — when the agreement ends, once it is known;\n   - **Document** — the request or the medical adviser’s answer. A PDF or a\n     picture is shown on the screen.\n4. Save.\n\nThe care staff do not write the resident’s record: the list is read only, and\nthe agreements are added and opened with the buttons.",
+  "modules": [
+   "l10n_health_be_medical_adviser"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/accords-medecin-conseil#follow-the-agreements",
+  "lang": "en",
+  "page": "Medical adviser agreements",
+  "heading": "2. Follow the agreements",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/accords-medecin-conseil/#follow-the-agreements",
+  "text": "Each line shows its **Status**:\n\n| Status | Meaning |\n| --- | --- |\n| **Running** | The agreement is in force. |\n| **Ending Soon** | It ends within three weeks. |\n| **Ended** | Its end date is past. |\n\n**Open** on a line opens the agreement, to change its end date or its document.",
+  "modules": [
+   "l10n_health_be_medical_adviser"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/accords-medecin-conseil#the-reminder-before-the-end",
+  "lang": "en",
+  "page": "Medical adviser agreements",
+  "heading": "3. The reminder before the end",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/accords-medecin-conseil/#the-reminder-before-the-end",
+  "text": "Three weeks before the **End Date**, WideCare leaves a to-do on the resident’s\nrecord: « Medical adviser agreement ends on … ». It goes to the house’s **Katz\nactivity assignee**, as the eAgreement Light reminders do, or failing that to a\nmember of the care team. A new end date gets its own reminder; a\nresident who left no longer gets one.\n\n4. Archive an agreement\nAn agreement is never deleted by the care staff: **Archive** on the agreement\nremoves it from the list and withdraws its open reminder. A manager can delete\nit.",
+  "modules": [
+   "l10n_health_be_medical_adviser"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
   ]
  },
  {
@@ -1606,7 +2042,7 @@
   "page": "The staffing norm",
   "heading": "The staffing norm",
   "url": "https://widecare.eu/documentation/2026/en/belgique/centre-de-jour/norme-personnel/",
-  "text": "A day care centre is paid its forfait in full only if it employs the\n**staffing norm**. Once a year, the check compares the staff actually present\nwith what the norm asks for the number of users, and gives the verdict for the\n**whole billing year**, 1 January to 31 December.\n\nThe check is found under **Forfait → Day care staffing norm** — or under\n**Billing → Day care staffing norm** when the Forfait application is not\ninstalled. It is reserved to managers.",
+  "text": "A day care centre is paid its forfait in full only if it employs the\n**staffing norm**. Once a year, the check compares the staff actually present\nwith what the norm asks for the number of users, and gives the verdict for the\n**whole billing year**, 1 January to 31 December.\n\nThe check is found under **Forfait → Day care staffing norm**. When the Forfait\napplication is not installed, it is in the billing application: **Day Care\nBilling → Day care staffing norm**, or **MR/MRS/CSJ Billing → Day care staffing\nnorm** in a nursing home that also runs a day care centre. It is reserved to\nmanagers.",
   "modules": [
    "resthome_day_care",
    "resthome_day_care_funding"
@@ -3098,7 +3534,7 @@
   "page": "Electronic invoicing (eFact)",
   "heading": "6. The pre-send checks",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact/#the-pre-send-checks",
-  "text": "Before a batch leaves, WideCare inspects it against everything it can verify\n**without asking the insurer**. A batch in Draft or Ready carries a **Checks**\nbutton: green **Checks OK**, or red with the number of problems found.\n\nOpening it lists one row per problem, with the resident concerned (or *“(whole\nbatch)”*), a **Severity**, the reject the insurer would return, and a **What to\ndo** column.\n\n![Pre-send checks list of a batch with one problem per row, its severity badge and what to do](https://widecare.eu/documentation/2026/en/_images/efact-controles-liste.webp)\n\n| Severity | Meaning |\n| --- | --- |\n| **Blocking** | The send is refused, whatever the environment. |\n| **Blocking in production** | Tolerated while testing, refused in production. |\n| **Warning** | Deserves a look; never stops the send. |\n| **Information** | Neither wrong nor risky: a decision already taken (services excluded, credit notes left out), shown so it is not forgotten. |\n\nThe batch also shows a **Chance of passing without a reject**. A blocking check\nputs it at 0. Otherwise it starts from how your real envois to that insurer\nfared, and drops for each warning; the detail below it shows every term.\n\n![Ready eFact batch with its Checks button and its Chance of passing without a reject](https://widecare.eu/documentation/2026/en/_images/efact-controles-chance.webp)\n\nA refused send is the feature working\n\nIf the send is refused, that is deliberate. Every transmission consumes a\n**mailing number**, and a batch sent with a known defect comes back as a\nrejection that has burned that number for nothing. Fix the cause, regenerate the\nmessage, send again.\n\n### What the checks look for\n\n| Problem | Why the insurer would reject it | What to do |\n| --- | --- | --- |\n| **Message not generated** | There is no file to send. | Click **Generate message**. |\n| **Period ≠ billed days** | The billed period spans more days than it bills (reject **302240**). | Regenerate the **billing period**, not the batch — the allowance is then split around the absence. |\n| **Forfait past intervention end** | The line bills beyond the death or departure date. | Regenerate the period, or issue a credit note. |\n| **Future-dated billing** | The last billed day has not elapsed (reject **300610 / 500610**). | Transmit once the month is over (M+1). |\n| **Union code instead of a member fund** | Billed under a federation code; the insurer wants the member fund. | Re-run the MDA, or assign a member fund to the resident. |\n| **Insurability not confirmed** | No usable MDA covering the billed period. | Click **Re-run MDA** on the batch. |\n| **Not insured per MDA** | The insurer answered *“not insured”* for the period. | Use **Put non-insured on the waiting list** (see below). |\n| **CT1/CT2 would be sent empty** | The titularity codes resolve to zeros (reject **202703**). | Re-run the MDA for the billed period, then regenerate the message. |\n| **Insurability comes from a STUB run** | A simulated MDA **fabricates** the titularity codes. | Run a real MDA, then regenerate the message. |\n| **Insurability from the test environment** | The MDA was obtained in acceptance; test answers carry fictitious data. | Re-run the MDA in production, then regenerate the message. |\n| **Insurability answer is N days old for a period still running** *(warning)* | Billing ahead: the titularity may have changed since. | Re-run the MDA before sending. |\n| **Latest MDA failed — insurability is stale** *(warning)* | What is displayed is left over from an older successful run. | Settle the cause with the insurer, then re-run the MDA. |\n| **Resident resolves to another federation** | The resident’s mutuality belongs to another union than the batch’s. | Check the resident’s mutuality and re-run a real MDA for the billed period, then regenerate the message. |\n| **No CM contact point (PUC) for this resident** | CM routes its invoices through two contact points (134 FR, 120 NL); the resident’s is not set. | Set **CM Contact Point (PUC)** on the resident, or the establishment default on its region profile. |\n| **Same service billed N times** | The same service appears twice for the same resident and days. | Regenerate the batch; delete any duplicate added by hand. |\n| **Corrective invoice with nothing to reference** | A credit line must name the invoice and envoi it corrects; nothing is found. | Regenerate the batch. A real correction is raised from the envoi that carried the original invoice. |\n| **Supplements without a forfait — not billed** *(warning)* | ET50 supplements cannot leave without the resident’s forfait: they are left out of the file. | Bill the resident’s forfait for the period (check their mutuality and stay), then regenerate the message. |\n| **No OA agreement in force for the billed period** *(warning)* | The insurer has agreed to nothing for the period: the usual cause of a **300448** reject. | Get the agreement decision recorded, or hold the service back. Billing anyway is legitimate when the agreement is still in flight. |\n| **Billed category differs from the OA agreement** | The agreement in force grants another Katz category than the one billed. | Regenerate the eFact: it re-bills at the agreed category. File a category change only if your category is the right one. |\n| **Billed window starts before the declared admission** | Days are claimed before the admission date declared to the insurer. | Check the stay: its start date may be wrong, or the month should not be billed. Then regenerate the eFact. |\n| **Sector not licensed for this INAMI number** | The service’s sector (MR, MRS…) is billed under an approval that does not license it. | Record the sector on the approval whose INAMI number licenses it (tab **Sectors**), then regenerate the eFact. |\n| **Billed window contradicts a recorded absence** | The line claims days the recorded absences exclude (rejects **300545 / 302240**). | Correct the line (pencil, pre-filled from the absence) or fix the absence, then regenerate the message. |\n| **Service not linked to a stay** *(warning)* / **No forfait code for this category in its sector** | Without a stay, or for a category its sector does not bill, the envoi would use another sector’s pseudo-code. | Link the service to the resident’s stay; for the category, check the evaluation and agreement, then regenerate. |\n| **Credit note and re-invoice split across envois** / **Re-invoice without its credit note** | The two halves of a correction must travel together. | Release both halves for the same month, or take this one out until its partner is ready. |\n| **Credit notes left out of this envoi** *(information)* | Some credit lines are not in the envoi; sending them would reject the whole file. | Nothing, unless the reason given is wrong. |\n| **Services excluded from eFact** *(information)* | Services taken out on purpose that will not be claimed again. | Nothing, unless one was excluded by mistake. |\n\nThe wording above is the check’s **Problem**; its **What to do** column on\nscreen gives the exact action for your case.",
+  "text": "Before a batch leaves, WideCare inspects it against everything it can verify\n**without asking the insurer**. A batch in Draft or Ready carries a **Checks**\nbutton: green **Checks OK**, or red with the number of problems found.\n\nOpening it lists one row per problem, with the resident concerned (or *“(whole\nbatch)”*), a **Severity**, the reject the insurer would return, and a **What to\ndo** column.\n\n![Pre-send checks list of a batch with one problem per row, its severity badge and what to do](https://widecare.eu/documentation/2026/en/_images/efact-controles-liste.webp)\n\n| Severity | Meaning |\n| --- | --- |\n| **Blocking** | The send is refused, whatever the environment. |\n| **Blocking in production** | Tolerated while testing, refused in production. |\n| **Warning** | Deserves a look; never stops the send. |\n| **Information** | Neither wrong nor risky: a decision already taken (services excluded, credit notes left out), shown so it is not forgotten. |\n\nThe batch also shows a **Chance of passing without a reject**. A blocking check\nputs it at 0. Otherwise it starts from how your real envois to that insurer\nfared, and drops for each warning; the detail below it shows every term.\n\n![Ready eFact batch with its Checks button and its Chance of passing without a reject](https://widecare.eu/documentation/2026/en/_images/efact-controles-chance.webp)\n\nA refused send is the feature working\n\nIf the send is refused, that is deliberate. Every transmission consumes a\n**mailing number**, and a batch sent with a known defect comes back as a\nrejection that has burned that number for nothing. Fix the cause, regenerate the\nmessage, send again.\n\nThe checks, one by one, with what each one asks you to do, and the gestures\nthat hold back the services the insurer would reject, are on their own page:\n[eFact checks](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-controles/).",
   "modules": [
    "l10n_health_be_efact",
    "l10n_health_be_perdiem_ehealth",
@@ -3116,7 +3552,7 @@
   "page": "Electronic invoicing (eFact)",
   "heading": "7. Insurability coverage and held services",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact/#insurability-coverage-and-held-services",
-  "text": "Each batch carries an **MDA Coverage** badge — **OK**, **Partial (not\ninsured)**, **Missing** or **Pending** — with a count of the residents that can\nactually be sent (*“5/7 sendable”*). The same indicator appears in the period’s\neHealth tab.\n\nThe **Send** button stays hidden until coverage is **OK**. When part of the\nbatch would make the envoi rejectable, you do not have to choose between\ndelaying everyone and sending a file you know will be rejected:\n\n- **Hold back what blocks the envoi** — the main button as soon as a service\n  blocks. It moves every service the insurer would reject (MDA answered *“not\n  insured”*, or OA agreement still awaited) to the waiting list, each with the\n  reason that will release it. The rest of the envoi can then be sent.\n- **Put non-insured on the waiting list** — the narrower gesture: only the\n  services the MDA answered *“not insured”* for.\n- **Re-run MDA** (eHealth managers) — asks the insurers again for the residents\n  that need it. The requests are queued and sent one at a time: a banner\n  **Insurability refresh in progress** counts the residents still queued. Click\n  **Refresh** to update it, then regenerate the message once the queue is\n  empty.\n\n![Draft eFact batch blocked by a not-insured resident, with the Hold back what blocks the envoi and Put non-insured on the waiting list buttons](https://widecare.eu/documentation/2026/en/_images/efact-retenir-bloquant.webp)\n\nThe held services leave with a later envoi, with their own dates, once the\ninsurer has answered — see [Services on hold (eFact waiting list)](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-attente/).\n\nBatches held before the waiting list\n\nA batch held as a whole (state shown by the **Held batch** banner) dates from\nbefore the waiting list. **Release Held** puts it back into circulation once\ncoverage is **OK**; the lines of a resident whose fund changed are rerouted to\nthe batch of the right insurer. New generations no longer create held batches.",
+  "text": "Each batch carries an **MDA Coverage** badge — **OK**, **Partial (not\ninsured)**, **Missing** or **Pending**. The **Send** button stays hidden until\ncoverage is **OK**: **Hold back what blocks the envoi** moves what the insurer\nwould reject to the waiting list, and the rest leaves — see\n[eFact checks](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-controles/).",
   "modules": [
    "l10n_health_be_efact",
    "l10n_health_be_perdiem_ehealth",
@@ -3230,6 +3666,66 @@
    "l10n_health_be_perdiem_ehealth",
    "healthcare_accommodation_billing",
    "l10n_health_be_perdiem_billing"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/ehealth/efact-assistant#",
+  "lang": "en",
+  "page": "Rejections explained by the assistant",
+  "heading": "Rejections explained by the assistant",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-assistant/",
+  "text": "When the mutuality rejects lines of an eFact envoi, the reject code alone rarely\nsays what to do. On the eFact screens, **WideCare AI** reads your data and says\nit, resident by resident.",
+  "modules": [
+   "ai_l10n_health_be_perdiem_ehealth"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/ehealth/efact-assistant#ask-why-lines-were-rejected",
+  "lang": "en",
+  "page": "Rejections explained by the assistant",
+  "heading": "1. Ask why lines were rejected",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-assistant/#ask-why-lines-were-rejected",
+  "text": "1. Open an eFact screen — the envoi, the batch or the period.\n2. Open the assistant from the top bar. Under **Check in your data**, click\n   **Why did the insurer reject these lines?**, or type the question.\n3. The card lists each resident with the cause read in the database and the\n   button that fixes it.\n\n| Cause found | Button |\n| --- | --- |\n| No agreement request for the resident, or a request not sent yet | Create or open the agreement request |\n| An agreement that starts too late, or for another category | Correct the line |\n| A hospitalisation known to the mutuality and not recorded, or recorded on other dates | Record or open the hospitalisation |\n| Otherwise | The official text of the reject code and its advice, with the envoi to open |\n\nAfter a fix, the card reads the data again. It is kept in the conversation\nwithout the names: **Run again** reads it anew.",
+  "modules": [
+   "ai_l10n_health_be_perdiem_ehealth"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/ehealth/efact-assistant#check-before-sending",
+  "lang": "en",
+  "page": "Rejections explained by the assistant",
+  "heading": "2. Check before sending",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-assistant/#check-before-sending",
+  "text": "Ask **What would the insurer reject?** The assistant reads the allowances of the\nlast two months not yet sent and lists, for each resident:\n\n- a day billed without an agreement;\n- a hospitalisation within billed days, or one the MDA reported and nobody\n  recorded;\n- a change of mutuality reported by the MDA;\n- a missing NISS or mutuality.\n\nFix each line from its button, then send the envoi as usual — see\n[Electronic invoicing (eFact)](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact/).",
+  "modules": [
+   "ai_l10n_health_be_perdiem_ehealth"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/ehealth/efact-assistant#the-agent",
+  "lang": "en",
+  "page": "Rejections explained by the assistant",
+  "heading": "The agent",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-assistant/#the-agent",
+  "text": "The agent **eFact rejects and pre-send checks** (**AI → Agents → Agents**,\ndelivered inactive) runs the same checks on a schedule and leaves a to-do on the\nresident’s record. See [Agents and checks](https://widecare.eu/documentation/2026/en/assistant/agents/).",
+  "modules": [
+   "ai_l10n_health_be_perdiem_ehealth"
   ],
   "sectors": [
    "mr",
@@ -3390,6 +3886,54 @@
   "modules": [
    "l10n_health_be_perdiem_ehealth",
    "l10n_health_be_efact"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/ehealth/efact-controles#",
+  "lang": "en",
+  "page": "eFact checks",
+  "heading": "eFact checks",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-controles/",
+  "text": "Before a batch leaves, WideCare inspects it against everything it can verify\nwithout asking the insurer: the **Checks** button of a batch in Draft or Ready\nis green (**Checks OK**) or red with the number of problems found. This page\nlists those problems. The whole month, from the period to the responses, is in\n[Electronic invoicing (eFact)](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact/).",
+  "modules": [
+   "l10n_health_be_efact",
+   "l10n_health_be_perdiem_ehealth"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/ehealth/efact-controles#what-the-checks-look-for",
+  "lang": "en",
+  "page": "eFact checks",
+  "heading": "What the checks look for",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-controles/#what-the-checks-look-for",
+  "text": "| Problem | Why the insurer would reject it | What to do |\n| --- | --- | --- |\n| **Message not generated** | There is no file to send. | Click **Generate message**. |\n| **Period ≠ billed days** | The billed period spans more days than it bills (reject **302240**). | Regenerate the **billing period**, not the batch — the allowance is then split around the absence. |\n| **Forfait past intervention end** | The line bills beyond the death or departure date. | Regenerate the period, or issue a credit note. |\n| **Future-dated billing** | The last billed day has not elapsed (reject **300610 / 500610**). | Transmit once the month is over (M+1). |\n| **Union code instead of a member fund** | Billed under a federation code; the insurer wants the member fund. | Re-run the MDA, or assign a member fund to the resident. |\n| **Insurability not confirmed** | No usable MDA covering the billed period. | Click **Re-run MDA** on the batch. |\n| **Not insured per MDA** | The insurer answered *“not insured”* for the period. | Use **Put non-insured on the waiting list** (see below). |\n| **CT1/CT2 would be sent empty** | The titularity codes resolve to zeros (reject **202703**). | Re-run the MDA for the billed period, then regenerate the message. |\n| **Insurability comes from a STUB run** | A simulated MDA **fabricates** the titularity codes. | Run a real MDA, then regenerate the message. |\n| **Insurability from the test environment** | The MDA was obtained in acceptance; test answers carry fictitious data. | Re-run the MDA in production, then regenerate the message. |\n| **Insurability answer is N days old for a period still running** *(warning)* | Billing ahead: the titularity may have changed since. | Re-run the MDA before sending. |\n| **Latest MDA failed — insurability is stale** *(warning)* | What is displayed is left over from an older successful run. | Settle the cause with the insurer, then re-run the MDA. |\n| **Resident resolves to another federation** | The resident’s mutuality belongs to another union than the batch’s. | Check the resident’s mutuality and re-run a real MDA for the billed period, then regenerate the message. |\n| **No CM contact point (PUC) for this resident** | CM routes its invoices through two contact points (134 FR, 120 NL); the resident’s is not set. | Set **CM Contact Point (PUC)** on the resident, or the establishment default on its region profile. |\n| **Same service billed N times** | The same service appears twice for the same resident and days. | Regenerate the batch; delete any duplicate added by hand. |\n| **Corrective invoice with nothing to reference** | A credit line must name the invoice and envoi it corrects; nothing is found. | Regenerate the batch. A real correction is raised from the envoi that carried the original invoice. |\n| **Supplements without a forfait — not billed** *(warning)* | ET50 supplements cannot leave without the resident’s forfait: they are left out of the file. | Bill the resident’s forfait for the period (check their mutuality and stay), then regenerate the message. |\n| **No OA agreement in force for the billed period** *(warning)* | The insurer has agreed to nothing for the period: the usual cause of a **300448** reject. | Get the agreement decision recorded, or hold the service back. Billing anyway is legitimate when the agreement is still in flight. |\n| **Billed category differs from the OA agreement** | The agreement in force grants another Katz category than the one billed. | Regenerate the eFact: it re-bills at the agreed category. File a category change only if your category is the right one. |\n| **Billed window starts before the declared admission** | Days are claimed before the admission date declared to the insurer. | Check the stay: its start date may be wrong, or the month should not be billed. Then regenerate the eFact. |\n| **Sector not licensed for this INAMI number** | The service’s sector (MR, MRS…) is billed under an approval that does not license it. | Record the sector on the approval whose INAMI number licenses it (tab **Sectors**), then regenerate the eFact. |\n| **Billed window contradicts a recorded absence** | The line claims days the recorded absences exclude (rejects **300545 / 302240**). | Correct the line (pencil, pre-filled from the absence) or fix the absence, then regenerate the message. |\n| **Service not linked to a stay** *(warning)* / **No forfait code for this category in its sector** | Without a stay, or for a category its sector does not bill, the envoi would use another sector’s pseudo-code. | Link the service to the resident’s stay; for the category, check the evaluation and agreement, then regenerate. |\n| **Credit note and re-invoice split across envois** / **Re-invoice without its credit note** | The two halves of a correction must travel together. | Release both halves for the same month, or take this one out until its partner is ready. |\n| **Credit notes left out of this envoi** *(information)* | Some credit lines are not in the envoi; sending them would reject the whole file. | Nothing, unless the reason given is wrong. |\n| **Services excluded from eFact** *(information)* | Services taken out on purpose that will not be claimed again. | Nothing, unless one was excluded by mistake. |\n\nThe wording above is the check’s **Problem**; its **What to do** column on\nscreen gives the exact action for your case.",
+  "modules": [
+   "l10n_health_be_efact",
+   "l10n_health_be_perdiem_ehealth"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/ehealth/efact-controles#when-the-mda-coverage-blocks",
+  "lang": "en",
+  "page": "eFact checks",
+  "heading": "When the MDA coverage blocks",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-controles/#when-the-mda-coverage-blocks",
+  "text": "Each batch carries an **MDA Coverage** badge — **OK**, **Partial (not\ninsured)**, **Missing** or **Pending** — with a count of the residents that can\nactually be sent (*“5/7 sendable”*). The same indicator appears in the period’s\neHealth tab.\n\nThe **Send** button stays hidden until coverage is **OK**. When part of the\nbatch blocks the envoi, you do not have to choose between delaying everyone\nand sending a file the insurer will turn back:\n\n- **Hold back what blocks the envoi** — the main button as soon as a service\n  blocks. It moves every service the insurer would reject (MDA answered *“not\n  insured”*, or OA agreement still awaited) to the waiting list, each with the\n  reason that will release it. The rest of the envoi can then be sent.\n- **Put non-insured on the waiting list** — the narrower gesture: only the\n  services the MDA answered *“not insured”* for.\n- **Re-run MDA** (eHealth managers) — asks the insurers again for the residents\n  that need it. The requests are queued and sent one at a time: a banner\n  **Insurability refresh in progress** counts the residents still queued. Click\n  **Refresh** to update it, then regenerate the message once the queue is\n  empty.\n\n![Draft eFact batch blocked by a not-insured resident, with the Hold back what blocks the envoi and Put non-insured on the waiting list buttons](https://widecare.eu/documentation/2026/en/_images/efact-retenir-bloquant.webp)\n\nThe held services leave with a later envoi, with their own dates, once the\ninsurer has answered — see [Services on hold (eFact waiting list)](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-attente/).\n\nBatches held before the waiting list\n\nA batch held as a whole (state shown by the **Held batch** banner) dates from\nbefore the waiting list. **Release Held** puts it back into circulation once\ncoverage is **OK**; the lines of a resident whose fund changed are rerouted to\nthe batch of the right insurer. New generations no longer create held batches.",
+  "modules": [
+   "l10n_health_be_efact",
+   "l10n_health_be_perdiem_ehealth"
   ],
   "sectors": [
    "mr",
@@ -3771,7 +4315,7 @@
   "page": "The eHealthBox",
   "heading": "Opening the mailbox",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/ehealthbox/#opening-the-mailbox",
-  "text": "Open **eHealth → eHealthBox → Mailbox**. The screen has the usual folders:\n\n- **Inbox** — the messages received;\n- **Sent Messages** — what the home sent, with its receipts;\n- **Drafts** — the messages started and not sent;\n- **Deleted** — the messages removed from the other folders.\n\nWideCare fetches new messages **every 10 minutes** in the background. While the\nmailbox is open on screen, it reads the box **every minute**, and **10 seconds**\nafter you send a message — no need to click **Fetch**. Each new message raises a\nnotification in the **Odoo bell** of every user of the mailbox, so nobody has to\nwatch the folder.\n\nA banner warns you when the box is nearly **full**: delete the messages you no\nlonger need, the platform refuses new ones beyond the limit.",
+  "text": "Open **eHealth → eHealthBox → Mailbox**. The screen has the usual folders:\n\n- **Inbox** — the messages received;\n- **Sent Messages** — what the home sent, with its receipts;\n- **Drafts** — the messages started and not sent;\n- **Archived** — the messages put away, still at hand;\n- **Bin** — the messages deleted, restored with one click.\n\nAbove the list, the filters **All**, **Unread**, **Important** and **With\nattachments**, and a search field: **Search a title, a sender, a resident, a\nword…**\n\nWideCare fetches new messages **every 10 minutes** in the background. While the\nmailbox is open on screen, it reads the box **every minute**, and **10 seconds**\nafter you send a message — no need to click **Fetch**. Each new message raises a\nnotification in the **Odoo bell** of every user of the mailbox, so nobody has to\nwatch the folder.\n\nA banner warns you when the box is nearly **full**: archive or delete the\nmessages you no longer need, the platform refuses new ones beyond the limit.",
   "modules": [
    "l10n_health_be_ehealthbox",
    "l10n_health_be_ehealthbox_medication",
@@ -3788,7 +4332,7 @@
   "page": "The eHealthBox",
   "heading": "Reading a message",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/ehealthbox/#reading-a-message",
-  "text": "Click a message to open it. Its attachments open or download from the message.\nFrom an open message you can:\n\n- **Reply** or **Forward** it;\n- **Mark Unread** to come back to it later;\n- **Pin** it to keep it at the top;\n- **Delete** it — it goes to **Deleted**.\n\nThe message shows the **Resident** it concerns, when the sender named one, and\nwhether it is **Encrypted end to end**. **Metadata** shows the technical details\nthe sender attached, when you need them.",
+  "text": "Click a message to open it. Its attachments open or download from the message.\nFrom an open message you can:\n\n- **Reply** or **Forward** it;\n- **Mark Unread** to come back to it later;\n- **Pin** it to keep it at the top;\n- **Archive** it, or **Delete** it — it goes to the **Bin**;\n- **Print** it.\n\nThe message shows the **Resident** it concerns, when the sender named one, and\nwhether it is **Encrypted end to end**. **Link to a resident…** links it to a\nresident when the sender named none; **Not about this resident** removes a\nwrong link. **Metadata** shows the technical details\nthe sender attached, when you need them.",
   "modules": [
    "l10n_health_be_ehealthbox",
    "l10n_health_be_ehealthbox_medication",
@@ -3800,12 +4344,29 @@
   ]
  },
  {
-  "id": "en:belgique/ehealth/ehealthbox#deleting-several-messages",
+  "id": "en:belgique/ehealth/ehealthbox#archive-delete-restore",
   "lang": "en",
   "page": "The eHealthBox",
-  "heading": "Deleting several messages",
-  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/ehealthbox/#deleting-several-messages",
-  "text": "Each row of the list has a checkbox (except in **Deleted**), and the box at the\ntop of the list ticks them all (**Select all**).\n\n- **Shift + click** a checkbox to tick or untick every message up to that one.\n- **Ctrl** or **Shift** + **↑ ↓** extends or shrinks the selection from the\n  keyboard.\n\nThe head of the list then reads **N selected**, with **Delete** and **Unselect**.\nBefore deleting, one confirmation says what happens to each kind of message:\nreceived messages leave the box on the platform for good and stay readable under\n**Deleted**, drafts are deleted for good, and sent messages are put away.",
+  "heading": "Archive, delete, restore",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/ehealthbox/#archive-delete-restore",
+  "text": "A message archived or deleted stays in WideCare: **Archived** keeps it at hand,\nthe **Bin** keeps it until you restore it. Each gesture shows **Undo** for a few\nseconds. **Restore**, on a message of these two folders, puts it back where it\nwas. The copy on the eHealth platform is removed at the next reading of the box.\nA draft, never sent, is deleted for good after a confirmation.",
+  "modules": [
+   "l10n_health_be_ehealthbox",
+   "l10n_health_be_ehealthbox_medication",
+   "l10n_health_be_pmi"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:belgique/ehealth/ehealthbox#acting-on-several-messages",
+  "lang": "en",
+  "page": "The eHealthBox",
+  "heading": "Acting on several messages",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/ehealthbox/#acting-on-several-messages",
+  "text": "Each row of the list has a checkbox, and the box at the top of the list ticks\nthem all (**Select all**).\n\n- **Shift + click** a checkbox to tick or untick every message up to that one.\n- **Ctrl** or **Shift** + **↑ ↓** extends or shrinks the selection from the\n  keyboard.\n\nThe head of the list then reads **N selected**, with **Archive**, **Delete**\n(or **Restore** in **Archived** and the **Bin**), **Mark Read** or **Mark\nUnread**, and **Unselect**. The **Delete** key of the keyboard sends the ticked\nmessages, or the open one, to the **Bin**. Marking messages read also closes the\nactivities and notifications they raised.",
   "modules": [
    "l10n_health_be_ehealthbox",
    "l10n_health_be_ehealthbox_medication",
@@ -3822,7 +4383,7 @@
   "page": "The eHealthBox",
   "heading": "Writing a message",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/ehealthbox/#writing-a-message",
-  "text": "1. Click **New Message**.\n2. Add the recipients: type a box number (NIHII, national number, company number\n   or eHealth number), or click **Search the eHealth directory** to look the\n   caregiver or the institution up by name. You can add several recipients.\n3. Fill in the **Subject** and the text, and attach files if needed.\n4. Pick the **Resident** the message concerns, when it concerns one.\n5. Tick **Encrypted** for health data — only the recipients can open it — and\n   **Important** for an urgent message. Choose the receipts you want back:\n   **Receipt: delivered**, **Receipt: listed**, **Receipt: read**.\n6. Click **Send**.\n\nFrom a message already sent, **Send a Copy** sends it again as it went, to the\nrecipients you choose. If a recipient announced an **absence**, the message is\ndelivered all the same and the **Away** line shows the dates.\n\nA message the platform refuses stays with the reason, and its sender gets an\nactivity to deal with it.",
+  "text": "1. Click **New Message**.\n2. Add the recipients: type a box number (NIHII, national number, company number\n   or eHealth number), or click **Search the eHealth directory** to look the\n   caregiver or the institution up by name. You can add several recipients.\n3. Fill in the **Subject** and the text. Your signature, from your\n   preferences, is added under the text of a new message, a reply or a\n   forward. Attach files with **Attach Files**, or drop them on the message.\n4. Pick the **Resident** the message concerns, when it concerns one.\n5. Tick **Encrypted** for health data — only the recipients can open it — and\n   **Important** for an urgent message. Choose the receipts you want back:\n   **Receipt: delivered**, **Receipt: listed**, **Receipt: read**.\n6. Click **Send**.\n\nWhile you write, the message is saved under **Drafts** every 30 seconds:\n**Save the Draft** saves it at once.\n\nFrom a message already sent, **Send a Copy** sends it again as it went, to the\nrecipients you choose. If a recipient announced an **absence**, the message is\ndelivered all the same and the **Away** line shows the dates.\n\nA message the platform refuses stays with the reason, and its sender gets an\nactivity to deal with it. **Correct and Send Again** reopens it as a new\nmessage, filled in, to fix the recipient or the content and send it.",
   "modules": [
    "l10n_health_be_ehealthbox",
    "l10n_health_be_ehealthbox_medication",
@@ -3890,7 +4451,7 @@
   "page": "The eHealthBox",
   "heading": "Key points to remember",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/ehealthbox/#key-points-to-remember",
-  "text": "- **eHealth → eHealthBox → Mailbox** opens the home’s secure mailbox.\n- New messages arrive every **10 minutes** — every minute while the mailbox is\n  open — and ring the Odoo bell.\n- Link a message to its **Resident**; tick **Encrypted** for health data.\n- The **Receipts** say when a message was delivered, listed and read.",
+  "text": "- **eHealth → eHealthBox → Mailbox** opens the home’s secure mailbox; the\n  **eHealthBox** button of a resident’s record opens their messages.\n- **Archived** and the **Bin** keep the messages put away; **Restore** puts them\n  back.\n- New messages arrive every **10 minutes** — every minute while the mailbox is\n  open — and ring the Odoo bell.\n- Link a message to its **Resident**; tick **Encrypted** for health data.\n- The **Receipts** say when a message was delivered, listed and read.",
   "modules": [
    "l10n_health_be_ehealthbox",
    "l10n_health_be_ehealthbox_medication",
@@ -3994,8 +4555,8 @@
  {
   "id": "en:belgique/ehealth/mda#",
   "lang": "en",
-  "page": "Insurability (MDA)",
-  "heading": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
+  "heading": "Resident insurability (MDA)",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/",
   "text": "Before billing, you must make sure the resident’s **insurability is in order** and\nknow their exact **health insurance fund**. The **MDA** queries **MyCareNet /\nWalCareNet** for you and retrieves up-to-date information for a given\n**period**. It’s the essential prerequisite before sending\n[eFact](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact/).\n\nMenu: **eHealth → Insurability → MDA Requests** (and **MDA Batches**).\n\n![MDA requests list: one row per request with the resident, the current and responding health insurance funds, the period and the status](https://widecare.eu/documentation/2026/en/_images/20-mda-liste.webp)",
   "modules": [
@@ -4011,7 +4572,7 @@
  {
   "id": "en:belgique/ehealth/mda#what-the-mda-retrieves",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "What the MDA retrieves",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#what-the-mda-retrieves",
   "text": "- **Insured or not** for the period.\n- The **health insurance fund (OA)** that actually responded — compared with the\n  one on the profile (a **change** of health insurance fund is detected and flagged).\n- The **BIM status** (increased reimbursement).\n\n![MDA request for a beneficiary with BIM status: the BIM confirmed box is ticked and the CT1/CT2 codes are those of increased reimbursement](https://widecare.eu/documentation/2026/en/_images/25-mda-bim.webp)\n\n- The **coverage periods** (start/end dates; several sub-periods if the insurance\n  changed during the interval).\n- The **membership number** with the health insurance fund.\n- Where applicable: **third-party payer (tiers payant)**, **date of death** reported\n  by the OA, and depending on the request, the **reference pharmacy**, the **DMG**,\n  the **palliative status**, or a **hospitalization**.\n\nWhen the mutuality reports a **palliative status**, WideCare ticks **Palliative\nCare** in the resident’s **Wishes** tab, with its start date, and notes it once\nin the resident’s thread. It only ever ticks: a status no longer reported does\nnot untick it, and a date typed by the team is kept. A simulated (stub) answer is\nignored.\n\nThe “not in order” case\n\nIf the beneficiary codes come back as zero (insured but unpaid contributions /\na problematic file), WideCare shows an **alert**: the resident is affiliated but\n**not in order**. Clarify this with them or their health insurance fund before\nbilling the OA.",
@@ -4028,7 +4589,7 @@
  {
   "id": "en:belgique/ehealth/mda#prerequisites",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "Prerequisites",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#prerequisites",
   "text": "To check\n\n- The resident has a valid **NISS** — or, failing that, their **Insurance Member\n  Code** (membership number with the health insurance fund).\n- The facility’s **INAMI number** is configured.\n- The **eHealth certificate** is active.\n\nThe **profile’s health insurance fund** isn’t blocking (the actual OA is\nidentified by the response), but filling it in helps spot changes.\n\nWideCare also applies automatic period rules: the end must be after the start, at\nmost **5 years** of history, and a standard MDA doesn’t go beyond the current month.",
@@ -4045,7 +4606,7 @@
  {
   "id": "en:belgique/ehealth/mda#individual-check",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "Individual check",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#individual-check",
   "text": "1. On the resident’s record, click **Verify Insurability** (shown once the\n   NISS or the **Insurance Member Code** is filled in). The check runs at\n   once, for the current month, insurability only: there is nothing to fill in.\n2. Review the summary and the insurability periods; **View MDA request** opens\n   the full request.\n3. To ask for more (hospitalisation, pharmacy, DMG, palliative status) or\n   another period, click **New check**: the full **Check Insurability** window\n   opens for the same resident; choose and click **Check**. An **MDA request**\n   created in **eHealth → Insurability → MDA Requests** is sent with\n   **Send (Sync)**.\n\n![Resident record with the Verify Insurability button and the insurability banner](https://widecare.eu/documentation/2026/en/_images/mda-verifier-assurabilite.webp)\n\n![Check Insurability window with the insurer's answer, View MDA request and New check](https://widecare.eu/documentation/2026/en/_images/mda-reponse-resume.webp)\n\n![Full Check Insurability window opened by New check: identification, period mode, data to request from the OA and Check](https://widecare.eu/documentation/2026/en/_images/mda-fenetre-verifier.webp)\n\n![Completed MDA request, Insurability tab: three coverage periods with their CT1/CT2 codes and the health insurance fund code](https://widecare.eu/documentation/2026/en/_images/21-mda-reponse.webp)\n\nWithout the NISS\n\nA health insurance fund sometimes gives only the membership number — test\nbeneficiaries, for instance. Enter it in **Insurance Member Code** and click\n**Verify Insurability**: when no fund is chosen on the record, WideCare asks the\nnational unions one after the other. The NISS the fund answers with is written on\nthe record — unless another record already carries it, in which case the thread\nsays so and nothing is written.\n\n![Health Insurance group of a resident without NISS, with the Insurance Member Code filled in and no fund chosen](https://widecare.eu/documentation/2026/en/_images/mda-code-affilie.webp)\n\nOne MDA per resident and per period\n\nRunning a check again for the same resident and the same period **reuses** the\nexisting request — no duplicate.\n\n### Hospitalisation reported by the fund\n\nIn the **Check Insurability** window, tick **Hospitalisation** among the data to\nrequest. When the fund reports a hospital stay, **Create billing absence** opens a\nnew hospitalisation absence for the resident, pre-filled with the admission date\nand the hospital, so the allowance is not billed over the hospitalised days.",
@@ -4062,7 +4623,7 @@
  {
   "id": "en:belgique/ehealth/mda#batch-check-recommended-at-the-start-of-the-month",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "Batch check (recommended at the start of the month)",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#batch-check-recommended-at-the-start-of-the-month",
   "text": "For a whole period, run the **batch** check: select the residents (you can\n**paste a column** of names/NISS), the period, and send the whole batch at once.\n\n- **Immediate send (Sync)**: for small volumes.\n- **Grouped send (Async)**: for **large monthly batches** — the request goes out,\n  and the response is retrieved a bit later with **Check responses** (requires at\n  least 2 residents).\n- **Create Drafts**: prepares the requests without sending them.\n\nThe batch shows **counters**: Insured, Not insured, Errors, Pending, and\n“Deaths detected”. From the admission list, the same batch checks the **waiting\nlist**: see [Admitting a resident in Belgium](https://widecare.eu/documentation/2026/en/belgique/admission/).\n\n![MDA batch with its counters — Insured, Not insured, Errors, Pending — and the list of residents in the batch](https://widecare.eu/documentation/2026/en/_images/22-mda-lot.webp)\n\nThe right habit\n\nRun a batch MDA **at the start of the month**: the generation of the period\nloads its results (**Load MDA Success**). Then, on the generated period,\n**Check MDA** covers the residents still without a request — always before\n**Generate eFact**. You avoid later eFact rejections caused by a wrong health\ninsurance fund or a loss of insurability.",
@@ -4079,7 +4640,7 @@
  {
   "id": "en:belgique/ehealth/mda#statuses",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "Statuses",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#statuses",
   "text": "| Status | Meaning |\n| --- | --- |\n| **Draft** | Not yet sent |\n| **Sent** | Transmitted (immediate send) |\n| **Posted (Async)** / **Awaiting Response** | Transmitted in a grouped send, response awaited |\n| **Success** | Response received, resident insured |\n| **Not Insured** | Response OK, but resident not covered |\n| **No Facet (closed-out)** | The platform closed the request without any answer from a mutuality (retry) |\n| **Error** | The mutuality or the platform returned an error |\n\n![MDA request whose response reports a beneficiary who is not insured for the period](https://widecare.eu/documentation/2026/en/_images/24-mda-non-assure.webp)",
@@ -4096,7 +4657,7 @@
  {
   "id": "en:belgique/ehealth/mda#buttons",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "Buttons",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#buttons",
   "text": "| Button | Effect |\n| --- | --- |\n| **Send (Sync)** | Immediate send, response right away |\n| **Check Response** | Retrieves the response of a grouped send |\n| **Retry** | Resets to draft and resends |\n| **Contact OA** | In the thread’s toolbar: opens a pre-filled e-mail to the mutuality that responded |\n| **Contact CIN** | In the thread’s toolbar: opens an e-mail to the inter-mutualist for a request the platform left without answer |\n\nOn a batch, the same actions exist in grouped form: **Send Sync**, **Send\nAsync**, **Check Responses**, **Retry Errors** and **Retry No-Facet**. In the\nacceptance environment only, an eHealth manager also has **Drain queue**, which\nclears a backlog of orphan responses that slows every check.\n\nA sending without a certain answer is never resent on its own\n\nIf the answer to a sending is lost (time-out, interruption), WideCare does not\nresend it automatically: it lists it under **eHealth → Configuration → Monitoring → Sends to\ncheck**, where you say whether MyCareNet received it — see [eHealth](https://widecare.eu/documentation/2026/en/belgique/ehealth/).",
@@ -4113,7 +4674,7 @@
  {
   "id": "en:belgique/ehealth/mda#what-widecare-updates-automatically",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "What WideCare updates automatically",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#what-widecare-updates-automatically",
   "text": "After a successful response, the resident record is **corrected automatically**:\n\n- **Health insurance fund (OA)**: if the OA that responds differs from the profile,\n  the profile is updated (and the OA created if it was missing).\n- **BIM status** and **membership number**.\n- **Date of birth** and **sex**: the insurer’s values **win**, even when the record\n  already holds something else (see below).\n- **Date of death** if the OA reports it → alert on the record.\n\n### On identity, the insurer wins\n\nDate of birth and sex are **overwritten**, not merely filled in when empty. This is\ndeliberate: a birth date that disagrees with the NISS gets the **eFact rejected**,\nand a typo entered at admission would otherwise survive every check — the operator\nbelieving the MDA had validated the file. The insurer applies the same rule.\n\nWhen an existing value changes, WideCare posts **MDA — identity corrected** in the\nresident’s thread, listing each change as ~~old~~ → **new**. Nothing moves silently.\n\nThe date of death is the exception\n\nIf the insurer reports a **date of death** that differs from the one on file,\nWideCare **does not** overwrite it: it posts *“MDA — date of death differs”* and\nleaves you to arbitrate. That date closes the stay and caps the allowance — too\nconsequential to change automatically.\n\n### Identity fields are locked after the first reply\n\nOnce a resident has an MDA reply, the fields the MDA owns — name, date of birth,\nsex, health insurance fund — become **read-only** on the record. It prevents a\nmanual edit from silently contradicting what the insurer holds.\n\nThe lock is not absolute:\n\n- **before** any MDA the fields are free — that is how you create a candidate;\n- a **manager** can lift it record by record with **Allow manual identity edit**.\n\nLifting the lock is temporary\n\nUse **Allow manual identity edit** only when the insurer’s reply is genuinely\nwrong. The **next MDA refresh overwrites your correction** — settle the disagreement\nwith the insurer rather than maintaining the difference by hand.\n\nSafeguard for special schemes\n\nFor residents under a **special scheme** (INIG, EEC, Fedasil, foreign, private…),\nWideCare **does not overwrite** the profile’s health insurance fund: a message\nexplains that the MDA response was ignored so as not to break a non-standard\ncoverage.",
@@ -4130,7 +4691,7 @@
  {
   "id": "en:belgique/ehealth/mda#loss-then-return-of-insurability",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "Loss then return of insurability",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#loss-then-return-of-insurability",
   "text": "WideCare compares with the previous check, and shows the result in the **eHealth**\ntab of the billing period, under **MDA overview**:\n\n- **Insured → not insured**: WideCare posts a note on the billing period and\n  lists the resident under **No longer insurable**. On the eFact batch, **Put\n  non-insured on the waiting list** (or **Hold back what blocks the envoi**) moves\n  their services to the eFact waiting list, with the reason **Awaiting\n  insurability (MDA)**; the batch can then leave without them.\n- **Not insured → insured**: the resident is listed under **Insurable again**.\n  At the next **Generate eFact**, the services held for insurability are released\n  and leave with the next sending to the health insurance fund, on their own\n  dates. There is no separate action to run.\n\nSee [Electronic invoicing (eFact)](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact/) for the waiting list.",
@@ -4147,7 +4708,7 @@
  {
   "id": "en:belgique/ehealth/mda#error-handling",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Resident insurability (MDA)",
   "heading": "Error handling",
   "url": "https://widecare.eu/documentation/2026/en/belgique/ehealth/mda/#error-handling",
   "text": "| Situation | What to do |\n| --- | --- |\n| **No Facet** (platform) | **Retry No-Facet**; if it persists, **Contact CIN** |\n| **OA rejection** | **Contact OA** (reason shown) |\n| **Technical error** | **Contact CIN** |\n| **Resident with no health insurance fund** | Non-blocking: the actual OA comes from the response |\n| **Pending (grouped)** | **Check responses** or wait |",
@@ -4307,6 +4868,91 @@
   ],
   "sectors": [
    "mr"
+  ]
+ },
+ {
+  "id": "en:belgique/export-sdworx#",
+  "lang": "en",
+  "page": "Export of the work entries to SD Worx",
+  "heading": "Export of the work entries to SD Worx",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/export-sdworx/",
+  "text": "When the payroll is done by **SD Worx**, WideCare exports the work entries of a\nmonth in the text file SD Worx imports: one line per employee, day and SD Worx\ncode, with the hours in hundredths.",
+  "modules": [
+   "l10n_health_be_sdworx"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:belgique/export-sdworx#fill-in-the-identifiers-once",
+  "lang": "en",
+  "page": "Export of the work entries to SD Worx",
+  "heading": "1. Fill in the identifiers once",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/export-sdworx/#fill-in-the-identifiers-once",
+  "text": "| Where | Field | Rule |\n| --- | --- | --- |\n| The company (**Settings → Companies**) | **SD Worx Company ID** | The affiliation number, 7 letters or digits. |\n| The employee, **Payroll/Planning** tab | **SD Worx Employee ID** | 7 letters or digits; a shorter number gets its leading zeros. Two employees of the same company cannot share it. |\n| The work entry type | **SD Worx Code** | 4 letters or digits. |\n\nThe usual Belgian work entry types come with their SD Worx code (attendance\n`7010`, paid time off `T010`, sick time off `T900`…), and so do the premium\nhours (Saturday `7011`, night `7012`, Sunday `7014`, public holiday `7015`).\nCheck them with your social secretariat: **Employees → Work Entries → Work Entry\nTypes** shows the **SD Worx Code** column. A type the house creates gets its code\nby hand.",
+  "modules": [
+   "l10n_health_be_sdworx"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:belgique/export-sdworx#export-the-month",
+  "lang": "en",
+  "page": "Export of the work entries to SD Worx",
+  "heading": "2. Export the month",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/export-sdworx/#export-the-month",
+  "text": "1. Open **Employees → Work Entries** (the list of work entries).\n2. Filter on the month and select the work entries — those of the employees to\n   send. An archived employee is hidden by the **Active** filter: remove it to\n   include them.\n3. Click **Actions → Export to SD Worx**.\n\nThe browser downloads `SD.<last day of the month><time>.txt`. The file takes,\nfor each employee selected, **all their work entries of the month**, ticked or\nnot.",
+  "modules": [
+   "l10n_health_be_sdworx"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:belgique/export-sdworx#the-file",
+  "lang": "en",
+  "page": "Export of the work entries to SD Worx",
+  "heading": "The file",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/export-sdworx/#the-file",
+  "text": "- For each employee, each calendar day of the month covered by their contract:\n  one line per SD Worx code with its hours, or a line of zeros on a day without\n  any work entry.\n- Hours in hundredths, truncated: `0750` is 7.50 h.\n- Work entries cancelled or archived are left out.\n- One file per company identifier; a branch without identifier takes that of\n  its parent company.",
+  "modules": [
+   "l10n_health_be_sdworx"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:belgique/export-sdworx#when-the-export-is-refused",
+  "lang": "en",
+  "page": "Export of the work entries to SD Worx",
+  "heading": "When the export is refused",
+  "url": "https://widecare.eu/documentation/2026/en/belgique/export-sdworx/#when-the-export-is-refused",
+  "text": "One message lists everything to fix:\n\n- a selection over several months;\n- a work entry in conflict or without type;\n- several company identifiers in the selection;\n- a company, an employee or a work entry type without identifier or code;\n- the same SD Worx identifier on two employees of the same company.",
+  "modules": [
+   "l10n_health_be_sdworx"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
   ]
  },
  {
@@ -5944,8 +6590,8 @@
  {
   "id": "en:belgique/medecins/assurabilite#",
   "lang": "en",
-  "page": "Insurability (MDA)",
-  "heading": "Insurability (MDA)",
+  "page": "Patient insurability (MDA)",
+  "heading": "Patient insurability (MDA)",
   "url": "https://widecare.eu/documentation/2026/en/belgique/medecins/assurabilite/",
   "text": "The **insurability check** (MyCareNet *Member Data*, MDA) asks the patient’s\nmutuality whether they are covered on the day of the consultation, and with\nwhich status.\n\nYou need your eHealth identity first: see\n[eHealth identity and eID sign-in](https://widecare.eu/documentation/2026/en/belgique/medecins/identite-ehealth/).",
   "modules": [
@@ -5959,7 +6605,7 @@
  {
   "id": "en:belgique/medecins/assurabilite#check-a-patient-now",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Patient insurability (MDA)",
   "heading": "Check a patient now",
   "url": "https://widecare.eu/documentation/2026/en/belgique/medecins/assurabilite/#check-a-patient-now",
   "text": "On the patient card, click **Verify Insurability**. The button shows when the\ncard has a NISS or an insurance member code.\n\nWideCare asks the mutuality for **today** and shows the answer at once. The\ncard is updated: **MDA Insured**, the mutuality, **BIM Status** and **Last MDA\nCheck**.",
@@ -5974,7 +6620,7 @@
  {
   "id": "en:belgique/medecins/assurabilite#ask-for-more",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Patient insurability (MDA)",
   "heading": "Ask for more",
   "url": "https://widecare.eu/documentation/2026/en/belgique/medecins/assurabilite/#ask-for-more",
   "text": "On the answer, **New check** opens the full check:\n\n- **Resident**: the patient;\n- **Identification**: **NISS**, or **Membership number + OA code** for a\n  patient without a NISS;\n- **Period**: choose **Single date (recommended for hospitalisation)** and the\n  **Date**, today or yesterday. With **Period**, only the first day is asked;\n- **Data to request from the OA**: tick **Hospitalisation**, **Reference\n  pharmacy**, **Global Medical File (DMG)** or **Palliative status**.\n\nClick **Check**. **View MDA request** opens the request it created.",
@@ -5989,7 +6635,7 @@
  {
   "id": "en:belgique/medecins/assurabilite#the-list-of-checks",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Patient insurability (MDA)",
   "heading": "The list of checks",
   "url": "https://widecare.eu/documentation/2026/en/belgique/medecins/assurabilite/#the-list-of-checks",
   "text": "**Practice → Insurability** lists every check of the practice, with its\npatient, its day and the mutuality’s answer. On a patient card, the **MDA\nHistory** button lists that patient’s checks.",
@@ -6004,7 +6650,7 @@
  {
   "id": "en:belgique/medecins/assurabilite#the-one-day-rule",
   "lang": "en",
-  "page": "Insurability (MDA)",
+  "page": "Patient insurability (MDA)",
   "heading": "The one-day rule",
   "url": "https://widecare.eu/documentation/2026/en/belgique/medecins/assurabilite/#the-one-day-rule",
   "text": "The mutualities answer a doctor for the day they ask, or the day before. A check\nfor a period, or for an older day, stops with the message that a doctor asks for\n**one** day.\n\nTest mode\n\nWhile **Stub Mode (Development)** is ticked in the **eHealth** settings, the\nanswers are simulated and no request leaves WideCare. See\n[General practice in Belgium](https://widecare.eu/documentation/2026/en/belgique/medecins/).",
@@ -10657,10 +11303,10 @@
  {
   "id": "en:interventions/facturer#",
   "lang": "en",
-  "page": "Billing an intervention",
-  "heading": "Billing an intervention",
+  "page": "Billing a Helpdesk intervention (Enterprise)",
+  "heading": "Billing a Helpdesk intervention (Enterprise)",
   "url": "https://widecare.eu/documentation/2026/en/interventions/facturer/",
-  "text": "Billing an intervention is a **decision of the administration**: by default, an\nintervention is only valued. When the home decides the resident pays for it,\none click adds its cost to the resident’s monthly supplements.\n\nThis page bills a **Helpdesk** ticket (Enterprise edition). A task of the\n**Project** app is billed the same way: see\n[Interventions with the Project app](https://widecare.eu/documentation/2026/en/interventions/projet/).",
+  "text": "Note\n\nThis page is for the **Helpdesk** app, which only exists in the Enterprise\nedition of Odoo. In the Community edition, interventions are tasks of the\n**Project** app: see [Interventions with the Project app](https://widecare.eu/documentation/2026/en/interventions/projet/).\n\nBilling an intervention is a **decision of the administration**: by default, an\nintervention is only valued. When the home decides the resident pays for it,\none click adds its cost to the resident’s monthly supplements.\n\nThis page bills a **Helpdesk** ticket (Enterprise edition). A task of the\n**Project** app is billed the same way: see\n[Interventions with the Project app](https://widecare.eu/documentation/2026/en/interventions/projet/).",
   "modules": [
    "resthome_helpdesk"
   ],
@@ -10671,7 +11317,7 @@
  {
   "id": "en:interventions/facturer#setting",
   "lang": "en",
-  "page": "Billing an intervention",
+  "page": "Billing a Helpdesk intervention (Enterprise)",
   "heading": "Setting",
   "url": "https://widecare.eu/documentation/2026/en/interventions/facturer/#setting",
   "text": "In **Helpdesk → Configuration → Helpdesk Teams**, on the room maintenance team,\nunder **Rooms maintenance**: **Intervention Service Product**. It is the service\nthat carries the intervention on the resident’s envelope. WideCare provides one,\n**Technical Intervention**. It is set at installation on the room maintenance\nteams that had none; for a team you turn on later, choose it yourself.\n\nVAT\n\nThe service product keeps the company’s usual sales taxes. On the resident’s\nenvelope, the **Resident Fiscal Position** setting applies, as for every\nsupplement: see [Billing settings](https://widecare.eu/documentation/2026/en/configuration/reglages-facturation/).",
@@ -10685,7 +11331,7 @@
  {
   "id": "en:interventions/facturer#bill-the-intervention",
   "lang": "en",
-  "page": "Billing an intervention",
+  "page": "Billing a Helpdesk intervention (Enterprise)",
   "heading": "Bill the intervention",
   "url": "https://widecare.eu/documentation/2026/en/interventions/facturer/#bill-the-intervention",
   "text": "On the ticket, click **Bill the intervention**. WideCare adds **one line** to the\nresident’s **supplement envelope**:\n\n- the **Intervention Service Product** of the team;\n- the ticket’s reference and title as description;\n- the **Ticket Cost** as price.\n\nThe envelope then opens, and the ticket’s thread notes the billing. The\n**Billed** button on the ticket leads back to it.\n\nThe billing is refused when:\n\n- the ticket has no **Resident**;\n- the team has no **Intervention Service Product**;\n- the **Ticket Cost** is zero — add products, time or a vendor bill first;\n- the resident has no active stay, so no envelope can be opened.\n\nWhich month\n\nThe intervention goes on the envelope of the **current month**. When that month\nhas already been invoiced, it goes on the next month still open, rather than\nbeing refused.",
@@ -10699,7 +11345,7 @@
  {
   "id": "en:interventions/facturer#a-cost-that-moves-after-billing",
   "lang": "en",
-  "page": "Billing an intervention",
+  "page": "Billing a Helpdesk intervention (Enterprise)",
   "heading": "A cost that moves after billing",
   "url": "https://widecare.eu/documentation/2026/en/interventions/facturer/#a-cost-that-moves-after-billing",
   "text": "A timesheet added later, a vendor bill cancelled: the cost of the ticket moves.\nThe billed line follows it as long as the month’s envelope is still **open**\nand the line has not been invoiced. Each change is noted on the ticket, with the\nold and the new amount.\n\nOnce the line is invoiced, or the month closed, the billed amount no longer\nchanges: what the resident was charged stays as it was.",
@@ -10875,10 +11521,10 @@
  {
   "id": "en:interventions/suivre-une-intervention#",
   "lang": "en",
-  "page": "Following an intervention",
-  "heading": "Following an intervention",
+  "page": "Interventions with the Helpdesk app (Enterprise)",
+  "heading": "Interventions with the Helpdesk app (Enterprise)",
   "url": "https://widecare.eu/documentation/2026/en/interventions/suivre-une-intervention/",
-  "text": "With the **Helpdesk** app (Enterprise edition), an intervention is a ticket of\na **room maintenance** team (see [Technical interventions](https://widecare.eu/documentation/2026/en/interventions/)). With the\n**Project** app, see [Interventions with the Project app](https://widecare.eu/documentation/2026/en/interventions/projet/).",
+  "text": "Note\n\nThis page is for the **Helpdesk** app, which only exists in the Enterprise\nedition of Odoo. In the Community edition, interventions are tasks of the\n**Project** app: see [Interventions with the Project app](https://widecare.eu/documentation/2026/en/interventions/projet/).\n\nWith the **Helpdesk** app (Enterprise edition), an intervention is a ticket of\na **room maintenance** team (see [Technical interventions](https://widecare.eu/documentation/2026/en/interventions/)). With the\n**Project** app, see [Interventions with the Project app](https://widecare.eu/documentation/2026/en/interventions/projet/).",
   "modules": [
    "healthcare_accommodation_helpdesk",
    "healthcare_inspection_helpdesk"
@@ -10890,7 +11536,7 @@
  {
   "id": "en:interventions/suivre-une-intervention#create-the-ticket",
   "lang": "en",
-  "page": "Following an intervention",
+  "page": "Interventions with the Helpdesk app (Enterprise)",
   "heading": "1. Create the ticket",
   "url": "https://widecare.eu/documentation/2026/en/interventions/suivre-une-intervention/#create-the-ticket",
   "text": "1. In **Helpdesk**, open the room maintenance team and create a ticket.\n2. Give it a title and a description.\n3. Choose the **Resident**. WideCare fills in the **Room** and the **Resident\n   Stay** they occupy at that moment, and the **Requestant** when it is empty.\n4. Correct the room if the job took place elsewhere.\n\nA snapshot, not a link\n\nThe room and the stay are copied when the resident is chosen. When the resident\nchanges room later, the ticket keeps the room where the job was done — which is\nwhat the history of a room needs. A ticket created by e-mail or by import is\nfilled in the same way.",
@@ -10905,7 +11551,7 @@
  {
   "id": "en:interventions/suivre-une-intervention#record-the-products-used",
   "lang": "en",
-  "page": "Following an intervention",
+  "page": "Interventions with the Helpdesk app (Enterprise)",
   "heading": "2. Record the products used",
   "url": "https://widecare.eu/documentation/2026/en/interventions/suivre-une-intervention/#record-the-products-used",
   "text": "In the **Products** tab, add a line per product: **Product**, **Description**,\n**Quantity**, **Unit Cost**. The description and the cost come from the\nproduct, and stay as they were even if the product changes afterwards. The\n**Subtotal** of each line adds up to **Products Cost**.",
@@ -10920,7 +11566,7 @@
  {
   "id": "en:interventions/suivre-une-intervention#record-the-time-spent",
   "lang": "en",
-  "page": "Following an intervention",
+  "page": "Interventions with the Helpdesk app (Enterprise)",
   "heading": "3. Record the time spent",
   "url": "https://widecare.eu/documentation/2026/en/interventions/suivre-une-intervention/#record-the-time-spent",
   "text": "In the **Timesheets** tab, the technicians record their time as on any\nHelpdesk ticket. The **Cost** column values each line at the employee’s hourly\ncost; its total is **Timesheets Cost**.",
@@ -10935,7 +11581,7 @@
  {
   "id": "en:interventions/suivre-une-intervention#attach-the-vendor-bill",
   "lang": "en",
-  "page": "Following an intervention",
+  "page": "Interventions with the Helpdesk app (Enterprise)",
   "heading": "4. Attach the vendor bill",
   "url": "https://widecare.eu/documentation/2026/en/interventions/suivre-une-intervention/#attach-the-vendor-bill",
   "text": "When an outside provider did the job, choose their invoice in **Vendor Bill**\n(**Products** tab). Its untaxed amount becomes the **Vendor Bill Cost**,\nconverted into your currency if needed. A cancelled bill no longer counts.",
@@ -10950,7 +11596,7 @@
  {
   "id": "en:interventions/suivre-une-intervention#read-the-total",
   "lang": "en",
-  "page": "Following an intervention",
+  "page": "Interventions with the Helpdesk app (Enterprise)",
   "heading": "5. Read the total",
   "url": "https://widecare.eu/documentation/2026/en/interventions/suivre-une-intervention/#read-the-total",
   "text": "At the bottom of the **Products** tab:\n\n- **Products Cost**;\n- **Timesheets Cost**;\n- **Vendor Bill Cost**;\n- **Ticket Cost** — the total, which the administration may then\n  [bill to the resident](https://widecare.eu/documentation/2026/en/interventions/facturer/).\n\nIn the list of tickets, the **Ticket Cost** column gives the total of each\nticket and of the whole list; the **Resident** and **Room** columns can be added\nfrom the optional columns.",
@@ -10965,7 +11611,7 @@
  {
   "id": "en:interventions/suivre-une-intervention#find-the-interventions",
   "lang": "en",
-  "page": "Following an intervention",
+  "page": "Interventions with the Helpdesk app (Enterprise)",
   "heading": "Find the interventions",
   "url": "https://widecare.eu/documentation/2026/en/interventions/suivre-une-intervention/#find-the-interventions",
   "text": "An **Interventions** button lists the tickets, as soon as there is at least\none:\n\n- on the **room** — every intervention in that room;\n- on the **resident’s record** — every intervention concerning them;\n- on the **stay** — the interventions of that stay.\n\n### From a condition report\n\nOn a [condition report](https://widecare.eu/documentation/2026/en/residents/etat-des-lieux/), the **Interventions**\nbutton lists the interventions in **that room for that resident**: what\nhappened in the room while they lived there — useful to check the room before\nthe exit report. A ticket created from there is already linked to the room and\nthe resident.",
@@ -12092,7 +12738,7 @@
   "page": "Configure the planning",
   "heading": "Staff records",
   "url": "https://widecare.eu/documentation/2026/en/planning/configuration/#staff-records",
-  "text": "The schedule plans **staff members** (employees). On each staff record:\n\n- **Work** tab — the person’s **Role**. It is planned as it is.\n- **Payroll/Planning** tab, **Schedule** (HR managers) — beside the contract\n  overview, the **Working Hours** of the contract, with its **Min. working\n  time/day** and **Max. working time/day**: the shortest and longest working\n  day the automatic planning gives the person.\n- **Payroll/Planning** tab, **Roles** — **Other planning roles**: the roles the\n  person can also stand in for, besides their own.\n- **Payroll/Planning** tab, **Hours** — choose **Hours over**: **Week**,\n  **Month** or **Quarter** (your choice is kept for the next records). The\n  read-only figures follow it: **Planned**, **Due** (the hours the working\n  schedule of the contract asks for) and, with the Attendances app,\n  **Performed**. Then come the **Contract hours per week**, **Part time** and\n  the **Hours balance** with the date it is counted from.\n- **Payroll/Planning** tab, **Scheduling preferences** — **Preferred Shift**,\n  **Personal weekly maximum** (the most hours this person may be planned in one\n  week; 00:00 = the contract plus the weekly flexibility for a full time), **Can\n  Work Night Shifts** (a night: a shift with three hours, or half of its hours,\n  between 22:00 and 06:00), **Can Work Weekends**, then the person’s\n  preferences (see below).\n- **Nursing Home** tab, **Sectors** — the **Assigned Sectors**: the automatic\n  planning prefers a person in the sector they are assigned to.\n\nA **Shifts** button at the top of the record opens the person’s shifts.\n\nContract amendment warning\n\nWhen a **part-time** contract is planned beyond its hours this week or this\nmonth, a yellow banner appears at the top of the staff record: an amendment to\nthe contract may be needed. A full-time contract never gets the banner: its\nextra hours are held over the period of the hours balance.",
+  "text": "The schedule plans **staff members** (employees). On each staff record:\n\n- **Work** tab — the person’s **Role**. It is planned as it is.\n- **Payroll/Planning** tab, **Schedule** (HR managers) — beside the contract\n  overview, the **Working Hours** of the contract, with its **Min. working\n  time/day** and **Max. working time/day**: the shortest and longest working\n  day the automatic planning gives the person.\n- **Payroll/Planning** tab, **Roles** — **Other planning roles**: the roles the\n  person can also stand in for, besides their own.\n- **Payroll/Planning** tab, **Hours** — choose **Hours over**: **Week**,\n  **Month** or **Quarter** (your choice is kept for the next records). The\n  read-only figures follow it: **Planned**, **Due** (the hours the working\n  schedule of the contract asks for) and, with the Attendances app,\n  **Performed**. Then come the **Contract hours per week**, **Part time** and\n  the **Hours balance** with the date it is counted from.\n- **Payroll/Planning** tab, **Scheduling preferences** — **Preferred Shift**,\n  **Personal weekly maximum** (the most hours this person may be planned in one\n  week; 00:00 = the contract plus the weekly flexibility for a full time), **Can\n  Work Night Shifts** (a night: a shift with three hours, or half of its hours,\n  between 22:00 and 06:00), **Can Work Weekends**, **Can Work Split Shifts**\n  (see below), then the person’s preferences.\n- **Nursing Home** tab, **Sectors** — the **Assigned Sectors**: the automatic\n  planning prefers a person in the sector they are assigned to.\n\nA **Shifts** button at the top of the record opens the person’s shifts.\n\nContract amendment warning\n\nWhen a **part-time** contract is planned beyond its hours this week or this\nmonth, a yellow banner appears at the top of the staff record: an amendment to\nthe contract may be needed. A full-time contract never gets the banner: its\nextra hours are held over the period of the hours balance.",
   "modules": [
    "healthcare_planning"
   ],
@@ -12108,6 +12754,21 @@
   "heading": "Scheduling preferences",
   "url": "https://widecare.eu/documentation/2026/en/planning/configuration/#scheduling-preferences",
   "text": "Preferences are entered on the staff record (**Payroll/Planning** tab) or for\neveryone in **Planning → Staff preferences**, grouped by staff member.\n\n| Field | Meaning |\n| --- | --- |\n| **Strength** | **Hard**: the automatic planning never breaks it. **Soft**: it only weighs on the choice. |\n| **Availability** | **Unavailable** or **Available**. |\n| **Day** | The day of the week; empty = every day. |\n| **From** / **To** | The hours concerned. |\n| **Sector** | Only shifts of this sector; empty = any sector. |\n| **Valid from** / **Valid until** | Limits the preference to a period. |\n| **Note** | A free comment. |\n\nA hard **Available** preference restricts that day to the shifts that start\nwithin its hours. A hard unavailability shows in red in the list, an\navailability in green.",
+  "modules": [
+   "healthcare_planning"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:planning/configuration#split-shifts",
+  "lang": "en",
+  "page": "Configure the planning",
+  "heading": "Split shifts",
+  "url": "https://widecare.eu/documentation/2026/en/planning/configuration/#split-shifts",
+  "text": "A **split shift** is two shifts the same working day with a break between them —\n07:00 to 11:00, then 16:00 to 20:00. Nobody gets one unless their record allows\nit: tick **Can Work Split Shifts** on the staff record (**Payroll/Planning** tab,\n**Scheduling preferences**). The box is unticked by default.\n\n- The automatic planning gives a split shift only to a person whose box is\n  ticked; for the others, it leaves the shift open and says why: **does not\n  work split shifts**.\n- Two pieces of one shift cut by a leave — two hours at the doctor — are not a\n  split shift. Neither are two shifts that follow each other without a break,\n  nor a night.\n- The box shows on the person’s card in the schedule chart: **Can work split\n  shifts:** yes or no.",
   "modules": [
    "healthcare_planning"
   ],
@@ -12312,6 +12973,60 @@
   "sectors": [
    "mr",
    "csj"
+  ]
+ },
+ {
+  "id": "en:planning/heures-a-supplement#",
+  "lang": "en",
+  "page": "Premium hours",
+  "heading": "Premium hours",
+  "url": "https://widecare.eu/documentation/2026/en/planning/heures-a-supplement/",
+  "text": "Some hours are paid more than others: on Saturday, on Sunday, on a public\nholiday, at night, in the evening. With **premium hours**, WideCare cuts a day\nworked into the work entries the payroll pays at a premium — six hours of\nSaturday and two hours of night, rather than eight hours of attendance.\n\n1. Turn premium hours on\n1. Open **Employees → Configuration → Settings**.\n2. Tick **Premium hours** and save.\n\nTurned off, nothing changes and nothing shows. Turned on, the HR officers see\nthe bands.",
+  "modules": [
+   "healthcare_work_entry_premium",
+   "healthcare_planning_work_entry_premium"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:planning/heures-a-supplement#set-the-bands",
+  "lang": "en",
+  "page": "Premium hours",
+  "heading": "2. Set the bands",
+  "url": "https://widecare.eu/documentation/2026/en/planning/heures-a-supplement/#set-the-bands",
+  "text": "**Employees → Configuration → Premium Hours** lists the bands, in the order you\ngive them. Each band has:\n\n| Field | Meaning |\n| --- | --- |\n| **Name** | The name of the band. |\n| **Days** | The days of the week and **Public holiday**; empty = every day. A public holiday is both its weekday and **Public holiday**. |\n| **From** / **To** | The hours. A band that ends before it starts crosses midnight (20:00 → 06:00); the same hour twice covers the whole day. |\n| **Work Entry Type** | The type its hours get. |\n| **Pay rate** | The pay rate of that type, read only. |\n| **Salary Structure Type** | Only the contracts of this structure; empty = all of them. |\n| **Roles** | With the Planning app: only the hours of shifts of these roles; empty = every role. |\n| **Company** | Empty = every company. |\n\nWhen two bands cover an hour, the **best paid** one wins (the pay rate of its\ntype), then the order of the list. The day of an hour is its own: the night\nfrom Sunday to Monday is Sunday until midnight, Monday after.\n\nThe public holidays are those of the house’s working schedule, plus those of\nits country.\n\nThe bands of a salary structure type also show on the structure, **Employees →\nConfiguration → Salary Structure Types**, in its **Premium Hours** tab.",
+  "modules": [
+   "healthcare_work_entry_premium",
+   "healthcare_planning_work_entry_premium"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
+  ]
+ },
+ {
+  "id": "en:planning/heures-a-supplement#what-is-cut",
+  "lang": "en",
+  "page": "Premium hours",
+  "heading": "3. What is cut",
+  "url": "https://widecare.eu/documentation/2026/en/planning/heures-a-supplement/#what-is-cut",
+  "text": "Only the work entry types ticked **Split into premium hours** on their form are\ncut — **Attendance** by default. A leave never is. The cut happens when the work\nentries are generated, whatever they come from: the working schedule, the\nattendances or the shifts of the planning. Work entries already generated\nchange at their next regeneration.\n\nA shift on a public holiday drawn from the planning is already typed **Public\nholiday worked**: it is not cut again.\n\n| Shift | Work entries |\n| --- | --- |\n| Saturday 14:00 → 22:00 | 6 h Saturday, 2 h night |\n| Wednesday 21:00 → Thursday 07:00 | Wednesday 3 h night; Thursday 6 h night, 1 h attendance |\n| Friday 12:00 → 20:00 | 6 h attendance, 2 h evening |\n\nIn Belgium\n\nThe bands of joint committee 330 come with the Belgian pack: Sunday or public\nholiday at night, public holiday, Sunday, night (20:00 → 07:00), Saturday,\nevening (19:00 → 20:00) and morning (07:00 → 08:00), each with its work entry\ntype. Check the rates with your social secretariat. With the export to SD\nWorx, each type carries its SD Worx code: see\n[Export of the work entries to SD Worx](https://widecare.eu/documentation/2026/en/belgique/export-sdworx/).",
+  "modules": [
+   "healthcare_work_entry_premium",
+   "healthcare_planning_work_entry_premium"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs",
+   "gp"
   ]
  },
  {
@@ -15992,6 +16707,91 @@
   ]
  },
  {
+  "id": "en:soins/activites-de-groupe#",
+  "lang": "en",
+  "page": "Group activities",
+  "heading": "Group activities",
+  "url": "https://widecare.eu/documentation/2026/en/soins/activites-de-groupe/",
+  "text": "A **group activity** is a care given to several residents at once. WideCare\ngathers the residents’ cares of the same activity and the same hour into one\n**session**; whoever leads it takes the attendance once.",
+  "modules": [
+   "healthcare_medical",
+   "healthcare_mobile_care"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs"
+  ]
+ },
+ {
+  "id": "en:soins/activites-de-groupe#mark-an-activity-as-a-group-activity",
+  "lang": "en",
+  "page": "Group activities",
+  "heading": "1. Mark an activity as a group activity",
+  "url": "https://widecare.eu/documentation/2026/en/soins/activites-de-groupe/#mark-an-activity-as-a-group-activity",
+  "text": "In **Care Tasks → Configuration → Care Activities**, open the activity and tick\n**Group Activity**. From then on, the cares of this activity planned at the same\nhour are gathered into one session.",
+  "modules": [
+   "healthcare_medical",
+   "healthcare_mobile_care"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs"
+  ]
+ },
+ {
+  "id": "en:soins/activites-de-groupe#the-planned-sessions",
+  "lang": "en",
+  "page": "Group activities",
+  "heading": "2. The planned sessions",
+  "url": "https://widecare.eu/documentation/2026/en/soins/activites-de-groupe/#the-planned-sessions",
+  "text": "The care plans generate each resident’s cares as usual. A care of a group\nactivity joins the session of its activity and its hour, created with the first\none.\n\n**Care Tasks → Care Tasks → All Care → Group Activities** lists the sessions\nwith their time, activity, place, leader, and their counts of participants,\npresent and absent. Filters: **Today**, **Upcoming**, **Planned**, **Attendance\nTaken**, **Cancelled**; group by **Activity** or **Care Day**.",
+  "modules": [
+   "healthcare_medical",
+   "healthcare_mobile_care"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs"
+  ]
+ },
+ {
+  "id": "en:soins/activites-de-groupe#take-the-attendance",
+  "lang": "en",
+  "page": "Group activities",
+  "heading": "3. Take the attendance",
+  "url": "https://widecare.eu/documentation/2026/en/soins/activites-de-groupe/#take-the-attendance",
+  "text": "On the session:\n\n1. Check the **Place** and **Led By**.\n2. In **Participants**, click **Mark Present** or **Mark Absent** on each line,\n   or **All Present** for everybody.\n3. Write how it went in the **Note** tab, if needed.\n\n**Add Participants** adds residents who came without being planned: each gets a\ncare of their own, done. The session moves from **Planned** to **Attendance\nTaken**. **Cancel Session** cancels it.",
+  "modules": [
+   "healthcare_medical",
+   "healthcare_mobile_care"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs"
+  ]
+ },
+ {
+  "id": "en:soins/activites-de-groupe#on-the-phone",
+  "lang": "en",
+  "page": "Group activities",
+  "heading": "On the phone",
+  "url": "https://widecare.eu/documentation/2026/en/soins/activites-de-groupe/#on-the-phone",
+  "text": "The **Group activities** screen of the WideCare app lists today’s sessions.\nOpen one: **Who came?** lists the participants; tick **Came** or **Did not come**,\nadd a resident who came by their name or room, then **Save the attendance**.\n\n**New group activity** records a session that was not planned: the activity,\nthe start time (now when empty) and the place. A group activity is made while\nonline.",
+  "modules": [
+   "healthcare_medical",
+   "healthcare_mobile_care"
+  ],
+  "sectors": [
+   "mr",
+   "csj",
+   "rs"
+  ]
+ },
+ {
   "id": "en:soins/anamnese#",
   "lang": "en",
   "page": "Multidisciplinary anamnesis",
@@ -16057,7 +16857,7 @@
   "page": "Multidisciplinary anamnesis",
   "heading": "4. The Wishes tab",
   "url": "https://widecare.eu/documentation/2026/en/soins/anamnese/#the-wishes-tab",
-  "text": "- **In Case of Hospitalisation** — preferred hospitals, refused hospitals, room\n  type and complementary insurance. They feed the **liaison pack** printed at a\n  [hospital departure](https://widecare.eu/documentation/2026/en/soins/hospitalisation/).\n- **Advance Directives** — DNR order, advance directive and its content,\n  palliative status with its start date, and whether the resident and their\n  representative agreed.\n- **End-of-life Wishes** — religion, funeral preference, will, burial\n  concession, funeral contract.\n- **Contacts** — funeral home and notary, with their city.\n- End-of-life and hospitalisation **instructions**, and the remarks on the\n  wishes.\n\nCollected once, honoured everywhere\n\nA DNR order or an advance directive entered here shows up on the resident’s\nform, where the care team sees it. Gather these wishes with the resident, and\nwith their representative where applicable: the two agreement boxes record that\nthis conversation took place.\n\nThe resident’s life story, habits, likes and projects are written in the\n[life project](https://widecare.eu/documentation/2026/en/soins/projet-de-vie/), not in the anamnesis.",
+  "text": "- **In Case of Hospitalisation** — preferred hospitals, refused hospitals, room\n  type and complementary insurance. They feed the **liaison pack** printed at a\n  [hospital departure](https://widecare.eu/documentation/2026/en/soins/hospitalisation/).\n- **Advance Directives** — DNR order, advance directive and its content,\n  palliative status with its start date, and whether the resident and their\n  representative agreed.\n- **End-of-life Wishes** — religion, funeral preference, will, burial\n  concession, funeral contract.\n- **Contacts** — funeral home and notary, with their city.\n- End-of-life and hospitalisation **instructions**, and the remarks on the\n  wishes.\n\nCollected once, honoured everywhere\n\nA DNR order or an advance directive entered here shows up on the resident’s\nform, where the care team sees it. Gather these wishes with the resident, and\nwith their representative where applicable: the two agreement boxes record that\nthis conversation took place.\n\nThe resident’s life story, habits, likes and projects are written in the\n[personalised support plan (PSP)](https://widecare.eu/documentation/2026/en/soins/projet-de-vie/), not in the anamnesis.",
   "modules": [
    "resthome_geriatric"
   ],
@@ -16299,12 +17099,12 @@
   ]
  },
  {
-  "id": "en:soins/configuration-soins#recurring-meetings-and-life-project-methods",
+  "id": "en:soins/configuration-soins#recurring-meetings-and-psp-observation-methods",
   "lang": "en",
   "page": "Care configuration",
-  "heading": "Recurring meetings and life project methods",
-  "url": "https://widecare.eu/documentation/2026/en/soins/configuration-soins/#recurring-meetings-and-life-project-methods",
-  "text": "- **Recurring Meetings** — see\n  [Multidisciplinary meetings](https://widecare.eu/documentation/2026/en/soins/reunion-pluridisciplinaire/).\n- **Life Project Methods** — see [The life project](https://widecare.eu/documentation/2026/en/soins/projet-de-vie/).",
+  "heading": "Recurring meetings and PSP observation methods",
+  "url": "https://widecare.eu/documentation/2026/en/soins/configuration-soins/#recurring-meetings-and-psp-observation-methods",
+  "text": "- **Recurring Meetings** — see\n  [Multidisciplinary meetings](https://widecare.eu/documentation/2026/en/soins/reunion-pluridisciplinaire/).\n- **PSP Observation Methods** — see [The personalised support plan (PSP)](https://widecare.eu/documentation/2026/en/soins/projet-de-vie/).",
   "modules": [
    "healthcare_medical",
    "healthcare_evaluation_template"
@@ -16596,7 +17396,7 @@
   "page": "Care",
   "heading": "The Nursing Care menus",
   "url": "https://widecare.eu/documentation/2026/en/soins/#the-nursing-care-menus",
-  "text": "- **Dashboard** — the care board, see [The care dashboard](https://widecare.eu/documentation/2026/en/soins/tableau-de-bord/).\n- **Residents** — **All Residents**, **Absences** (when billing is installed)\n  and **Life Projects**.\n- **Care** — the clinical menu, in three sections:\n\n  - **Observations** — **Observations**, **Attention Required**,\n    **Observations to read**, **Stools and Urine** and **Stool and Urine\n    Observations**;\n  - **Plans and Meetings** — **Care Plans**, **Objectives**,\n    **Multidisciplinary Meetings** and **Reviews in Meeting**;\n  - **Registries** — the seven clinical registers.\n- **Medicines** — one entry that opens the Medicines workstation, see\n  [Medicines](https://widecare.eu/documentation/2026/en/medicaments/) and [Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/).\n- **Evaluations** — the assessment menu, in three sections:\n\n  - **Follow-up** — **Evaluations to Validate** and **Anamneses**;\n  - **Scales** — the assessment scales (MMSE, Braden, MNA, OHAT, Tinetti,\n    MHU, pain), plus the country’s dependency assessment; see\n    [Geriatric assessments](https://widecare.eu/documentation/2026/en/residents/evaluations/);\n  - **Specific Evaluations** — **All**, then one entry per evaluation template\n    of the house; see [Evaluation templates](https://widecare.eu/documentation/2026/en/soins/modeles-evaluation/).\n- **Reports** — **Record Reviews**, **Plan Reviews** and the other care\n  reports.\n- **Configuration** — settings and catalogues, among them **Clinical\n  Catalogues** (dosages, allergens, pathologies); see\n  [Care configuration](https://widecare.eu/documentation/2026/en/soins/configuration-soins/).\n\nIn Belgium\n\nThe **Scales** section also lists **Katz (INAMI)**: see\n[Care in Belgium](https://widecare.eu/documentation/2026/en/belgique/soins/) and [The Katz assessment](https://widecare.eu/documentation/2026/en/belgique/katz/).",
+  "text": "- **Dashboard** — the care board, see [The care dashboard](https://widecare.eu/documentation/2026/en/soins/tableau-de-bord/).\n- **Residents** — **All Residents**, **Absences** (when billing is installed)\n  and **Personalised Support Plans (PSP)**.\n- **Care** — the clinical menu, in three sections:\n\n  - **Observations** — **Observations**, **Attention Required**,\n    **Observations to read**, **Stools and Urine** and **Stool and Urine\n    Observations**;\n  - **Plans and Meetings** — **Care Plans**, **Objectives**,\n    **Multidisciplinary Meetings** and **Reviews in Meeting**;\n  - **Registries** — the seven clinical registers.\n- **Medicines** — one entry that opens the Medicines workstation, see\n  [Medicines](https://widecare.eu/documentation/2026/en/medicaments/) and [Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/).\n- **Evaluations** — the assessment menu, in three sections:\n\n  - **Follow-up** — **Evaluations to Validate** and **Anamneses**;\n  - **Scales** — the assessment scales (MMSE, Braden, MNA, OHAT, Tinetti,\n    MHU, pain), plus the country’s dependency assessment; see\n    [Geriatric assessments](https://widecare.eu/documentation/2026/en/residents/evaluations/);\n  - **Specific Evaluations** — **All**, then one entry per evaluation template\n    of the house; see [Evaluation templates](https://widecare.eu/documentation/2026/en/soins/modeles-evaluation/).\n- **Reports** — **Record Reviews**, **Plan Reviews** and the other care\n  reports.\n- **Configuration** — settings and catalogues, among them **Clinical\n  Catalogues** (dosages, allergens, pathologies); see\n  [Care configuration](https://widecare.eu/documentation/2026/en/soins/configuration-soins/).\n\nIn Belgium\n\nThe **Scales** section also lists **Katz (INAMI)**: see\n[Care in Belgium](https://widecare.eu/documentation/2026/en/belgique/soins/) and [The Katz assessment](https://widecare.eu/documentation/2026/en/belgique/katz/).",
   "modules": [
    "healthcare_medical",
    "healthcare_medical_accommodation",
@@ -16630,7 +17430,7 @@
   "page": "Care",
   "heading": "How the pieces fit together",
   "url": "https://widecare.eu/documentation/2026/en/soins/#how-the-pieces-fit-together",
-  "text": "1. The **anamnesis** and the **life project** describe who the resident is\n   and what they want.\n2. The **care plan** turns this into **objectives** and **care lines**, each\n   with its rhythm.\n3. Every night, the care lines become **care tasks** for the coming days; the\n   shift records each one as done, not done or postponed.\n4. **Observations**, **assessments** and **registers** record what happens;\n   they feed the **multidisciplinary meeting**, which re-reads the plan and\n   adjusts it.\n\nSeparate but connected\n\nThe care apps are separate from billing, but **connected to the residents**: a\n[hospital departure](https://widecare.eu/documentation/2026/en/soins/hospitalisation/) recorded on the care side opens, on\nthe billing side, an [absence](https://widecare.eu/documentation/2026/en/facturation/absences/).",
+  "text": "1. The **anamnesis** and the **personalised support plan (PSP)** describe who the resident is\n   and what they want.\n2. The **care plan** turns this into **objectives** and **care lines**, each\n   with its rhythm.\n3. Every night, the care lines become **care tasks** for the coming days; the\n   shift records each one as done, not done or postponed.\n4. **Observations**, **assessments** and **registers** record what happens;\n   they feed the **multidisciplinary meeting**, which re-reads the plan and\n   adjusts it.\n\nSeparate but connected\n\nThe care apps are separate from billing, but **connected to the residents**: a\n[hospital departure](https://widecare.eu/documentation/2026/en/soins/hospitalisation/) recorded on the care side opens, on\nthe billing side, an [absence](https://widecare.eu/documentation/2026/en/facturation/absences/).",
   "modules": [
    "healthcare_medical",
    "healthcare_medical_accommodation",
@@ -16986,7 +17786,7 @@
   "page": "Care plans",
   "heading": "5. Objectives",
   "url": "https://widecare.eu/documentation/2026/en/soins/plans-de-soins/#objectives",
-  "text": "The **Objectives** tab lists each objective with its **Category** (Hygiene,\nMobility, Nutrition, Medication, Social, Cognitive, Pain, Skin Care,\nElimination, Sleep, Other), **Objective**, **Interventions**, **Assigned To**,\n**Target Date**, the care **Planned**, **Done** and **Missed**, and\n**Achieved**.\n\nAn objective opened on its own form has:\n\n- **Observation** — writes an observation linked to the objective;\n- **Open the Care Plan**;\n- the tabs **Interventions**, **Planned Care** (with **Plan the Care**, which\n  adds the care that serves the objective to the plan), **Observations** and\n  **Evaluation**.\n\n**Nursing Care → Care → Plans and Meetings → Objectives** lists all objectives\n(filters **My Objectives**, **Unassigned**, **In Progress**, **Achieved**). An\nobjective written from the [life project](https://widecare.eu/documentation/2026/en/soins/projet-de-vie/) lands here too.",
+  "text": "The **Objectives** tab lists each objective with its **Category** (Hygiene,\nMobility, Nutrition, Medication, Social, Cognitive, Pain, Skin Care,\nElimination, Sleep, Other), **Objective**, **Interventions**, **Assigned To**,\n**Target Date**, the care **Planned**, **Done** and **Missed**, and\n**Achieved**.\n\nAn objective opened on its own form has:\n\n- **Observation** — writes an observation linked to the objective;\n- **Open the Care Plan**;\n- the tabs **Interventions**, **Planned Care** (with **Plan the Care**, which\n  adds the care that serves the objective to the plan), **Observations** and\n  **Evaluation**.\n\n**Nursing Care → Care → Plans and Meetings → Objectives** lists all objectives\n(filters **My Objectives**, **Unassigned**, **In Progress**, **Achieved**). An\nobjective written from the [personalised support plan (PSP)](https://widecare.eu/documentation/2026/en/soins/projet-de-vie/) lands here too.",
   "modules": [
    "healthcare_medical",
    "healthcare_medical_accommodation",
@@ -17180,10 +17980,10 @@
  {
   "id": "en:soins/projet-de-vie#",
   "lang": "en",
-  "page": "The life project",
-  "heading": "The life project",
+  "page": "The personalised support plan (PSP)",
+  "heading": "The personalised support plan (PSP)",
   "url": "https://widecare.eu/documentation/2026/en/soins/projet-de-vie/",
-  "text": "The **life project** says who the resident is and what they want, in their own\nwords. It complements the [anamnesis](https://widecare.eu/documentation/2026/en/soins/anamnese/), which records the facts\nand the wishes for hospitalisation and the end of life.",
+  "text": "The **personalised support plan (PSP)** — formerly called the life project —\nsays who the resident is and what they want, in their own\nwords. It complements the [anamnesis](https://widecare.eu/documentation/2026/en/soins/anamnese/), which records the facts\nand the wishes for hospitalisation and the end of life.",
   "modules": [
    "resthome_geriatric"
   ],
@@ -17193,12 +17993,12 @@
   ]
  },
  {
-  "id": "en:soins/projet-de-vie#find-the-life-projects",
+  "id": "en:soins/projet-de-vie#find-the-plans",
   "lang": "en",
-  "page": "The life project",
-  "heading": "Find the life projects",
-  "url": "https://widecare.eu/documentation/2026/en/soins/projet-de-vie/#find-the-life-projects",
-  "text": "- **Nursing Care → Residents → Life Projects** lists every resident’s life\n  project with its status, its referent and its number of objectives. Filters:\n  **In the House**, **To Do**, **In Progress**, **Complete**, **My Life\n  Projects**; group by **Status** or **Referent**.\n- On the resident’s form, the **Life Project** tab shows the status, the\n  referent, the dates and what has been written, with **Start the Life\n  Project** or **Open the Life Project**.",
+  "page": "The personalised support plan (PSP)",
+  "heading": "Find the plans",
+  "url": "https://widecare.eu/documentation/2026/en/soins/projet-de-vie/#find-the-plans",
+  "text": "- **Nursing Care → Residents → Personalised Support Plans (PSP)** lists every\n  resident’s plan with its status, its referent and its number of objectives. Filters:\n  **In the House**, **To Do**, **In Progress**, **Complete**, **My PSPs**; group by **Status** or **Referent**.\n- On the resident’s form, the **Personalised Support Plan (PSP)** tab shows the\n  status, the referent, the dates and what has been written, with **Start the\n  PSP** or **Open the PSP**.",
   "modules": [
    "resthome_geriatric"
   ],
@@ -17208,12 +18008,12 @@
   ]
  },
  {
-  "id": "en:soins/projet-de-vie#start-the-life-project",
+  "id": "en:soins/projet-de-vie#start-the-plan",
   "lang": "en",
-  "page": "The life project",
-  "heading": "1. Start the life project",
-  "url": "https://widecare.eu/documentation/2026/en/soins/projet-de-vie/#start-the-life-project",
-  "text": "1. Open the resident’s life project.\n2. Set the **Referent** — the member of staff who follows it.\n3. Pick the methods it is **Built With** — for example Potentia, Montessori,\n   an interview with the resident or the family, daily observation.\n4. Click **Start**: the status moves from **To Do** to **In Progress**.",
+  "page": "The personalised support plan (PSP)",
+  "heading": "1. Start the plan",
+  "url": "https://widecare.eu/documentation/2026/en/soins/projet-de-vie/#start-the-plan",
+  "text": "1. Open the resident’s PSP.\n2. Set the **Referent** — the member of staff who follows it.\n3. Pick the observation methods it is **Built With** — for example Potentia, Montessori,\n   an interview with the resident or the family, daily observation.\n4. Click **Start**: the status moves from **To Do** to **In Progress**.",
   "modules": [
    "resthome_geriatric"
   ],
@@ -17225,10 +18025,10 @@
  {
   "id": "en:soins/projet-de-vie#write-what-the-team-learns",
   "lang": "en",
-  "page": "The life project",
+  "page": "The personalised support plan (PSP)",
   "heading": "2. Write what the team learns",
   "url": "https://widecare.eu/documentation/2026/en/soins/projet-de-vie/#write-what-the-team-learns",
-  "text": "One tab per theme, filled in over the weeks:\n\n| Tab | What it holds |\n| --- | --- |\n| **Life Story** | Where they come from, their work, their family, the events that matter |\n| **Habits and Rhythms** | Getting up, going to bed, meals, washing |\n| **Likes and Dislikes** | Food, music, clothes, what pleases or upsets them |\n| **Interests and Activities** | Hobbies, what they still like to do or would like to discover |\n| **Relationships** | Family, friends, residents they get along with |\n| **Values and Beliefs** | Convictions, spirituality, what must be respected |\n| **Wishes and Projects** | What they want to keep doing, learn or achieve |\n\nSet the **Next Review** date: when the project is to be read again with the\nresident.",
+  "text": "One tab per theme, filled in over the weeks:\n\n| Tab | What it holds |\n| --- | --- |\n| **Life Story** | Where they come from, their work, their family, the events that matter |\n| **Habits and Rhythms** | Getting up, going to bed, meals, washing |\n| **Likes and Dislikes** | Food, music, clothes, what pleases or upsets them |\n| **Interests and Activities** | Hobbies, what they still like to do or would like to discover |\n| **Relationships** | Family, friends, residents they get along with |\n| **Values and Beliefs** | Convictions, spirituality, what must be respected |\n| **Wishes and Projects** | What they want to keep doing, learn or achieve |\n\nSet the **Next Review** date: when the plan is to be read again with the\nresident.",
   "modules": [
    "resthome_geriatric"
   ],
@@ -17240,10 +18040,25 @@
  {
   "id": "en:soins/projet-de-vie#turn-wishes-into-objectives",
   "lang": "en",
-  "page": "The life project",
+  "page": "The personalised support plan (PSP)",
   "heading": "3. Turn wishes into objectives",
   "url": "https://widecare.eu/documentation/2026/en/soins/projet-de-vie/#turn-wishes-into-objectives",
-  "text": "Click **New Objective** (once the project is started). The objective is written\nfor the resident and goes into their [care plan](https://widecare.eu/documentation/2026/en/soins/plans-de-soins/), opened as a\ndraft if they have none. The **Objectives** tab and smart button list them,\nwith who they are assigned to, their target date, their observations and\nwhether they are achieved.\n\n4. Complete or reopen\nClick **Mark as Complete** when the project is written: the completion date is\nrecorded. **Reopen** brings it back to **In Progress**.\n\nConfigure the methods\n**Nursing Care → Configuration → General → Life Project Methods** (managers) lists the\nmethods offered in **Built With**.",
+  "text": "Click **New Objective** (once the plan is started). The objective is written\nfor the resident and goes into their [care plan](https://widecare.eu/documentation/2026/en/soins/plans-de-soins/), opened as a\ndraft if they have none. The **Objectives** tab and smart button list them,\nwith who they are assigned to, their target date, their observations and\nwhether they are achieved.",
+  "modules": [
+   "resthome_geriatric"
+  ],
+  "sectors": [
+   "mr",
+   "csj"
+  ]
+ },
+ {
+  "id": "en:soins/projet-de-vie#read-the-evaluations",
+  "lang": "en",
+  "page": "The personalised support plan (PSP)",
+  "heading": "4. Read the evaluations",
+  "url": "https://widecare.eu/documentation/2026/en/soins/projet-de-vie/#read-the-evaluations",
+  "text": "The **Evaluations** button of the PSP lists the resident’s evaluations that have\nbeen filled in — the scales and, when the house uses them, its own evaluation\ntemplates — each one opening in a click.\n\n5. Complete or reopen\nClick **Mark as Complete** when the plan is written: the completion date is\nrecorded. **Reopen** brings it back to **In Progress**.\n\nConfigure the observation methods\n**Nursing Care → Configuration → General → PSP Observation Methods** (managers)\nlists the methods offered in **Built With**.",
   "modules": [
    "resthome_geriatric"
   ],

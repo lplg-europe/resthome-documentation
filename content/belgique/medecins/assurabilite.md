@@ -3,7 +3,7 @@ modules: [l10n_health_be_mda, l10n_health_be_gp]
 sectors: [gp]
 ---
 
-# Insurability (MDA)
+# Patient insurability (MDA)
 
 :::{rh-description}
 Check a patient's insurability with their mutuality from a WideCare general practice (MyCareNet Member Data): in your own name, for today or yesterday, with the reference pharmacy, the DMG and the palliative status.
