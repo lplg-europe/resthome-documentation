@@ -1,5 +1,5 @@
 ---
-modules: [ai]
+modules: [ai_base]
 sectors: [mr, csj, rs, gp]
 ---
 

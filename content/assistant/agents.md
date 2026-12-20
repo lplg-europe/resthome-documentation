@@ -1,5 +1,5 @@
 ---
-modules: [ai, ai_healthcare_accommodation, ai_healthcare_accommodation_billing]
+modules: [ai_base, ai_healthcare_accommodation, ai_healthcare_accommodation_billing]
 sectors: [mr, csj, rs, gp]
 ---
 

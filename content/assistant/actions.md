@@ -1,5 +1,5 @@
 ---
-modules: [ai, ai_healthcare_accommodation]
+modules: [ai_base, ai_healthcare_accommodation]
 howto_auto: true
 sectors: [mr, csj, rs, gp]
 ---
