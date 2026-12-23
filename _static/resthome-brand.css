@@ -195,6 +195,21 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   margin: 0.8em auto;
   border-radius: 18px;
 }
+/* Une image agrandie d'un clic (rh-zoom.js). Sur un téléphone, l'écran entier
+   ne montrerait rien de plus : l'image y garde une largeur lisible et défile. */
+.md-typeset img.rh-zoomable { cursor: zoom-in; }
+.md-typeset img.rh-zoomable:focus-visible { outline: 3px solid var(--md-primary-fg-color); outline-offset: 2px; }
+.rh-zoom { padding: 0; border: 0; margin: auto; max-width: 98vw; max-height: 96vh; background: transparent; overflow: auto; cursor: zoom-out; }
+.rh-zoom::backdrop { background: rgba(11, 31, 77, 0.72); }
+.rh-zoom img { display: block; max-width: 98vw; max-height: 96vh; border-radius: 12px; }
+.rh-zoom__close {
+  position: fixed; top: 0.6rem; right: 0.8rem; width: 1.8rem; height: 1.8rem; border-radius: 50%;
+  background: #fff; color: #0B1F4D; font-size: 1.2rem; line-height: 1.8rem; text-align: center; cursor: pointer;
+  box-shadow: 0 2px 10px rgba(11, 31, 77, 0.35);
+}
+@media (max-width: 700px) {
+  .rh-zoom img:not([src*="/phone-"]) { max-width: none; max-height: none; width: 900px; }
+}
 
 /* ---------- Tableaux ---------- */
 .md-typeset table:not([class]) {

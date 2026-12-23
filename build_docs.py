@@ -21,6 +21,7 @@ import shutil
 import subprocess
 import pathlib
 import re
+from concurrent.futures import ThreadPoolExecutor
 from html import escape
 from urllib.parse import urljoin
 
@@ -51,6 +52,24 @@ _REDIR = ('<!doctype html><html><head><meta charset="utf-8">'
 def run(cmd):
     print(">>", " ".join(str(c) for c in cmd))
     if subprocess.run(cmd, cwd=ROOT).returncode:
+        sys.exit(1)
+
+
+def build_languages():
+    """Les trois langues côte à côte : chacune a son dossier de sortie, ses
+    doctrees et ses .mo. Le compte rendu de chacune sort d'un bloc."""
+    cmds = [SPHINX + ["-b", "dirhtml", "-c", ".", "-D", f"language={lang}",
+                      "-D", f"html_baseurl={BASE}{VERSION}/{LANG_PREFIX[lang]}",
+                      "content", str(out)] for lang, out in BUILDS]
+    failed = False
+    with ThreadPoolExecutor() as pool:
+        for cmd, done in zip(cmds, pool.map(lambda c: subprocess.run(
+                c, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                encoding="utf-8", errors="replace"), cmds)):
+            print(">>", " ".join(str(c) for c in cmd))
+            print(done.stdout, flush=True)
+            failed = failed or bool(done.returncode)
+    if failed:
         sys.exit(1)
 
 
@@ -268,10 +287,7 @@ def main():
         return
     if OUT.exists():
         shutil.rmtree(OUT)
-    for lang, out in BUILDS:
-        run(SPHINX + ["-b", "dirhtml", "-c", ".", "-D", f"language={lang}",
-                      "-D", f"html_baseurl={BASE}{VERSION}/{LANG_PREFIX[lang]}",
-                      "content", str(out)])
+    build_languages()
     # Fichiers IA (llms*.txt, 3 langues) régénérés depuis le SITE construit,
     # AVANT copy_publish qui le recopie à la racine du site.
     run([sys.executable, str(ROOT / "docs-ops" / "gen-llms.py")])

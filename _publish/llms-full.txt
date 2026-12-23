@@ -260,7 +260,7 @@ Les applications **Soins**, **Facturation** et **Repas** s’ouvrent sur un tabl
 
 - chaque **tuile** est une porte : elle ouvre la liste ou l’écran qu’ouvre son menu ;
 - une tuile porte un **badge** seulement quand un nombre appelle une action — pas de badge signifie que rien n’attend ;
-- la section **À faire maintenant** rassemble ce qui doit être traité aujourd’hui ;
+- dans Repas, la rubrique **À faire maintenant** rassemble ce qu’il faut traiter aujourd’hui ;
 - cliquez sur l’**étoile** d’une tuile pour la garder en haut, dans les **Favoris** ;
 - faites glisser une tuile pour la déplacer dans sa section ; le bouton **réinitialiser** remet les cartes comme la maison les a disposées ;
 - le **panneau latéral** (le bouton à curseurs à côté du titre) contient des listes courtes — dans Soins les habitants à surveiller, l’agenda du jour et les habitants que vous avez ouverts récemment, dans Facturation les derniers mois et les arrivées et départs du mois, dans Repas les prochains jours — et, sur certains tableaux de bord, des raccourcis ;
@@ -269,6 +269,8 @@ Les applications **Soins**, **Facturation** et **Repas** s’ouvrent sur un tabl
 Quand le tableau de bord suit les secteurs de la maison, choisissez un secteur dans le panneau latéral pour le restreindre ; **Toute la maison** montre tout.
 
 Les favoris et l’ordre de chaque utilisateur lui sont propres : arranger votre tableau de bord ne change rien pour vos collègues.
+
+![Le tableau de bord Soins, avec une flèche vers chaque bloc : le secteur, la journée, le bouton Nouveau, les habitants à surveiller, l'agenda, les cartes Médicaments et Plans de soins, les tuiles](https://widecare.eu/documentation/2026/_images/tableau-de-bord-vue.fr.webp)
 
 En Belgique
 
@@ -4885,53 +4887,78 @@ Source : https://widecare.eu/documentation/2026/soins/tableau-de-bord/
 
 # Le tableau de bord Soins
 
-Le **Tableau de bord** est la page d’accueil de l’app **Soins** (**Soins → Tableau de bord**). Il est pensé pour le début d’un poste : ce qui demande une intervention maintenant, ce qui se passe aujourd’hui, qui surveiller, et une porte vers chaque écran de soins.
+Le **Tableau de bord** est la page d’accueil de l’app **Soins** (**Soins → Tableau de bord**). Il est pensé pour le début d’un poste : la journée en chiffres, ce qui attend, qui surveiller, et une porte vers chaque écran de soins.
+
+![Le tableau de bord Soins, avec une flèche vers chaque bloc : le secteur, la journée, le bouton Nouveau, les habitants à surveiller, l'agenda, les cartes Médicaments et Plans de soins, les tuiles](https://widecare.eu/documentation/2026/_images/tableau-de-bord-vue.fr.webp)
 
 ## Choisir le secteur
 
 Le bloc **Secteur** liste les secteurs de la maison. Choisissez-en un pour limiter tout le tableau de bord à ses habitants, ou **Toute la maison** pour tout voir.
 
-## Le travail du moment
+![L'aile B choisie dans le bloc Secteur : son nom s'affiche sous le titre et les chiffres suivent](https://widecare.eu/documentation/2026/_images/tableau-de-bord-secteur.fr.webp)
 
-- **À faire maintenant** — une ligne par chose qui demande une intervention, avec son bouton.
-- **En attente, rien à faire** — ce qu’une autre personne doit faire, affiché en gris, sans bouton.
+Sur une tablette, le panneau latéral est replié : le bouton à gauche du titre l’ouvre.
 
 ## Le bandeau du jour
 
-- **Présence** — qui est dans la maison, qui est absent, qui est à l’hôpital, qui revient aujourd’hui.
-- **Soins du jour** — les tâches de soins du jour, faites et manquées, par secteur.
-- **Mouvements** — les entrées et sorties du jour, et les arrivées récentes.
+- **Présence** — qui est dans la maison, qui est absent et qui est de retour aujourd’hui, avec les visiteurs du centre de jour quand la maison en a un.
+- **Soins du jour** — les tâches de soins de la journée, moment par moment : faites sur prévues, avec les manquées en rouge.
+- **Mouvements** — les entrées et les sorties du jour, les entrées des 7 derniers jours et les décès de la semaine.
 
 Chaque chiffre ouvre la liste correspondante.
 
+![Le bandeau du jour : les présences à gauche, les soins du jour du matin à la nuit au milieu, les mouvements à droite](https://widecare.eu/documentation/2026/_images/tableau-de-bord-journee.fr.webp)
+
+## Médicaments et plans de soins
+
+Deux cartes se tiennent toujours sous les chiffres :
+
+- **Médicaments** — les doses à donner, les traitements à accepter, les notes à lire, les doses manquées, les boîtes à commander… La carte ouvre le [poste Médicaments](https://widecare.eu/documentation/2026/medicaments/).
+- **Plans de soins** — les révisions en retard ou à venir, les brouillons et les plans en cours de révision. La carte ouvre les [plans de soins](https://widecare.eu/documentation/2026/soins/plans-de-soins/).
+
+![Les cartes Médicaments et Plans de soins, chacune avec son chiffre rouge et le détail de ce qui attend](https://widecare.eu/documentation/2026/_images/tableau-de-bord-medicaments-plans.fr.webp)
+
 ## À surveiller, agenda, ouverts récemment
 
-- **À surveiller** — une courte liste d’habitants qui méritent un second regard, chacun avec sa raison (une observation qui requiert l’attention, par exemple).
-- **Agenda du jour** — les réunions, les tâches de soins à heure fixe et les anniversaires du jour.
+- **À surveiller** — une courte liste d’habitants qui méritent un second regard, chacun avec sa raison : une observation qui requiert l’attention, un retour aujourd’hui ou un séjour à l’hôpital.
+- **Agenda du jour** — les réunions, les visites du médecin et des spécialistes, et les anniversaires du jour.
 - **Ouverts récemment** — les derniers habitants que vous avez ouverts.
 
-## Les tuiles
+Un clic sur un habitant ouvre sa fiche.
 
-**Médicaments** et **Plans de soins** ont leurs propres cartes, toujours affichées sous les chiffres du haut. La carte **Plans de soins** résume les révisions en retard ou à venir, les brouillons et les plans en cours de révision.
+![Le panneau latéral : les habitants à surveiller avec la raison de chacun, l'agenda du jour et les derniers habitants ouverts](https://widecare.eu/documentation/2026/_images/tableau-de-bord-a-surveiller.fr.webp)
+
+## Les tuiles
 
 Les tuiles sont regroupées en trois blocs :
 
 | Bloc | Tuiles |
 | --- | --- |
-| **Aujourd’hui** | Soins du jour, Mes soins assignés, À assigner, Observations, Observations à lire, Signes vitaux |
+| **Aujourd’hui** | Soins du jour, Mes soins assignés, À assigner, Observations, Observations à lire, Signes vitaux, et Présences du jour quand la maison a un centre de jour |
 | **Suivi** | Courbes des signes vitaux, Objectifs, Revues de dossier, Réunions pluridisciplinaires, Évaluations à valider |
 | **Dossier** | Habitants, Dossier médical, Allergies, Anamnèses, et les registres : Chutes, Plaies, Contentions, Incontinences, Infections, Procédures, Isolements |
 
-Cliquez sur l’étoile d’une tuile pour l’épingler sous **Favoris**.
+Un chiffre rouge sur une tuile compte ce qui reste à faire derrière elle. Cliquez sur l’étoile d’une tuile pour l’épingler sous **Favoris**.
+
+![L'étoile cliquée sur une tuile, la tuile qui passe alors sous Favoris, et le chiffre rouge de ce qui reste à faire](https://widecare.eu/documentation/2026/_images/tableau-de-bord-tuiles.fr.webp)
+
+Glissez une tuile pour la déplacer dans son bloc. **Remettre en ordre**, en haut, rend aux tuiles leur ordre de départ.
+
+En Belgique
+
+**Suivi** contient aussi **Évaluations Katz** : voir [L’évaluation Katz](https://widecare.eu/documentation/2026/belgique/katz/).
 
 ## Enregistrer quelque chose de nouveau
 
 Cliquez sur **Nouveau** en haut du tableau de bord et choisissez :
 
 - **Tâche de soins**, **Observation**, **Signes vitaux**, **Réunion pluridisciplinaire** ;
-- **Chute**, **Plaie**, **Contention** — une nouvelle entrée dans le registre ;
+- **Chute** — une observation déjà classée en chute, qu’un infirmier en chef est invité à lire ;
+- **Plaie**, **Contention** — une nouvelle entrée dans le registre ;
 - **Départ ou retour d’hôpital** — voir [Départ et retour d’hôpital](https://widecare.eu/documentation/2026/soins/hospitalisation/) ;
 - **Anamnèse**.
+
+![Le menu Nouveau ouvert sur la liste de ce qu'on peut enregistrer, avec les boutons Nouvelle note médecin et Feuille de route à côté du titre](https://widecare.eu/documentation/2026/_images/tableau-de-bord-nouveau.fr.webp)
 
 À côté du titre, les infirmiers et les médecins ont aussi **Nouvelle note médecin** (voir [Notes médecin](https://widecare.eu/documentation/2026/soins/prescriptions/)) et, tant qu’ils ont des brouillons, **Notes à confirmer**. **Feuille de route**, à côté, imprime les soins du jour.
 

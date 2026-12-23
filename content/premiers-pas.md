@@ -89,7 +89,7 @@ out like the home screen of a phone:
 - each **tile** is a door: it opens the list or the screen its menu opens;
 - a tile carries a **badge** only when a number calls for an action — no badge
   means nothing is waiting;
-- the **To do now** section gathers what must be handled today;
+- in Meals, the **To do now** section gathers what must be handled today;
 - click the **star** of a tile to keep it at the top, in **Favourites**;
 - drag a tile to move it within its section; the **reset** button puts the cards
   back the way the house arranged them;
@@ -107,7 +107,7 @@ panel to narrow it; **The whole house** shows everything.
 Each user's favourites and order are their own: arranging your dashboard
 changes nothing for your colleagues.
 
-<!-- screenshot to add: the Nursing Care dashboard with its tiles, a starred tile in Favourites and the side panel open -->
+![The care dashboard, with an arrow to each block: the sector, the day, the New button, the residents to keep an eye on, the agenda, the Medicines and Care Plans cards, the tiles](assets/screenshots/soins/tableau-de-bord-vue.webp)
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be

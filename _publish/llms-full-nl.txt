@@ -260,7 +260,7 @@ De apps **Zorg**, **Facturatie** en **Maaltijden** openen op een dashboard, inge
 
 - elke **tegel** is een deur: hij opent de lijst of het scherm dat zijn menu opent;
 - een tegel draagt alleen een **badge** wanneer een getal om een actie vraagt — geen badge betekent dat er niets wacht;
-- de sectie **Nu te doen** verzamelt wat vandaag moet worden afgehandeld;
+- in Maaltijden verzamelt de rubriek **Nu te doen** wat vandaag moet gebeuren;
 - klik op de **ster** van een tegel om hem bovenaan te houden, bij de **Favorieten**;
 - sleep een tegel om hem binnen zijn sectie te verplaatsen; de knop **herstellen** zet de kaarten terug zoals het huis ze heeft geschikt;
 - het **zijpaneel** (de knop met schuifregelaars naast de titel) bevat korte lijsten — in Zorg de bewoners om in het oog te houden, de agenda van vandaag en de bewoners die u onlangs opende, in Facturatie de laatste maanden en de aankomsten en vertrekken van de maand, in Maaltijden de komende dagen — en, op sommige dashboards, snelkoppelingen;
@@ -269,6 +269,8 @@ De apps **Zorg**, **Facturatie** en **Maaltijden** openen op een dashboard, inge
 Wanneer het dashboard de sectoren van het huis volgt, kies dan in het zijpaneel een sector om het te beperken; **Het hele huis** toont alles.
 
 De favorieten en de volgorde van elke gebruiker zijn van hem alleen: uw dashboard schikken verandert niets voor uw collega’s.
+
+![Het zorgdashboard, met een pijl naar elk blok: de sector, de dag, de knop Nieuw, de bewoners om in het oog te houden, de agenda, de kaarten Geneesmiddelen en Zorgplannen, de tegels](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-vue.nl.webp)
 
 In België
 
@@ -4885,53 +4887,78 @@ Bron: https://widecare.eu/documentation/2026/nl/soins/tableau-de-bord/
 
 # Het zorgdashboard
 
-Het **Dashboard** is de startpagina van de app **Zorg** (**Zorg → Dashboard**). Het is gemaakt voor het begin van een dienst: wat nu actie vraagt, wat er vandaag gebeurt, wie in het oog te houden, en een toegang tot elk zorgscherm.
+Het **Dashboard** is de startpagina van de app **Zorg** (**Zorg → Dashboard**). Het is gemaakt voor het begin van een dienst: de dag in cijfers, wat er wacht, wie in het oog te houden, en een toegang tot elk zorgscherm.
 
-## De afdeling kiezen
+![Het zorgdashboard, met een pijl naar elk blok: de sector, de dag, de knop Nieuw, de bewoners om in het oog te houden, de agenda, de kaarten Geneesmiddelen en Zorgplannen, de tegels](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-vue.nl.webp)
 
-Het blok **Afdeling** toont de afdelingen van het huis. Kies er een om het hele dashboard te beperken tot de bewoners ervan, of **Het hele huis** om alles te zien.
+## De sector kiezen
 
-## Het werk van het moment
+Het blok **Sector** toont de sectoren van het huis. Kies er een om het hele dashboard te beperken tot de bewoners ervan, of **Het hele huis** om alles te zien.
 
-- **Nu te doen** — één regel per zaak die actie vraagt, met de bijhorende knop.
-- **In afwachting, niets te doen** — wat iemand anders nog moet doen, in het grijs getoond, zonder knop.
+![Vleugel B gekozen in het blok Sector: de naam staat onder de titel en de cijfers volgen](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-secteur.nl.webp)
+
+Op een tablet is het zijpaneel ingeklapt: de knop links van de titel opent het.
 
 ## De strook van de dag
 
-- **Aanwezigheid** — wie in huis is, wie afwezig is, wie in het ziekenhuis ligt, wie vandaag terugkomt.
-- **De zorg van vandaag** — de zorgtaken van de dag, gedaan en gemist, per afdeling.
-- **Bewegingen** — de opnames en vertrekken van de dag, en de recente aankomsten.
+- **Aanwezigheid** — wie in huis is, wie afwezig is en wie vandaag terug is, met de bezoekers van het dagcentrum als het huis er een heeft.
+- **De zorg van vandaag** — de zorgtaken van de dag, moment per moment: gedaan op gepland, met de gemiste in het rood.
+- **Bewegingen** — de opnames en de vertrekken van de dag, de opnames van de laatste 7 dagen en de overlijdens van de week.
 
 Elk cijfer opent de bijhorende lijst.
 
+![De strook van de dag: links de aanwezigheden, in het midden de zorg van vandaag van ochtend tot nacht, rechts de bewegingen](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-journee.nl.webp)
+
+## Geneesmiddelen en zorgplannen
+
+Onder de cijfers staan altijd twee kaarten:
+
+- **Geneesmiddelen** — de nog te geven dosissen, de te aanvaarden behandelingen, de te lezen nota’s, de gemiste dosissen, de te bestellen dozen… De kaart opent de [werkpost Geneesmiddelen](https://widecare.eu/documentation/2026/nl/medicaments/).
+- **Zorgplannen** — de evaluaties te laat of op komst, de concepten en de plannen in herziening. De kaart opent de [zorgplannen](https://widecare.eu/documentation/2026/nl/soins/plans-de-soins/).
+
+![De kaarten Geneesmiddelen en Zorgplannen, elk met het rode getal en het detail van wat wacht](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-medicaments-plans.nl.webp)
+
 ## In het oog houden, agenda, recent geopend
 
-- **In het oog houden** — een korte lijst van bewoners die een tweede blik verdienen, elk met de reden (bijvoorbeeld een observatie die aandacht vereist).
-- **Agenda van vandaag** — de overleggen, de zorgtaken op een vast uur en de verjaardagen van de dag.
+- **In het oog houden** — een korte lijst van bewoners die een tweede blik verdienen, elk met de reden: een observatie die aandacht vereist, een terugkeer vandaag of een ziekenhuisverblijf.
+- **Agenda van vandaag** — de vergaderingen, de bezoeken van de arts en van de specialisten, en de verjaardagen van de dag.
 - **Recent geopend** — de bewoners die u het laatst geopend hebt.
 
-## De tegels
+Een klik op een bewoner opent zijn fiche.
 
-**Geneesmiddelen** en **Zorgplannen** hebben eigen kaarten, altijd zichtbaar onder de cijfers bovenaan. De kaart **Zorgplannen** vat de achterstallige en komende herzieningen, de concepten en de plannen in herziening samen.
+![Het zijpaneel: de bewoners om in het oog te houden met telkens de reden, de agenda van vandaag en de laatst geopende bewoners](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-a-surveiller.nl.webp)
+
+## De tegels
 
 De tegels zijn gegroepeerd in drie blokken:
 
 | Blok | Tegels |
 | --- | --- |
-| **Vandaag** | De zorg van vandaag, Mijn toegewezen zorg, Toe te wijzen, Observaties, Te lezen observaties, Vitale parameters |
+| **Vandaag** | De zorg van vandaag, Mijn toegewezen zorg, Toe te wijzen, Observaties, Te lezen observaties, Vitale parameters, en Aanwezigheden van vandaag als het huis een dagcentrum heeft |
 | **Opvolging** | Curves vitale parameters, Doelstellingen, Dossierherzieningen, Multidisciplinaire overleggen, Te valideren evaluaties |
 | **Dossier** | Bewoners, Medisch dossier, Allergieën, Anamneses, en de registers: Vallen, Wonden, Fixaties, Incontinentie, Infecties, Procedures, Isolaties |
 
-Klik op de ster van een tegel om hem vast te zetten onder **Favorieten**.
+Een rood getal op een tegel telt wat erachter nog te doen is. Klik op de ster van een tegel om hem vast te zetten onder **Favorieten**.
+
+![De ster aangeklikt op een tegel, de tegel die daarna onder Favorieten staat, en het rode getal van wat nog te doen is](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-tuiles.nl.webp)
+
+Sleep een tegel om hem binnen zijn blok te verplaatsen. **Indeling herstellen**, bovenaan, zet de tegels terug in de oorspronkelijke volgorde.
+
+In België
+
+**Opvolging** bevat ook **Katz-evaluaties**: zie [De Katz-evaluatie](https://widecare.eu/documentation/2026/nl/belgique/katz/).
 
 ## Iets nieuws registreren
 
 Klik op **Nieuw** bovenaan het dashboard en kies:
 
 - **Zorgtaak**, **Observatie**, **Vitale parameters**, **Multidisciplinair overleg**;
-- **Val**, **Wond**, **Fixatie** — een nieuwe entry in het register;
+- **Val** — een observatie die al als val is ingedeeld en die een hoofdverpleegkundige gevraagd wordt te lezen;
+- **Wond**, **Fixatie** — een nieuwe entry in het register;
 - **Vertrek naar of terugkeer uit het ziekenhuis** — zie [Vertrek naar en terugkeer uit het ziekenhuis](https://widecare.eu/documentation/2026/nl/soins/hospitalisation/);
 - **Anamnese**.
+
+![Het menu Nieuw open op de lijst van wat u kunt registreren, met de knoppen Nieuwe artsennota en Rondeblad naast de titel](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-nouveau.nl.webp)
 
 Naast de titel hebben verpleegkundigen en artsen ook **Nieuwe artsennota** (zie [Artsennota’s](https://widecare.eu/documentation/2026/nl/soins/prescriptions/)) en, zolang ze concepten hebben, **Te bevestigen nota’s**. **Rondeblad**, ernaast, drukt de zorg van de dag af.
 

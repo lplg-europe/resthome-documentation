@@ -42,7 +42,7 @@ Who can open the care apps?
 : Care staff only. A user without a care role does not see the Nursing Care and Care Tasks tiles, and the Care tab of a resident is hidden from them. An external physician opens Nursing Care for their own patients, not Care Tasks: see [Coordinating and external physicians](medecins-coordinateur-externe.md).
 
 Where do I start my shift?
-: On the **Dashboard** of the Nursing Care app. It shows what needs a hand now, today's agenda and the residents to keep an eye on, for the whole house or for one sector.
+: On the **Dashboard** of the Nursing Care app. It shows the day in figures, what is waiting in the medicines and the care plans, today's agenda and the residents to keep an eye on, for the whole house or for one sector.
 :::
 
 The care side of WideCare is split into two apps that share the same data:
