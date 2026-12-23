@@ -39,7 +39,7 @@ the screen and returns the region to capture (`clip`, a locator or a
 {x, y, width, height} box in CSS pixels) and the marks to point at, one per
 note. A mark is a locator or a box, alone or in a tuple with the side one would
 like its note on: "top", "bottom", "left", "right"; a wish, followed when it
-costs little. `None` in place of a mark: a note without arrow. The notes are
+costs little, or an order: "top!". `None` in place of a mark: a note without arrow. The notes are
 numbered as one reads the picture; `"ordered": True` keeps the order given, for
 the steps of a window.
 """
@@ -123,6 +123,21 @@ def _scale(w, cols):
     return w / 300 if w <= 480 else max(1.0, w / (DISPLAY - 2 * PAD - cols * (COL + GAP)))
 
 
+def _facing(ink, mark, side):
+    """The best place along a mark for a straight arrow from this side: the
+    price of what it runs over, and that place."""
+    h, w = ink.shape
+    x, y, mw, mh = (int(v) for v in mark[:4])
+    span, start = (mw, x) if side in ("top", "bottom") else (mh, y)
+    found = []
+    for f in np.linspace(.06, .94, 23):
+        at = start + span * f
+        c, r = int(np.clip(at, 0, w - 1)), int(np.clip(at, 0, h - 1))
+        line = {"top": ink[:max(y, 0), c], "bottom": ink[y + mh:, c], "left": ink[r, :max(x, 0)], "right": ink[r, x + mw:]}[side]
+        found.append((float(line.sum() * 5 + len(line) * .35 + abs(f - .5) * span * .06), at))
+    return min(found)
+
+
 def _sides(ink, w, h, marks, ordered):
     """The side each note stands on. Beside a phone: the nearest, in turn.
     Around a wide screen: all of them together, for a screen that stays large
@@ -132,21 +147,11 @@ def _sides(ink, w, h, marks, ordered):
         for m in marks:
             near = "left" if m and m[0] + m[2] / 2 < w / 2 - 20 else "right"
             other = "right" if near == "left" else "left"
-            sides.append(m[4] if m and m[4] else other if sides.count(near) > sides.count(other) else near)
+            sides.append(m[4].rstrip("!") if m and m[4] else other if sides.count(near) > sides.count(other) else near)
         return sides
 
-    def way(m, side):
-        """What a straight arrow from this side runs over, at the best place along the mark."""
-        x, y, mw, mh = (int(v) for v in m[:4])
-        cost = []
-        for f in np.linspace(.06, .94, 9):
-            c, r = int(np.clip(x + mw * f, 0, w - 1)), int(np.clip(y + mh * f, 0, h - 1))
-            line = {"top": ink[:max(y, 0), c], "bottom": ink[y + mh:, c], "left": ink[r, :max(x, 0)], "right": ink[r, x + mw:]}[side]
-            cost.append(line.sum() * 5 + len(line) * .35)
-        return float(min(cost))
-
     drawn = [m for m in marks if m]
-    ways = [{side: way(m, side) for side in SIDES} for m in drawn]
+    ways = [{side: _facing(ink, m, side)[0] for side in SIDES} for m in drawn]
     best, cheap = [], None
     for sides in product(SIDES, repeat=len(drawn)):
         if {"left", "right"} <= set(sides):
@@ -154,7 +159,7 @@ def _sides(ink, w, h, marks, ordered):
         u = _scale(w, ("left" in sides) + ("right" in sides))
         cost = sum(v[side] for v, side in zip(ways, sides)) / u + 170 * max(0, GOAL - LETTERS / u) ** 1.3
         cost += sum({4: 120, 5: 400, 6: 900}.get(sides.count(v), 10 if sides.count(v) == 3 else 0) for v in ("top", "bottom"))
-        cost += sum(14 for m, side in zip(drawn, sides) if m[4] and m[4] != side)
+        cost += sum(9000 if m[4][-1] == "!" else 14 for m, side in zip(drawn, sides) if m[4] and m[4].rstrip("!") != side)
         if ordered:
             cost += 25 * sum(1 for a, b in combinations(sides, 2) if READ[a] > READ[b])
         if cheap is None or cost < cheap:
@@ -189,26 +194,29 @@ def _ink(png, w, h):
     return np.asarray(busy, dtype=float) / 255
 
 
-def _route(card, rings, mine, ink, x0, y0, u, taken, tries):
+def _route(card, rings, mine, ink, x0, y0, u, taken, tries, aim):
     """The way from a note to the ring it points at, and its price: of a few
     hundred curves, the one that runs over the least of the screen."""
     ring, others = rings[mine], [r for j, r in enumerate(rings) if r and j != mine]
     out = np.array({"top": (0, 1), "bottom": (0, -1), "left": (1, 0), "right": (-1, 0)}[card["side"]], dtype=float)
     f = np.linspace(.05, .95, tries)
     if out[0] == 0:
-        starts = np.stack([card["x"] + card["w"] * f, np.full(tries, card["y"] + (card["h"] if out[1] > 0 else 0))], 1)
+        leave = np.append(f, np.clip((aim - card["x"]) / card["w"], .05, .95))          # and right above its aim
+        starts = np.stack([card["x"] + card["w"] * leave, np.full(tries + 1, card["y"] + (card["h"] if out[1] > 0 else 0))], 1)
     else:
-        starts = np.stack([np.full(tries, card["x"] + (card["w"] if out[0] > 0 else 0)), card["y"] + card["h"] * (.2 + .6 * f)], 1)
+        leave = np.append(f, np.clip(((aim - card["y"]) / card["h"] - .2) / .6, .05, .95))
+        starts = np.stack([np.full(tries + 1, card["x"] + (card["w"] if out[0] > 0 else 0)), card["y"] + card["h"] * (.2 + .6 * leave)], 1)
     rx, ry, rw, rh = ring
     ends = [((rx + rw * v, ry), (0, 1)) for v in f] + [((rx + rw * v, ry + rh), (0, -1)) for v in f] \
-        + [((rx, ry + rh * v), (1, 0)) for v in f] + [((rx + rw, ry + rh * v), (-1, 0)) for v in f]
+        + [((rx, ry + rh * v), (1, 0)) for v in f] + [((rx + rw, ry + rh * v), (-1, 0)) for v in f] \
+        + [({"top": (aim, ry), "bottom": (aim, ry + rh), "left": (rx, aim), "right": (rx + rw, aim)}[card["side"]], tuple(out))]
     a, tip, into, bend, aside = [], [], [], [], []
     for n, p0 in enumerate(starts):
         for p3, way in ends:
             d = np.array(p3) - p0
             if np.hypot(*d) > 14 * u and np.dot(d, way) > .15 * np.hypot(*d):     # else it comes from inside
                 for v in (.28, .42, .6):
-                    a.append(p0), tip.append(p3), into.append(way), bend.append(v), aside.append(abs(f[n] - .5))
+                    a.append(p0), tip.append(p3), into.append(way), bend.append(v), aside.append(abs(leave[n] - .5))
     if not a:
         return np.linspace(starts[tries // 2], np.array([rx + rw / 2, ry + rh / 2]), 70), 1e6
     a, tip, into = (np.array(v, dtype=float)[:, None, :] for v in (a, tip, into))
@@ -343,13 +351,17 @@ class Studio:
             raise RuntimeError("clip region not visible")
         box = {"x": max(0, box["x"] - pad), "y": max(0, box["y"] - pad),
                "width": box["width"] + 2 * pad, "height": box["height"] + 2 * pad}
+        low = p.viewport_size["height"] if p.viewport_size else 0
+        if low and box["y"] + box["height"] > low + 1:       # nothing is drawn below the window
+            print(f"LOOK, cut at the bottom of the window: {box['y'] + box['height'] - low:.0f} px", flush=True)
+            box["height"] = low - box["y"]
         marks = []
         for i, m in enumerate(scene_result.get("marks", []), 1):
             m = m if isinstance(m, (tuple, list)) else (m,)
             if m[0] is None:
                 marks.append(None)
                 continue
-            side = next((v for v in m[1:] if v in SIDES), None)
+            side = next((v for v in m[1:] if v.rstrip("!") in SIDES), None)
             b = m[0].bounding_box() if hasattr(m[0], "bounding_box") else dict(m[0])
             if not b:
                 raise RuntimeError(f"mark {i} not visible")
@@ -424,7 +436,7 @@ class Studio:
         the arrows. The order along a side is the one whose arrows cross
         nothing and run over the least of the screen."""
         x0, y0, w, h = screen
-        taken = []
+        taken, aims = [], {}
         for side in SIDES:
             row = [i for i, k in enumerate(cards) if k["side"] == side]
             if not row:
@@ -434,15 +446,14 @@ class Studio:
             low, high = edges if across else (y0, y0 + h)
             want = []
             for i in row:
-                m = marks[i]
-                middle = ((x0 + m[0] + m[2] / 2) if across else (y0 + m[1] + m[3] / 2)) if m else (low + high) / 2
-                want.append(middle - cards[i][size] / 2)
+                aims[i] = (x0 if across else y0) + _facing(ink, marks[i], side)[1] if marks[i] else (low + high) / 2
+                want.append(aims[i] - cards[i][size] / 2)
             best, cheap = None, None
             for order in permutations(range(len(row))) if len(row) < 5 else [sorted(range(len(row)), key=lambda n: want[n])]:
                 spots = _spread(want, [cards[i][size] for i in row], low, high, 14 * u, order)
                 put, drawn = [], list(taken)
                 cost = sum(abs(a - b) for a, b in zip(spots, want)) * .35
-                cost += 26 * u * ordered * sum(1 for a, b in combinations(order, 2) if a > b)
+                cost += 60 * u * ordered * sum(1 for a, b in combinations(order, 2) if a > b)
                 for i, v in zip(row, spots):
                     k = cards[i]
                     if across:
@@ -451,7 +462,7 @@ class Studio:
                         put.append((x0 - GAP * u - k["w"] if side == "left" else x0 + w + GAP * u, v))
                 for n, i in enumerate(row):
                     if rings[i]:
-                        pts, price = _route({**cards[i], "x": put[n][0], "y": put[n][1]}, rings, i, ink, x0, y0, u, drawn, 5)
+                        pts, price = _route({**cards[i], "x": put[n][0], "y": put[n][1]}, rings, i, ink, x0, y0, u, drawn, 5, aims[i])
                         drawn.append(pts)
                         cost += price
                 if cheap is None or cost < cheap:
@@ -459,7 +470,7 @@ class Studio:
             for i, (x, y) in zip(row, best):
                 cards[i]["x"], cards[i]["y"] = x, y
                 if rings[i]:
-                    taken.append(_route(cards[i], rings, i, ink, x0, y0, u, taken, 13)[0])
+                    taken.append(_route(cards[i], rings, i, ink, x0, y0, u, taken, 13, aims[i])[0])
         return taken
 
     def shoot(self, name, scene, step, title, notes=(), pad=0, langs=None):

@@ -14,7 +14,7 @@ Why does a day care user have no task today?
 : Because they are not expected today — it is not one of their days, they are away on a declared absence — or because the register closed without them.
 
 Which care plan templates are offered for a day care user?
-: Those written for people who come by day, or for any stay, that match their CSJ category. A template written for someone who stays the night — night round included — is never offered.
+: Those written for people who come by day, or for any stay, the one for their CSJ category first. A template written for someone who stays the night — night round included — is never offered.
 
 A care was not given because the user did not come. Is it missed?
 : No. Once the register has closed, the care of a user who did not come is cancelled, not counted as missed.
@@ -47,7 +47,7 @@ kind usually carries.
 The **Written for** field of a template says who it is meant for:
 **Any stay**, **Stays the night** or **Comes by day**. A day care user is
 offered only the templates written for people who come by day or for any stay,
-that match their CSJ category. WideCare ships three:
+the one for their CSJ category first. WideCare ships three:
 
 - **CSJ F — day care, physically dependent**;
 - **CSJ Fd — day care, disoriented**;
@@ -56,7 +56,7 @@ that match their CSJ category. WideCare ships three:
 Each describes a day that starts on arrival and ends when the user goes home.
 See [Care plans](../../soins/plans-de-soins.md).
 
-![Apply a template from the plan of a Fd day care user: the list offers the CSJ Fd template only](../../assets/screenshots/centre-de-jour/17-appliquer-plan-type.png)
+![Apply a template from the plan of a Fd day care user: the list offers the CSJ Fd template](../../assets/screenshots/centre-de-jour/17-appliquer-plan-type.png)
 
 ![The care plan templates: six Katz templates written for people who stay the night, three CSJ templates written for people who come by day](../../assets/screenshots/centre-de-jour/13-plans-types.png)
 
