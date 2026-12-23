@@ -79,7 +79,7 @@ Every centralized document is filed in the **resident's folder**, under the
 subfolders — **Medical documents**, **Administrative documents**, **Billing
 documents** — where you can move a document to sort it.
 
-![Documents app showing a resident folder and its three subfolders](../assets/screenshots/documents/dossier-resident.png)
+![A resident’s folder in the Documents app: the folder and its three subfolders on the left, one card per file, and the Add button](../assets/screenshots/documents/dossier-centralisation.webp)
 
 :::{admonition} From the resident's record
 :class: tip

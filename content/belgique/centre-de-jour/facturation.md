@@ -47,7 +47,7 @@ is prepared:
 - **Day care agreements to renew** — the agreements that run out within 30
   days, or already have. See [The day care agreement](accord.md).
 
-<!-- screenshot to add: the day care card of the billing dashboard, with Day care today, Register not kept and Day care agreements to renew -->
+![The day care card of the billing dashboard: the buttons to the insurer, then what is waiting, line by line](../../assets/screenshots/centre-de-jour/carte-facturation.webp)
 
 ## What the month bills
 

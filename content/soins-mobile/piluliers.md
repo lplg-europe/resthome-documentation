@@ -31,7 +31,7 @@ rounds: who prepared each box, who checked it, and what is missing. Open it with
 the **pillboxes** button at the top of the [Round](tour-medicaments.md). It is
 shown to nurses.
 
-<!-- screenshot to add: the Pillboxes screen with the days, the Prepare and Check tabs, and a resident's box moment by moment -->
+![The Pillboxes screen on the phone: the day, the Prepare and Check tabs, and the box of a resident, moment by moment](../assets/screenshots/soins-mobile/piluliers-preparer.webp)
 
 ## Setting it up
 

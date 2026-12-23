@@ -44,9 +44,7 @@ displayed in the dining room.
 and Billing dashboards (see [Getting started](../premiers-pas.md)). It shows the
 kitchen of the home you are working in.
 
-![Meals dashboard: one column per meal type, with the progress of the service, the dietary alerts and the action buttons](../assets/screenshots/repas/01-tableau-de-bord.png)
-
-<!-- screenshot to update: this image shows the old dashboard of menu cards, removed; take the new one (Menus and Distribution buttons, New, Today's service, Nutrition follow-up, To do now, Today and Follow-up tiles) -->
+![The Meals dashboard: the coming days on the left, the Menus and Distribution buttons, New, today’s service meal by meal, what to do now, and the tiles that open the screens](../assets/screenshots/repas/index-tableau-de-bord.webp)
 
 ### At the top of the page
 

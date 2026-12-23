@@ -79,7 +79,7 @@ or it is not one of their days — the dialog asks nothing: a user present is
 marked **Hospitalised during the day**, at the hour of the departure; a user
 who was not at the centre leaves the register as it is.
 
-<!-- screenshot to add: the Hospital departure dialog of a day care user, with Left From set to The day centre and the Arrived At hour -->
+![The Hospital departure window of a day care user: the hour of the departure, where the person left from, and the hour they arrived at the centre](../../assets/screenshots/centre-de-jour/hopital-depart.webp)
 
 ## A day cut short in the register
 

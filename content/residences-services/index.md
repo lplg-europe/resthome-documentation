@@ -55,7 +55,7 @@ for each unit and sends an ordinary **invoice** every month.
 The **Serviced Living** application follows that work, from the first unit to
 the day the unit is handed back.
 
-<!-- screenshot to add: the Serviced Living application home, with its menus Residents, Units, Contracts, Emergency calls, Requests, Registers and Configuration -->
+![The Serviced Living app: its menus at the top, and the units of a residence, grouped by status](../assets/screenshots/residences-services/index-menus.webp)
 
 ## The journey
 

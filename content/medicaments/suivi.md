@@ -49,7 +49,7 @@ activity.
 A treatment the hospital changed or added is then written as a new treatment
 or from its prescription. See [Treatments](traitements.md).
 
-<!-- screenshot to add: the Reconcile the treatments window with the Keep column -->
+![The Reconcile the treatments window: one line per treatment with its Keep switch, the field for what the discharge letter says, and the Reconciled button](../assets/screenshots/medicaments/suivi-reconcilier.webp)
 
 ## Repeated refusals
 

@@ -167,7 +167,7 @@ For every place laid, WideCare compares the dishes with the resident's profile:
 the sector, room, resident, diets and place. The **Critical Alerts** filter keeps
 the critical ones.
 
-![Dietary alerts: one row per incompatibility, with the sector, the room, the resident, the diets involved and where the meal is served](../assets/screenshots/repas/04-alertes-dietetiques.png)
+![The dietary alerts of the day: the resident concerned, in red when the alert is critical, their diets, and where the meal is served](../assets/screenshots/repas/alertes-dietetiques-liste.webp)
 
 :::{admonition} A critical alert blocks the plate
 :class: warning

@@ -70,7 +70,7 @@ The next generation of a billing period bills the new price from its date.
 - **Above the cap** — the increases above the index of the same calendar year,
   added up, go beyond the regime's **Increase above the index (% per year)**.
 
-<!-- screenshot to add: the Change the price window with the change, the index part, the dates and the contracts -->
+![The Change the price window: the change and its index part, the date it is notified and the date it applies from, and the contracts concerned](../assets/screenshots/residences-services/prix-changer.webp)
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be

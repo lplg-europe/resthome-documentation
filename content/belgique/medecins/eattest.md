@@ -53,7 +53,7 @@ provider, date, total fee, justification number and status. The search filters
 are filled in only when the act requires them. Keep **Test Flag** ticked while
 you test.
 
-<!-- screenshot to add: an eAttest with two acts picked in the INAMI nomenclature -->
+![An eAttest with two acts of the INAMI nomenclature: the code, the fee and the patient’s share of each, and the Send button](../../assets/screenshots/medecins/eattest-fiche.webp)
 
 ## The answer
 

@@ -10,8 +10,10 @@ name.nl.webp, name.webp (English), picked by Sphinx through
 
 Everything drawn is sized for the width the site shows a picture at
 (`DISPLAY`): a note reads the same on a whole screen and on a detail. The
-SCREEN shrinks with its width, so frame the block that matters: under 900
-pixels wide it stays readable in the page.
+SCREEN shrinks with its width: at 1080 pixels, its words still read in the page;
+at 1366 with notes beside it, they do not (5 pixels high). So shoot in a window
+of 1080, and let the layout work: it chooses the side of each note so that the
+screen stays large and the arrows run over few words.
 
 Usage, from a script run with the docs venv (Playwright lives there only):
 
@@ -35,16 +37,18 @@ base): no password is ever typed. The scene function is called once per
 language, after the user's language has been switched; it navigates, prepares
 the screen and returns the region to capture (`clip`, a locator or a
 {x, y, width, height} box in CSS pixels) and the marks to point at, one per
-note and in the same order. A mark is a locator or a box, alone or in a tuple
-with the side its note stands on: "top", "bottom", "left", "right". Without a
-side the nearest one is taken. `None` in place of a mark: a note without arrow.
+note. A mark is a locator or a box, alone or in a tuple with the side one would
+like its note on: "top", "bottom", "left", "right"; a wish, followed when it
+costs little. `None` in place of a mark: a note without arrow. The notes are
+numbered as one reads the picture; `"ordered": True` keeps the order given, for
+the steps of a window.
 """
 import base64
 import io
 import json
 import urllib.request
 from dataclasses import dataclass, field
-from itertools import combinations, permutations
+from itertools import combinations, permutations, product
 from pathlib import Path
 
 import numpy as np
@@ -66,6 +70,8 @@ DISPLAY = 790          # how wide the site shows a picture, in CSS pixels
 # beside the screen and above it, a side column, the widest note.
 PAD, GAP, RISE, COL, CARD = 18, 40, 34, 176, 300
 SIDES = ("top", "left", "right", "bottom")
+READ = {"top": 0, "left": 1, "right": 1, "bottom": 2}      # the order one reads the sides in
+LETTERS, GOAL = 13, 8.6                                     # a word of the screen, and how high it should stay in the page
 
 
 @dataclass
@@ -84,6 +90,7 @@ class Shot:
     width: float          # CSS pixels
     height: float
     marks: list = field(default_factory=list)   # (x, y, w, h, side) or None
+    ordered: bool = False                        # the notes keep the numbers given
 
 
 def _css(u, full):
@@ -111,21 +118,49 @@ def _css(u, full):
     """
 
 
-def _sides(w, h, marks):
-    """The side each note stands on: the one asked for, else the nearest."""
-    sides, narrow = [], w < 700
-    for m in marks:
-        if m is None:
-            sides.append("bottom")
-        elif m[4]:
-            sides.append(m[4])
-        elif narrow:
-            near = "left" if m[0] + m[2] / 2 < w / 2 - 20 else "right"
+def _scale(w, cols):
+    """How many screen pixels go in one pixel of the page, with `cols` columns of notes beside the screen."""
+    return w / 300 if w <= 480 else max(1.0, w / (DISPLAY - 2 * PAD - cols * (COL + GAP)))
+
+
+def _sides(ink, w, h, marks, ordered):
+    """The side each note stands on. Beside a phone: the nearest, in turn.
+    Around a wide screen: all of them together, for a screen that stays large
+    and arrows that run over few words."""
+    if w < 480:
+        sides = []
+        for m in marks:
+            near = "left" if m and m[0] + m[2] / 2 < w / 2 - 20 else "right"
             other = "right" if near == "left" else "left"
-            sides.append(other if sides.count(near) > sides.count(other) else near)
-        else:
-            sides.append("top" if m[1] <= h - m[1] - m[3] else "bottom")
-    return sides
+            sides.append(m[4] if m and m[4] else other if sides.count(near) > sides.count(other) else near)
+        return sides
+
+    def way(m, side):
+        """What a straight arrow from this side runs over, at the best place along the mark."""
+        x, y, mw, mh = (int(v) for v in m[:4])
+        cost = []
+        for f in np.linspace(.06, .94, 9):
+            c, r = int(np.clip(x + mw * f, 0, w - 1)), int(np.clip(y + mh * f, 0, h - 1))
+            line = {"top": ink[:max(y, 0), c], "bottom": ink[y + mh:, c], "left": ink[r, :max(x, 0)], "right": ink[r, x + mw:]}[side]
+            cost.append(line.sum() * 5 + len(line) * .35)
+        return float(min(cost))
+
+    drawn = [m for m in marks if m]
+    ways = [{side: way(m, side) for side in SIDES} for m in drawn]
+    best, cheap = [], None
+    for sides in product(SIDES, repeat=len(drawn)):
+        if {"left", "right"} <= set(sides):
+            continue
+        u = _scale(w, ("left" in sides) + ("right" in sides))
+        cost = sum(v[side] for v, side in zip(ways, sides)) / u + 170 * max(0, GOAL - LETTERS / u) ** 1.3
+        cost += sum({4: 120, 5: 400, 6: 900}.get(sides.count(v), 10 if sides.count(v) == 3 else 0) for v in ("top", "bottom"))
+        cost += sum(14 for m, side in zip(drawn, sides) if m[4] and m[4] != side)
+        if ordered:
+            cost += 25 * sum(1 for a, b in combinations(sides, 2) if READ[a] > READ[b])
+        if cheap is None or cost < cheap:
+            best, cheap = sides, cost
+    turn = iter(best)
+    return [next(turn) if m else "bottom" for m in marks]
 
 
 def _spread(at, sizes, low, high, gap, order):
@@ -245,7 +280,7 @@ class Studio:
                 "(KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36")}
         self.ctx = self.browser.new_context(
             viewport={"width": self.size[0], "height": self.size[1]},
-            device_scale_factor=self.dpr, **extra)
+            device_scale_factor=self.dpr, service_workers="block", **extra)
         self.ctx.add_cookies([{"name": "session_id", "value": self.sid,
                                "domain": host, "path": "/"}])
         self.page = self.ctx.new_page()
@@ -266,7 +301,8 @@ class Studio:
         payload = {"jsonrpc": "2.0", "method": "call", "params": {
             "model": model, "method": method, "args": args, "kwargs": kwargs or {}}}
         req = urllib.request.Request(
-            self.url("/web/dataset/call_kw"), data=json.dumps(payload).encode(),
+            # Windows tries the IPv6 localhost first and waits 21 s: straight to the other.
+            self.url("/web/dataset/call_kw").replace("//localhost", "//127.0.0.1"), data=json.dumps(payload).encode(),
             headers={"Content-Type": "application/json", "Cookie": f"session_id={self.sid}"})
         with urllib.request.urlopen(req, timeout=120) as r:
             res = json.loads(r.read())
@@ -319,7 +355,7 @@ class Studio:
                 raise RuntimeError(f"mark {i} not visible")
             marks.append((b["x"] - box["x"], b["y"] - box["y"], b["width"], b["height"], side))
         png = p.screenshot(clip=box, animations="disabled", caret="hide")
-        return Shot(png, box["width"], box["height"], marks)
+        return Shot(png, box["width"], box["height"], marks, scene_result.get("ordered", False))
 
     # -- composition -------------------------------------------------------------
 
@@ -327,19 +363,19 @@ class Studio:
         """The picture: header, notes in the margins, screen, rings, arrows."""
         c = self.composer
         w, h = shot.width, shot.height
+        ink = _ink(shot.png, w, h)
         marks = list(shot.marks) + [None] * (len(notes) - len(shot.marks))
-        sides = _sides(w, h, marks)
+        sides = _sides(ink, w, h, marks, shot.ordered)
         cols = ("left" in sides) + ("right" in sides)
         # `u`: one pixel of the picture AS THE SITE SHOWS IT, in screen pixels.
-        phone = w <= 480
-        u = w / 300 if phone else max(1.0, w / (DISPLAY - 2 * PAD - cols * (COL + GAP)))
+        u = _scale(w, cols)
         full = DISPLAY * u
         col = (full - w - 2 * PAD * u) / max(cols, 1) - GAP * u if cols else 0
         x0 = PAD * u + (col + GAP * u if "left" in sides else 0) if cols else (full - w) / 2
 
         # The widths first; the browser then says how high each note is.
         cards = []
-        for i, (note, side) in enumerate(zip(notes, sides)):
+        for note, side in zip(notes, sides):
             row = [k for k, v in enumerate(sides) if v == side]
             if side in ("left", "right"):
                 width = min(col, 230 * u)
@@ -348,7 +384,7 @@ class Studio:
             t, txt = note.text(lang)
             body = f'<div class="cx">{txt}</div>' if txt else ""
             cards.append({"side": side, "w": width, "html":
-                          f'<div class="num">{i + 1}</div><div><div class="ct">{t}</div>{body}</div>'})
+                          f'<div class="num">#</div><div><div class="ct">{t}</div>{body}</div>'})
         head = (f'<div class="step">{STEP_WORD[lang]} {step}</div>' if step else "") + f'<div class="title">{title[lang]}</div>'
         css = _css(u, full)
         c.set_content(f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="wrap">'
@@ -363,7 +399,11 @@ class Studio:
         y0 = PAD * u + head_h + 16 * u + (row_h["top"] + RISE * u if row_h["top"] else 0)
         ring = 4 + 0.9 * u
         rings = [m and (x0 + m[0] - ring, y0 + m[1] - ring, m[2] + 2 * ring, m[3] + 2 * ring) for m in marks]
-        ways = self._place(cards, marks, rings, (x0, y0, w, h), (PAD * u, full - PAD * u), _ink(shot.png, w, h), u)
+        ways = self._place(cards, marks, rings, (x0, y0, w, h), (PAD * u, full - PAD * u), ink, u, shot.ordered)
+        # 1, 2, 3 as one reads: along the top, down the sides, along the bottom.
+        read = list(cards) if shot.ordered else sorted(cards, key=lambda k: (READ[k["side"]], k["y"] if k["side"] in ("left", "right") else k["x"]))
+        for n, k in enumerate(read, 1):
+            k["html"] = k["html"].replace('"num">#<', f'"num">{n}<')
         foot = max([y0 + h] + [k["y"] + k["h"] for k in cards]) + PAD * u
         svg = [f'<rect x="{r[0]:.1f}" y="{r[1]:.1f}" width="{r[2]:.1f}" height="{r[3]:.1f}" rx="{6 * u:.1f}" '
                f'fill="rgba(15,67,255,0.035)" stroke="{BLUE}" stroke-width="{1.8 * u:.2f}"/>' for r in rings if r]
@@ -379,7 +419,7 @@ class Studio:
         return c.locator(".wrap").screenshot()
 
     @staticmethod
-    def _place(cards, marks, rings, screen, edges, ink, u):
+    def _place(cards, marks, rings, screen, edges, ink, u, ordered):
         """Sets every note on its side, facing what it points at, and returns
         the arrows. The order along a side is the one whose arrows cross
         nothing and run over the least of the screen."""
@@ -402,7 +442,7 @@ class Studio:
                 spots = _spread(want, [cards[i][size] for i in row], low, high, 14 * u, order)
                 put, drawn = [], list(taken)
                 cost = sum(abs(a - b) for a, b in zip(spots, want)) * .35
-                cost += 26 * u * sum(1 for a, b in combinations(order, 2) if a > b)      # 1, 2, 3 reads best
+                cost += 26 * u * ordered * sum(1 for a, b in combinations(order, 2) if a > b)
                 for i, v in zip(row, spots):
                     k = cards[i]
                     if across:

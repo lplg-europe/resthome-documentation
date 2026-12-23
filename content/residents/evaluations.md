@@ -39,7 +39,7 @@ and pain. You find them in two places:
 - in **Nursing Care → Evaluations → Scales**, one list per scale for the whole
   house.
 
-![Evaluation tab of the resident record, with the history of each scale](../assets/screenshots/residents/outils-evaluation.png)
+![The Evaluation tab of a resident: one list per scale, the risk level worked out from the score, one line per date, and Add a line for a new assessment](../assets/screenshots/residents/evaluation-onglet.webp)
 
 ## Available scales
 
@@ -120,7 +120,7 @@ runs from 6 to 23. **The lower the score, the higher the risk.**
 | 10–12 | High risk |
 | 9 or less | Very high risk |
 
-![Braden assessments list: the total score and the risk level as a colored badge, from No risk to Very high risk](../assets/screenshots/katz/03-braden.png)
+![The Braden assessments of the house: the total score, the risk level as a coloured badge, from No Risk to Very High Risk, and the state of each assessment](../assets/screenshots/residents/braden-liste.webp)
 
 ## MNA — nutritional status
 

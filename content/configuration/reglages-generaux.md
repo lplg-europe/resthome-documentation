@@ -136,14 +136,15 @@ reminders: they avoid oversights on arrival.
 | **House Pharmacy** | Every resident's orders and medication schedule go to it. | The home's usual pharmacy. |
 | **The pharmacy's basket leaves at** | Every morning from this hour, what is missing leaves for the pharmacy by itself, with the medication schedule. | **8:00** (default). |
 
+![The Prescriptions block of the settings: receiving them by e-mail, tracking the pillboxes, the hour the basket leaves for the pharmacy, and reading the lines off the PDF](../assets/screenshots/configuration/notes-medecin.webp)
+
 ### Clinical Records
 
 | Setting | What it does | Recommended value |
 |---|---|---|
 | **Body location entry** | How the staff points at a place on the body: a **Drawing** to tap, or a **List** to pick from. | **Drawing** on tablets; **List** if staff prefer it. |
 
-<!-- screenshot to update: Settings, Nursing Home tab, Guided tours and Demo Data blocks -->
-<!-- screenshot to add: Settings, Medical tab, Prescriptions block -->
+![The Nursing Home tab of the settings: the Guided tours block, and the Demo Data block with its button](../assets/screenshots/configuration/reglages-visites-demo.webp)
 
 ## Going further
 

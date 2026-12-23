@@ -38,7 +38,7 @@ WideCare serves the general practitioner **in their own practice**, alone or
 with colleagues: the patients, the diary, the consultation note and the acts
 billed for it, in one app.
 
-<!-- screenshot to add: the Practice app open on the weekly appointments calendar -->
+![The week of a practice: the appointments of two doctors, one colour each, and the panel to choose whom to see](../assets/screenshots/medecins/index-agenda.webp)
 
 ## The Practice app
 

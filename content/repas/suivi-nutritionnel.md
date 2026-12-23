@@ -54,9 +54,7 @@ targets, intake) only appear for the residents whose care the home follows; a
 resident the home only feeds keeps the diets, texture, allergies and
 preferences.
 
-![Nutrition tab: undernutrition status, latest MNA and the ESPEN targets](../assets/screenshots/repas/nutrition-onglet.png)
-
-<!-- screenshot to update: Nutrition tab now has the editable Height, the "nothing recorded" notice and the Diets and Textures block -->
+![The Nutrition tab of a resident: the weight and height, the New MNA button, the daily needs worked out from them, and what is really eaten and drunk](../assets/screenshots/repas/suivi-nutritionnel-onglet.webp)
 
 ### The undernutrition risk status
 
@@ -225,7 +223,7 @@ floor with the **Hydration** screen of the care app, one tap per glass: see
 [Meals and drinks in the care app](app-soins.md). A glass logged there also
 marks done the **Hydration round** care of its period.
 
-![Hydration log grouped by resident, with the quantity drunk and the daily total](../assets/screenshots/repas/hydratation-saisie.png)
+![The hydration log grouped by resident: the total of the day on the resident’s line, then one line per glass with the drink and the amount](../assets/screenshots/repas/hydratation-liste.webp)
 
 ## On the Meals dashboard
 
@@ -247,7 +245,7 @@ To look back over several days, **Meals → Reporting → Meal Analysis** counts
 places by meal type and by outcome (served, refused, absent…), over the last 30
 days by default.
 
-<!-- screenshot to add: Meals dashboard with the Nutrition follow-up card (Undernutrition risk, Intake below target, Drinking below target, Amounts eaten to note) -->
+![The Nutrition follow-up card of the Meals dashboard: undernutrition risk, intake below target, drinking below target and amounts eaten to note, each with its number of residents](../assets/screenshots/repas/suivi-nutritionnel-tableau.webp)
 
 ## The automatic alerts
 

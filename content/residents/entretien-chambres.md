@@ -52,7 +52,7 @@ a room that looks available but is not yet.
 | **In progress** | Cleaning or preparation under way. |
 | **Ready** | The room can receive a resident. |
 
-![Housekeeping board: one column per stage, with each room card showing its occupant and a Mark ready button](../assets/screenshots/residents/chambres-entretien.png)
+![The housekeeping board: one column per stage, the resident still in a room to clean, and the Mark ready button on each card](../assets/screenshots/residents/entretien-tableau.webp)
 
 Each card shows the room number, its occupancy badge (the same colours as the
 [rooms board](chambres.md)), its type and its occupants.
@@ -108,7 +108,7 @@ A tap needs a connection: the stage of the room at that moment is what counts.
 A room handled at the desk says **Handled at the desk**. See [Care on
 mobile](../soins-mobile/index.md).
 
-<!-- screenshot to add: the Rooms screen of the field app, with a room In progress and its Ready button -->
+![The same list on the phone: the room in progress with who started it, the room to prepare for an arrival, the room to clean after a departure](../assets/screenshots/residents/entretien-telephone.webp)
 
 ## Key takeaways
 

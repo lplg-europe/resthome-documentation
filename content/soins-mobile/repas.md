@@ -28,7 +28,7 @@ opens it with the meal card of the [shift screen](service.md), or from a
 resident's sheet. It shows the couverts the kitchen laid when it confirmed its
 menu: the phone lays nothing.
 
-<!-- screenshot to add: the Meals screen with the meal buttons, the counts, Dining room / Room / All places and the To serve list -->
+![The Meals screen on the phone: the choice of the meal, what is served, to serve and at risk, the places, then one line per resident with diet and texture](../assets/screenshots/soins-mobile/repas-liste.webp)
 
 ## Choosing the meal and the place
 

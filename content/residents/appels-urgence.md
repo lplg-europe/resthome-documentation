@@ -70,7 +70,7 @@ The call gets its reference and stays **Open**. A call written after the fact
 takes its real times: type them in **Called at**, **Answered at** and **On site
 at**, and the delays follow.
 
-<!-- screenshot to add: a call form with the resident, the room, the nature, the person on duty, the answer and on-site times and the delays -->
+![An emergency call: the resident, the room and the nature, the person on duty and the times of the answer, the delays worked out from them, and the follow-up](../assets/screenshots/residents/appels-urgence-fiche.webp)
 
 ### The alert to the person on duty
 

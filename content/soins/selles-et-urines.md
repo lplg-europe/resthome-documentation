@@ -35,7 +35,7 @@ with, for stools and for urine:
 Filters: **To watch or in alert**, **Stools in alert**, **Urine in alert**,
 **Not recorded**.
 
-<!-- screenshot to add: the Stools and Urine list with the statuses, the Stools and Urine buttons and the History button -->
+![The Stools and Urine list: the status and the hours since the last stools for each resident, then the buttons Stools, Urine and History at the end of the line](../assets/screenshots/soins/selles-et-urines-liste.webp)
 
 | Follow-up | To watch | Alert |
 |---|---|---|

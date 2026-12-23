@@ -56,7 +56,7 @@ buttons open the **Units**, the **Contracts**, the **Open complaints** and the
 **Councils** of the residence, and, when calls are installed, its **Open calls**
 and **Open requests**.
 
-<!-- screenshot to add: a residence form with its regime, its manager, the free units counter and the smart buttons -->
+![The record of a residence: the buttons to its units, contracts, complaints and councils, its regime, its manager and its free units](../assets/screenshots/residences-services/residence-fiche.webp)
 
 :::{admonition} Care followed here
 :class: note
@@ -111,7 +111,7 @@ The **New contract** button opens a contract on this unit. It hides while a
 contract already holds the unit, or while the unit is **Under maintenance** or
 **Reserved**.
 
-<!-- screenshot to add: the units board of a residence, grouped by status -->
+![The units of a residence as a board: a column per status, a card per unit with its surface and its occupants](../assets/screenshots/residences-services/logements-tableau.webp)
 
 :::{admonition} One contract per unit
 :class: warning

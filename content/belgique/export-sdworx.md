@@ -55,7 +55,7 @@ The browser downloads `SD.<last day of the month><time>.txt`. The file takes,
 for each employee selected, **all their work entries of the month**, ticked or
 not.
 
-<!-- screenshot to add: the list of work entries with the Actions menu open on Export to SD Worx -->
+![The work entries of the month, ticked, and the Actions menu open on Export to SD Worx](../assets/screenshots/export-sdworx/actions.webp)
 
 ## The file
 

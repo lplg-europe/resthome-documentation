@@ -57,7 +57,7 @@ they count as present. Attendance can be taken from the day of the session,
 not before. The session moves from **Planned** to **Attendance Taken** once
 everyone has an answer. **Cancel Session** cancels it.
 
-<!-- screenshot to add: a group activity session with its participants, Mark Present and Mark Absent -->
+![A group activity session: the buttons All Present and Add Participants, then one line per resident with Mark Present and Mark Absent](../assets/screenshots/soins/activites-de-groupe-seance.webp)
 
 ## On the phone
 

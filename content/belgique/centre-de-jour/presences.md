@@ -101,7 +101,7 @@ also shows those not expected.
   is back.
 - A day already complete is corrected at the desk.
 
-<!-- screenshot to add: the Today's attendance screen of the WideCare app, with the To tick in, Here and Gone home groups -->
+![Today’s attendance on the phone: the users to tick in, those who are here and those who went home](../../assets/screenshots/centre-de-jour/presences-telephone.webp)
 
 ## The register
 
@@ -138,7 +138,7 @@ per user, with a box per person to filter. A click on a day recorded shows
 the arrival, the departure, whether the forfait is due and the transport; a
 click on an empty day opens the full form.
 
-<!-- screenshot to add: the register in its month calendar view, one colour per user -->
+![The register as a month: one line per user on each day recorded, one colour per person, and the panel to choose whom to see](../../assets/screenshots/centre-de-jour/registre-calendrier.webp)
 
 ## Tick who came on a day
 
@@ -154,8 +154,7 @@ user whose stay runs that day; the days already recorded come marked
    none.
 4. Click **Save the register**.
 
-![The day's register: four users, three of them marked present with their arrival and departure hours, and the banner saying the register closed at 13:00](../../assets/screenshots/centre-de-jour/07-registre-du-jour.png)
-<!-- screenshot to update: the dialog is now opened by Tick who came on a day and shows an Absence column -->
+![The register of one day: the date, who came with their arrival and departure hours, the declared absences, and the Save the register button](../../assets/screenshots/centre-de-jour/registre-jour.webp)
 
 Next to the date, **Places** shows the places the approval licenses and
 **Ticked** the users marked present. More users ticked than places is said in

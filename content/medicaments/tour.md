@@ -84,8 +84,7 @@ the pillbox rules allow (see [Pillboxes and the pharmacy's sachets](piluliers.md
 A critical allergy recorded after the treatment blocks its doses.
 :::
 
-![Administrations of the day: resident, medication, dose given, who administered it, and the Administered or Omitted status](../assets/screenshots/soins/04-administrations.png)
-<!-- screenshot to update: administration statuses now include Distributed, Missed and Not Taken -->
+![The administrations: each dose with its status, the reason of a refusal, and the buttons Distributed, Given and Given Earlier at the end of the line](../assets/screenshots/medicaments/tour-administrations.webp)
 
 ### What the workstation asks for
 

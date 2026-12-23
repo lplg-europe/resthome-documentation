@@ -139,7 +139,7 @@ The **Diagnoses / Pathologies** list links the resident to pathologies of the
 A pathology can only be recorded **once** per resident. The same list is edited from the **Pathologies** tab
 of the [care plan](plans-de-soins.md).
 
-![ICD-10 pathology catalog with the code, the category and the number of residents affected](../assets/screenshots/soins/diagnostics-catalogue.png)
+![The catalogue of pathologies: the ICD-10 code, the category, the default severity and the number of residents who have it](../assets/screenshots/soins/pathologies-liste.webp)
 
 ### Allergies
 

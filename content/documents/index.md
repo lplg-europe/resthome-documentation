@@ -62,7 +62,7 @@ app. It shows how many files the folder holds — *Scans, signed agreements,
 letters received* — subfolders included. It only appears for users who have
 access to the Documents app.
 
-<!-- screenshot to add: resident record, Documents tab, with the Document Workspace tile and its counter -->
+![The Documents tab of a resident: one tile per document to open or print, and the Documents button at the top of the record, which opens the folder](../assets/screenshots/documents/onglet-documents.webp)
 
 :::{admonition} With the open-source Documents app
 :class: note
@@ -107,7 +107,7 @@ rename it. This keeps you from losing a resident's whole document structure by
 accident.
 :::
 
-![Documents app showing a resident folder and its three subfolders](../assets/screenshots/documents/dossier-resident.png)
+![A resident’s folder in the Documents app: the folder and its three subfolders on the left, one card per file, and the Add button](../assets/screenshots/documents/dossier-habitant.webp)
 
 ## Folders created for the facility
 

@@ -61,7 +61,7 @@ WideCare refuses to close a complaint without **Author told on**. A closed
 complaint can be **reopened**. Each change of status and date is kept in its
 history.
 
-<!-- screenshot to add: complaint form with Filed by, Author, Subject, What was done and Author told on -->
+![A complaint: who filed it, what it is about, what was done, the day the author was told, and the Close button](../assets/screenshots/qualite/plainte-fiche.webp)
 
 ## The residents' council
 

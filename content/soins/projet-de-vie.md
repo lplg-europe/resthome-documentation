@@ -34,7 +34,7 @@ and the wishes for hospitalisation and the end of life.
   status, the referent, the dates and what has been written, with **Start the
   PSP** or **Open the PSP**.
 
-<!-- screenshot to add: a PSP form with its status bar, referent, methods and the Life Story tab -->
+![A personalised support plan: its status, the referent, how it was built, and the tabs on the person, from the life story to the objectives](../assets/screenshots/soins/projet-de-vie-fiche.webp)
 
 ## 1. Start the plan
 

@@ -164,7 +164,7 @@ A fall written as an observation can be opened in the fall register, and a
 fall creates a record review. Filters: **Assessments**, **Incidents**,
 **Active**, **High Risk**, **To Read**, **Read**.
 
-![The fall register: one line per entry, with the type, the severity of the injury and the state](../assets/screenshots/soins/registre-chutes-liste.png)
+![The fall register: one line per fall with the severity of the injury, where on the body, and the head nurse’s reading](../assets/screenshots/soins/registre-chutes-liste.webp)
 
 ## Continence
 
@@ -184,7 +184,7 @@ Decisions at re-evaluation: continue the current care, change the dressing
 protocol, refer to a specialist, escalate, mark healed. Filters: **Open**,
 **Healing**, **Healed**, **Reopened**, **Pressure Ulcers**.
 
-![A wound in the register: the type, the body map, the state of the wound and the next review](../assets/screenshots/soins/registre-plaies-fiche.png)
+![A wound in the register: its type, its state, the place on the body map, and the tabs with the evaluations and the documents](../assets/screenshots/soins/registre-plaies-fiche.webp)
 
 ## Infections
 

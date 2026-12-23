@@ -35,7 +35,7 @@ insurability checks and the eAgreement requests. See
 [Billing a month in Belgium](../belgique/facturation.md).
 :::
 
-<!-- screenshot to add: the Billing dashboard with the buttons next to the title and the Accommodation billing figures -->
+![The Billing dashboard: the buttons of the month next to the title, New on the right, and the Accommodation figures, invoices to validate and overdue ones included](../assets/screenshots/facturation/tableau-de-bord-hebergement.webp)
 
 ## The buttons next to the title
 

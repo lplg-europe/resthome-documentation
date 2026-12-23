@@ -57,7 +57,7 @@ Each room card shows:
 - the **resident(s) present**, if any;
 - the **daily accommodation rate**.
 
-![Rooms board grouped by occupancy, each card showing the room type, its occupant and the daily rate](../assets/screenshots/residents/chambres-kanban.png)
+![The rooms grouped by status: the number of residents out of the capacity of each room, who is in it, and its daily rate](../assets/screenshots/residents/chambres-tableau.webp)
 
 :::{admonition} The occupancy / capacity badge
 :class: note
@@ -190,7 +190,7 @@ pipeline:
 WideCare creates the **stay** on this room, already **Active**, and brings you
 back to the room record.
 
-<!-- screenshot to add: the Assign Resident wizard, with the Resident, Admission Date, Daily Rate and Invoice To fields -->
+![The Assign Resident window: the resident, the admission date, the daily rate of the room, whom to invoice, and the Assign Resident button](../assets/screenshots/residents/chambres-affecter.webp)
 
 ### When the resident is already housed
 

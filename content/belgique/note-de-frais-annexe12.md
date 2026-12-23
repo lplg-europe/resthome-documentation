@@ -14,7 +14,7 @@ What is Annexe 12 used for in a nursing home (MR/MRS)?
 : It is the official AViQ document that justifies a month's expenses: an individual expense note per resident and a summary note per insurance organisation.
 
 Where do you generate Annexe 12 in WideCare?
-: Via the Print button: on a billing period for the summary note, on a per-resident billing record for the individual note.
+: In the gear menu beside the record's name: on a billing period for the summary note, on a per-resident billing record for the individual note.
 
 What is the difference between an individual note and a summary note?
 : The individual note details the expenses of a single resident over three pages; the summary note lists all residents of the same insurance organisation with the totals.
@@ -34,8 +34,8 @@ produces it in two complementary forms:
 - the **Summary Expense Note** — a table **per insurance organisation (O.A.)**
   that groups all residents of the same insurance fund.
 
-Both are generated from the **Print** button, from a **billing period** or a
-**per-resident billing record**.
+Both are generated from the **gear** menu beside the record's name, on a
+**billing period** or a **per-resident billing record**.
 
 :::{admonition} An official AViQ document
 :class: info
@@ -49,8 +49,8 @@ official form with your period's data: you have nothing to copy out by hand.
 
 | Document | Scope | Printed template | Generated from |
 |---|---|---|---|
-| **Individual Expense Note** | One resident | `Annexe12_<resident>_<period>` | **Billing per resident** record → **Print** |
-| **Summary Expense Note** | One insurance organisation | `NoteRecap_<period>` | **Billing period** → **Print** |
+| **Individual Expense Note** | One resident | `Annexe12_<resident>_<period>` | **Billing per resident** record → **gear** menu |
+| **Summary Expense Note** | One insurance organisation | `NoteRecap_<period>` | **Billing period** → **gear** menu |
 
 :::{admonition} The link between the two
 :class: tip
@@ -96,10 +96,11 @@ insurance fund, not to set a different amount. See
 1. Open the month's **billing period** (**Billing → Facturation → Periods → Billing Periods**
    application).
 2. Open the relevant **resident's billing record** ("Billing per resident").
-3. Click **Print → Annexe 12 — Note de Frais Individuelle**.
+3. Open the **gear** menu beside its name and choose **Annexe 12 — Note de Frais
+   Individuelle**.
 4. The PDF is generated in the name of the resident and the period.
 
-<!-- screenshot to add: the Print button opened on a per-resident billing record, showing the "Annexe 12 — Note de Frais Individuelle" entry -->
+![The gear menu of a resident’s billing record, open on Annexe 12 — Note de Frais Individuelle](../assets/screenshots/facturation/annexe12-imprimer.webp)
 
 :::{admonition} Give a copy to the resident
 :class: warning
@@ -142,10 +143,11 @@ Manager** (date, name and signature).
 
 1. Open the month's **billing period** (or select it in the **Billing periods**
    list).
-2. Click **Print → Annexe 12 — Note Récapitulative**.
+2. Open the **gear** menu beside its name and choose **Annexe 12 — Note
+   Récapitulative**; from the list, it is under **Print**.
 3. WideCare generates the PDF, **one page per insurance organisation**.
 
-<!-- screenshot to add: the generated summary note, with the institution/insurance-fund header and the table of residents grouped by O.A. -->
+![The summary note of one insurance fund: the house and the fund, one line per resident, and the total](../assets/screenshots/facturation/annexe12-recapitulative.webp)
 
 ## When to generate Annexe 12
 
@@ -175,7 +177,7 @@ Annexe 12. See [Departure and death](../facturation/depart-deces.md).
 
 - Annexe 12 exists in **two forms**: the **individual note** (per resident) and the
   **summary note** (per insurance organisation).
-- Both are generated from the **Print** button: the summary on the **period**, the
+- Both are generated from the **gear** menu: the summary on the **period**, the
   individual one on the **per-resident billing record**.
 - The individual note carries the **three mandatory amounts**: payable by O.A.,
   payable by patient and total.

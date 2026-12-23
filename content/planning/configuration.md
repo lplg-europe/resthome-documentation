@@ -86,7 +86,7 @@ shows it.
 New roles are created and renamed in the Employees app, under
 **Configuration → Roles**.
 
-<!-- screenshot to add: Planning → Configuration → Roles list with the Add a role and Remove from the planning buttons -->
+![The roles of the schedule: the Add a role button, then one line per role with its team, its colour and the staff who may hold it](../assets/screenshots/planning/configuration-roles.webp)
 
 ## Periods
 
@@ -105,7 +105,7 @@ A shift lying for more than 80 % in a period takes it by itself, and so does a
 template line. On the shift form, the planner can pick another **Period**: it
 then stays when the shift is moved.
 
-<!-- screenshot to add: Planning → Configuration → Periods list with Morning, Daytime, Afternoon and Night, their hours and colours -->
+![The periods Morning, Daytime, Afternoon and Night, with their start and end time, their colour, and the handle that changes their order](../assets/screenshots/planning/configuration-periodes.webp)
 
 ## Breaks
 
@@ -169,7 +169,7 @@ the contract may be needed. A full-time contract never gets the banner: its
 extra hours are held over the period of the hours balance.
 :::
 
-<!-- screenshot to add: Payroll/Planning tab of a staff record with the schedule beside the contract, the other roles, Hours over and the scheduling preferences -->
+![The Payroll/Planning tab of a staff record: the working hours beside the contract, the other roles, the scheduling preferences, and a day marked unavailable](../assets/screenshots/planning/configuration-employe.webp)
 
 ## Scheduling preferences
 
@@ -255,7 +255,7 @@ screen, each line as many times as the busiest week had it. Tick **Keep the
 staff members** to keep the person of each line, then click **Create the
 template**.
 
-<!-- screenshot to add: a schedule template form with its lines by day, hours, role, sector, period and staff member -->
+![A schedule template: applied to a week, a month or a quarter, then one line per shift with its day, hours, role and sector, and a line without a staff member, which stays open](../assets/screenshots/planning/configuration-modele.webp)
 
 ## Users' access
 

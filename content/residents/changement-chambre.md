@@ -50,7 +50,7 @@ follows at the right date, without you having to redo an admission.
 A notification then says what was done: **Room changed — same daily rate**, or
 **Room changed — the daily rate moved** with the old and new rates.
 
-<!-- screenshot to add: the Change Room window, with the current and new room, the change date, the two daily rates and the billing notice -->
+![The Change Room window: the new room, the date of the change, the old and the new daily rate, and the notice that says what happens to the invoices](../assets/screenshots/residents/changement-chambre-fenetre.webp)
 
 ### What the change does to the stay
 

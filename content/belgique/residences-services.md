@@ -79,7 +79,7 @@ The residence form gains an **Operating title** tab:
 From 90 days before the title or the fire certificate ends, a warning shows at
 the top of the residence.
 
-<!-- screenshot to add: the Operating title tab of a residence, with the title, its dates and the fire certificate -->
+![The Operating title tab of a residence: the title, its number and its dates, and the day the fire certificate ends](../assets/screenshots/residences-services/titre-fonctionnement.webp)
 
 ## The Katz at application
 

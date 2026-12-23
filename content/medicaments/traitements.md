@@ -102,7 +102,7 @@ Treatment** window, its gestures on top; anyone else reads its form.
 Click **Add the Treatment**, or **Add and Another** to go on with the same
 resident. The treatment is on the round from its start date.
 
-<!-- screenshot to add: the Add a Treatment window with its five steps -->
+![The Add a Treatment window, step by step: the medicine, the dose under each moment of the day, the days, how long, the details, then the Add the Treatment button](../assets/screenshots/medicaments/traitements-ajouter.webp)
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
@@ -239,7 +239,7 @@ pharmacy link](../belgique/medicaments-lien-pharmacie.md).
 - Tabs **Reason**, **Instructions**, **Suspension** for a suspended treatment,
   and **Why Stopped** for a stopped one.
 
-<!-- screenshot to add: treatment form with the At the Moment of Giving, Checks and The Resident's Box groups -->
+![The record of a treatment: the buttons Stop, Revise, Suspend and Order From the Pharmacy, the doses recorded, how the dose is taken, and the units left in the resident’s box](../assets/screenshots/medicaments/traitements-fiche.webp)
 
 ## Prescribed by an external physician
 

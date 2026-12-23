@@ -84,7 +84,7 @@ pharmacy of its first link.
 the medicines **Without CNK** (a file cannot name them), the **Files** sent,
 the **Stock** statements, the **Invoices** and the **PMI Formulary**.
 
-<!-- screenshot to add: pharmacy link form with its Files Sent and Digital Connection groups -->
+![The link with a pharmacy: the button that tests the connection, the counters of what is exchanged, the files sent and the way they travel](../assets/screenshots/lien-pharmacie/fiche.webp)
 
 ## 3. The files sent
 

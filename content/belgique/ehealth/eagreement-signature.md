@@ -169,9 +169,7 @@ Rather than **printing, signing by hand and then scanning**, WideCare places you
 The **Annexe 7** (admission, readmission) is not signed:
 **Generate prefilled Annexe 7** fills it in and it is sent as is.
 
-![eAgreement request in Draft, with a signing button in the action bar and the Annexes section](../../assets/screenshots/ehealth/12-eagreement-signature.webp)
-
-<!-- screenshot to update: an end-of-stay request in Draft with the Sign Annexe 11 button; the current image still shows the former Sign Annexe 7 button and the former statuses -->
+![An end of stay in Draft: the Sign Annexe 11 button, the three statuses, the reason of the end, and the annexe already filled in](../../assets/screenshots/ehealth/annexe11-a-signer.webp)
 
 The path, on a request in **Draft**:
 

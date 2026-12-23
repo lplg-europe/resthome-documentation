@@ -45,7 +45,7 @@ Under **Answer**: **DMG held**, the **Holder contact** when the holder is in
 your contacts, the dates, **Fee paid** and **Mutuality (answer)**. **Ask again**
 asks the register once more.
 
-<!-- screenshot to add: the answer of the DMG register for a patient -->
+![The answer of the DMG register: the doctor who holds the file, the period it covers, and the button that asks again](../../assets/screenshots/medecins/dmg-reponse.webp)
 
 ## Notify a DMG
 

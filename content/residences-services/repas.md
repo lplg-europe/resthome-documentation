@@ -41,7 +41,7 @@ for a meal type that is never billed.
 On the resident's record, fill in **Meals taken here** with the meal types they
 take at the residence. The rest of the time, no couvert is laid for them.
 
-<!-- screenshot to add: the resident's record with the Meals taken here field next to the home nurse -->
+![The resident’s record: the home nurse and the home care service, and just below the meals taken at the residence](../assets/screenshots/residences-services/repas-pris-ici.webp)
 
 ## 3. Serve the meal
 

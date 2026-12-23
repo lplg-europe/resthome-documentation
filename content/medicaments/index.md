@@ -51,7 +51,7 @@ pillboxes prepared then checked, the round that gives the doses, and the
 follow-up of what did not go as planned. The **Medicines** card of the Care
 dashboard opens the same screen.
 
-<!-- screenshot to add: the Medicines workstation with its smart buttons, the sector at the right of the tabs and the To Do Now tab -->
+![The Medicines workstation: its seven tabs in the order of the circuit, the figures of the day above them, the sector on the right, and the list of what to do now with an Open button per line](../assets/screenshots/medicaments/poste-a-faire.webp)
 
 ## Settings of the medication circuit
 

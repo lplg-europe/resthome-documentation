@@ -37,8 +37,7 @@ planned in the care plans and the house's other tasks (housekeeping, technical,
 move-in steps…). They are grouped by period, then resident by resident with the
 face and the room. A task about a room and nobody in particular shows the room.
 
-![The Tasks screen on the phone: the tabs, then the tasks of each resident](../assets/screenshots/soins-mobile/phone-02-soins.png)
-<!-- screenshot to update: the Tasks screen with the day selector, the filter button, the + button and rows without buttons -->
+![The tasks of the day on the phone: the day, the To do, Mine, Missed and Done tabs, then the cares of each resident](../assets/screenshots/soins-mobile/soins-a-faire.webp)
 
 ## Choosing the day
 

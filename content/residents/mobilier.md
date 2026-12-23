@@ -37,9 +37,7 @@ knows what was brought in and what was taken back.
 2. Go to the **Stay Agreement** tab.
 3. Scroll down to the **Resident Furniture** section, below the stays.
 
-![Stay Agreement tab of the resident record, listing the private furniture brought in](../assets/screenshots/residents/mobilier-convention.png)
-
-<!-- screenshot to update: the tab is now named Stay Agreement and the section Resident Furniture -->
+![The Stay Agreement tab of the resident’s record: under the stays, the Resident Furniture section with one line per item, its comment and its date](../assets/screenshots/residents/mobilier-convention.webp)
 
 The section is hidden for someone who **lives at home** and only comes by day,
 unless a line was already recorded for them.
@@ -83,7 +81,7 @@ Deleting a line erases it for good. Unticking **Active** takes the item out of
 the current inventory while keeping the trace of what the resident had brought.
 :::
 
-<!-- screenshot to add: the Active column shown in the Resident Furniture section, with one line unticked -->
+![The Resident Furniture section with its Active column shown: the item taken back by the family is unticked and its line stays](../assets/screenshots/residents/mobilier-actif.webp)
 
 ## The inventory follows the resident
 

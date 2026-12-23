@@ -60,7 +60,7 @@ its country.
 The bands of a salary structure type also show on the structure, **Employees →
 Configuration → Salary Structure Types**, in its **Premium Hours** tab.
 
-<!-- screenshot to add: the Premium Hours list with its bands, days, hours and work entry types -->
+![The Premium Hours list: one line per band with its days, its hours, the work entry type sent to payroll and its rate](../assets/screenshots/planning/heures-a-supplement-liste.webp)
 
 ## 3. What is cut
 

@@ -53,7 +53,7 @@ In **Serviced Living → Registers → Council**, record each meeting:
 
 The residence's **Councils** smart button lists its meetings.
 
-<!-- screenshot to add: a council meeting with its date, the people present and the written report -->
+![A council meeting: the day and the residence, the people present, the opinions and decisions, and the place of the signed report](../assets/screenshots/residences-services/conseil-fiche.webp)
 
 :::{admonition} The rhythm of the council
 :class: note

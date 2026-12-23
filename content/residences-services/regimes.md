@@ -107,7 +107,7 @@ them. See [Notice and release of a unit](preavis-liberation.md).
 The texts the sheet was read from, and what is still to confirm with the
 authority.
 
-<!-- screenshot to add: a regime sheet with its groups Who and where, Price, Price increases, Deposit, Ending the contract and Keeping the file -->
+![A regime: who may live there and where, the price and its increases, the deposit, the end of the contract and how long the file is kept](../assets/screenshots/residences-services/regime-fiche.webp)
 
 :::{admonition} A starting point, not a legal opinion
 :class: warning

@@ -34,7 +34,7 @@ In a residence, the **contract** carries everything: the unit, the people who
 live there, the price, the file and the dates. Admissions, meals, the care app
 and the billing all follow it.
 
-<!-- screenshot to add: a contract form with its status bar, the unit, the dates and the Occupants tab -->
+![A contract: its status, the unit, its dates, its price and the Occupants tab](../assets/screenshots/residences-services/contrat-fiche.webp)
 
 ## The states of a contract
 

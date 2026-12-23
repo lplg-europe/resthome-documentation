@@ -62,7 +62,7 @@ the admission.
    on paper and load the signed version under **Annexe 2**.
 4. Send the request.
 
-<!-- screenshot to add: a csj-in request with the Generate prefilled Annexe 14 and Sign Annexe 14 buttons and the "Annexe 14 to attach" note -->
+![The agreement request of a day care user: the button that fills in Annexe 14, the note that says what is left to do, and the type of request](../../assets/screenshots/centre-de-jour/demande-annexe14.webp)
 
 Before it leaves, the request is checked: a category D without its
 diagnostic assessment, an evaluator who is not a nurse or a physician, or a

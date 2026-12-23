@@ -29,7 +29,7 @@ to it.
 **Practice → Patients** opens the patients as cards; switch to the list to see
 them in rows. Type a name in the search bar to find a patient.
 
-<!-- screenshot to add: the patients of the practice as cards -->
+![The patients of the practice as cards: the search, the switch between cards and list, and one card per patient](../assets/screenshots/medecins/patients-cartes.webp)
 
 ## Create a patient
 

@@ -107,8 +107,7 @@ The day price needs no recurring supplement under the **Supplements** button of
 the file: it is the place's, billed on the days attended. See [Setting up a day
 care centre](configuration.md).
 
-![The file of a day care user: the Add a day of attendance button in the header, the CSJ marker and the category badge F next to the name](../../assets/screenshots/centre-de-jour/06-fiche-usager.png)
-<!-- screenshot to update: the file now carries the Attendance days smart button -->
+![The file of a day care user: the counter of the days attended, and the button that adds one](../../assets/screenshots/centre-de-jour/fiche-usager.webp)
 
 :::{note}
 Starting a stay needs the admission hour: it declares when the INAMI

@@ -37,7 +37,7 @@ the **stay** that links them to a room, from the admission to the departure.
 Open **Nursing Home → Residents → All Residents**. The residents are shown as
 cards; switch to the **list** view for a table.
 
-![Residents kanban: one card per resident with the reference, the stay type, the age and the room occupied](../assets/screenshots/residents/04-liste-residents.png)
+![The residents as cards: the filters on the left, one card per resident with what needs attention, and the switch between cards and list](../assets/screenshots/residents/liste-habitants.webp)
 
 Each card shows:
 

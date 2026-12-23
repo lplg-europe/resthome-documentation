@@ -118,7 +118,7 @@ to tell the pharmacy. See [Pillboxes and the pharmacy's sachets](piluliers.md).
 An order goes through four steps, shown at its top: **To Order** → **Sent** →
 **Seen by the Pharmacy** → **Arrived** (or **Withdrawn**).
 
-<!-- screenshot to add: pharmacy order form with its step bar, the basket banner and the lines -->
+![A pharmacy order: the button that sends it, its four steps, the banner saying when the basket leaves and whom to call, and one line per box with the reason it is ordered](../assets/screenshots/medicaments/pharmacie-commande.webp)
 
 ### 1. Check the basket
 

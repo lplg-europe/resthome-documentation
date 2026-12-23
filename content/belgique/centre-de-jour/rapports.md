@@ -40,7 +40,7 @@ CSJ category in force that day and the user's insurer.
 - The filters **Forfait due**, **Forfait not due** and **This year** narrow
   it; it groups by **Insurer (OA)**, **Category**, **User** or **Quarter**.
 
-<!-- screenshot to add: Day care statistics, the attendance days by month and CSJ category -->
+![The day care statistics: the days attended month by month, one colour per category, and the switch between the chart and the pivot table](../../assets/screenshots/centre-de-jour/statistiques.webp)
 
 ## Places occupancy
 
@@ -54,7 +54,7 @@ this year.
 - The pivot table can also show the **Forfait Days** of each period, from its
   measures.
 
-<!-- screenshot to add: Places occupancy, the weekly occupancy rate of the year -->
+![The occupancy of the places, week by week: the users who came over the places of the approval](../../assets/screenshots/centre-de-jour/occupation-places.webp)
 
 ## The billing dashboard
 

@@ -68,7 +68,7 @@ Everything is read at the **time of the control**. The staff list comes out
 for those who prepare the control: the head nurse, the medical manager, the
 management and the HR users.
 
-<!-- screenshot to add: the KAPPA control window with the date, the establishment and the day care centre box -->
+![The KAPPA control window: the date and hour of the control, the day care centre to include or not, and the Print button](../assets/screenshots/rapports/kappa-fenetre.webp)
 
 ## The movements
 
@@ -132,7 +132,7 @@ Change the **Period** in the search bar, keep only the **Days without
 presence**, or group by **Sector**, **Room**, **Room Type**, **Month** or
 **Establishment**. The list view shows the same figures day by day.
 
-<!-- screenshot to add: Occupancy Analysis pivot, sectors and rooms in rows, the four measures in columns -->
+![The occupancy analysis as a pivot table: a sector then its rooms in rows, the four measures in columns](../assets/screenshots/rapports/occupation-pivot.webp)
 
 ## Occupancy by approval
 
@@ -176,7 +176,7 @@ it concerns:
 Quality**. The institutional allowance has its own dashboard — see
 [Simulations and live tracking](forfait/suivi-simulations.md).
 
-<!-- screenshot to add: the Residents & Occupancy dashboard with the Katz × sector table -->
+![The Residents & Occupancy dashboard: the figures of the day, then the residents by Katz category and type of stay](../assets/screenshots/rapports/habitants-occupation.webp)
 
 ## Further reading
 

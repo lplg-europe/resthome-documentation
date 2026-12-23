@@ -111,7 +111,7 @@ Both remain editable, and both are required.
 **Tags** classify the reports as you wish; they are managed in **Nursing Home →
 Configuration → Property Inspections → Inspection Tags**.
 
-![Condition report: resident, representative, room, and the equipment lines rated OK or Not OK](../assets/screenshots/residents/edl-formulaire.png)
+![A condition report: the representative who signs, arrival or exit, and one line per piece of equipment with its condition and its photo](../assets/screenshots/residents/etat-des-lieux-fiche.webp)
 
 ## 2. Fill in the details
 
@@ -184,7 +184,7 @@ then mark it done again. Signatures drawn on the screen are erased: the report
 is signed again.
 :::
 
-![Condition reports grouped by status, from To do through to Cancelled](../assets/screenshots/residents/edl-kanban.png)
+![The condition reports grouped by status: those to do, those done and locked, each with the resident, the room and the Arrival or Exit badge](../assets/screenshots/residents/etat-des-lieux-tableau.webp)
 
 The search bar filters on **Arrival**, **Exit**, **To do**, **Planned**,
 **Done** and **My Inspections**, and groups by **Status**, **Inspection Type**,
@@ -225,7 +225,7 @@ representative, else of the resident, else of the house; French when none of
 them reads either. The e-mail that carries it follows the recipient's language.
 :::
 
-<!-- screenshot to add: the first page of the PDF report with the Arrival badge, the summary and the two signature boxes -->
+![The PDF of a condition report: arrival or departure and its reference, who, where and when, each item with its state, and the two signatures at the bottom](../assets/screenshots/residents/etat-des-lieux-pdf.webp)
 
 ## Interventions in the room
 

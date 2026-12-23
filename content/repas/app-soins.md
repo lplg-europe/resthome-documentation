@@ -74,6 +74,8 @@ Then three lists, in the order of the round: **To serve**, **Served**, **Absent*
 - the plate, only when it is not the menu's;
 - the state: served at what hour and how much, refused and why, later.
 
+![The Meals screen of the care app: the filters by place, the plates to serve, and a line with its texture and its diet](../assets/screenshots/repas/telephone-liste.webp)
+
 ### Recording a plate
 
 - **Swipe right** — **Served**.
@@ -104,7 +106,7 @@ The sheet says beforehand which care it closes (for example the **Intake
 monitoring** care of the period). If the resident refused, tap **Refused? give
 the reason** instead.
 
-<!-- screenshot to add: Meals screen of the care app with the three lists and a line with its texture and diet chips -->
+![A meal opened on the phone: how much was eaten, one tap, and the reason of a refusal](../assets/screenshots/repas/telephone-quantite.webp)
 
 ## The resident's meal sheet
 

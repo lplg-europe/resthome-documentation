@@ -50,8 +50,7 @@ with its eHealth certificate. See
 3. Open the line: the approval's own form carries the reference, the date and
    the opening days below.
 
-![The establishment of the day care centre: its INAMI number 75599901, and under the Sectors tab the CSJ line with its 15 places](../../assets/screenshots/centre-de-jour/15-etablissement-secteurs.png)
-<!-- screenshot to update: the Sectors tab now also shows the Enrolled and Day room columns on the CSJ line -->
+![The establishment of the day care centre, Sectors tab: the CSJ line with its places, its users and its day room](../../assets/screenshots/centre-de-jour/etablissement-secteurs.webp)
 
 Once the approval exists, **Day care centre → Configuration → Approval and
 opening days** opens it straight away.
@@ -67,8 +66,7 @@ centre opens: the days from **Monday** to **Sunday**, **Opens at** and
 **Closes at**. It starts from Monday to Friday, 8:00 to 18:00 — the legal
 floor.
 
-![The CSJ approval: the sector and its 15 places, then the opening days ticked from Monday to Friday and the hours, 08:00 to 18:00](../../assets/screenshots/centre-de-jour/01-agrement-csj.png)
-<!-- screenshot to update: the approval now shows the Day room field and the note under Occupied -->
+![The approval of the day care centre: its places, its day room, the days it opens and its hours](../../assets/screenshots/centre-de-jour/agrement.webp)
 
 - **Open Days / Week** counts the days ticked.
 - Under five days a week, or with a window narrower than 8:00–18:00, a banner
@@ -118,8 +116,7 @@ approval changes the capacity of the room.
   **Healthcare → Configuration → Rooms → Room Types**: tick it on any type of
   your own that is a day room.
 
-![The room type of the day room: a default capacity of 15, and the Day Place box ticked](../../assets/screenshots/centre-de-jour/02-type-place-de-jour.png)
-<!-- screenshot to update: the room type made by the approval is named Day care place, code CSJ -->
+![The room type of the day room: its capacity, the Day Place box, and the price of the day](../../assets/screenshots/centre-de-jour/type-place.webp)
 
 From then on:
 

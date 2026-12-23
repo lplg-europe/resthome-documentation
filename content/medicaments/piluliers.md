@@ -68,7 +68,7 @@ pharmacy*. A line is red when it has an issue or must be taken out, green once
 checked. Nurses and physicians do these gestures; a care assistant sees no
 pillbox button.
 
-<!-- screenshot to add: the Pillboxes list with the Prepared, Checked and Report an Issue buttons -->
+![The Pillboxes list: the buttons Prepared, Checked and Report an Issue for the ticked doses, who filled in each dose, who checked it, and the issue found](../assets/screenshots/medicaments/piluliers-liste.webp)
 
 :::{admonition} On the phone too
 :class: tip

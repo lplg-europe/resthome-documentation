@@ -69,9 +69,7 @@ where relevant, an **ALERT**, **Warning**, **Served**, **Refused**, **Later** or
 **Amount to note** badge. The bar on top of each column shows how many are
 served, refused, later or still to serve.
 
-![Distribution board: three columns Absent, Dining room and In room, with one card per resident showing the room, the sector and the diet badge](../assets/screenshots/repas/03-distribution.png)
-
-<!-- screenshot to update: distribution cards now show Refused, Later and Amount to note badges -->
+![The distribution round: the columns Absent, Dining room and In room with their progress bar, and one card per resident with the diet and the badges Served, Refused, Later and Amount to note](../assets/screenshots/repas/distribution-cartes.webp)
 
 **Meals → Operations → Meal Services** shows the same places as a list, coloured
 by state (red for a critical alert, orange for a warning, green when served,
@@ -183,7 +181,7 @@ The boxes already reflect what is recorded: the place of the meal is filled in,
 one. Staff tick the rest during the round, the supervisor signs, then the round
 is recorded in WideCare.
 
-<!-- screenshot to add: printed distribution sheet for a sector with the check boxes and the signature line -->
+![The printed distribution sheet of a sector: the meal and the day, one line per resident with the boxes to tick, and the supervisor’s signature line](../assets/screenshots/repas/distribution-feuille.webp)
 
 ## Key points to remember
 

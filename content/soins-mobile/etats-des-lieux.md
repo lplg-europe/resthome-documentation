@@ -39,7 +39,7 @@ has it signed on the spot.
 The **États des lieux** tile appears in **Apps** for the accounts that may draw
 up a condition report.
 
-<!-- screenshot to add: the États des lieux screen on the phone, with the All reports / Entry reports / Exit reports buttons and the To do and Upcoming groups -->
+![The condition reports on the phone: the buttons that separate entries from exits, then the reports to do and those to come](../assets/screenshots/soins-mobile/etats-des-lieux-liste.webp)
 
 ## The reports to make
 
@@ -79,7 +79,7 @@ An item the list does not name is added under **Another item to inspect**:
 write its name and tap **Add the item**. Then write the **General observations**
 about the room as a whole.
 
-<!-- screenshot to add: a condition report on the tablet, an item with the Compliant and Not compliant buttons, a word and a photo -->
+![A condition report being filled in: how many items are marked, Compliant or Not compliant for each, a word about what you see, and the photo](../assets/screenshots/soins-mobile/etats-des-lieux-remplir.webp)
 
 ## Signing and completing
 

@@ -51,7 +51,7 @@ generation then brings it onto the invoice. See
 
 The request shows **Billed on**: the line it was billed on.
 
-<!-- screenshot to add: a service request marked done, with the service billed and the line it was billed on -->
+![A request marked done: who asked, the service billed, and the line it was billed on](../assets/screenshots/residences-services/demande-faite.webp)
 
 ## Cancelling a request
 

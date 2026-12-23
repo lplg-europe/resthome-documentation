@@ -100,7 +100,7 @@ asks for during the period. When no critical period of a time range applies to
 the dates, WideCare says so. See [Time ranges and critical
 periods](plages-horaires.md).
 
-<!-- screenshot to add: Critical period coverage list with coloured lines by day, period and role -->
+![The coverage of the critical periods: planned and needed hours, the gap, and a status that is red when people are missing, green when covered, orange beyond the need](../assets/screenshots/planning/couverture-liste.webp)
 
 ## Planned versus attended
 
@@ -145,7 +145,7 @@ filter on **Not clocked in** or **Still clocked in**, or group by **Staff
 member** or **Alert**. On an alert, the **Shift** and **Attendance** buttons
 open them. Click **Handled** once it is dealt with, or **Reopen**.
 
-<!-- screenshot to add: Planning → Reporting → Late alerts list with the To handle filter, the Not clocked in and Still clocked in badges and the Handled button -->
+![The late alerts: the kind of alert, not clocked in or still clocked in, the hours of the shift, and the Handled button at the end of the line](../assets/screenshots/planning/alertes-retard-liste.webp)
 
 ## Learn more
 

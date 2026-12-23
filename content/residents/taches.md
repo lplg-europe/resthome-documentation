@@ -134,7 +134,7 @@ adds:
 The **kanban** view groups the tasks by category. On a room or a resident
 record, the **Tasks** smart button shows how many are open and lists them.
 
-<!-- screenshot to add: the Tasks list opened on To do, with a Late task, the Team and Assigned to columns and the Start / Done buttons -->
+![The Tasks list: the due date, coloured when it has passed, the team, the person assigned, and the buttons Start and Done](../assets/screenshots/residents/taches-liste.webp)
 
 ## Tasks and the housekeeping board
 

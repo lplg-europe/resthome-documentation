@@ -67,7 +67,7 @@ that day (hospital stay, holiday). For a day care centre, they are the
 residents expected that day.
 :::
 
-<!-- screenshot to add: a time range form with the Plan button, the Responsible, Department, Sectors and Valid fields, and the Staff needed per hour grid by role and hour -->
+![A time range: the Plan button, the dates it is valid, then one line per role with its days and the people needed hour by hour](../assets/screenshots/planning/plages-horaires-fiche.webp)
 
 ## Critical periods
 
@@ -130,7 +130,7 @@ A draft shift you change by hand (person, hours or role) is yours:
 **Replace its drafts** no longer deletes it.
 :::
 
-<!-- screenshot to add: the Plan from a time range window with the time range, Replace its drafts, From and To -->
+![The Plan from a time range window: the time range, the box that replaces its drafts, the days to fill, and the Plan button](../assets/screenshots/planning/plages-horaires-planifier.webp)
 
 ## Learn more
 

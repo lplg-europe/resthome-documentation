@@ -74,7 +74,7 @@ On the chart:
 The chart also offers the **calendar**, **list**, **kanban**, **pivot** and
 **graph** views of the same shifts.
 
-<!-- screenshot to add: schedule chart over a week with the counters banner, critical period squares on the role rows, hatched drafts and a red shift to check -->
+![The schedule chart before it is sent: the number of shifts to check, a red square on a critical period, an open shift with a dashed outline, and a red shift during a leave](../assets/screenshots/planning/construire-semaine.webp)
 
 :::{note}
 On databases with the Enterprise edition of Odoo, the schedule opens on Odoo's
@@ -244,7 +244,7 @@ for** to read the email as they will receive it, then click **Send**.
 
 A confirmed shift not sent yet shows a blue notice on its form.
 
-<!-- screenshot to add: Send the schedule window with the recipients list and the email preview -->
+![The Send the schedule window: the recipients whose shifts changed, the preview of the email for the person chosen, and the Send button](../assets/screenshots/planning/construire-envoyer.webp)
 
 ## 6. Send the open shifts
 

@@ -206,7 +206,7 @@ and records it itself:
 | **Agreement** | The request goes to **Accepted** from its **Admission date decided here**, at the requested category. A banner and a to-do ask you to **Transcribe the OA letter**: type in the agreement number, the period, the category and CT1/CT2 from its PDF, or from its letter when it sent none. |
 | **End of stay** | The insurer answers an end of stay too. The request stays **Transmitted** and shows *The OA agreed with this end of stay*, or *The OA refused this end of stay* with a to-do: read the reason on the PDF and correct the end of stay. Billing is not touched. |
 
-<!-- screenshot to add: an admission request accepted electronically, with the banner "The OA agreed electronically — its letter is still to be transcribed" and the Transcribe the OA letter button -->
+![An admission request accepted electronically: the banner that says the letter is still to be transcribed, and the button that does it](../../assets/screenshots/ehealth/accord-a-transcrire.webp)
 
 An electronic decision replaces a tacit agreement, as the letter does. If the
 request already holds another decision, the electronic one is attached to it

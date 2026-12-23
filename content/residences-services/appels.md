@@ -73,7 +73,7 @@ In **Serviced Living → Emergency calls**, click **New**:
 4. Click **Close**. The call becomes **Closed**; **Reopen** puts it back to
    **Open**.
 
-<!-- screenshot to add: a call form with its nature, the person on duty, the answer time, the delay and the follow-up -->
+![An emergency call: its nature, who was on duty, when it was answered, the delay, and what was done](../assets/screenshots/residences-services/appel-fiche.webp)
 
 :::{admonition} When the regime keeps a register
 :class: warning

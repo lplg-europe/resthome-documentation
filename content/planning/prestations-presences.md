@@ -61,7 +61,7 @@ From then on:
   extra hour **regenerates the work entries of its day**, unless that day holds
   a validated work entry.
 
-<!-- screenshot to add: Payroll tab of an employee with Work Entries From set to Attendances and the Overtime Work Entry Type -->
+![The Payroll/Planning tab of an employee: Work Entries From set to Attendances, and the work entry type of the extra hours](../assets/screenshots/planning/prestations-presences.webp)
 
 ## Count an employee from their shifts
 
@@ -91,7 +91,7 @@ From then on:
   **regenerates the work entries of the days it touches**, within the period
   already generated.
 
-<!-- screenshot to add: Payroll/Planning tab of an employee with Work Entries From set to Planning shifts beside the contract -->
+![The same tab with Work Entries From set to Planning shifts: the hours come from the confirmed shifts](../assets/screenshots/planning/prestations-planning.webp)
 
 ## Read the work entries
 

@@ -110,7 +110,7 @@ Each situation records its own **Observer** and **Observed on** date. The
 the alternatives written. **Add a situation** adds one of the resident's own,
 beside those of the grid.
 
-<!-- screenshot to add: the situation dialog with the three levels and their meaning, the notes, the alternative and the Save and next button -->
+![A situation observed: the three levels and what each one means, what the observer saw, the alternative, and Save and next](../assets/screenshots/qualite/situation-observee.webp)
 
 ## 3. Turn the alternatives into care
 

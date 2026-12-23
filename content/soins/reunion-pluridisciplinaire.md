@@ -52,7 +52,7 @@ Meeting filters: **Upcoming**, **In Progress**, **Done**, **My Meetings**.
 
 A blue note at the top of the meeting always says the next step.
 
-<!-- screenshot to add: a meeting in progress with its resident cards and their badges -->
+![A meeting in progress: the Close the meeting button, the count of residents already reviewed, and one card per resident with what is waiting for them](../assets/screenshots/soins/reunion-pluridisciplinaire-fiche.webp)
 
 ## 1. Prepare the agenda
 

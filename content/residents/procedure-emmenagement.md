@@ -92,9 +92,7 @@ each step with **Done** — or **Done with a comment** — and use **Cancel task
 for a step that does not apply to this move.
 :::
 
-![Move-in steps of a new stay, all due on the first day of the stay](../assets/screenshots/residents/emmenagement-activites.png)
-
-<!-- screenshot to update: the image shows the former chatter activities; replace it with the Tasks list filtered on Move-in for one resident, with the five steps and their teams -->
+![The five move-in tasks of a resident: each step with its team and its status, and the Done button at the end of the line](../assets/screenshots/residents/emmenagement-taches.webp)
 
 ## Room preparation
 
@@ -123,7 +121,7 @@ In **Nursing Home → Configuration → General → Settings**, block
 Both fields are **optional**. Left empty, the task goes to the team, whose
 members see it and take it; the procedure runs either way.
 
-<!-- screenshot to add: the Accommodation block of the settings with the Named on room tasks and Named on move-in tasks fields -->
+![The Accommodation block of the settings: the person named on the move-in tasks and the person named on the room tasks](../assets/screenshots/residents/emmenagement-reglages.webp)
 
 ## Key takeaways
 

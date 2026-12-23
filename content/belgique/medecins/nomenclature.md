@@ -39,7 +39,7 @@ the billed acts and the eAttest.
 
 The filter **Without Fee** lists the codes still waiting for their amounts.
 
-<!-- screenshot to add: the INAMI nomenclature filtered on the general practitioner -->
+![The INAMI nomenclature of the general practitioner: the code, the fee, and the patient’s share, ordinary or preferential](../../assets/screenshots/medecins/nomenclature.webp)
 
 ## Import the NomenSoft files
 

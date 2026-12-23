@@ -66,9 +66,10 @@ NISS. See [Admitting a resident in Belgium](../belgique/admission.md).
 
 ## 2. Fill in the wizard
 
-![Admission wizard with the stay type, room and start date fields](../assets/screenshots/residents/03-assistant-admission.webp)
+![The Admission window: the stay type taken from the request, the room, the start of the stay, and the Admit button](../assets/screenshots/admissions/assistant-admission.webp)
 
-- **Stay Type** — carried over from the request, read-only.
+- **Stay Type** — carried over from the request. If the family takes another type after all, change it here: the
+  stay and the request follow.
 - **Room** — required. The list offers, for the establishment of the request:
   - the rooms free today, a shared room saying how many beds are left;
   - the rooms that **free up** on a known date — choosing one moves the start
@@ -78,6 +79,7 @@ NISS. See [Admitting a resident in Belgium](../belgique/admission.md).
 
   A stay that comes by day is offered the day places only; when the house has a
   single day place, it is proposed on its own.
+- **Bed** — in a room of several beds: the first free one is proposed.
 - **Stay start date** — today by default.
 - **Notes** — what was agreed with the family; copied into the stay's
   admission reason.

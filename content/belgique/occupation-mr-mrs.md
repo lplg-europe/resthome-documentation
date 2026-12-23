@@ -34,7 +34,7 @@ who could move up to MRS?
 Open **Billing → Facturation → Periods → Occupancy MR / CS / MRS**. The board shows
 **today**; pick another date in the date field, and **Today** brings you back.
 
-<!-- screenshot to add: the occupancy board with the MR, CS and MRS columns, the Katz rows and the quarter figures -->
+![The occupancy board: the day, the residents who can move up to MRS, the Katz categories by sector, and the rate of the quarter](../assets/screenshots/occupation/tableau.webp)
 
 ## The grid
 

@@ -342,7 +342,7 @@ Source : https://widecare.eu/documentation/2026/residents/
 
 Tout sur la vie d’un habitant dans l’établissement, de l’admission à la fiche quotidienne : **séjour**, **évaluations**, **chambre**, **emménagement** et **état des lieux**. L’habitant est la fiche centrale sur laquelle s’appuient toutes les autres applications — soins, repas et facturation.
 
-![Kanban des habitants : une carte par habitant avec la référence, le type de séjour, l'âge et la chambre occupée](https://widecare.eu/documentation/2026/_images/04-liste-residents.png)
+![Les habitants en cartes : les filtres à gauche, une carte par habitant avec ce qui demande attention, et le bouton qui passe des cartes à la liste](https://widecare.eu/documentation/2026/_images/liste-habitants.fr.webp)
 
 ## Principes clés
 
@@ -384,7 +384,7 @@ Cette page décrit l’habitant dans WideCare : la **liste**, la **fiche**, et l
 
 Ouvrez **Maison de repos → Habitants → Tous les habitants**. Les habitants s’affichent en cartes ; passez en vue **liste** pour un tableau.
 
-![Kanban des habitants : une carte par habitant avec la référence, le type de séjour, l'âge et la chambre occupée](https://widecare.eu/documentation/2026/_images/04-liste-residents.png)
+![Les habitants en cartes : les filtres à gauche, une carte par habitant avec ce qui demande attention, et le bouton qui passe des cartes à la liste](https://widecare.eu/documentation/2026/_images/liste-habitants.fr.webp)
 
 Chaque carte montre :
 
@@ -552,7 +552,7 @@ Au-delà de l’évaluation de la dépendance, qui suit l’échelle de chaque p
 - sur la **fiche de l’habitant**, l’onglet **Évaluation** : l’historique de chaque échelle et la saisie directe — affiché pour les rôles de soins ;
 - dans **Soins → Évaluations → Échelles**, une liste par échelle pour toute la maison.
 
-![Onglet Évaluation de la fiche habitant, avec l'historique de chaque échelle](https://widecare.eu/documentation/2026/_images/outils-evaluation.png)
+![L’onglet Évaluation d’un habitant : une liste par échelle, le niveau de risque calculé d’après le score, une ligne par date, et Ajouter une ligne pour une nouvelle évaluation](https://widecare.eu/documentation/2026/_images/evaluation-onglet.fr.webp)
 
 ## Les échelles disponibles
 
@@ -617,7 +617,7 @@ Cotez **6 sous-échelles** : perception sensorielle (1–4), humidité (1–4), 
 | 10–12 | Risque élevé |
 | 9 ou moins | Risque très élevé |
 
-![Liste des évaluations Braden : le score total et le niveau de risque en pastille colorée, de Pas de risque à Risque très élevé](https://widecare.eu/documentation/2026/_images/03-braden.png)
+![Les évaluations Braden de la maison : le score total, le niveau de risque en badge de couleur, de Pas de risque à Risque très élevé, et l’état de chaque évaluation](https://widecare.eu/documentation/2026/_images/braden-liste.fr.webp)
 
 ## MNA — état nutritionnel
 
@@ -789,7 +789,7 @@ Chaque carte de chambre indique :
 - le ou les **habitants présents**, le cas échéant ;
 - le **tarif journalier** de l’hébergement.
 
-![Tableau des chambres groupé par occupation, chaque carte indiquant le type de chambre, son occupant et le prix journalier](https://widecare.eu/documentation/2026/_images/chambres-kanban.png)
+![Les chambres groupées par statut : le nombre d’habitants sur la capacité de chaque chambre, qui l’occupe, et son tarif journalier](https://widecare.eu/documentation/2026/_images/chambres-tableau.fr.webp)
 
 Le badge occupation / capacité
 
@@ -876,6 +876,8 @@ Vous pouvez ouvrir un séjour directement depuis une chambre libre, sans passer 
 
 WideCare crée le **séjour** sur cette chambre, déjà **Actif**, et vous ramène sur la fiche de la chambre.
 
+![La fenêtre Affecter un habitant : l’habitant, la date d’admission, le tarif journalier de la chambre, à qui facturer, et le bouton Affecter un habitant](https://widecare.eu/documentation/2026/_images/chambres-affecter.fr.webp)
+
 ### Cas de l’habitant déjà logé
 
 Si l’habitant choisi **occupe déjà une chambre** du même secteur, la fenêtre montre sa chambre actuelle et demande la **Date du changement**, et le bouton devient **Changer de chambre**. C’est un changement de chambre, comme depuis le séjour : le prix suit la chambre, et une date à venir est seulement planifiée — voir [Changement de chambre et transfert](https://widecare.eu/documentation/2026/residents/changement-chambre/).
@@ -945,6 +947,8 @@ Un habitant peut **changer de chambre** ou passer dans **un autre secteur** pour
 6. Cliquez sur **Changer de chambre**.
 
 Une notification dit ensuite ce qui a été fait : **Chambre changée — tarif journalier inchangé**, ou **Chambre changée — le tarif journalier a changé** avec l’ancien et le nouveau tarif.
+
+![La fenêtre Changer de chambre : la nouvelle chambre, la date du changement, l’ancien et le nouveau tarif journalier, et l’avis qui dit ce que deviennent les factures](https://widecare.eu/documentation/2026/_images/changement-chambre-fenetre.fr.webp)
 
 ### Ce que le changement fait au séjour
 
@@ -1057,7 +1061,7 @@ Une chambre **occupée** peut être *à nettoyer*, et une chambre **libre** n’
 | **En cours** | Nettoyage ou préparation en cours. |
 | **Prête** | La chambre peut accueillir un habitant. |
 
-![Tableau d'entretien : une colonne par étape, chaque carte de chambre indiquant son occupant et un bouton Marquer prête](https://widecare.eu/documentation/2026/_images/chambres-entretien.png)
+![Le tableau d’entretien : une colonne par étape, l’habitant encore présent dans une chambre à nettoyer, et le bouton Marquer prête sur chaque carte](https://widecare.eu/documentation/2026/_images/entretien-tableau.fr.webp)
 
 Chaque carte montre le numéro de la chambre, son badge d’occupation (les mêmes couleurs que le [tableau des chambres](https://widecare.eu/documentation/2026/residents/chambres/)), son type et ses occupants.
 
@@ -1094,6 +1098,8 @@ Là où l’application de terrain WideCare est installée, l’écran du servic
 - **Annuler** reprend une touche faite par erreur.
 
 Une touche demande une connexion : c’est l’étape de la chambre à ce moment qui compte. Une chambre traitée au bureau indique **Géré au bureau**. Voir [Soins sur mobile](https://widecare.eu/documentation/2026/soins-mobile/).
+
+![La même liste au téléphone : la chambre en cours avec qui l’a commencée, la chambre à préparer pour une arrivée, la chambre à nettoyer après un départ](https://widecare.eu/documentation/2026/_images/entretien-telephone.fr.webp)
 
 ## Points clés à retenir
 
@@ -1199,6 +1205,8 @@ La liste s’ouvre sur les tâches **À faire** (à faire ou en cours). La barre
 
 La vue **kanban** regroupe les tâches par catégorie. Sur la fiche d’une chambre ou d’un habitant, le bouton intelligent **Tâches** montre combien sont ouvertes et les liste.
 
+![La liste des tâches : l’échéance, colorée quand elle est dépassée, l’équipe, la personne assignée, et les boutons Commencer et Fait](https://widecare.eu/documentation/2026/_images/taches-liste.fr.webp)
+
 ## Les tâches et le tableau d’entretien
 
 Les tâches d’entretien et le [tableau d’entretien](https://widecare.eu/documentation/2026/residents/entretien-chambres/) avancent ensemble :
@@ -1275,7 +1283,7 @@ Clôturer ce qui s’applique, annuler le reste
 
 La liste est **la même** pour une première admission et pour un changement de chambre. Clôturez chaque étape avec **Fait** — ou **Fait avec commentaire** — et utilisez **Annuler la tâche** pour une étape qui ne s’applique pas à ce déménagement.
 
-![Les étapes d'emménagement d'un nouveau séjour, toutes à échéance du premier jour du séjour](https://widecare.eu/documentation/2026/_images/emmenagement-activites.png)
+![Les cinq tâches d’emménagement d’un habitant : chaque étape avec son équipe et son statut, et le bouton Fait en fin de ligne](https://widecare.eu/documentation/2026/_images/emmenagement-taches.fr.webp)
 
 ## Préparation de la chambre
 
@@ -1294,6 +1302,8 @@ Chaque tâche appartient à son **équipe** ; vous pouvez aussi y faire nommer u
 2. **Nommé sur les tâches des chambres** — la personne nommée sur les tâches de préparation et de nettoyage des chambres.
 
 Les deux champs sont **facultatifs**. Laissée vide, la tâche va à l’équipe, dont les membres la voient et la prennent ; la procédure fonctionne dans les deux cas.
+
+![Le bloc Hébergement des réglages : la personne nommée sur les tâches d’emménagement et celle nommée sur les tâches de chambre](https://widecare.eu/documentation/2026/_images/emmenagement-reglages.fr.webp)
 
 ## Points clés à retenir
 
@@ -1372,7 +1382,7 @@ Les deux restent modifiables, et les deux sont obligatoires.
 
 Les **Étiquettes** classent les états des lieux comme vous le souhaitez ; elles se gèrent dans **Maison de repos → Configuration → États des lieux → Étiquettes d’état des lieux**.
 
-![État des lieux : habitant, représentant, chambre, et les lignes d'équipement notées Conforme ou Non conforme](https://widecare.eu/documentation/2026/_images/edl-formulaire.png)
+![Un état des lieux : le représentant qui signe, l’entrée ou la sortie, et une ligne par équipement avec son état et sa photo](https://widecare.eu/documentation/2026/_images/etat-des-lieux-fiche.fr.webp)
 
 ## 2. Remplir le détail
 
@@ -1426,7 +1436,7 @@ Un état des lieux terminé est verrouillé
 
 Une fois **Terminé**, l’état des lieux est un document définitif : son habitant, sa chambre, sa date, ses lignes et ses observations ne sont plus modifiables, et il ne peut pas être supprimé. Pour le corriger, cliquez sur **Réinitialiser à À faire** — la réouverture reste dans son historique —, puis marquez-le à nouveau terminé. Les signatures tracées à l’écran sont effacées : l’état des lieux se signe à nouveau.
 
-![États des lieux groupés par statut, de À faire jusqu'à Annulé](https://widecare.eu/documentation/2026/_images/edl-kanban.png)
+![Les états des lieux groupés par statut : ceux à faire, ceux terminés et verrouillés, chacun avec l’habitant, la chambre et le badge Entrée ou Sortie](https://widecare.eu/documentation/2026/_images/etat-des-lieux-tableau.fr.webp)
 
 La barre de recherche filtre sur **Entrée**, **Sortie**, **À faire**, **Planifié**, **Terminé** et **Mes états des lieux**, et regroupe par **État**, **Type d’état des lieux**, **Habitant**, **Chambre** ou **Responsable**.
 
@@ -1452,6 +1462,8 @@ Sur un état des lieux terminé, **Envoyer par e-mail** écrit au contact choisi
 Remarque
 
 Le rapport PDF est rédigé en français ou en néerlandais : dans la langue du représentant, sinon de l’habitant, sinon de la maison ; en français quand aucune de ces langues n’est l’une des deux. L’e-mail qui le transporte suit la langue de son destinataire.
+
+![Le PDF d’un état des lieux : entrée ou sortie et sa référence, qui, où et quand, chaque élément avec son état, et les deux signatures en bas](https://widecare.eu/documentation/2026/_images/etat-des-lieux-pdf.fr.webp)
 
 ## Interventions dans la chambre
 
@@ -1486,7 +1498,7 @@ Beaucoup d’habitants arrivent avec leurs propres **meubles et objets** : un fa
 2. Allez dans l’onglet **Conventions**.
 3. Descendez jusqu’à la section **Mobilier habitant**, sous les séjours.
 
-![Onglet Conventions de la fiche habitant, listant le mobilier personnel apporté](https://widecare.eu/documentation/2026/_images/mobilier-convention.png)
+![L’onglet Conventions de la fiche de l’habitant : sous les séjours, la section Mobilier habitant avec une ligne par objet, son commentaire et sa date](https://widecare.eu/documentation/2026/_images/mobilier-convention.fr.webp)
 
 La section est masquée pour une personne qui **vit à domicile** et ne vient qu’en journée, sauf si une ligne a déjà été enregistrée pour elle.
 
@@ -1517,6 +1529,8 @@ L’objet quitte l’inventaire affiché sur la fiche.
 Archiver plutôt que supprimer
 
 Supprimer une ligne l’efface définitivement. Décocher **Actif** retire l’objet de l’inventaire actuel tout en gardant la trace de ce que l’habitant avait apporté.
+
+![La section Mobilier habitant avec sa colonne Actif affichée : l’objet repris par la famille est décoché et sa ligne reste](https://widecare.eu/documentation/2026/_images/mobilier-actif.fr.webp)
 
 ## L’inventaire suit l’habitant
 
@@ -1574,6 +1588,8 @@ Dans **Maison de repos → Appels d’urgence → Appels**, cliquez sur **Nouvea
 - **De garde** — proposé d’après le tableau de garde.
 
 L’appel reçoit sa référence et reste **Ouvert**. Un appel noté après coup prend ses heures réelles : tapez-les dans **Appelé à**, **Répondu à** et **Sur place à**, et les délais suivent.
+
+![Un appel d’urgence : l’habitant, la chambre et la nature, la personne de garde et les heures de la réponse, les délais calculés d’après elles, et le suivi](https://widecare.eu/documentation/2026/_images/appels-urgence-fiche.fr.webp)
 
 ### L’alerte à la personne de garde
 
@@ -2062,9 +2078,9 @@ Le type de séjour est nécessaire pour produire l’Annexe 7, le contrôle d’
 
 ## 2. Remplir l’assistant
 
-![L'assistant d'admission avec les champs type de séjour, chambre et date de début](https://widecare.eu/documentation/2026/_images/03-assistant-admission.webp)
+![La fenêtre Admission : le type de séjour repris de la demande, la chambre, le début du séjour, et le bouton Admettre](https://widecare.eu/documentation/2026/_images/assistant-admission.fr.webp)
 
-- **Type de séjour** — repris de la demande, en lecture seule.
+- **Type de séjour** — repris de la demande. Si la famille prend finalement un autre type, changez-le ici : le séjour et la demande suivent.
 - **Chambre** — obligatoire. La liste propose, pour l’établissement de la demande :
 
   - les chambres libres aujourd’hui, une chambre partagée indiquant combien de lits il reste ;
@@ -2072,6 +2088,7 @@ Le type de séjour est nécessaire pour produire l’Annexe 7, le contrôle d’
   - les **chambres de liste d’attente**, pour enregistrer l’admission avant qu’un lit soit libre (voir [La liste d’attente](https://widecare.eu/documentation/2026/admissions/liste-attente/)).
 
   Un séjour qui vient de jour ne se voit proposer que les places de jour ; quand la maison n’a qu’une seule place de jour, elle est proposée d’office.
+- **Lit** — dans une chambre à plusieurs lits : le premier lit libre est proposé.
 - **Date de début de séjour** — aujourd’hui par défaut.
 - **Notes** — ce qui a été convenu avec la famille ; recopiées dans le motif d’admission du séjour.
 - **Adresse de facturation** — avec la facturation installée : qui reçoit les factures d’hébergement. Elle est obligatoire, et proposée d’office : le contact de facturation de l’habitant, sinon la personne de contact, sinon l’habitant. Elle n’est pas demandée quand le type de facture partage la note entre des débiteurs.
@@ -2228,6 +2245,8 @@ Un lit **MRS** n’est financé en MRS que tant qu’il est occupé, et la maiso
 
 Ouvrez **Facturation → Facturation → Périodes → Occupation MR / CS / MRS**. Le tableau affiche **aujourd’hui** ; choisissez une autre date dans le champ de date, et **Aujourd’hui** vous ramène.
 
+![Le tableau d’occupation : le jour, les habitants qui peuvent passer en MRS, les catégories de Katz par secteur, et le taux du trimestre](https://widecare.eu/documentation/2026/_images/tableau.fr.webp)
+
 ## La grille
 
 Une colonne par secteur — **MR**, **CS** (court séjour, un lit MR avec son propre agrément et ses propres codes) et **MRS** — et un **Total**. Une ligne par catégorie Katz que le secteur peut accueillir : la MRS commence à B.
@@ -2356,7 +2375,7 @@ Un centre de jour a **son propre numéro INAMI** — il commence par 755 à 758 
 2. Sous son onglet **Secteurs**, ajoutez une ligne avec **CSJ** comme secteur et le nombre de places qu’elle couvre sous **Lits / places** (1). La ligne montre aussi les usagers **Inscrits** et la **Salle de jour** de l’agrément.
 3. Ouvrez la ligne : le formulaire de l’agrément porte la référence, la date et, plus bas, les jours d’ouverture.
 
-![L'établissement du centre de jour : son numéro INAMI 75599901, et sous l'onglet Secteurs la ligne CSJ avec ses 15 places](https://widecare.eu/documentation/2026/_images/15-etablissement-secteurs.png)
+![L’établissement du centre de jour, onglet Secteurs : la ligne CSJ avec ses places, ses inscrits et sa salle de jour](https://widecare.eu/documentation/2026/_images/etablissement-secteurs.fr.webp)
 
 Une fois l’agrément créé, **Centre de soins de jour → Configuration → Agrément et jours d’ouverture** l’ouvre directement.
 
@@ -2366,7 +2385,7 @@ Une maison qui exploite aussi une maison de repos garde ses agréments MR et MRS
 
 Sur l’agrément CSJ, la section **Jours et heures d’ouverture** (2) dit quand le centre ouvre : les jours de **Lundi** à **Dimanche**, **Ouvre à** et **Ferme à**. Elle part du lundi au vendredi, de 8 h à 18 h — le minimum légal.
 
-![L'agrément CSJ : le secteur et ses 15 places, puis les jours d'ouverture cochés du lundi au vendredi et les heures, de 08:00 à 18:00](https://widecare.eu/documentation/2026/_images/01-agrement-csj.png)
+![L’agrément du centre de jour : ses places, sa salle de jour, ses jours d’ouverture et ses heures](https://widecare.eu/documentation/2026/_images/agrement.fr.webp)
 
 - **Jours d’ouverture / semaine** compte les jours cochés.
 - En dessous de cinq jours par semaine, ou avec une plage plus étroite que 8 h–18 h, une bannière dit que le centre est **Sous la norme**. C’est signalé, jamais bloqué : ce que le centre ouvre, c’est à lui de le déclarer.
@@ -2393,7 +2412,7 @@ Un usager du centre de jour occupe une **place de jour**, jamais un lit agréé.
 - Une salle du type place de jour que la maison avait déjà est reprise plutôt que dédoublée.
 - Le type de chambre a **Place de jour** coché (3), sous **Santé → Configuration → Chambres → Types de chambres** : cochez-le sur tout type à vous qui est une salle de jour.
 
-![Le type de chambre de la salle de jour : une capacité par défaut de 15, et la case Place de jour cochée](https://widecare.eu/documentation/2026/_images/02-type-place-de-jour.png)
+![Le type de chambre de la salle de jour : sa capacité, la case Place de jour, et le prix de la journée](https://widecare.eu/documentation/2026/_images/type-place.fr.webp)
 
 Dès lors :
 
@@ -2507,7 +2526,7 @@ Cliquez sur **Démarrer le séjour** le premier jour de l’usager. WideCare alo
 
 Le prix de journée ne demande aucun supplément récurrent sous le bouton **Suppléments** du dossier : c’est celui de la place, facturé sur les jours de présence. Voir [Configurer un centre de jour](https://widecare.eu/documentation/2026/belgique/centre-de-jour/configuration/).
 
-![La fiche d'un usager du centre de jour : le bouton Ajouter un jour de présence dans l'en-tête, la mention CSJ et le badge de catégorie F à côté du nom](https://widecare.eu/documentation/2026/_images/06-fiche-usager.png)
+![La fiche d’un usager du centre de jour : le compteur de ses jours de présence, et le bouton pour en ajouter un](https://widecare.eu/documentation/2026/_images/fiche-usager.fr.webp)
 
 Remarque
 
@@ -2589,6 +2608,8 @@ Le démarrage du séjour prépare la demande d’admission. Envoyez-la **dans le
 2. Cliquez sur **Générer Annexe 14 préremplie** : le formulaire officiel est rempli avec le centre et son agrément, la mutuelle, l’usager, le jour et l’heure de son arrivée, la catégorie demandée, et première demande ou prolongation.
 3. Cliquez sur **Signer l’Annexe 14** pour la signer dans l’application — ou imprimez-la, faites-la signer sur papier et chargez la version signée sous **Annexe 2**.
 4. Envoyez la demande.
+
+![La demande d’accord d’un usager du centre de jour : le bouton qui remplit l’Annexe 14, la note qui dit ce qu’il reste à faire, et le type de demande](https://widecare.eu/documentation/2026/_images/demande-annexe14.fr.webp)
 
 Avant son départ, la demande est contrôlée : une catégorie D sans son bilan diagnostique, un évaluateur qui n’est ni infirmier ni médecin, ou une échelle sans catégorie de centre de jour arrêtent chacun l’envoi et disent quoi corriger.
 
@@ -2688,6 +2709,8 @@ L’app WideCare porte le même écran : une carte **Présences** sur l’écran
 - Une touche demande le réseau : l’heure d’une arrivée est celle de l’horloge du registre au moment de la touche. Sans connexion, l’app le dit — touchez à nouveau une fois le réseau revenu.
 - Un jour déjà complet se corrige au bureau.
 
+![Les présences du jour au téléphone : les usagers à pointer, ceux qui sont là et ceux qui sont rentrés](https://widecare.eu/documentation/2026/_images/presences-telephone.fr.webp)
+
 ## Le registre
 
 **Centre de soins de jour → Registre → Registre de présence CSJ** liste les jours inscrits, sur le mois en cours : une ligne par usager et par jour, avec l’arrivée, le départ, les heures et si le forfait est dû. Le bouton intelligent **Présences** d’un séjour, et **Journées de présence** sur la fiche d’un usager, ouvrent la même liste pour une personne.
@@ -2706,6 +2729,8 @@ Le sélecteur de date d’une ligne ne propose que les jours de la prise en char
 
 Passez le registre en vue **calendrier** pour lire le mois : une couleur par usager, avec une case par personne pour filtrer. Un clic sur un jour inscrit montre l’arrivée, le départ, si le forfait est dû et le transport ; un clic sur un jour vide ouvre le formulaire complet.
 
+![Le registre en mois : une ligne par usager sur chaque jour enregistré, une couleur par personne, et le panneau pour choisir qui voir](https://widecare.eu/documentation/2026/_images/registre-calendrier.fr.webp)
+
 ## Cocher les présents d’un jour
 
 Pour compléter ou corriger une journée entière, cliquez sur **Cocher les présents d’un jour** en haut du registre. La fenêtre **Présents du (date)** liste chaque usager du centre de jour dont le séjour court ce jour-là ; les jours déjà inscrits arrivent marqués **Présent**, avec leurs heures.
@@ -2715,7 +2740,7 @@ Pour compléter ou corriger une journée entière, cliquez sur **Cocher les pré
 3. Encodez leurs heures d’arrivée et de départ : sans elles, la journée ne donne pas droit au forfait. La colonne **Forfait** dit, avant d’enregistrer, pourquoi une journée n’y donnerait pas droit.
 4. Cliquez sur **Enregistrer**.
 
-![Le registre du jour : quatre usagers, trois marqués présents avec leurs heures d'arrivée et de départ, et la bannière disant que le registre est clôturé depuis 13 h](https://widecare.eu/documentation/2026/_images/07-registre-du-jour.png)
+![Le registre d’un jour : la date, qui est venu avec ses heures d’arrivée et de départ, les absences déclarées, et le bouton d’enregistrement](https://widecare.eu/documentation/2026/_images/registre-jour.fr.webp)
 
 À côté de la date, **Places** montre les places que l’agrément autorise et **Cochés** les usagers marqués présents. Plus d’usagers cochés que de places est signalé par une bannière, jamais bloqué : l’enregistrement reste permis.
 
@@ -2816,6 +2841,8 @@ Cliquez sur **Départ à l’hôpital** sur la fiche de l’usager, comme pour t
 
 Quand le registre le sait déjà — l’usager a été pointé et n’est pas parti, ou ce n’est pas l’un de ses jours —, la fenêtre ne demande rien : un usager présent est marqué **Hospitalisé en cours de journée**, à l’heure du départ ; un usager qui n’était pas au centre laisse le registre tel quel.
 
+![La fenêtre Départ à l’hôpital d’un usager du centre de jour : l’heure du départ, d’où la personne est partie, et l’heure de son arrivée au centre](https://widecare.eu/documentation/2026/_images/hopital-depart.fr.webp)
+
 ## Une journée écourtée dans le registre
 
 Dans l’autre sens, le registre peut le dire en premier : choisissez **Hospitalisé en cours de journée** ou **Décédé en cours de journée** sous **Journée écourtée**, à l’entrée, dans le registre ou dans **Ajouter un jour de présence**.
@@ -2869,6 +2896,8 @@ Quand le centre de jour fonctionne sans maison de repos, l’application de fact
 - **Centre de jour aujourd’hui** — les usagers venus aujourd’hui par rapport aux places agréées, avec les usagers encore attendus ; elle ouvre **Présences du jour** ;
 - **Registre non tenu** — les jours d’ouverture du centre des 30 derniers jours sans personne d’inscrit ; elle ouvre le registre sur le plus récent d’entre eux ;
 - **Accords de centre de soins de jour à prolonger** — les accords qui arrivent à échéance dans les 30 jours, ou qui le sont déjà. Voir [L’accord du centre de jour](https://widecare.eu/documentation/2026/belgique/centre-de-jour/accord/).
+
+![La carte du centre de jour sur le tableau de bord de la facturation : les boutons vers la mutualité, puis ce qui attend, ligne par ligne](https://widecare.eu/documentation/2026/_images/carte-facturation.fr.webp)
 
 ## Ce que facture le mois
 
@@ -3117,12 +3146,16 @@ Un centre de jour lit son activité en jours de présence, pas en nuits. Ses chi
 - Le tableau se lit par mois et par **Catégorie** ; le graphique empile les catégories mois après mois.
 - Les filtres **Forfait dû**, **Forfait non dû** et **Cette année** l’affinent ; il se regroupe par **Organisme assureur (OA)**, **Catégorie**, **Usager** ou **Trimestre**.
 
+![Les statistiques du centre de jour : les journées de présence mois par mois, une couleur par catégorie, et le bouton entre graphique et tableau croisé](https://widecare.eu/documentation/2026/_images/statistiques.fr.webp)
+
 ## Occupation des places
 
 **Centre de soins de jour → Rapports → Occupation des places** compare, pour chaque jour, les usagers **Venus** aux **Places** que l’agrément autorise : le taux d’**Occupation**, semaine après semaine. Il s’ouvre sur les jours d’ouverture du centre de cette année.
 
 - **Jours d’ouverture** garde les jours où le centre ouvre ; **Au-delà des places** les jours où plus d’usagers sont venus que de places.
 - Le tableau croisé peut aussi montrer les **Journées de forfait** de chaque période, depuis ses mesures.
+
+![L’occupation des places, semaine par semaine : les usagers venus, sur les places de l’agrément](https://widecare.eu/documentation/2026/_images/occupation-places.fr.webp)
 
 ## Le tableau de bord de la facturation
 
@@ -3162,6 +3195,8 @@ Source : https://widecare.eu/documentation/2026/residences-services/
 Dans une **résidence-services**, des personnes autonomes louent un appartement — un **logement** — et achètent des services autour : les repas, l’aide sur appel, le ménage à la demande. Il n’y a pas de lit à remplir ni de forfait de soins à réclamer : la résidence signe un **contrat** par logement et envoie chaque mois une **facture** ordinaire.
 
 L’application **Résidence-services** suit ce travail, du premier logement au jour où le logement est rendu.
+
+![L’application Résidence-services : ses menus en haut, et les logements d’une résidence, groupés par statut](https://widecare.eu/documentation/2026/_images/index-menus.fr.webp)
 
 ## Le parcours
 
@@ -3241,6 +3276,8 @@ Ouvrez **Résidence-services → Configuration → Logements → Résidences** e
 
 La colonne de droite compte les **Logements libres** et les **Occupants**. Les boutons intelligents ouvrent les **Logements**, les **Contrats**, les **Plaintes ouvertes** et les **Conseils** de la résidence et, quand les appels sont installés, ses **Appels ouverts** et ses **Demandes ouvertes**.
 
+![La fiche d’une résidence : les boutons vers ses logements, contrats, plaintes et conseils, son régime, son gestionnaire et ses logements libres](https://widecare.eu/documentation/2026/_images/residence-fiche.fr.webp)
+
 Soins suivis ici
 
 Quand le dossier médical est installé, la résidence affiche aussi **Soins suivis ici**. Décoché par défaut : les habitants vivent chez eux et leurs prestataires de soins sont les leurs. Coché, les habitants rejoignent les listes de soins, le plan de soins et l’app Soins comme les habitants d’une maison de repos.
@@ -3275,6 +3312,8 @@ Sur la **fiche du logement** :
 - l’onglet **Contrats** — tous les contrats du logement, avec leurs occupants, leurs dates et leur état. L’historique d’un logement, ce sont ses contrats.
 
 Le bouton **Nouveau contrat** ouvre un contrat sur ce logement. Il se masque tant qu’un contrat occupe déjà le logement, ou tant que le logement est **En maintenance** ou **Réservée**.
+
+![Les logements d’une résidence en tableau : une colonne par statut, une carte par logement avec sa surface et ses occupants](https://widecare.eu/documentation/2026/_images/logements-tableau.fr.webp)
 
 Un contrat par logement
 
@@ -3359,6 +3398,8 @@ Le contrat affiche **Essai jusqu’au** et **Rétractation jusqu’au** quand le
 
 Les textes d’où la fiche a été lue, et ce qui reste à confirmer avec l’autorité.
 
+![Un régime : qui peut y habiter et où, le prix et ses augmentations, la garantie, la fin du contrat et la durée de conservation du dossier](https://widecare.eu/documentation/2026/_images/regime-fiche.fr.webp)
+
 Un point de départ, pas un avis juridique
 
 Les régimes qu’apporte un pack pays sont lus dans les textes publiés. Vérifiez chaque valeur avec votre autorité, et changez-la sur le régime quand votre agrément dit autre chose.
@@ -3389,6 +3430,8 @@ Source : https://widecare.eu/documentation/2026/residences-services/contrats/
 # Contrats et occupants
 
 En résidence, le **contrat** porte tout : le logement, les personnes qui y vivent, le prix, le dossier et les dates. Les admissions, les repas, l’app Soins et la facturation le suivent tous.
+
+![Un contrat : son statut, le logement, ses dates, son prix et l’onglet Occupants](https://widecare.eu/documentation/2026/_images/contrat-fiche.fr.webp)
 
 ## Les états d’un contrat
 
@@ -3726,6 +3769,8 @@ La génération suivante d’une période de facturation facture le nouveau prix
 - **Trop tôt** — le régime demande un nombre de jours entre l’annonce et le nouveau prix ; le message donne la date la plus proche possible pour chaque contrat.
 - **Au-delà du plafond** — les hausses au-delà de l’indice de la même année civile, additionnées, dépassent la **Hausse au-delà de l’indice (% par an)** du régime.
 
+![La fenêtre Changer le prix : le changement et sa part d’index, la date où il est notifié et celle où il s’applique, et les contrats concernés](https://widecare.eu/documentation/2026/_images/prix-changer.fr.webp)
+
 En Belgique
 
 La part indice est lue dans l’indice santé saisi sous **Résidence-services → Configuration → Contrats → Indice santé**. Voir [Les résidences-services en Belgique](https://widecare.eu/documentation/2026/belgique/residences-services/).
@@ -3751,6 +3796,8 @@ Dans **Repas → Configuration → Types de repas**, remplissez **Facturé en r�
 ## 2. Indiquer les repas que l’habitant prend ici
 
 Sur la fiche de l’habitant, remplissez **Repas pris ici** avec les types de repas qu’il prend à la résidence. Le reste du temps, aucun couvert n’est mis pour lui.
+
+![La fiche de l’habitant : son infirmière et son service à domicile, et juste en dessous les repas pris à la résidence](https://widecare.eu/documentation/2026/_images/repas-pris-ici.fr.webp)
 
 ## 3. Servir le repas
 
@@ -3806,6 +3853,8 @@ Dans **Résidence-services → Appels d’urgence**, cliquez sur **Nouveau** :
 3. Écrivez le **Suivi** : ce qui a été fait, qui a été prévenu.
 4. Cliquez sur **Clôturer**. L’appel passe à **Clôturé** ; **Rouvrir** le remet à **Ouvert**.
 
+![Un appel d’urgence : sa nature, qui était de garde, quand on y a répondu, le délai, et ce qui a été fait](https://widecare.eu/documentation/2026/_images/appel-fiche.fr.webp)
+
 Quand le régime tient un registre
 
 Quand le régime coche **Registre des appels obligatoire**, un appel ne peut pas être clôturé sans son heure de réponse et son suivi. Le message nomme les appels encore incomplets.
@@ -3847,6 +3896,8 @@ Quand le service est listé dans **Inclus dans le prix** sur la résidence, la d
 Cliquez sur **Faite**. **Fait à** est rempli et, quand la demande a un service et un prix, elle est ajoutée à l’enveloppe de suppléments ouverte de l’habitant. La génération du mois l’amène ensuite sur la facture. Voir [Les suppléments](https://widecare.eu/documentation/2026/facturation/supplements/).
 
 La demande affiche **Facturé sur** : la ligne sur laquelle elle a été facturée.
+
+![Une demande faite : qui l’a faite, le service facturé, et la ligne sur laquelle il est facturé](https://widecare.eu/documentation/2026/_images/demande-faite.fr.webp)
 
 ## Annuler une demande
 
@@ -3897,6 +3948,8 @@ Dans **Résidence-services → Registres → Conseil des habitants**, enregistre
 
 Le bouton intelligent **Conseils** de la résidence liste ses réunions.
 
+![Une réunion du conseil : le jour et la résidence, les présents, les avis et décisions, et la place du compte rendu signé](https://widecare.eu/documentation/2026/_images/conseil-fiche.fr.webp)
+
 Le rythme du conseil
 
 Quand le régime fixe **Conseil des habitants (mois)** et que la résidence a des contrats, la résidence avertit *Aucun conseil tenu pour le moment*, ou donne la date du dernier conseil quand le suivant est en retard.
@@ -3914,6 +3967,8 @@ Source : https://widecare.eu/documentation/2026/residences-services/app-terrain/
 # La résidence-services dans l’app
 
 La personne de garde dans une résidence travaille téléphone en main. L’écran **Résidence-services** de l’[app WideCare](https://widecare.eu/documentation/2026/soins-mobile/) montre ce qui attend et enregistre chaque geste dans le [registre des appels](https://widecare.eu/documentation/2026/residences-services/appels/) et les [demandes de service](https://widecare.eu/documentation/2026/residences-services/demandes/).
+
+![La résidence-services au téléphone : les appels d’urgence et le bouton pour en noter un, puis les demandes des habitants](https://widecare.eu/documentation/2026/_images/telephone-accueil.fr.webp)
 
 ## Ouvrir l’écran
 
@@ -3999,6 +4054,8 @@ La fiche de la résidence gagne un onglet **Titre de fonctionnement** :
 - **Maison de repos liée** — la maison de repos à laquelle la résidence est rattachée.
 
 À partir de 90 jours avant la fin du titre ou de l’attestation de sécurité incendie, un avertissement s’affiche en haut de la résidence.
+
+![L’onglet Titre de fonctionnement d’une résidence : le titre, son numéro et ses dates, et le jour où finit l’attestation incendie](https://widecare.eu/documentation/2026/_images/titre-fonctionnement.fr.webp)
 
 ## Le Katz à la candidature
 
@@ -4086,6 +4143,8 @@ Source : https://widecare.eu/documentation/2026/medecins/
 
 WideCare accompagne le médecin généraliste **dans son propre cabinet**, seul ou avec des confrères : les patients, l’agenda, la note de consultation et les actes facturés, dans une seule application.
 
+![La semaine d’un cabinet : les rendez-vous de deux médecins, une couleur chacun, et le panneau pour choisir qui voir](https://widecare.eu/documentation/2026/_images/index-agenda.fr.webp)
+
 ## L’application Cabinet
 
 | Menu | Ce qu’il ouvre |
@@ -4135,6 +4194,8 @@ Le menu **Patients** liste les personnes que le cabinet soigne. Chaque patient a
 
 **Cabinet → Patients** ouvre les patients en cartes ; passez à la liste pour les voir en lignes. Tapez un nom dans la barre de recherche pour trouver un patient.
 
+![Les patients du cabinet en cartes : la recherche, le bouton qui passe des cartes à la liste, et une carte par patient](https://widecare.eu/documentation/2026/_images/patients-cartes.fr.webp)
+
 ## Créer un patient
 
 1. Cliquez sur **Nouveau** dans **Cabinet → Patients**.
@@ -4182,6 +4243,8 @@ Source : https://widecare.eu/documentation/2026/medecins/rendez-vous/
 ## L’agenda
 
 L’agenda s’ouvre sur la semaine, une couleur par praticien. Le panneau latéral filtre les praticiens affichés. Passez à la liste pour lire les rendez-vous en lignes : début, durée, patient, praticien, motif et statut.
+
+![L’agenda de la semaine avec un rendez-vous ouvert : son motif, son heure, son praticien, son statut, et le bouton Modifier](https://widecare.eu/documentation/2026/_images/rendez-vous-ouvert.fr.webp)
 
 La recherche propose :
 
@@ -4482,6 +4545,8 @@ Chaque appel eHealth du cabinet — assurabilité, eAttest, DMG — est fait **e
 
 Le certificat devient aussitôt **votre** certificat de praticien : vos préférences l’affichent sous **Mon certificat de praticien**, et les menus eHealth du médecin s’ouvrent.
 
+![Le certificat eHealth d’un médecin : le bouton qui teste la connexion, la qualité, le numéro INAMI et l’environnement](https://widecare.eu/documentation/2026/_images/certificat.fr.webp)
+
 Votre certificat reste le vôtre
 
 Un utilisateur ne porte que son propre certificat de praticien. Le mot de passe et le fichier .p12 sont des secrets : ne les envoyez jamais par e-mail et ne les copiez jamais depuis un document.
@@ -4645,6 +4710,8 @@ Il vous faut d’abord votre identité eHealth : voir [Identité eHealth et conn
 
 **Motif du traitement**, **Référence de décision** et **Bénéficiaire des chemins de fer (RCAM)** ne se remplissent que si l’acte l’exige. Gardez **Indicateur de test** coché pendant vos tests.
 
+![Un eAttest avec deux actes de la nomenclature INAMI : le code, l’honoraire et la part du patient de chacun, et le bouton Envoyer](https://widecare.eu/documentation/2026/_images/eattest-fiche.fr.webp)
+
 ## La réponse
 
 | Statut | Ce que ça veut dire |
@@ -4695,6 +4762,8 @@ La réponse s’affiche en haut :
 
 Sous **Réponse** : **DMG détenu**, le **Contact du titulaire** quand le titulaire est dans vos contacts, les dates, **Honoraire payé** et **Mutualité (réponse)**. **Redemander** interroge à nouveau le registre.
 
+![La réponse du registre DMG : le médecin qui tient le dossier, la période couverte, et le bouton qui redemande](https://widecare.eu/documentation/2026/_images/dmg-reponse.fr.webp)
+
 ## Notifier un DMG
 
 1. Ouvrez **Cabinet → Dossier médical global → Notifications** et cliquez sur **Nouveau**.
@@ -4732,6 +4801,8 @@ La **nomenclature INAMI** donne à chaque acte son code, son honoraire officiel 
 - **Valable à partir du** et **Valable jusqu’au** : une ligne par version du code.
 
 Le filtre **Sans honoraire** liste les codes qui attendent encore leurs montants.
+
+![La nomenclature INAMI du généraliste : le code, l’honoraire, et la part du patient, ordinaire ou BIM](https://widecare.eu/documentation/2026/_images/nomenclature.fr.webp)
 
 ## Importer les fichiers NomenSoft
 
@@ -5054,7 +5125,7 @@ La liste **Diagnostics / Pathologies** relie l’habitant à des pathologies du 
 
 Une pathologie ne peut être enregistrée qu’**une fois** par habitant. La même liste se modifie depuis l’onglet **Pathologies** du [plan de soins](https://widecare.eu/documentation/2026/soins/plans-de-soins/).
 
-![Catalogue des pathologies CIM-10 avec le code, la catégorie et le nombre d'habitants concernés](https://widecare.eu/documentation/2026/_images/diagnostics-catalogue.png)
+![Le catalogue des pathologies : le code CIM-10, la catégorie, la gravité par défaut et le nombre d’habitants concernés](https://widecare.eu/documentation/2026/_images/pathologies-liste.fr.webp)
 
 ### Les allergies
 
@@ -5252,6 +5323,8 @@ Le **plan d’accompagnement personnalisé (PAP)** — autrefois appelé projet 
 
 - **Soins → Habitants → Plans d’accompagnement personnalisés (PAP)** liste le plan de chaque habitant avec son statut, son référent et son nombre d’objectifs. Filtres : **Dans la maison**, **À faire**, **En cours**, **Terminée**, **Mes PAP** ; regroupement par **Statut** ou **Référent**.
 - Sur la fiche de l’habitant, l’onglet **Plan d’accompagnement personnalisé (PAP)** montre le statut, le référent, les dates et ce qui a été écrit, avec **Commencer le PAP** ou **Ouvrir le PAP**.
+
+![Un plan d’accompagnement personnalisé : son statut, le référent, avec quoi il a été construit, et les onglets sur la personne, de l’histoire de vie aux objectifs](https://widecare.eu/documentation/2026/_images/projet-de-vie-fiche.fr.webp)
 
 ## 1. Commencer le plan
 
@@ -5770,6 +5843,8 @@ Le suivi des selles et des urines indique à l’équipe, habitant par habitant,
 
 Filtres : **À surveiller ou en alerte**, **Selles en alerte**, **Urines en alerte**, **Non renseigné**.
 
+![La liste Selles et urines : le statut et les heures depuis les dernières selles de chaque habitant, puis les boutons Selles, Urines et Historique en fin de ligne](https://widecare.eu/documentation/2026/_images/selles-et-urines-liste.fr.webp)
+
 | Suivi | À surveiller | Alerte |
 | --- | --- | --- |
 | Selles | dès 60 heures sans selles | au-delà de 72 heures |
@@ -5961,6 +6036,8 @@ Filtres des réunions : **À venir**, **En cours**, **Terminé**, **Mes réunion
 
 Une note bleue en haut de la réunion indique toujours l’étape suivante.
 
+![Une réunion en cours : le bouton Clôturer la réunion, le compteur des habitants déjà revus, et une carte par habitant avec ce qui l’attend](https://widecare.eu/documentation/2026/_images/reunion-pluridisciplinaire-fiche.fr.webp)
+
 ## 1. Préparer l’ordre du jour
 
 1. Cliquez sur **Nouveau**, indiquez le titre, la date et l’heure, la durée, le lieu, l’organisateur et les participants.
@@ -6135,7 +6212,7 @@ Une chute attend la lecture d’un infirmier en chef : un bandeau l’indique ju
 
 Une chute écrite comme observation peut être ouverte dans le registre des chutes, et une chute crée une revue de dossier. Filtres : **Évaluations**, **Incidents**, **Actif**, **Risque élevé**, **À lire**, **Lue**.
 
-![Le registre des chutes : une ligne par entrée, avec le type, la gravité de la blessure et l'état](https://widecare.eu/documentation/2026/_images/registre-chutes-liste.png)
+![Le registre des chutes : une ligne par chute avec la gravité de la blessure, l’endroit du corps, et la lecture par l’infirmier en chef](https://widecare.eu/documentation/2026/_images/registre-chutes-liste.fr.webp)
 
 ## Incontinences
 
@@ -6147,7 +6224,7 @@ Le **Type de plaie**, sa **Localisation** sur le schéma corporel, la **Date d�
 
 Décisions à la réévaluation : poursuivre les soins actuels, changer le protocole de pansement, orienter vers un spécialiste, escalader, marquer cicatrisée. Filtres : **Ouverte**, **En cicatrisation**, **Cicatrisée**, **Rouverte**, **Escarres**.
 
-![Une plaie dans le registre : le type, le schéma corporel, l'état de la plaie et la prochaine évaluation](https://widecare.eu/documentation/2026/_images/registre-plaies-fiche.png)
+![Une plaie au registre : son type, son état, l’endroit sur le schéma du corps, et les onglets avec les évaluations et les documents](https://widecare.eu/documentation/2026/_images/registre-plaies-fiche.fr.webp)
 
 ## Infections
 
@@ -6201,6 +6278,8 @@ Sur la séance :
 3. Écrivez comment cela s’est passé dans l’onglet **Note**, si besoin.
 
 **Ajouter des participants** ajoute des habitants à la séance. Avant la prise des présences, ils rejoignent la liste et sont pointés avec les autres ; après, ils comptent comme présents. Les présences se prennent à partir du jour de la séance, pas avant. La séance passe de **Planifiée** à **Présences prises** quand chacun a une réponse. **Annuler la séance** l’annule.
+
+![Une séance d’activité de groupe : les boutons Tous présents et Ajouter des participants, puis une ligne par habitant avec Présent et Absent](https://widecare.eu/documentation/2026/_images/activites-de-groupe-seance.fr.webp)
 
 ## Sur le téléphone
 
@@ -6731,6 +6810,8 @@ Source : https://widecare.eu/documentation/2026/medicaments/
 
 Tout ce qui concerne les médicaments se trouve derrière **une seule** entrée de l’application Soins : **Soins → Médicaments**. Elle ouvre le **Poste Médicaments**, un seul écran qui suit le circuit dans l’ordre où les choses se passent : la note médecin, les traitements qu’elle lance, la pharmacie qui les fournit, les piluliers préparés puis vérifiés, le tour qui donne les doses, et le suivi de ce qui ne s’est pas passé comme prévu. La carte **Médicaments** du tableau de bord Soins ouvre le même écran.
 
+![Le poste Médicaments : ses sept onglets dans l’ordre du circuit, les chiffres du jour au-dessus, le secteur à droite, et la liste de ce qui est à faire avec un bouton Ouvrir par ligne](https://widecare.eu/documentation/2026/_images/poste-a-faire.fr.webp)
+
 ## Réglages du circuit du médicament
 
 Les réglages se trouvent dans **Soins → Configuration → Général → Paramètres**, bloc **Notes médecin** (gestionnaires) :
@@ -6847,6 +6928,8 @@ Cliquez sur une ligne : un infirmier ou un médecin ouvre le traitement dans la 
 
 Cliquez sur **Ajouter le traitement**, ou sur **Ajouter, puis un autre** pour continuer avec le même habitant. Le traitement est dans le tour à partir de sa date de début.
 
+![La fenêtre Ajouter un traitement, étape par étape : le médicament, la dose sous chaque moment de la journée, les jours, la durée, les détails, puis le bouton Ajouter le traitement](https://widecare.eu/documentation/2026/_images/traitements-ajouter.fr.webp)
+
 En Belgique
 
 Le champ **Médicament** trouve aussi un médicament par son CNK, et sa dernière ligne, **Rechercher dans le SAM**, choisit dans SAM un conditionnement qui rejoint le catalogue : voir [La base de médicaments SAM](https://widecare.eu/documentation/2026/belgique/sam-base-medicaments/).
@@ -6917,6 +7000,8 @@ Quand le lien avec la pharmacie envoie par l’eHealthBox, WideCare prévient lu
 - **Note médecin** — la note médecin dont vient le traitement.
 - **Administrations** et **Refus** — les doses enregistrées.
 - Onglets **Motif**, **Instructions**, **Suspension** pour un traitement suspendu, et **Motif d’arrêt** pour un traitement arrêté.
+
+![La fiche d’un traitement : les boutons Arrêter, Réviser, Suspendre et Commander à la pharmacie, les doses enregistrées, comment la dose se prend, et les unités restantes dans la boîte de l’habitant](https://widecare.eu/documentation/2026/_images/traitements-fiche.fr.webp)
 
 ## Prescrit par un médecin externe
 
@@ -7024,6 +7109,8 @@ Un médicament dans les sachets de la pharmacie n’entre jamais dans le panier,
 
 Une commande passe par quatre étapes, affichées en haut : **À commander** → **Envoyée** → **Vue par la pharmacie** → **Arrivée** (ou **Annulée**).
 
+![Une commande à la pharmacie : le bouton qui l’envoie, ses quatre étapes, le bandeau qui dit quand le panier part et qui appeler, et une ligne par boîte avec la raison de la commande](https://widecare.eu/documentation/2026/_images/pharmacie-commande.fr.webp)
+
 ### 1. Vérifier le panier
 
 Ouvrez le panier depuis le poste (**Paniers**, ou **Commandes** dans l’onglet **Pharmacie**). Chaque ligne montre l’habitant, le médicament, la dose, **Pourquoi** (*Première boîte*, *Il en manque*, *Manquait à une livraison*, *Bientôt épuisée*), **Signalé par** et le nombre de **Boîtes**.
@@ -7094,6 +7181,8 @@ Sur le [poste Médicaments](https://widecare.eu/documentation/2026/medicaments/)
 4. Corrigez, puis cliquez sur **Préparée à nouveau** sur la ligne : la vérification est à refaire.
 
 La colonne **Remplie par** indique qui a rempli le pilulier : *La maison* ou *La pharmacie*. Une ligne est rouge quand elle a un écart ou doit être retirée, verte une fois vérifiée. Les infirmiers et les médecins font ces gestes ; un aide-soignant ne voit aucun bouton de pilulier.
+
+![La liste des piluliers : les boutons Préparée, Vérifiée et Signaler un écart pour les doses cochées, qui a rempli chaque dose, qui l’a vérifiée, et l’écart constaté](https://widecare.eu/documentation/2026/_images/piluliers-liste.fr.webp)
 
 Sur le téléphone aussi
 
@@ -7180,7 +7269,7 @@ La bonne main pour chaque dose
 
 WideCare refuse un geste que la personne ne peut pas faire : une dose déjà enregistrée n’est pas redonnée, une dose d’un jour de soins passé ne s’enregistre qu’avec **Encoder après coup** ou comme non donnée, et un aide-soignant ne donne que ce que son rôle et les règles des piluliers permettent (voir [Piluliers et sachets de la pharmacie](https://widecare.eu/documentation/2026/medicaments/piluliers/)). Une allergie critique enregistrée après le traitement bloque ses doses.
 
-![Administrations du jour : habitant, médicament, dose administrée, personne qui a administré, et le statut Administré ou Omis](https://widecare.eu/documentation/2026/_images/04-administrations.png)
+![Les administrations : chaque dose avec son statut, le motif d’un refus, et les boutons Distribuée, Administrée et Encoder après coup en fin de ligne](https://widecare.eu/documentation/2026/_images/tour-administrations.fr.webp)
 
 ### Ce que le poste demande
 
@@ -7230,6 +7319,8 @@ Quand un habitant revient de l’hôpital, les traitements que le départ avait 
 4. Cliquez sur **Réconcilié**. Un résumé est publié sur l’habitant, le bandeau et l’activité se ferment.
 
 Un traitement que l’hôpital a modifié ou ajouté s’écrit ensuite comme un nouveau traitement ou depuis sa note médecin. Voir [Traitements](https://widecare.eu/documentation/2026/medicaments/traitements/).
+
+![La fenêtre Réconcilier les traitements : une ligne par traitement avec son interrupteur Garder, le champ pour ce que dit la lettre de sortie, et le bouton Réconcilié](https://widecare.eu/documentation/2026/_images/suivi-reconcilier.fr.webp)
 
 ## Refus répétés
 
@@ -7364,6 +7455,12 @@ Pour une préparation, un complément alimentaire ou tout produit que SAM ne rep
 
 Tant que le médicament est créé depuis SAM, l’identité de son conditionnement — **Code CNK**, **Principe actif**, **Forme**, **Dosage**, **Fabricant**, **Ordonnance requise**, les liens RCP et notice — est en lecture seule.
 
+![Un nouveau médicament : la recherche dans SAM par nom ou par CNK, et la case pour un produit absent de SAM](https://widecare.eu/documentation/2026/_images/chercher.fr.webp)
+
+![Les produits que SAM connaît sous ce nom, un par ligne](https://widecare.eu/documentation/2026/_images/resultats.fr.webp)
+
+![Les conditionnements du produit, avec leur taille et leur CNK : le premier est déjà au catalogue, le second non](https://widecare.eu/documentation/2026/_images/conditionnements.fr.webp)
+
 ## Ce que la fiche du médicament montre de SAM
 
 À côté du nom, des badges montrent ce que les obligations SAM veulent voir d’un coup d’œil : **▼ Surveillance renforcée** (le triangle noir), **RMA**, **Stupéfiant**, **Réglementation spéciale**, **Prescription en DCI obligatoire**, **Chapitre IV**, **Chapitre VIII**, **Bon marché**, **Médicament orphelin**. Des bandeaux au-dessus du nom annoncent une **rupture de stock déclarée à l’AFMPS** (avec sa fin prévue), un médicament **qui n’est plus commercialisé**, et les **messages clés RMA**.
@@ -7384,9 +7481,13 @@ Un CNK que SAM ne connaît pas est signalé dans un bandeau en haut du formulair
 
 Dans la liste du catalogue, un médicament en rupture de stock s’affiche en orange et un médicament qui n’est plus commercialisé est grisé. Filtres : **Rupture de stock**, **N’est plus commercialisé**, **Sans CNK**, **Inconnu du SAM**, **Surveillance renforcée ▼**, **Stupéfiants**, **Chapitre IV**, **Avec code CNK**.
 
+![L’onglet SAM d’un médicament : son identité officielle, son statut et la façon dont il est délivré](https://widecare.eu/documentation/2026/_images/onglet.fr.webp)
+
 ## Vérifier un médicament dans SAM
 
 **Vérifier dans le SAM**, en haut du formulaire d’un médicament qui a un CNK, demande à SAM, sur-le-champ, ce que désigne son CNK, et écrit la réponse sur le médicament. Dans la liste du catalogue, cochez plusieurs médicaments et choisissez **Vérifier dans le SAM** dans le menu des actions. Les fichiers pour la pharmacie interrogent SAM de la même façon avant de partir.
+
+![Le bouton Vérifier dans le SAM en haut d’un médicament, et le code CNK auquel le SAM le reconnaît](https://widecare.eu/documentation/2026/_images/verifier.fr.webp)
 
 ## Le catalogue sans CNK
 
@@ -7519,6 +7620,8 @@ Liez la maison à sa pharmacie : **Liens pharmacies**, puis **Nouveau**. Les fic
 
 **Tester la connexion** vérifie le serveur ou la boîte. Les boutons intelligents donnent les médicaments **Sans CNK** (un fichier ne peut pas les nommer), les **Fichiers** envoyés, les états de **Stock**, les **Factures** et le **Formulaire PMI**.
 
+![Le lien avec une pharmacie : le bouton qui teste la connexion, les compteurs de ce qui s’échange, les fichiers envoyés et leur moyen de transport](https://widecare.eu/documentation/2026/_images/fiche.fr.webp)
+
 ## 3. Les fichiers envoyés
 
 ### Therapylink — le schéma de médication
@@ -7649,6 +7752,8 @@ Les accords pour le forfait journalier ne se notent pas ici : ils passent par [e
 4. Enregistrez.
 
 Le personnel soignant n’écrit pas dans la fiche de l’habitant : la liste est en lecture seule, et les accords s’ajoutent et s’ouvrent avec les boutons.
+
+![Les accords du médecin conseil dans l’onglet Traitements de l’habitant : le bouton pour en ajouter un, puis une ligne par accord avec son statut](https://widecare.eu/documentation/2026/_images/liste.fr.webp)
 
 ## 2. Suivre les accords
 
@@ -7940,7 +8045,7 @@ Source : https://widecare.eu/documentation/2026/soins-mobile/soins/
 
 L’écran **Tâches** liste le travail du jour dans le secteur choisi : les soins prévus dans les plans de soins et les autres tâches de la maison (entretien, technique, étapes d’emménagement…). Ils sont groupés par période, puis habitant par habitant avec le visage et la chambre. Une tâche qui concerne une chambre et personne en particulier montre la chambre.
 
-![L'écran Tâches sur le téléphone : les onglets, puis les tâches de chaque habitant](https://widecare.eu/documentation/2026/_images/phone-02-soins.png)
+![Les tâches du jour au téléphone : le jour, les onglets À faire, Les miennes, Manquées et Faites, puis les soins de chaque habitant](https://widecare.eu/documentation/2026/_images/soins-a-faire.fr.webp)
 
 ## Choisir le jour
 
@@ -8253,6 +8358,8 @@ Source : https://widecare.eu/documentation/2026/soins-mobile/piluliers/
 # Piluliers
 
 L’écran **Piluliers** suit la préparation des médicaments avant les tours : qui a préparé chaque pilulier, qui l’a vérifié, et ce qui manque. Ouvrez-le avec le bouton **piluliers** en haut du [Tour](https://widecare.eu/documentation/2026/soins-mobile/tour-medicaments/). Il est montré aux infirmiers.
+
+![L’écran Piluliers au téléphone : le jour, les onglets Préparer et Contrôler, et le pilulier d’un habitant, moment par moment](https://widecare.eu/documentation/2026/_images/piluliers-preparer.fr.webp)
 
 ## Mise en place
 
@@ -8683,6 +8790,8 @@ Source : https://widecare.eu/documentation/2026/soins-mobile/repas/
 
 L’écran **Repas** est le tour des repas sur le téléphone. Qui sert le repas l’ouvre avec la carte du repas de l’[écran Service](https://widecare.eu/documentation/2026/soins-mobile/service/), ou depuis la fiche d’un habitant. Il montre les couverts que la cuisine a dressés en confirmant son menu : le téléphone ne dresse rien.
 
+![L’écran Repas au téléphone : le choix du repas, ce qui est servi, à servir et à risque, les lieux, puis une ligne par habitant avec son régime et sa texture](https://widecare.eu/documentation/2026/_images/repas-liste.fr.webp)
+
 ## Choisir le repas et le lieu
 
 - Les boutons de **repas** en haut — petit-déjeuner, dîner, souper… avec leur heure. Les plats du menu s’affichent en dessous, avec les alternatives.
@@ -8796,6 +8905,8 @@ Source : https://widecare.eu/documentation/2026/soins-mobile/chambres/
 
 L’écran **Chambres** donne à l’équipe d’entretien les chambres à apprêter. Ouvrez-le avec la carte **À préparer** ou **À nettoyer** de l’[écran Service](https://widecare.eu/documentation/2026/soins-mobile/service/) : la première dit l’heure de la prochaine arrivée, la seconde combien de chambres sont en cours.
 
+![L’écran Chambres au téléphone : les boutons Toutes, À préparer et À nettoyer, les précautions à lire d’abord, et la chambre en cours](https://widecare.eu/documentation/2026/_images/chambres-liste.fr.webp)
+
 ## La liste des chambres
 
 Les boutons du haut resserrent la liste : **Toutes**, **À préparer**, **À nettoyer**. Les chambres sont groupées :
@@ -8847,6 +8958,8 @@ Un état des lieux consigne l’état d’une chambre quand un habitant emménag
 
 La tuile **États des lieux** apparaît dans **Apps** pour les comptes qui peuvent dresser un état des lieux.
 
+![Les états des lieux au téléphone : les boutons qui séparent les entrées des sorties, puis les états des lieux à faire et ceux à venir](https://widecare.eu/documentation/2026/_images/etats-des-lieux-liste.fr.webp)
+
 ## Les états des lieux à faire
 
 L’écran **États des lieux** liste les états des lieux encore à faire dans le secteur choisi :
@@ -8871,6 +8984,8 @@ Pour chaque élément de la chambre :
 Sur un état des lieux de sortie, chaque élément montre aussi comment l’état des lieux d’entrée l’a trouvé — **Conforme à l’entrée** ou **Non conforme à l’entrée** — avec son mot et sa photo.
 
 Un élément que la liste ne nomme pas s’ajoute sous **Un autre élément à constater** : écrivez son nom et touchez **Ajouter l’élément**. Écrivez ensuite les **Observations générales** sur la chambre dans son ensemble.
+
+![Un état des lieux en cours : combien d’éléments sont marqués, Conforme ou Non conforme pour chacun, un mot sur ce que vous voyez, et la photo](https://widecare.eu/documentation/2026/_images/etats-des-lieux-remplir.fr.webp)
 
 ## Signer et terminer
 
@@ -8909,7 +9024,7 @@ L’application **Repas** organise la restauration de la maison : les **menus** 
 
 **Repas → Tableau de bord** est la page d’accueil de l’application, construite comme les tableaux de bord Soins et Facturation (voir [Premiers pas](https://widecare.eu/documentation/2026/premiers-pas/)). Elle montre la cuisine de la maison où vous travaillez.
 
-![Tableau de bord Repas : une colonne par type de repas, avec l'avancement du service, les alertes diététiques et les boutons d'action](https://widecare.eu/documentation/2026/_images/01-tableau-de-bord.png)
+![Le tableau de bord Repas : les prochains jours à gauche, les boutons Menus et Distribution, Nouveau, le service du jour repas par repas, ce qui est à faire maintenant, et les tuiles qui ouvrent les écrans](https://widecare.eu/documentation/2026/_images/index-tableau-de-bord.fr.webp)
 
 ### En haut de la page
 
@@ -9082,7 +9197,7 @@ Pour chaque couvert mis, WideCare compare les plats au profil de l’habitant :
 
 **Repas → Opérations → Alertes diététiques** liste les assiettes du jour qui ont un avertissement, avec le secteur, la chambre, l’habitant, les régimes et le lieu. Le filtre **Alertes critiques** garde les critiques.
 
-![Alertes diététiques : une ligne par incompatibilité, avec le secteur, la chambre, l'habitant, les régimes concernés et le lieu de service](https://widecare.eu/documentation/2026/_images/04-alertes-dietetiques.png)
+![Les alertes diététiques du jour : l’habitant concerné, en rouge quand l’alerte est critique, ses régimes, et l’endroit où le repas est servi](https://widecare.eu/documentation/2026/_images/alertes-dietetiques-liste.fr.webp)
 
 Une alerte critique bloque l’assiette
 
@@ -9140,6 +9255,8 @@ La table de référence (**CIQUAL (ANSES - France)** ou **NUBEL (Belgique)**) se
 - **Compatible avec les régimes** — les régimes auxquels ce plat convient.
 
 Les indicateurs **Végétarien**, **Sans gluten** et **Convient aux diabétiques** apparaissent aussi sous forme de badges sur le menu public.
+
+![Un plat, onglet Nutrition : l’onglet Ingrédients à côté, le bouton Calculer la nutrition, et les calories et protéines par portion](https://widecare.eu/documentation/2026/_images/plats-nutrition.fr.webp)
 
 ## Pour aller plus loin
 
@@ -9251,7 +9368,7 @@ Les habitants absents suivent les présences d’eux-mêmes :
 
 **Repas → Opérations → Distribution** ouvre un tableau des couverts du jour encore à servir, groupés par lieu : **Salle à manger**, **En chambre** et **Absent**. Chaque carte montre la photo, la **chambre**, le **secteur**, les codes de **régime** et, le cas échéant, un badge **ALERTE**, **Avertissement**, **Servi**, **Refusé**, **Plus tard** ou **Quantité à noter**. La barre en haut de chaque colonne montre combien sont servis, refusés, plus tard ou encore à servir.
 
-![Tableau de distribution : trois colonnes Absent, Salle à manger et En chambre, avec une carte par habitant indiquant la chambre, le secteur et la pastille de régime](https://widecare.eu/documentation/2026/_images/03-distribution.png)
+![Le tour de distribution : les colonnes Absent, Salle à manger et En chambre avec leur barre d’avancement, et une carte par habitant avec le régime et les pastilles Servi, Refusé, Plus tard et Quantité à noter](https://widecare.eu/documentation/2026/_images/distribution-cartes.fr.webp)
 
 **Repas → Opérations → Services repas** montre les mêmes couverts sous forme de liste, colorée selon l’état (rouge pour une alerte critique, orange pour un avertissement, vert quand servi, gris quand absent, bleu quand plus tard). Filtres utiles :
 
@@ -9329,6 +9446,8 @@ WideCare met au passage les couverts manquants, puis ouvre le document dans un n
 
 Les cases reflètent déjà ce qui est enregistré : le lieu du repas est rempli, **Servi** est rempli en vert pour une assiette servie, et une croix marque une assiette refusée. Le personnel coche le reste pendant le tour, le superviseur signe, puis le tour est enregistré dans WideCare.
 
+![La feuille de distribution imprimée d’un secteur : le repas et le jour, une ligne par habitant avec les cases à cocher, et la ligne de signature du responsable](https://widecare.eu/documentation/2026/_images/distribution-feuille.fr.webp)
+
 ## Points clés à retenir
 
 - Confirmer le menu met les couverts ; les habitants absents n’en reçoivent pas.
@@ -9387,6 +9506,8 @@ Puis trois listes, dans l’ordre du tour : **À servir**, **Servi**, **Absent**
 - l’assiette, seulement quand ce n’est pas celle du menu ;
 - l’état : servi à quelle heure et combien, refusé et pourquoi, plus tard.
 
+![L’écran Repas de l’app de soins : les filtres par lieu, les assiettes à servir, et une ligne avec sa texture et son régime](https://widecare.eu/documentation/2026/_images/telephone-liste.fr.webp)
+
 ### Noter une assiette
 
 - **Glisser vers la droite** — **Servi**.
@@ -9407,6 +9528,8 @@ Après le repas, une ligne servie sans quantité montre **Noter la quantité**. 
 4. Ajoutez un mot si nécessaire, puis touchez **Enregistrer**.
 
 La fiche indique à l’avance quel soin elle clôture (par exemple le soin **Surveillance des apports** de la période). Si l’habitant a refusé, touchez plutôt **Refusé ? donnez le motif**.
+
+![Un repas ouvert au téléphone : la quantité mangée, en une touche, et le motif d’un refus](https://widecare.eu/documentation/2026/_images/telephone-quantite.fr.webp)
 
 ## La fiche repas de l’habitant
 
@@ -9474,7 +9597,7 @@ Le suivi nutritionnel aide l’équipe à repérer tôt les habitants fragiles. 
 
 Ouvrez un habitant, puis l’onglet **Nutrition**. Les blocs cliniques (statut, MNA, cibles, apports) n’apparaissent que pour les habitants dont la maison suit les soins ; un habitant que la maison nourrit seulement garde les régimes, la texture, les allergies et les préférences.
 
-![Onglet Nutrition : statut de dénutrition, dernier MNA et cibles ESPEN](https://widecare.eu/documentation/2026/_images/nutrition-onglet.png)
+![L’onglet Nutrition d’un habitant : le poids et la taille, le bouton Nouveau MNA, les besoins du jour calculés d’après eux, et ce qui est vraiment mangé et bu](https://widecare.eu/documentation/2026/_images/suivi-nutritionnel-onglet.fr.webp)
 
 ### Le statut de risque de dénutrition
 
@@ -9585,7 +9708,7 @@ Les boissons s’enregistrent dans **Repas → Opérations → Hydratation**, un
 
 Vous pouvez aussi enregistrer une boisson depuis l’onglet Nutrition avec **Enregistrer une boisson**, ou sur le terrain avec l’écran **Hydratation** de l’app Soins, un appui par verre : voir [Repas et boissons dans l’app Soins](https://widecare.eu/documentation/2026/repas/app-soins/). Un verre noté là marque aussi fait le soin **Tour d’hydratation** de sa période.
 
-![Relevé d'hydratation groupé par habitant, avec la quantité bue et le total du jour](https://widecare.eu/documentation/2026/_images/hydratation-saisie.png)
+![La saisie de l’hydratation groupée par habitant : le total du jour sur la ligne de l’habitant, puis une ligne par verre avec la boisson et la quantité](https://widecare.eu/documentation/2026/_images/hydratation-liste.fr.webp)
 
 ## Sur le tableau de bord Repas
 
@@ -9601,6 +9724,8 @@ La carte **Suivi nutritionnel** du tableau de bord Repas (**Repas → Tableau de
 À côté, **Service du jour** donne, repas par repas, les assiettes servies ou refusées sur les couverts attendus. Voir [Repas](https://widecare.eu/documentation/2026/repas/).
 
 Pour revenir sur plusieurs jours, **Repas → Rapports → Analyse des repas** compte les couverts par type de repas et par résultat (servi, refusé, absent…), sur les 30 derniers jours par défaut.
+
+![La carte Suivi nutritionnel du tableau de bord Repas : risque de dénutrition, apports sous la cible, boit moins que la cible et quantités mangées à noter, chacun avec son nombre d’habitants](https://widecare.eu/documentation/2026/_images/suivi-nutritionnel-tableau.fr.webp)
 
 ## Les alertes automatiques
 
@@ -9793,6 +9918,8 @@ L’application **Facturation** s’ouvre sur un tableau de bord qui répond à 
 En Belgique
 
 L’application s’appelle **Facturation MR/MRS**, et le tableau de bord ajoute les cartes des mutualités : le Cockpit eFact, ce qui reste à facturer aux mutualités, les contrôles d’assurabilité et les demandes eAgreement. Voir [Facturer un mois en Belgique](https://widecare.eu/documentation/2026/belgique/facturation/).
+
+![Le tableau de bord Facturation : les boutons du mois à côté du titre, Nouveau à droite, et les chiffres de l’hébergement, factures à valider et en retard comprises](https://widecare.eu/documentation/2026/_images/tableau-de-bord-hebergement.fr.webp)
 
 ## Les boutons à côté du titre
 
@@ -10008,6 +10135,8 @@ Avant de facturer, lisez ce qui a été généré :
 - l’onglet **Lignes de facturation** — le détail, ligne par ligne, avec le payeur ;
 - les boutons intelligents en haut — **Absences** (les absences qui ont réduit les jours de présence) et **Non facturés** (les habitants absents tout le mois, pas facturés du tout) ;
 - l’onglet **Infos** et les messages que WideCare publie dans le fil de discussion de la période.
+
+![L’onglet Habitants d’une période de facturation : une ligne par habitant avec la chambre, le payeur, les jours de présence et d’absence, la part de l’habitant et le total](https://widecare.eu/documentation/2026/_images/facturer-un-mois-habitants.fr.webp)
 
 ### Le détail d’un habitant
 
@@ -10866,6 +10995,8 @@ Le pont **recherche** le journal, les comptes, les taxes et les produits dans la
 4. Pour un **Odoo standard**, remplissez le bloc **Connexion à l’Odoo standard** : **URL d’Odoo** (qui commence par https://), **Base de données**, **Identifiant** (l’e-mail de l’utilisateur du pont) et **Clé API**. Cliquez sur **Tester la connexion**.
 5. **Enregistrez**.
 
+![Les réglages du pont comptable : la case qui relie la comptabilité, le choix de la base comptable, puis son adresse, sa base de données, son utilisateur et le bouton qui essaie la connexion](https://widecare.eu/documentation/2026/_images/pont-comptable-reglages.fr.webp)
+
 ## 3. Lancer le contrôle préalable
 
 Cliquez sur **Contrôle préalable** (dans les réglages, ou sous **Facturation → Pont comptable**). Il pose à la base comptable toutes les questions que le pont posera — le journal par son code, les comptes par leurs codes, les taxes — et liste d’un coup tout ce qui manque. Créez là-bas ce qui manque, puis cliquez sur **Vérifier à nouveau** jusqu’à ce que plus rien ne bloque.
@@ -10963,6 +11094,8 @@ Le bouton **Transactions** de la carte ouvre les **Transactions bancaires** du j
 
 Un paiement enregistré sur un autre journal (la caisse, par exemple) n’est jamais proposé, mais vous pouvez le choisir à la main.
 
+![Les transactions bancaires : la pièce proposée pour chaque montant et la certitude du rapprochement, les boutons pour les lignes cochées, et Réconcilier en fin de ligne](https://widecare.eu/documentation/2026/_images/releves-bancaires-liste.fr.webp)
+
 Sélectionnez des transactions dans la liste, puis :
 
 - **Réconcilier les certaines** réconcilie leurs propositions de certitude **Certaine** ;
@@ -10982,6 +11115,8 @@ Une fois réconciliée, la facture est payée : sur le [tableau de bord de la fa
 - **Reste** montre ce qui n’est pas encore affecté. **Que faire du reste** : **Le laisser à réconcilier**, ou **Le garder sur le compte du partenaire**.
 
 **Réconcilier et suivante** réconcilie et ouvre la transaction suivante, **Réconcilier** reste sur celle-ci, **Annuler la réconciliation** rouvre ses pièces et **Lignes comptables** montre l’écriture.
+
+![La fenêtre de réconciliation : le partenaire et le champ de recherche, les pièces ouvertes à cocher, le reste à affecter, et le bouton Réconcilier et suivante](https://widecare.eu/documentation/2026/_images/releves-bancaires-reconcilier.fr.webp)
 
 ### Doublons
 
@@ -11327,7 +11462,7 @@ L’**Annexe 12** est le document officiel qui justifie, mois par mois, les frai
 - la **Note de Frais Individuelle** — un justificatif détaillé **par habitant** ;
 - la **Note de Frais Récapitulative** — un tableau **par organisme assureur (O.A.)** qui regroupe tous les habitants d’une même mutuelle.
 
-Les deux se génèrent depuis le bouton **Imprimer** (Print), à partir d’une **période de facturation** ou d’une **fiche de facturation par habitant**.
+Les deux se génèrent depuis le menu **engrenage**, à côté du nom de la fiche, sur une **période de facturation** ou sur une **fiche de facturation par habitant**.
 
 Un document officiel AViQ
 
@@ -11337,8 +11472,8 @@ L’Annexe 12 vise les « institutions visées à l’article 43/7, 4° du Code 
 
 | Document | Portée | Modèle imprimé | Généré depuis |
 | --- | --- | --- | --- |
-| **Note de Frais Individuelle** | Un habitant | `Annexe12_<habitant>_<période>` | Fiche **Facturation par habitant** → **Imprimer** |
-| **Note de Frais Récapitulative** | Un organisme assureur | `NoteRecap_<période>` | **Période de facturation** → **Imprimer** |
+| **Note de Frais Individuelle** | Un habitant | `Annexe12_<habitant>_<période>` | Fiche **Facturation par habitant** → menu **engrenage** |
+| **Note de Frais Récapitulative** | Un organisme assureur | `NoteRecap_<période>` | **Période de facturation** → menu **engrenage** |
 
 Le lien entre les deux
 
@@ -11366,8 +11501,10 @@ Le montant du **forfait de soins** est le **même pour toutes les catégories Ka
 
 1. Ouvrez la **période de facturation** du mois (application **Facturation → Facturation → Périodes → Périodes de facturation**).
 2. Ouvrez la **fiche de facturation de l’habitant** concerné (« Facturation par habitant »).
-3. Cliquez **Imprimer → Annexe 12 — Note de Frais Individuelle**.
+3. Ouvrez le menu **engrenage** à côté de son nom et choisissez **Annexe 12 — Note de Frais Individuelle**.
 4. Le PDF est généré au nom de l’habitant et de la période.
+
+![Le menu engrenage de la facturation d’un habitant, ouvert sur Annexe 12 — Note de Frais Individuelle](https://widecare.eu/documentation/2026/_images/annexe12-imprimer.fr.webp)
 
 Remettez-en un double à l’habitant
 
@@ -11400,8 +11537,10 @@ La dernière ligne totalise le **Total général pour l’O.A.**, à charge pati
 ### Éditer une note récapitulative
 
 1. Ouvrez la **période de facturation** du mois (ou sélectionnez-la dans la liste **Périodes de facturation**).
-2. Cliquez **Imprimer → Annexe 12 — Note Récapitulative**.
+2. Ouvrez le menu **engrenage** à côté de son nom et choisissez **Annexe 12 — Note Récapitulative** ; depuis la liste, elle est sous **Imprimer**.
 3. WideCare génère le PDF, **une page par organisme assureur**.
+
+![La note récapitulative d’une mutualité : la maison et la mutualité, une ligne par habitant, et le total](https://widecare.eu/documentation/2026/_images/annexe12-recapitulative.fr.webp)
 
 ## Quand éditer l’Annexe 12
 
@@ -11418,7 +11557,7 @@ Les montants tiennent compte des **jours de présence réels** : un départ ou u
 ## Points clés à retenir
 
 - L’Annexe 12 existe en **deux formes** : la **note individuelle** (par habitant) et la **note récapitulative** (par organisme assureur).
-- Les deux se génèrent depuis le bouton **Imprimer** : la récapitulative sur la **période**, l’individuelle sur la **fiche de facturation par habitant**.
+- Les deux se génèrent depuis le menu **engrenage** : la récapitulative sur la **période**, l’individuelle sur la **fiche de facturation par habitant**.
 - La note individuelle porte les **trois montants obligatoires** : à charge O.A., à charge patient et total.
 - La récapitulative produit **une page par organisme assureur** et totalise le **Total général pour l’O.A.**.
 - Un **double de la note individuelle** doit être **remis à l’habitant**.
@@ -11454,7 +11593,7 @@ Deux notions sont à distinguer :
 - **Enregistrer la décision** — qui est le CPAS, à partir de quand, sous quelle référence, pour quelle couverture et quel montant. Ces informations documentent le dossier et sont **tracées dans le journal d’audit** (catégorie financière).
 - **Router la facture** — décider **à qui** WideCare adresse la part habitant : à l’habitant, à sa famille, ou au CPAS. Ce routage se pilote via le **Contact facturation** ou les **débiteurs alimentaires** (voir plus bas).
 
-![Fiche habitant : le payeur par défaut et le détail de la prise en charge CPAS](https://widecare.eu/documentation/2026/_images/cpas-onglet.png)
+![L’onglet Facturation du contact de l’habitant : qui reçoit la facture, le CPAS qui intervient et ce qu’il couvre, et sa décision avec le montant mensuel](https://widecare.eu/documentation/2026/_images/cpas-prise-en-charge.fr.webp)
 
 ## 1. Déclarer le CPAS comme organisme
 
@@ -12968,7 +13107,7 @@ Plutôt qu’**imprimer, signer à la main puis scanner**, WideCare place votre 
 
 L’**Annexe 7** (admission, réadmission) n’est pas signée : **Générer Annexe 7 préremplie** la remplit et elle est envoyée telle quelle.
 
-![Demande eAgreement en brouillon, avec un bouton de signature dans la barre d'actions et la section Annexes](https://widecare.eu/documentation/2026/_images/12-eagreement-signature.webp)
+![Une fin de séjour en brouillon : le bouton Signer l’Annexe 11, les trois statuts, le motif de la fin, et l’annexe déjà remplie](https://widecare.eu/documentation/2026/_images/annexe11-a-signer.fr.webp)
 
 La marche à suivre, sur une demande en **Brouillon** :
 
@@ -13156,6 +13295,8 @@ Quand il est activé, WideCare lit la décision la prochaine fois qu’il interr
 | **Refus** | La demande passe au statut **Refusé**, avec le PDF de l’organisme assureur comme lettre de décision : le motif figure sur ce PDF. |
 | **Accord** | La demande passe au statut **Accepté** à partir de sa **Date d’admission décidée ici**, à la catégorie demandée. Un bandeau et une tâche vous demandent de **Transcrire la lettre de l’OA** : encodez le numéro d’accord, la période, la catégorie et les CT1/CT2 depuis son PDF, ou depuis sa lettre s’il n’en a pas envoyé. |
 | **Fin de séjour** | L’organisme assureur répond aussi à une fin de séjour. La demande reste au statut **Transmis** et affiche *L’OA a accepté cette fin de séjour*, ou *L’OA a refusé cette fin de séjour* avec une tâche : lisez le motif sur le PDF et corrigez la fin de séjour. La facturation n’est pas touchée. |
+
+![Une demande d’admission acceptée par voie électronique : le bandeau qui dit que la lettre reste à transcrire, et le bouton pour le faire](https://widecare.eu/documentation/2026/_images/accord-a-transcrire.fr.webp)
 
 Une décision électronique remplace un accord tacite, comme le fait le courrier. Si la demande porte déjà une autre décision, la décision électronique y est jointe mais n’est pas appliquée ; quand elle contredit la décision enregistrée, une tâche *Vérifier la décision électronique de l’OA* vous demande de la comparer avec le PDF de l’organisme assureur. Sur la demande, **Décision reçue par** distingue un courrier papier d’une décision électronique.
 
@@ -13412,6 +13553,8 @@ Ouvrez **eHealth → eHealthBox → Messagerie**. L’écran comporte les dossie
 Au-dessus de la liste, les filtres **Toutes**, **Non lus**, **Important** et **Avec pièces jointes**, et une zone de recherche : **Chercher un titre, un expéditeur, un habitant, un mot…**
 
 WideCare relève les nouveaux messages **toutes les 10 minutes** en arrière-plan. Quand la messagerie est ouverte à l’écran, elle lit la boîte **chaque minute**, et **10 secondes** après l’envoi d’un message — inutile de cliquer sur **Relever**. Chaque nouveau message déclenche une notification dans la **cloche Odoo** de chaque utilisateur de la boîte : personne n’a besoin de surveiller le dossier.
+
+![La boîte eHealthBox : les dossiers de chaque boîte, les messages avec leur expéditeur et leur habitant, et le message ouvert](https://widecare.eu/documentation/2026/_images/ehealthbox.fr.webp)
 
 Un bandeau vous avertit quand la boîte est presque **pleine** : archivez ou supprimez les messages dont vous n’avez plus besoin, la plateforme refuse les nouveaux au-delà de la limite.
 
@@ -13899,6 +14042,8 @@ Le PDF contient un document par page :
 
 Tout est lu à l’**heure du contrôle**. La liste du personnel est produite pour ceux qui préparent le contrôle : l’infirmier en chef, le responsable médical, la direction et les utilisateurs RH.
 
+![La fenêtre du contrôle KAPPA : la date et l’heure du contrôle, le centre de jour à inclure ou non, et le bouton Imprimer](https://widecare.eu/documentation/2026/_images/kappa-fenetre.fr.webp)
+
 ## Les mouvements
 
 ### La liste des mouvements (impression)
@@ -13943,6 +14088,8 @@ Comment les jours sont comptés
 
 Changez la **Période** dans la barre de recherche, ne gardez que les **Jours sans présence**, ou regroupez par **Secteur**, **Chambre**, **Type de chambre**, **Mois** ou **Établissement**. La vue liste montre les mêmes chiffres jour par jour.
 
+![L’analyse d’occupation en tableau croisé : un secteur puis ses chambres en lignes, les quatre mesures en colonnes](https://widecare.eu/documentation/2026/_images/occupation-pivot.fr.webp)
+
 ## Occupation par agrément
 
 **Maison de repos → Rapports → Occupation par agrément** compte les **habitants** par **catégorie Katz** (lignes) et par **secteur** (colonnes), à côté des **lits agréés** de chaque secteur. Elle s’ouvre sur **aujourd’hui**.
@@ -13970,6 +14117,8 @@ L’application **Tableaux de bord** comporte une section **Maison de repos**, c
 | **Qualité des soins** | Chutes, infections, contentions en vigueur, suivis cliniques ouverts. | Infirmier en chef, responsable médical, administrateurs |
 
 **Qualité des soins** est aussi accessible depuis **Soins → Rapports → Qualité des soins**. Le forfait institutionnel a son propre tableau de bord — voir [Simulations et suivi en cours](https://widecare.eu/documentation/2026/belgique/forfait/suivi-simulations/).
+
+![Le tableau de bord Habitants & occupation : les chiffres du jour, puis les habitants par catégorie de Katz et par type de séjour](https://widecare.eu/documentation/2026/_images/habitants-occupation.fr.webp)
 
 ## Pour aller plus loin
 
@@ -14798,6 +14947,8 @@ La fiche de l’habitant a un onglet **Documents** : *tout ce qui est imprimé o
 
 La tuile **Espace documentaire** ouvre le dossier de l’habitant dans l’application Documents. Elle indique combien de fichiers contient le dossier — *Scans, conventions signées, courriers reçus* — sous-dossiers compris. Elle n’apparaît que pour les utilisateurs qui ont accès à l’application Documents.
 
+![L’onglet Documents d’un habitant : une tuile par document à ouvrir ou à imprimer, et le bouton Documents en haut de la fiche, qui ouvre le dossier](https://widecare.eu/documentation/2026/_images/onglet-documents.fr.webp)
+
 Avec l’application Documents open source
 
 Le raccourci est un bouton **Documents** en haut de la fiche de l’habitant, avec le même compteur. Il ouvre les fichiers de l’habitant, dans une vue qui montre le dossier et ses sous-dossiers ; une icône en forme d’**œil** sur chaque carte prévisualise le fichier sans l’ouvrir.
@@ -14827,7 +14978,7 @@ Dossiers protégés
 
 Le dossier de l’habitant n’appartient à aucun membre du personnel en particulier. Avec l’application Documents d’Odoo, l’équipe peut l’ouvrir, mais un utilisateur ordinaire ne peut ni le supprimer ni le renommer. Cela évite de perdre par accident toute la structure documentaire d’un habitant.
 
-![Application Documents : le dossier d'un habitant et ses trois sous-dossiers](https://widecare.eu/documentation/2026/_images/dossier-resident.png)
+![Le dossier d’un habitant dans l’app Documents : le dossier et ses trois sous-dossiers à gauche, une carte par fichier, et le bouton Ajouter](https://widecare.eu/documentation/2026/_images/dossier-habitant.fr.webp)
 
 ## Les dossiers créés pour l’établissement
 
@@ -14930,7 +15081,7 @@ La centralisation concerne **uniquement les habitants**. Les pièces jointes ajo
 
 Chaque document centralisé est classé dans le **dossier de l’habitant**, sous le dossier **Habitants**. Ce dossier, créé avec l’habitant, contient trois sous-dossiers — **Documents médicaux**, **Documents administratifs**, **Documents de facturation** — où vous pouvez déplacer un document pour le trier.
 
-![Application Documents : le dossier d'un habitant et ses trois sous-dossiers](https://widecare.eu/documentation/2026/_images/dossier-resident.png)
+![Le dossier d’un habitant dans l’app Documents : le dossier et ses trois sous-dossiers à gauche, une carte par fichier, et le bouton Ajouter](https://widecare.eu/documentation/2026/_images/dossier-centralisation.fr.webp)
 
 Depuis la fiche de l’habitant
 
@@ -15161,6 +15312,8 @@ Il décrit le problème, ajoute jusqu’à trois photos et touche **Envoyer à l
 
 L’équipe technique — le personnel de maintenance, les responsables et les utilisateurs de l’application Projet — a une tuile **Technique** dans **Apps**, avec le nombre de demandes encore ouvertes, et clôture une demande depuis le téléphone avec **Terminé**.
 
+![L’écran Intervention technique au téléphone : les demandes ouvertes, le problème en une phrase et ses photos](https://widecare.eu/documentation/2026/_images/telephone-demandes.fr.webp)
+
 ## Pour continuer
 
 - [Interventions techniques](https://widecare.eu/documentation/2026/interventions/)
@@ -15298,6 +15451,8 @@ Source : https://widecare.eu/documentation/2026/planning/
 
 L’application **Planning** organise les **postes du personnel soignant** : qui travaille, dans quel **rôle**, dans quel **secteur**, de quelle heure à quelle heure. Elle a sa propre tuile sur l’écran d’accueil et n’a pas besoin des dossiers de soins : les personnes qui construisent le planning et celles qui le lisent ne travaillent pas toutes dans les dossiers des habitants.
 
+![Une semaine de planning : une ligne par membre du personnel sous son rôle avec ses heures planifiées, une barre de couleur par poste, les flèches pour changer de semaine et les autres vues](https://widecare.eu/documentation/2026/_images/index-semaine.fr.webp)
+
 ## Comment ça marche
 
 1. **Configurez** les rôles et les périodes à planifier et, si vous en utilisez, les modèles de planning (administrateur). → [Configurer le planning](https://widecare.eu/documentation/2026/planning/configuration/)
@@ -15401,6 +15556,8 @@ Dans la liste, faites glisser les lignes pour régler l’ordre des rôles dans 
 
 Les nouveaux rôles se créent et se renomment dans l’app Employés, sous **Configuration → Rôles**.
 
+![Les rôles du planning : le bouton Ajouter un rôle, puis une ligne par rôle avec son équipe, sa couleur et le personnel qui peut le tenir](https://widecare.eu/documentation/2026/_images/configuration-roles.fr.webp)
+
 ## Périodes
 
 Une **période** est un type de poste, avec ses heures et sa couleur dans le planning. Ouvrez **Planning → Configuration → Périodes**. Quatre sont prêtes : **Matin** (07:00–15:00), **Journée** (08:00–17:00), **Après-midi** (14:00–22:00) et **Nuit** (21:00–07:00). Renommez-les, changez leur couleur ou leur ordre, archivez-les, ou ajoutez les vôtres :
@@ -15410,6 +15567,8 @@ Une **période** est un type de poste, avec ses heures et sa couleur dans le pla
 - **Établissement** — vide, tous les établissements.
 
 Un poste situé à plus de 80 % dans une période la prend de lui-même, tout comme une ligne de modèle. Sur le formulaire du poste, le planificateur peut choisir une autre **Période** : elle reste alors quand le poste est déplacé.
+
+![Les périodes Matin, Journée, Après-midi et Nuit, avec leur heure de début et de fin, leur couleur, et la poignée qui change leur ordre](https://widecare.eu/documentation/2026/_images/configuration-periodes.fr.webp)
 
 ## Pauses
 
@@ -15435,6 +15594,8 @@ Un bouton **Postes** en haut de la fiche ouvre les postes de la personne.
 Avertissement d’avenant au contrat
 
 Quand un contrat à **temps partiel** est planifié au-delà de ses heures cette semaine ou ce mois-ci, un bandeau jaune apparaît en haut de la fiche du personnel : un avenant au contrat peut être nécessaire. Un contrat à temps plein n’a jamais ce bandeau : ses heures supplémentaires sont reportées sur la période du solde d’heures.
+
+![L’onglet Paie/Planning d’une fiche du personnel : l’horaire à côté du contrat, les autres rôles, les préférences de planning, et un jour marqué indisponible](https://widecare.eu/documentation/2026/_images/configuration-employe.fr.webp)
 
 ## Préférences de planning
 
@@ -15483,6 +15644,8 @@ Appliquer un modèle ne touche jamais aux postes existants. Voir [Construire le 
 
 Un responsable du planning peut aussi créer un modèle à partir d’un planning déjà construit : dans le diagramme du planning, ouvrez le menu **Actions** (roue dentée) et choisissez **Transformer en modèle de planning**. Les postes affichés deviennent les lignes d’un nouveau modèle, appliqué à une semaine, un mois ou un trimestre selon les jours affichés, chaque ligne autant de fois que la semaine la plus chargée l’avait. Cochez **Conserver les assignations** pour garder la personne de chaque ligne, puis cliquez sur **Créer le modèle**.
 
+![Un modèle de planning : appliqué à une semaine, un mois ou un trimestre, puis une ligne par poste avec son jour, ses heures, son rôle et son secteur, et une ligne sans membre du personnel, qui reste ouverte](https://widecare.eu/documentation/2026/_images/configuration-modele.fr.webp)
+
 ## Accès des utilisateurs
 
 Sur chaque **utilisateur**, le champ **Planning du personnel** règle le niveau d’accès : **Aucun accès**, **Utilisateur — ses postes confirmés et les postes ouverts de son rôle**, **Utilisateur — son département, postes confirmés**, **Responsable — tous les postes, sans les réglages** ou **Administrateur — tout, réglages compris**. Ce que chaque niveau voit et fait : [Planning du personnel](https://widecare.eu/documentation/2026/planning/).
@@ -15528,6 +15691,8 @@ Remarque
 
 Avec **Selon les habitants présents**, les habitants comptés sont ceux qui séjournent ce jour-là dans les chambres des secteurs de la plage horaire, **moins les habitants absents** ce jour-là (hospitalisation, vacances). Pour un centre de soins de jour, ce sont les habitants attendus ce jour-là.
 
+![Une plage horaire : le bouton Planifier, les dates de validité, puis une ligne par rôle avec ses jours et les personnes nécessaires heure par heure](https://widecare.eu/documentation/2026/_images/plages-horaires-fiche.fr.webp)
+
 ## Plages critiques
 
 Une **plage critique** est un moment de la journée surveillé de plus près : lever, repas de midi, coucher. Dans l’onglet **Plages critiques** de la plage horaire, ajoutez une ligne par plage :
@@ -15560,6 +15725,8 @@ Les postes sont créés **en brouillon**, dans le secteur de la plage horaire qu
 Remarque
 
 Un poste en brouillon que vous modifiez à la main (personne, heures ou rôle) devient le vôtre : **Remplacer ses brouillons** ne le supprime plus.
+
+![La fenêtre Planifier depuis une plage horaire : la plage horaire, la case qui remplace ses brouillons, les jours à remplir, et le bouton Planifier](https://widecare.eu/documentation/2026/_images/plages-horaires-planifier.fr.webp)
 
 ## Pour aller plus loin
 
@@ -15597,6 +15764,8 @@ Sur le diagramme :
 - sur une semaine, un mois ou un trimestre, **faites glisser la souris sur des cases vides** d’une ou de plusieurs lignes : WideCare demande les heures une seule fois (**De**, **À**) et crée un poste par ligne et par jour.
 
 Le diagramme propose aussi les vues **calendrier**, **liste**, **kanban**, **pivot** et **graphique** des mêmes postes.
+
+![Le planning avant l’envoi : le nombre de postes à vérifier, un carré rouge sur une plage critique, un poste ouvert en pointillé, et un poste rouge pendant un congé](https://widecare.eu/documentation/2026/_images/construire-semaine.fr.webp)
 
 Remarque
 
@@ -15699,6 +15868,8 @@ Cliquez sur **Envoyer le planning (n)**. La fenêtre liste les **Destinataires**
 - L’e-mail part vers l’e-mail professionnel de la personne, ou vers son e-mail privé quand la fiche n’a pas d’e-mail professionnel. Le personnel qui n’a ni l’un ni l’autre est listé dans un avertissement : il ne reçoit pas le planning et ses postes restent **À envoyer**.
 
 Un poste confirmé pas encore envoyé affiche un avis bleu sur son formulaire.
+
+![La fenêtre Envoyer le planning : les destinataires dont les postes ont changé, l’aperçu de l’e-mail pour la personne choisie, et le bouton Envoyer](https://widecare.eu/documentation/2026/_images/construire-envoyer.fr.webp)
 
 ## 6. Envoyer les postes ouverts
 
@@ -15910,6 +16081,8 @@ Filtrez sur **Pas assez de personnel** ou **Plus que nécessaire**, ou passez au
 
 Les heures **Nécessaire** sont celles que la grille de la plage horaire de la plage critique demande pendant la plage. Quand aucune plage critique d’une plage horaire ne s’applique aux dates, WideCare le dit. Voir [Plages horaires et plages critiques](https://widecare.eu/documentation/2026/planning/plages-horaires/).
 
+![La couverture des plages critiques : heures planifiées et nécessaires, l’écart, et un statut rouge quand il manque du monde, vert quand c’est couvert, orange au-delà du nécessaire](https://widecare.eu/documentation/2026/_images/couverture-liste.fr.webp)
+
 ## Planifié et présences
 
 Quand l’app **Présences** est installée, WideCare met chaque poste en regard des présences de son membre du personnel (responsables uniquement) :
@@ -15932,6 +16105,8 @@ Avec l’app Présences, le réglage **Alertes retard** (**Planning → Configur
 Seuls les postes qui commencent après l’activation du réglage déclenchent une alerte, une par poste et par type ; WideCare vérifie toutes les cinq minutes. Le responsable du membre du personnel, ou à défaut le responsable de son département, reçoit un message qui nomme la personne, le jour et les heures du poste.
 
 Ouvrez **Planning → Analyse → Alertes retard** (responsables ; le menu s’affiche tant qu’un établissement a le réglage activé). La liste s’ouvre sur les alertes **À traiter** ; filtrez sur **Pas de pointage** ou **Toujours pointé**, ou regroupez par **Membre du personnel** ou **Alerte**. Sur une alerte, les boutons **Poste** et **Présence** ouvrent le poste et la présence. Cliquez sur **Traitée** une fois l’alerte réglée, ou sur **Rouvrir**.
+
+![Les alertes retard : le genre d’alerte, pas de pointage ou toujours pointé, les heures du poste, et le bouton Traitée en fin de ligne](https://widecare.eu/documentation/2026/_images/alertes-retard-liste.fr.webp)
 
 ## Pour aller plus loin
 
@@ -15965,6 +16140,8 @@ Dès lors :
 - les **congés** et les **jours fériés** gardent les heures de l’horaire de travail ;
 - un pointage d’arrivée, un pointage de départ, une présence corrigée ou une heure supplémentaire approuvée ou refusée **régénère les prestations de sa journée**, sauf si cette journée contient une prestation validée.
 
+![L’onglet Paie/Planning d’un employé : Prestations calculées sur réglé sur Présences, et le type de prestation des heures supplémentaires](https://widecare.eu/documentation/2026/_images/prestations-presences.fr.webp)
+
 ## Calculer les prestations d’un employé sur ses postes
 
 Avec l’app Planning, les prestations peuvent aussi venir des **postes confirmés** du planning :
@@ -15980,6 +16157,8 @@ Dès lors :
 - dans une semaine pas encore planifiée, les congés et les jours fériés donnent les heures de l’horaire de travail (rien avec un horaire flexible) ;
 - les heures d’un poste un jour férié reçoivent le type choisi dans **Planning → Configuration → Paramètres**, bloc **Prestations**, réglage **Poste un jour férié** : **Jour férié presté** par défaut ;
 - un poste confirmé ou remis en brouillon, déplacé ou attribué à quelqu’un d’autre **régénère les prestations des jours qu’il touche**, dans la période déjà générée.
+
+![Le même onglet avec Prestations calculées sur réglé sur Postes du planning : les heures viennent des postes confirmés](https://widecare.eu/documentation/2026/_images/prestations-planning.fr.webp)
 
 ## Lire les prestations
 
@@ -16030,6 +16209,8 @@ Les jours fériés sont ceux de l’horaire de travail de la maison, plus ceux d
 
 Les plages d’un type de structure salariale s’affichent aussi sur la structure, **Employés → Configuration → Types de structure salariale**, dans son onglet **Heures inconfortables**.
 
+![La liste des heures à supplément : une ligne par tranche avec ses jours, ses heures, le type de prestation qui part à la paie et son taux](https://widecare.eu/documentation/2026/_images/heures-a-supplement-liste.fr.webp)
+
 ## 3. Ce qui est découpé
 
 Seuls les types de prestation cochés **Découper en heures à supplément** sur leur fiche sont découpés — **Présences** par défaut. Un congé, jamais. Le découpage se fait quand les prestations sont générées, d’où qu’elles viennent : l’horaire de travail, les présences ou les postes du planning. Les prestations déjà générées changent à leur prochaine régénération.
@@ -16077,6 +16258,8 @@ Les types de prestation belges courants viennent avec leur code SD Worx (présen
 3. Cliquez sur **Actions → Exporter vers SD Worx**.
 
 Le navigateur télécharge `SD.<dernier jour du mois><heure>.txt`. Le fichier prend, pour chaque employé sélectionné, **toutes ses prestations du mois**, cochées ou non.
+
+![Les prestations du mois, cochées, et le menu Actions ouvert sur Exporter vers SD Worx](https://widecare.eu/documentation/2026/_images/actions.fr.webp)
 
 ## Le fichier
 
@@ -16158,6 +16341,8 @@ Chaque plainte reçoit une référence quand elle est enregistrée (par exemple 
 
 WideCare refuse de clôturer une plainte sans **Auteur informé le**. Une plainte clôturée peut être **rouverte**. Chaque changement de statut et de date est gardé dans son historique.
 
+![Une plainte : qui l’a déposée, de quoi elle parle, ce qui a été fait, le jour où l’auteur a été informé, et le bouton Clôturer](https://widecare.eu/documentation/2026/_images/plainte-fiche.fr.webp)
+
 ## Le conseil des habitants
 
 Ouvrez **Résidence-services → Registres → Conseil des habitants** et cliquez sur **Nouveau** :
@@ -16232,6 +16417,8 @@ Quand un habitant arrive dans un secteur marqué **Unité adaptée** (à l’adm
 5. Cliquez sur **Enregistrer et suivante**.
 
 Chaque situation enregistre son propre **Observateur** et sa date **Observée le**. L’onglet **Situations** les liste toutes avec leur niveau et leur état (**À documenter** / **Documentées**) ; le bloc **Avancement** compte les situations documentées et les alternatives écrites. **Ajouter une situation** en ajoute une propre à l’habitant, à côté de celles de la grille.
+
+![Une situation observée : les trois niveaux et ce que chacun veut dire, ce que l’observateur a vu, l’alternative, et Enregistrer et suivante](https://widecare.eu/documentation/2026/_images/situation-observee.fr.webp)
 
 ## 3. Transformer les alternatives en soins
 
@@ -17033,11 +17220,15 @@ Des tâches à chaque emménagement
 | **Pharmacie de la maison** | Les commandes et le schéma de médication de tous les habitants partent vers elle. | La pharmacie habituelle de la maison. |
 | **Le panier de la pharmacie part à** | Chaque matin à partir de cette heure, ce qui manque part de lui-même vers la pharmacie, avec le schéma de médication. | **8:00** (par défaut). |
 
+![Le bloc Notes médecin des réglages : les recevoir par e-mail, suivre les piluliers, l’heure à laquelle le panier part à la pharmacie, et la lecture des lignes sur le PDF](https://widecare.eu/documentation/2026/_images/notes-medecin.fr.webp)
+
 ### Dossiers cliniques
 
 | Réglage | Ce qu’il fait | Valeur recommandée |
 | --- | --- | --- |
 | **Saisie de la localisation corporelle** | La façon dont le personnel désigne un endroit du corps : un **Dessin** à toucher, ou une **Liste** dans laquelle choisir. | **Dessin** sur tablette ; **Liste** si le personnel la préfère. |
+
+![L’onglet Maison de repos des réglages : le bloc Visites guidées, et le bloc Données de démonstration avec son bouton](https://widecare.eu/documentation/2026/_images/reglages-visites-demo.fr.webp)
 
 ## Pour aller plus loin
 
@@ -17057,6 +17248,8 @@ Source : https://widecare.eu/documentation/2026/configuration/reglages-facturati
 L’onglet de réglages **Facturation** regroupe les paramètres qui pilotent la **facturation** de votre maison de repos : génération des factures, journaux comptables et fonctionnalités optionnelles. Vous les configurez **une seule fois**, puis ils ne changent qu’à la marge.
 
 Vous les trouverez sous **Paramètres → Facturation**, ou depuis l’application Facturation, **Configuration → Paramètres**. L’onglet n’est visible que par les **gestionnaires** de l’établissement.
+
+![L’onglet Facturation des réglages : le bloc Périodes de facturation avec l’actualisation automatique et le choix au départ, puis le bloc Journaux de facturation avec le journal habitant](https://widecare.eu/documentation/2026/_images/facturation-periodes-journaux.fr.webp)
 
 En Belgique
 

@@ -31,7 +31,7 @@ daily record: **stay**, **assessments**, **room**, **move-in** and **condition
 report**. The resident is the central record all the other apps build on — care,
 meals and billing.
 
-![Residents kanban: one card per resident with the reference, the stay type, the age and the room occupied](../assets/screenshots/residents/04-liste-residents.png)
+![The residents as cards: the filters on the left, one card per resident with what needs attention, and the switch between cards and list](../assets/screenshots/residents/liste-habitants.webp)
 
 ## Key principles
 

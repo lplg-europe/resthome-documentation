@@ -31,7 +31,7 @@ it with the **To prepare** or **To clean** card of the
 [shift screen](service.md): the first says the hour of the next arrival, the
 second how many rooms are being done.
 
-<!-- screenshot to add: the Rooms screen with the All / To prepare / To clean buttons, the precautions and a room being done -->
+![The Rooms screen on the phone: the All, To prepare and To clean buttons, the precautions to read first, and the room being done](../assets/screenshots/soins-mobile/chambres-liste.webp)
 
 ## The list of rooms
 

@@ -64,7 +64,7 @@ after you send a message — no need to click **Fetch**. Each new message raises
 notification in the **Odoo bell** of every user of the mailbox, so nobody has to
 watch the folder.
 
-<!-- screenshot to add: the eHealthBox mailbox with its folders and an open message -->
+![The eHealthBox mailbox: the folders of each box, the messages with their sender and their resident, and the open message](../../assets/screenshots/ehealth/ehealthbox.webp)
 
 A banner warns you when the box is nearly **full**: archive or delete the
 messages you no longer need, the platform refuses new ones beyond the limit.

@@ -51,7 +51,7 @@ The certificate becomes **your** practitioner certificate at once: your
 preferences show it under **My practitioner certificate**, and the eHealth
 menus of a doctor open.
 
-<!-- screenshot to add: the doctor's certificate with its quality, INAMI number and environment -->
+![The eHealth certificate of a doctor: the button that tests the connection, the quality, the INAMI number and the environment](../../assets/screenshots/medecins/certificat.webp)
 
 :::{admonition} Your certificate stays yours
 :class: note

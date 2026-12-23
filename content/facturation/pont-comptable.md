@@ -91,7 +91,7 @@ in the accounting database; it never creates them. Before switching it on:
    user's e-mail) and **API Key**. Click **Test the connection**.
 5. **Save**.
 
-<!-- screenshot to add: Settings, Sync tab, Accounting bridge and Standard Odoo connection blocks -->
+![The settings of the accounting bridge: the box that connects the accounts, the choice of the accounting database, then its address, its database, its user and the button that tries the connection](../assets/screenshots/facturation/pont-comptable-reglages.webp)
 
 ## 3. Run the preflight check
 

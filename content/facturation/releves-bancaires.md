@@ -99,7 +99,7 @@ pays, with a **Match** level:
 A payment registered on another journal (the cash box, for instance) is never
 proposed, but you can pick it by hand.
 
-<!-- screenshot to add: the Bank transactions list, with the Match column and the Reconcile the certain ones and Validate the proposals buttons -->
+![The bank transactions: the document proposed for each amount and how certain the match is, the buttons for the ticked lines, and Reconcile at the end of the line](../assets/screenshots/facturation/releves-bancaires-liste.webp)
 
 Select transactions in the list, then:
 
@@ -135,7 +135,7 @@ resident or amount of a document.
 stays on this one, **Undo the reconciliation** opens its documents again and
 **Accounting lines** shows the entry.
 
-<!-- screenshot to add: the reconciliation window, with the Open documents tab and its Resident column -->
+![The reconciliation window: the partner and the search field, the open documents to tick, the rest still to allocate, and the Reconcile and next button](../assets/screenshots/facturation/releves-bancaires-reconcilier.webp)
 
 ### Duplicates
 

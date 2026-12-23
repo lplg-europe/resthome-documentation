@@ -33,7 +33,7 @@ The diary opens on the week, one colour per practitioner. The panel on the side
 filters the practitioners shown. Switch to the list to read the appointments in
 rows: start, duration, patient, practitioner, reason and status.
 
-<!-- screenshot to add: the weekly diary with the appointments of two practitioners -->
+![The weekly diary with an appointment opened: its reason, its time, its practitioner, its status, and the Edit button](../assets/screenshots/medecins/rendez-vous-ouvert.webp)
 
 The search offers:
 

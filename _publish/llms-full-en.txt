@@ -403,7 +403,7 @@ daily record: **stay**, **assessments**, **room**, **move-in** and **condition
 report**. The resident is the central record all the other apps build on — care,
 meals and billing.
 
-![Residents kanban: one card per resident with the reference, the stay type, the age and the room occupied](https://widecare.eu/documentation/2026/en/_images/04-liste-residents.png)
+![The residents as cards: the filters on the left, one card per resident with what needs attention, and the switch between cards and list](https://widecare.eu/documentation/2026/en/_images/liste-habitants.webp)
 
 ## Key principles
 
@@ -461,7 +461,7 @@ the **stay** that links them to a room, from the admission to the departure.
 Open **Nursing Home → Residents → All Residents**. The residents are shown as
 cards; switch to the **list** view for a table.
 
-![Residents kanban: one card per resident with the reference, the stay type, the age and the room occupied](https://widecare.eu/documentation/2026/en/_images/04-liste-residents.png)
+![The residents as cards: the filters on the left, one card per resident with what needs attention, and the switch between cards and list](https://widecare.eu/documentation/2026/en/_images/liste-habitants.webp)
 
 Each card shows:
 
@@ -700,7 +700,7 @@ and pain. You find them in two places:
 - in **Nursing Care → Evaluations → Scales**, one list per scale for the whole
   house.
 
-![Evaluation tab of the resident record, with the history of each scale](https://widecare.eu/documentation/2026/en/_images/outils-evaluation.png)
+![The Evaluation tab of a resident: one list per scale, the risk level worked out from the score, one line per date, and Add a line for a new assessment](https://widecare.eu/documentation/2026/en/_images/evaluation-onglet.webp)
 
 ## Available scales
 
@@ -775,7 +775,7 @@ runs from 6 to 23. **The lower the score, the higher the risk.**
 | 10–12 | High risk |
 | 9 or less | Very high risk |
 
-![Braden assessments list: the total score and the risk level as a colored badge, from No risk to Very high risk](https://widecare.eu/documentation/2026/en/_images/03-braden.png)
+![The Braden assessments of the house: the total score, the risk level as a coloured badge, from No Risk to Very High Risk, and the state of each assessment](https://widecare.eu/documentation/2026/en/_images/braden-liste.webp)
 
 ## MNA — nutritional status
 
@@ -1000,7 +1000,7 @@ Each room card shows:
 - the **resident(s) present**, if any;
 - the **daily accommodation rate**.
 
-![Rooms board grouped by occupancy, each card showing the room type, its occupant and the daily rate](https://widecare.eu/documentation/2026/en/_images/chambres-kanban.png)
+![The rooms grouped by status: the number of residents out of the capacity of each room, who is in it, and its daily rate](https://widecare.eu/documentation/2026/en/_images/chambres-tableau.webp)
 
 The occupancy / capacity badge
 
@@ -1125,6 +1125,8 @@ pipeline:
 WideCare creates the **stay** on this room, already **Active**, and brings you
 back to the room record.
 
+![The Assign Resident window: the resident, the admission date, the daily rate of the room, whom to invoice, and the Assign Resident button](https://widecare.eu/documentation/2026/en/_images/chambres-affecter.webp)
+
 ### When the resident is already housed
 
 If the chosen resident **already occupies a room** of the same sector, the
@@ -1220,6 +1222,8 @@ follows at the right date, without you having to redo an admission.
 
 A notification then says what was done: **Room changed — same daily rate**, or
 **Room changed — the daily rate moved** with the old and new rates.
+
+![The Change Room window: the new room, the date of the change, the old and the new daily rate, and the notice that says what happens to the invoices](https://widecare.eu/documentation/2026/en/_images/changement-chambre-fenetre.webp)
 
 ### What the change does to the stay
 
@@ -1386,7 +1390,7 @@ a room that looks available but is not yet.
 | **In progress** | Cleaning or preparation under way. |
 | **Ready** | The room can receive a resident. |
 
-![Housekeeping board: one column per stage, with each room card showing its occupant and a Mark ready button](https://widecare.eu/documentation/2026/en/_images/chambres-entretien.png)
+![The housekeeping board: one column per stage, the resident still in a room to clean, and the Mark ready button on each card](https://widecare.eu/documentation/2026/en/_images/entretien-tableau.webp)
 
 Each card shows the room number, its occupancy badge (the same colours as the
 [rooms board](https://widecare.eu/documentation/2026/en/residents/chambres/)), its type and its occupants.
@@ -1439,6 +1443,8 @@ number of rooms in progress. They open the **Rooms** screen:
 A tap needs a connection: the stage of the room at that moment is what counts.
 A room handled at the desk says **Handled at the desk**. See [Care on
 mobile](https://widecare.eu/documentation/2026/en/soins-mobile/).
+
+![The same list on the phone: the room in progress with who started it, the room to prepare for an arrival, the room to clean after a departure](https://widecare.eu/documentation/2026/en/_images/entretien-telephone.webp)
 
 ## Key takeaways
 
@@ -1566,6 +1572,8 @@ adds:
 The **kanban** view groups the tasks by category. On a room or a resident
 record, the **Tasks** smart button shows how many are open and lists them.
 
+![The Tasks list: the due date, coloured when it has passed, the team, the person assigned, and the buttons Start and Done](https://widecare.eu/documentation/2026/en/_images/taches-liste.webp)
+
 ## Tasks and the housekeeping board
 
 The housekeeping tasks and the [housekeeping board](https://widecare.eu/documentation/2026/en/residents/entretien-chambres/)
@@ -1663,7 +1671,7 @@ The list is **the same** for a first admission and for a room change. Close
 each step with **Done** — or **Done with a comment** — and use **Cancel task**
 for a step that does not apply to this move.
 
-![Move-in steps of a new stay, all due on the first day of the stay](https://widecare.eu/documentation/2026/en/_images/emmenagement-activites.png)
+![The five move-in tasks of a resident: each step with its team and its status, and the Done button at the end of the line](https://widecare.eu/documentation/2026/en/_images/emmenagement-taches.webp)
 
 ## Room preparation
 
@@ -1691,6 +1699,8 @@ In **Nursing Home → Configuration → General → Settings**, block
 
 Both fields are **optional**. Left empty, the task goes to the team, whose
 members see it and take it; the procedure runs either way.
+
+![The Accommodation block of the settings: the person named on the move-in tasks and the person named on the room tasks](https://widecare.eu/documentation/2026/en/_images/emmenagement-reglages.webp)
 
 ## Key takeaways
 
@@ -1793,7 +1803,7 @@ Both remain editable, and both are required.
 **Tags** classify the reports as you wish; they are managed in **Nursing Home →
 Configuration → Property Inspections → Inspection Tags**.
 
-![Condition report: resident, representative, room, and the equipment lines rated OK or Not OK](https://widecare.eu/documentation/2026/en/_images/edl-formulaire.png)
+![A condition report: the representative who signs, arrival or exit, and one line per piece of equipment with its condition and its photo](https://widecare.eu/documentation/2026/en/_images/etat-des-lieux-fiche.webp)
 
 ## 2. Fill in the details
 
@@ -1864,7 +1874,7 @@ correct it, click **Reset to To do** — the reopening stays in its history —,
 then mark it done again. Signatures drawn on the screen are erased: the report
 is signed again.
 
-![Condition reports grouped by status, from To do through to Cancelled](https://widecare.eu/documentation/2026/en/_images/edl-kanban.png)
+![The condition reports grouped by status: those to do, those done and locked, each with the resident, the room and the Arrival or Exit badge](https://widecare.eu/documentation/2026/en/_images/etat-des-lieux-tableau.webp)
 
 The search bar filters on **Arrival**, **Exit**, **To do**, **Planned**,
 **Done** and **My Inspections**, and groups by **Status**, **Inspection Type**,
@@ -1902,6 +1912,8 @@ Note
 The PDF report is written in French or Dutch: in the language of the
 representative, else of the resident, else of the house; French when none of
 them reads either. The e-mail that carries it follows the recipient’s language.
+
+![The PDF of a condition report: arrival or departure and its reference, who, where and when, each item with its state, and the two signatures at the bottom](https://widecare.eu/documentation/2026/en/_images/etat-des-lieux-pdf.webp)
 
 ## Interventions in the room
 
@@ -1947,7 +1959,7 @@ knows what was brought in and what was taken back.
 2. Go to the **Stay Agreement** tab.
 3. Scroll down to the **Resident Furniture** section, below the stays.
 
-![Stay Agreement tab of the resident record, listing the private furniture brought in](https://widecare.eu/documentation/2026/en/_images/mobilier-convention.png)
+![The Stay Agreement tab of the resident’s record: under the stays, the Resident Furniture section with one line per item, its comment and its date](https://widecare.eu/documentation/2026/en/_images/mobilier-convention.webp)
 
 The section is hidden for someone who **lives at home** and only comes by day,
 unless a line was already recorded for them.
@@ -1986,6 +1998,8 @@ Archive rather than delete
 
 Deleting a line erases it for good. Unticking **Active** takes the item out of
 the current inventory while keeping the trace of what the resident had brought.
+
+![The Resident Furniture section with its Active column shown: the item taken back by the family is unticked and its line stays](https://widecare.eu/documentation/2026/en/_images/mobilier-actif.webp)
 
 ## The inventory follows the resident
 
@@ -2057,6 +2071,8 @@ In **Nursing Home → Emergency calls → Calls**, click **New**:
 The call gets its reference and stays **Open**. A call written after the fact
 takes its real times: type them in **Called at**, **Answered at** and **On site
 at**, and the delays follow.
+
+![An emergency call: the resident, the room and the nature, the person on duty and the times of the answer, the delays worked out from them, and the follow-up](https://widecare.eu/documentation/2026/en/_images/appels-urgence-fiche.webp)
 
 ### The alert to the person on duty
 
@@ -2764,9 +2780,10 @@ NISS. See [Admitting a resident in Belgium](https://widecare.eu/documentation/20
 
 ## 2. Fill in the wizard
 
-![Admission wizard with the stay type, room and start date fields](https://widecare.eu/documentation/2026/en/_images/03-assistant-admission.webp)
+![The Admission window: the stay type taken from the request, the room, the start of the stay, and the Admit button](https://widecare.eu/documentation/2026/en/_images/assistant-admission.webp)
 
-- **Stay Type** — carried over from the request, read-only.
+- **Stay Type** — carried over from the request. If the family takes another type after all, change it here: the
+  stay and the request follow.
 - **Room** — required. The list offers, for the establishment of the request:
 
   - the rooms free today, a shared room saying how many beds are left;
@@ -2777,6 +2794,7 @@ NISS. See [Admitting a resident in Belgium](https://widecare.eu/documentation/20
 
   A stay that comes by day is offered the day places only; when the house has a
   single day place, it is proposed on its own.
+- **Bed** — in a room of several beds: the first free one is proposed.
 - **Stay start date** — today by default.
 - **Notes** — what was agreed with the family; copied into the stay’s
   admission reason.
@@ -3031,6 +3049,8 @@ who could move up to MRS?
 Open **Billing → Facturation → Periods → Occupancy MR / CS / MRS**. The board shows
 **today**; pick another date in the date field, and **Today** brings you back.
 
+![The occupancy board: the day, the residents who can move up to MRS, the Katz categories by sector, and the rate of the quarter](https://widecare.eu/documentation/2026/en/_images/tableau.webp)
+
 ## The grid
 
 One column per sector — **MR**, **CS** (short stay, an MR bed with its own
@@ -3198,7 +3218,7 @@ with its eHealth certificate. See
 3. Open the line: the approval’s own form carries the reference, the date and
    the opening days below.
 
-![The establishment of the day care centre: its INAMI number 75599901, and under the Sectors tab the CSJ line with its 15 places](https://widecare.eu/documentation/2026/en/_images/15-etablissement-secteurs.png)
+![The establishment of the day care centre, Sectors tab: the CSJ line with its places, its users and its day room](https://widecare.eu/documentation/2026/en/_images/etablissement-secteurs.webp)
 
 Once the approval exists, **Day care centre → Configuration → Approval and
 opening days** opens it straight away.
@@ -3214,7 +3234,7 @@ centre opens: the days from **Monday** to **Sunday**, **Opens at** and
 **Closes at**. It starts from Monday to Friday, 8:00 to 18:00 — the legal
 floor.
 
-![The CSJ approval: the sector and its 15 places, then the opening days ticked from Monday to Friday and the hours, 08:00 to 18:00](https://widecare.eu/documentation/2026/en/_images/01-agrement-csj.png)
+![The approval of the day care centre: its places, its day room, the days it opens and its hours](https://widecare.eu/documentation/2026/en/_images/agrement.webp)
 
 - **Open Days / Week** counts the days ticked.
 - Under five days a week, or with a window narrower than 8:00–18:00, a banner
@@ -3264,7 +3284,7 @@ approval changes the capacity of the room.
   **Healthcare → Configuration → Rooms → Room Types**: tick it on any type of
   your own that is a day room.
 
-![The room type of the day room: a default capacity of 15, and the Day Place box ticked](https://widecare.eu/documentation/2026/en/_images/02-type-place-de-jour.png)
+![The room type of the day room: its capacity, the Day Place box, and the price of the day](https://widecare.eu/documentation/2026/en/_images/type-place.webp)
 
 From then on:
 
@@ -3427,7 +3447,7 @@ The day price needs no recurring supplement under the **Supplements** button of
 the file: it is the place’s, billed on the days attended. See [Setting up a day
 care centre](https://widecare.eu/documentation/2026/en/belgique/centre-de-jour/configuration/).
 
-![The file of a day care user: the Add a day of attendance button in the header, the CSJ marker and the category badge F next to the name](https://widecare.eu/documentation/2026/en/_images/06-fiche-usager.png)
+![The file of a day care user: the counter of the days attended, and the button that adds one](https://widecare.eu/documentation/2026/en/_images/fiche-usager.webp)
 
 Note
 
@@ -3556,6 +3576,8 @@ the admission.
 3. Click **Sign Annexe 14** to sign it in the app — or print it, have it signed
    on paper and load the signed version under **Annexe 2**.
 4. Send the request.
+
+![The agreement request of a day care user: the button that fills in Annexe 14, the note that says what is left to do, and the type of request](https://widecare.eu/documentation/2026/en/_images/demande-annexe14.webp)
 
 Before it leaves, the request is checked: a category D without its
 diagnostic assessment, an evaluator who is not a nurse or a physician, or a
@@ -3713,6 +3735,8 @@ also shows those not expected.
   is back.
 - A day already complete is corrected at the desk.
 
+![Today’s attendance on the phone: the users to tick in, those who are here and those who went home](https://widecare.eu/documentation/2026/en/_images/presences-telephone.webp)
+
 ## The register
 
 **Day care centre → Register → Day care register** lists the days recorded,
@@ -3748,6 +3772,8 @@ per user, with a box per person to filter. A click on a day recorded shows
 the arrival, the departure, whether the forfait is due and the transport; a
 click on an empty day opens the full form.
 
+![The register as a month: one line per user on each day recorded, one colour per person, and the panel to choose whom to see](https://widecare.eu/documentation/2026/en/_images/registre-calendrier.webp)
+
 ## Tick who came on a day
 
 To complete or correct a whole day, click **Tick who came on a day** at the
@@ -3762,7 +3788,7 @@ user whose stay runs that day; the days already recorded come marked
    none.
 4. Click **Save the register**.
 
-![The day's register: four users, three of them marked present with their arrival and departure hours, and the banner saying the register closed at 13:00](https://widecare.eu/documentation/2026/en/_images/07-registre-du-jour.png)
+![The register of one day: the date, who came with their arrival and departure hours, the declared absences, and the Save the register button](https://widecare.eu/documentation/2026/en/_images/registre-jour.webp)
 
 Next to the date, **Places** shows the places the approval licenses and
 **Ticked** the users marked present. More users ticked than places is said in
@@ -3909,6 +3935,8 @@ or it is not one of their days — the dialog asks nothing: a user present is
 marked **Hospitalised during the day**, at the hour of the departure; a user
 who was not at the centre leaves the register as it is.
 
+![The Hospital departure window of a day care user: the hour of the departure, where the person left from, and the hour they arrived at the centre](https://widecare.eu/documentation/2026/en/_images/hopital-depart.webp)
+
 ## A day cut short in the register
 
 The other way round, the register can say it first: choose **Hospitalised
@@ -3985,6 +4013,8 @@ is prepared:
   with nobody recorded; it opens the register on the latest of them;
 - **Day care agreements to renew** — the agreements that run out within 30
   days, or already have. See [The day care agreement](https://widecare.eu/documentation/2026/en/belgique/centre-de-jour/accord/).
+
+![The day care card of the billing dashboard: the buttons to the insurer, then what is waiting, line by line](https://widecare.eu/documentation/2026/en/_images/carte-facturation.webp)
 
 ## What the month bills
 
@@ -4348,6 +4378,8 @@ CSJ category in force that day and the user’s insurer.
 - The filters **Forfait due**, **Forfait not due** and **This year** narrow
   it; it groups by **Insurer (OA)**, **Category**, **User** or **Quarter**.
 
+![The day care statistics: the days attended month by month, one colour per category, and the switch between the chart and the pivot table](https://widecare.eu/documentation/2026/en/_images/statistiques.webp)
+
 ## Places occupancy
 
 **Day care centre → Reporting → Places occupancy** compares, for each day,
@@ -4359,6 +4391,8 @@ this year.
   more users came than places.
 - The pivot table can also show the **Forfait Days** of each period, from its
   measures.
+
+![The occupancy of the places, week by week: the users who came over the places of the approval](https://widecare.eu/documentation/2026/en/_images/occupation-places.webp)
 
 ## The billing dashboard
 
@@ -4415,6 +4449,8 @@ for each unit and sends an ordinary **invoice** every month.
 
 The **Serviced Living** application follows that work, from the first unit to
 the day the unit is handed back.
+
+![The Serviced Living app: its menus at the top, and the units of a residence, grouped by status](https://widecare.eu/documentation/2026/en/_images/index-menus.webp)
 
 ## The journey
 
@@ -4524,6 +4560,8 @@ buttons open the **Units**, the **Contracts**, the **Open complaints** and the
 **Councils** of the residence, and, when calls are installed, its **Open calls**
 and **Open requests**.
 
+![The record of a residence: the buttons to its units, contracts, complaints and councils, its regime, its manager and its free units](https://widecare.eu/documentation/2026/en/_images/residence-fiche.webp)
+
 Care followed here
 
 When the medical record is installed, the residence also shows **Care followed
@@ -4573,6 +4611,8 @@ On the **unit’s record**:
 The **New contract** button opens a contract on this unit. It hides while a
 contract already holds the unit, or while the unit is **Under maintenance** or
 **Reserved**.
+
+![The units of a residence as a board: a column per status, a card per unit with its surface and its occupants](https://widecare.eu/documentation/2026/en/_images/logements-tableau.webp)
 
 One contract per unit
 
@@ -4690,6 +4730,8 @@ them. See [Notice and release of a unit](https://widecare.eu/documentation/2026/
 The texts the sheet was read from, and what is still to confirm with the
 authority.
 
+![A regime: who may live there and where, the price and its increases, the deposit, the end of the contract and how long the file is kept](https://widecare.eu/documentation/2026/en/_images/regime-fiche.webp)
+
 A starting point, not a legal opinion
 
 The regimes a country pack brings are read from the published texts. Check each
@@ -4729,6 +4771,8 @@ Source: https://widecare.eu/documentation/2026/en/residences-services/contrats/
 In a residence, the **contract** carries everything: the unit, the people who
 live there, the price, the file and the dates. Admissions, meals, the care app
 and the billing all follow it.
+
+![A contract: its status, the unit, its dates, its price and the Occupants tab](https://widecare.eu/documentation/2026/en/_images/contrat-fiche.webp)
 
 ## The states of a contract
 
@@ -5188,6 +5232,8 @@ The next generation of a billing period bills the new price from its date.
 - **Above the cap** — the increases above the index of the same calendar year,
   added up, go beyond the regime’s **Increase above the index (% per year)**.
 
+![The Change the price window: the change and its index part, the date it is notified and the date it applies from, and the contracts concerned](https://widecare.eu/documentation/2026/en/_images/prix-changer.webp)
+
 In Belgium
 
 The index part is read from the health index typed in under
@@ -5222,6 +5268,8 @@ for a meal type that is never billed.
 
 On the resident’s record, fill in **Meals taken here** with the meal types they
 take at the residence. The rest of the time, no couvert is laid for them.
+
+![The resident’s record: the home nurse and the home care service, and just below the meals taken at the residence](https://widecare.eu/documentation/2026/en/_images/repas-pris-ici.webp)
 
 ## 3. Serve the meal
 
@@ -5300,6 +5348,8 @@ In **Serviced Living → Emergency calls**, click **New**:
 4. Click **Close**. The call becomes **Closed**; **Reopen** puts it back to
    **Open**.
 
+![An emergency call: its nature, who was on duty, when it was answered, the delay, and what was done](https://widecare.eu/documentation/2026/en/_images/appel-fiche.webp)
+
 When the regime keeps a register
 
 When the regime ticks **Call register required**, a call cannot be closed
@@ -5353,6 +5403,8 @@ generation then brings it onto the invoice. See
 [Supplements](https://widecare.eu/documentation/2026/en/facturation/supplements/).
 
 The request shows **Billed on**: the line it was billed on.
+
+![A request marked done: who asked, the service billed, and the line it was billed on](https://widecare.eu/documentation/2026/en/_images/demande-faite.webp)
 
 ## Cancelling a request
 
@@ -5412,6 +5464,8 @@ In **Serviced Living → Registers → Council**, record each meeting:
 
 The residence’s **Councils** smart button lists its meetings.
 
+![A council meeting: the day and the residence, the people present, the opinions and decisions, and the place of the signed report](https://widecare.eu/documentation/2026/en/_images/conseil-fiche.webp)
+
 The rhythm of the council
 
 When the regime sets **Residents’ council (months)** and the residence has
@@ -5434,6 +5488,8 @@ Whoever is on duty in a residence works with the phone in hand. The **Serviced
 living residence** screen of the [WideCare app](https://widecare.eu/documentation/2026/en/soins-mobile/) shows
 what is waiting and records each gesture in the [call register](https://widecare.eu/documentation/2026/en/residences-services/appels/) and
 the [service requests](https://widecare.eu/documentation/2026/en/residences-services/demandes/).
+
+![The serviced residence on the phone: the emergency calls and the button for a new one, then the requests of the residents](https://widecare.eu/documentation/2026/en/_images/telephone-accueil.webp)
 
 ## Opening the screen
 
@@ -5547,6 +5603,8 @@ The residence form gains an **Operating title** tab:
 
 From 90 days before the title or the fire certificate ends, a warning shows at
 the top of the residence.
+
+![The Operating title tab of a residence: the title, its number and its dates, and the day the fire certificate ends](https://widecare.eu/documentation/2026/en/_images/titre-fonctionnement.webp)
 
 ## The Katz at application
 
@@ -5680,6 +5738,8 @@ WideCare serves the general practitioner **in their own practice**, alone or
 with colleagues: the patients, the diary, the consultation note and the acts
 billed for it, in one app.
 
+![The week of a practice: the appointments of two doctors, one colour each, and the panel to choose whom to see](https://widecare.eu/documentation/2026/en/_images/index-agenda.webp)
+
 ## The Practice app
 
 | Menu | What it opens |
@@ -5738,6 +5798,8 @@ to it.
 
 **Practice → Patients** opens the patients as cards; switch to the list to see
 them in rows. Type a name in the search bar to find a patient.
+
+![The patients of the practice as cards: the search, the switch between cards and list, and one card per patient](https://widecare.eu/documentation/2026/en/_images/patients-cartes.webp)
 
 ## Create a patient
 
@@ -5798,6 +5860,8 @@ that follows the visit.
 The diary opens on the week, one colour per practitioner. The panel on the side
 filters the practitioners shown. Switch to the list to read the appointments in
 rows: start, duration, patient, practitioner, reason and status.
+
+![The weekly diary with an appointment opened: its reason, its time, its practitioner, its status, and the Edit button](https://widecare.eu/documentation/2026/en/_images/rendez-vous-ouvert.webp)
 
 The search offers:
 
@@ -6160,6 +6224,8 @@ The certificate becomes **your** practitioner certificate at once: your
 preferences show it under **My practitioner certificate**, and the eHealth
 menus of a doctor open.
 
+![The eHealth certificate of a doctor: the button that tests the connection, the quality, the INAMI number and the environment](https://widecare.eu/documentation/2026/en/_images/certificat.webp)
+
 Your certificate stays yours
 
 A user carries only their own practitioner certificate. The password and the
@@ -6375,6 +6441,8 @@ provider, date, total fee, justification number and status. The search filters
 are filled in only when the act requires them. Keep **Test Flag** ticked while
 you test.
 
+![An eAttest with two acts of the INAMI nomenclature: the code, the fee and the patient’s share of each, and the Send button](https://widecare.eu/documentation/2026/en/_images/eattest-fiche.webp)
+
 ## The answer
 
 | Status | Meaning |
@@ -6439,6 +6507,8 @@ Under **Answer**: **DMG held**, the **Holder contact** when the holder is in
 your contacts, the dates, **Fee paid** and **Mutuality (answer)**. **Ask again**
 asks the register once more.
 
+![The answer of the DMG register: the doctor who holds the file, the period it covers, and the button that asks again](https://widecare.eu/documentation/2026/en/_images/dmg-reponse.webp)
+
 ## Notify a DMG
 
 1. Open **Practice → Global Medical File → Notifications** and click **New**.
@@ -6483,6 +6553,8 @@ the billed acts and the eAttest.
 - **Valid From** and **Valid Until**: one line per version of the code.
 
 The filter **Without Fee** lists the codes still waiting for their amounts.
+
+![The INAMI nomenclature of the general practitioner: the code, the fee, and the patient’s share, ordinary or preferential](https://widecare.eu/documentation/2026/en/_images/nomenclature.webp)
 
 ## Import the NomenSoft files
 
@@ -6904,7 +6976,7 @@ The **Diagnoses / Pathologies** list links the resident to pathologies of the
 A pathology can only be recorded **once** per resident. The same list is edited from the **Pathologies** tab
 of the [care plan](https://widecare.eu/documentation/2026/en/soins/plans-de-soins/).
 
-![ICD-10 pathology catalog with the code, the category and the number of residents affected](https://widecare.eu/documentation/2026/en/_images/diagnostics-catalogue.png)
+![The catalogue of pathologies: the ICD-10 code, the category, the default severity and the number of residents who have it](https://widecare.eu/documentation/2026/en/_images/pathologies-liste.webp)
 
 ### Allergies
 
@@ -7170,6 +7242,8 @@ and the wishes for hospitalisation and the end of life.
 - On the resident’s form, the **Personalised Support Plan (PSP)** tab shows the
   status, the referent, the dates and what has been written, with **Start the
   PSP** or **Open the PSP**.
+
+![A personalised support plan: its status, the referent, how it was built, and the tabs on the person, from the life story to the objectives](https://widecare.eu/documentation/2026/en/_images/projet-de-vie-fiche.webp)
 
 ## 1. Start the plan
 
@@ -7883,6 +7957,8 @@ with, for stools and for urine:
 Filters: **To watch or in alert**, **Stools in alert**, **Urine in alert**,
 **Not recorded**.
 
+![The Stools and Urine list: the status and the hours since the last stools for each resident, then the buttons Stools, Urine and History at the end of the line](https://widecare.eu/documentation/2026/en/_images/selles-et-urines-liste.webp)
+
 | Follow-up | To watch | Alert |
 | --- | --- | --- |
 | Stools | from 60 hours without stools | past 72 hours |
@@ -8143,6 +8219,8 @@ Meeting filters: **Upcoming**, **In Progress**, **Done**, **My Meetings**.
 | **Cancelled** | — |
 
 A blue note at the top of the meeting always says the next step.
+
+![A meeting in progress: the Close the meeting button, the count of residents already reviewed, and one card per resident with what is waiting for them](https://widecare.eu/documentation/2026/en/_images/reunion-pluridisciplinaire-fiche.webp)
 
 ## 1. Prepare the agenda
 
@@ -8415,7 +8493,7 @@ A fall written as an observation can be opened in the fall register, and a
 fall creates a record review. Filters: **Assessments**, **Incidents**,
 **Active**, **High Risk**, **To Read**, **Read**.
 
-![The fall register: one line per entry, with the type, the severity of the injury and the state](https://widecare.eu/documentation/2026/en/_images/registre-chutes-liste.png)
+![The fall register: one line per fall with the severity of the injury, where on the body, and the head nurse’s reading](https://widecare.eu/documentation/2026/en/_images/registre-chutes-liste.webp)
 
 ## Continence
 
@@ -8435,7 +8513,7 @@ Decisions at re-evaluation: continue the current care, change the dressing
 protocol, refer to a specialist, escalate, mark healed. Filters: **Open**,
 **Healing**, **Healed**, **Reopened**, **Pressure Ulcers**.
 
-![A wound in the register: the type, the body map, the state of the wound and the next review](https://widecare.eu/documentation/2026/en/_images/registre-plaies-fiche.png)
+![A wound in the register: its type, its state, the place on the body map, and the tabs with the evaluations and the documents](https://widecare.eu/documentation/2026/en/_images/registre-plaies-fiche.webp)
 
 ## Infections
 
@@ -8519,6 +8597,8 @@ taken, they join the list and are ticked with the others; once it is taken,
 they count as present. Attendance can be taken from the day of the session,
 not before. The session moves from **Planned** to **Attendance Taken** once
 everyone has an answer. **Cancel Session** cancels it.
+
+![A group activity session: the buttons All Present and Add Participants, then one line per resident with Mark Present and Mark Absent](https://widecare.eu/documentation/2026/en/_images/activites-de-groupe-seance.webp)
 
 ## On the phone
 
@@ -9303,6 +9383,8 @@ pillboxes prepared then checked, the round that gives the doses, and the
 follow-up of what did not go as planned. The **Medicines** card of the Care
 dashboard opens the same screen.
 
+![The Medicines workstation: its seven tabs in the order of the circuit, the figures of the day above them, the sector on the right, and the list of what to do now with an Open button per line](https://widecare.eu/documentation/2026/en/_images/poste-a-faire.webp)
+
 ## Settings of the medication circuit
 
 The settings live in **Nursing Care → Configuration → General → Settings**, block
@@ -9486,6 +9568,8 @@ Treatment** window, its gestures on top; anyone else reads its form.
 Click **Add the Treatment**, or **Add and Another** to go on with the same
 resident. The treatment is on the round from its start date.
 
+![The Add a Treatment window, step by step: the medicine, the dose under each moment of the day, the days, how long, the details, then the Add the Treatment button](https://widecare.eu/documentation/2026/en/_images/traitements-ajouter.webp)
+
 In Belgium
 
 The **Medicine** box also finds a medicine by its CNK, and its last line,
@@ -9614,6 +9698,8 @@ pharmacy link](https://widecare.eu/documentation/2026/en/belgique/medicaments-li
 - **Administrations** and **Refusals** — the doses recorded.
 - Tabs **Reason**, **Instructions**, **Suspension** for a suspended treatment,
   and **Why Stopped** for a stopped one.
+
+![The record of a treatment: the buttons Stop, Revise, Suspend and Order From the Pharmacy, the doses recorded, how the dose is taken, and the units left in the resident’s box](https://widecare.eu/documentation/2026/en/_images/traitements-fiche.webp)
 
 ## Prescribed by an external physician
 
@@ -9796,6 +9882,8 @@ to tell the pharmacy. See [Pillboxes and the pharmacy’s sachets](https://widec
 An order goes through four steps, shown at its top: **To Order** → **Sent** →
 **Seen by the Pharmacy** → **Arrived** (or **Withdrawn**).
 
+![A pharmacy order: the button that sends it, its four steps, the banner saying when the basket leaves and whom to call, and one line per box with the reason it is ordered](https://widecare.eu/documentation/2026/en/_images/pharmacie-commande.webp)
+
 ### 1. Check the basket
 
 Open the basket from the workstation (**Baskets**, or **Orders** in the
@@ -9906,6 +9994,8 @@ The **Filled In** column says who filled the box: *The house* or *The
 pharmacy*. A line is red when it has an issue or must be taken out, green once
 checked. Nurses and physicians do these gestures; a care assistant sees no
 pillbox button.
+
+![The Pillboxes list: the buttons Prepared, Checked and Report an Issue for the ticked doses, who filled in each dose, who checked it, and the issue found](https://widecare.eu/documentation/2026/en/_images/piluliers-liste.webp)
 
 On the phone too
 
@@ -10053,7 +10143,7 @@ Earlier** or as not given, and a care assistant gives only what their role and
 the pillbox rules allow (see [Pillboxes and the pharmacy’s sachets](https://widecare.eu/documentation/2026/en/medicaments/piluliers/)).
 A critical allergy recorded after the treatment blocks its doses.
 
-![Administrations of the day: resident, medication, dose given, who administered it, and the Administered or Omitted status](https://widecare.eu/documentation/2026/en/_images/04-administrations.png)
+![The administrations: each dose with its status, the reason of a refusal, and the buttons Distributed, Given and Given Earlier at the end of the line](https://widecare.eu/documentation/2026/en/_images/tour-administrations.webp)
 
 ### What the workstation asks for
 
@@ -10136,6 +10226,8 @@ activity.
 
 A treatment the hospital changed or added is then written as a new treatment
 or from its prescription. See [Treatments](https://widecare.eu/documentation/2026/en/medicaments/traitements/).
+
+![The Reconcile the treatments window: one line per treatment with its Keep switch, the field for what the discharge letter says, and the Reconciled button](https://widecare.eu/documentation/2026/en/_images/suivi-reconcilier.webp)
 
 ## Repeated refusals
 
@@ -10348,6 +10440,12 @@ While the medicine is made from SAM, the identity of its package — **CNK
 Code**, **Active Ingredient**, **Form**, **Strength**, **Manufacturer**,
 **Prescription Required**, the SmPC and leaflet links — is read-only.
 
+![A new medicine: the search in SAM by name or CNK, and the box for a product SAM does not list](https://widecare.eu/documentation/2026/en/_images/chercher.webp)
+
+![The products SAM knows under that name, one line each](https://widecare.eu/documentation/2026/en/_images/resultats.webp)
+
+![The packages of the product, with their size and their CNK: the first is already in the catalogue, the second is not](https://widecare.eu/documentation/2026/en/_images/conditionnements.webp)
+
 ## What the medicine record shows from SAM
 
 Next to the name, badges show what the SAM obligations want seen at a glance:
@@ -10378,6 +10476,8 @@ one no longer commercialised is greyed out. Filters: **Supply problem**, **No
 longer commercialised**, **Without CNK**, **Unknown to SAM**, **Additional
 monitoring ▼**, **Narcotics**, **Chapter IV**, **With CNK**.
 
+![The SAM tab of a medicine: its official identity, its status and how it is delivered](https://widecare.eu/documentation/2026/en/_images/onglet.webp)
+
 ## Check a medicine in SAM
 
 **Check in SAM**, at the top of the form of a medicine with a CNK, asks SAM
@@ -10385,6 +10485,8 @@ now what its CNK names, and writes the answer on the medicine. In the
 catalogue list, tick several medicines and choose **Check in SAM** in the
 actions menu. The files for the pharmacy ask SAM the same way before they
 leave.
+
+![The Check in SAM button at the top of a medicine, and the CNK code SAM recognises it by](https://widecare.eu/documentation/2026/en/_images/verifier.webp)
 
 ## The catalogue without CNK
 
@@ -10590,6 +10692,8 @@ pharmacy of its first link.
 **Test the Connection** checks the server or the box. The smart buttons give
 the medicines **Without CNK** (a file cannot name them), the **Files** sent,
 the **Stock** statements, the **Invoices** and the **PMI Formulary**.
+
+![The link with a pharmacy: the button that tests the connection, the counters of what is exchanged, the files sent and the way they travel](https://widecare.eu/documentation/2026/en/_images/fiche.webp)
 
 ## 3. The files sent
 
@@ -10802,6 +10906,8 @@ The agreements for the daily allowance are not recorded here: they go through
 
 The care staff do not write the resident’s record: the list is read only, and
 the agreements are added and opened with the buttons.
+
+![The agreements of the medical adviser on the resident’s Treatments tab: the button that adds one, then a line per agreement with its status](https://widecare.eu/documentation/2026/en/_images/liste.webp)
 
 ## 2. Follow the agreements
 
@@ -11201,7 +11307,7 @@ planned in the care plans and the house’s other tasks (housekeeping, technical
 move-in steps…). They are grouped by period, then resident by resident with the
 face and the room. A task about a room and nobody in particular shows the room.
 
-![The Tasks screen on the phone: the tabs, then the tasks of each resident](https://widecare.eu/documentation/2026/en/_images/phone-02-soins.png)
+![The tasks of the day on the phone: the day, the To do, Mine, Missed and Done tabs, then the cares of each resident](https://widecare.eu/documentation/2026/en/_images/soins-a-faire.webp)
 
 ## Choosing the day
 
@@ -11630,6 +11736,8 @@ The **Pillboxes** screen follows the preparation of the medication ahead of the
 rounds: who prepared each box, who checked it, and what is missing. Open it with
 the **pillboxes** button at the top of the [Round](https://widecare.eu/documentation/2026/en/soins-mobile/tour-medicaments/). It is
 shown to nurses.
+
+![The Pillboxes screen on the phone: the day, the Prepare and Check tabs, and the box of a resident, moment by moment](https://widecare.eu/documentation/2026/en/_images/piluliers-preparer.webp)
 
 ## Setting it up
 
@@ -12192,6 +12300,8 @@ opens it with the meal card of the [shift screen](https://widecare.eu/documentat
 resident’s sheet. It shows the couverts the kitchen laid when it confirmed its
 menu: the phone lays nothing.
 
+![The Meals screen on the phone: the choice of the meal, what is served, to serve and at risk, the places, then one line per resident with diet and texture](https://widecare.eu/documentation/2026/en/_images/repas-liste.webp)
+
 ## Choosing the meal and the place
 
 - The **meal** buttons at the top — breakfast, lunch, dinner… with their hour.
@@ -12344,6 +12454,8 @@ it with the **To prepare** or **To clean** card of the
 [shift screen](https://widecare.eu/documentation/2026/en/soins-mobile/service/): the first says the hour of the next arrival, the
 second how many rooms are being done.
 
+![The Rooms screen on the phone: the All, To prepare and To clean buttons, the precautions to read first, and the room being done](https://widecare.eu/documentation/2026/en/_images/chambres-liste.webp)
+
 ## The list of rooms
 
 The buttons at the top narrow the list: **All**, **To prepare**, **To clean**.
@@ -12414,6 +12526,8 @@ has it signed on the spot.
 The **États des lieux** tile appears in **Apps** for the accounts that may draw
 up a condition report.
 
+![The condition reports on the phone: the buttons that separate entries from exits, then the reports to do and those to come](https://widecare.eu/documentation/2026/en/_images/etats-des-lieux-liste.webp)
+
 ## The reports to make
 
 The **États des lieux** screen lists the reports still to make in the chosen
@@ -12451,6 +12565,8 @@ photo.
 An item the list does not name is added under **Another item to inspect**:
 write its name and tap **Add the item**. Then write the **General observations**
 about the room as a whole.
+
+![A condition report being filled in: how many items are marked, Compliant or Not compliant for each, a word about what you see, and the photo](https://widecare.eu/documentation/2026/en/_images/etats-des-lieux-remplir.webp)
 
 ## Signing and completing
 
@@ -12506,7 +12622,7 @@ displayed in the dining room.
 and Billing dashboards (see [Getting started](https://widecare.eu/documentation/2026/en/premiers-pas/)). It shows the
 kitchen of the home you are working in.
 
-![Meals dashboard: one column per meal type, with the progress of the service, the dietary alerts and the action buttons](https://widecare.eu/documentation/2026/en/_images/01-tableau-de-bord.png)
+![The Meals dashboard: the coming days on the left, the Menus and Distribution buttons, New, today’s service meal by meal, what to do now, and the tiles that open the screens](https://widecare.eu/documentation/2026/en/_images/index-tableau-de-bord.webp)
 
 ### At the top of the page
 
@@ -12751,7 +12867,7 @@ For every place laid, WideCare compares the dishes with the resident’s profile
 the sector, room, resident, diets and place. The **Critical Alerts** filter keeps
 the critical ones.
 
-![Dietary alerts: one row per incompatibility, with the sector, the room, the resident, the diets involved and where the meal is served](https://widecare.eu/documentation/2026/en/_images/04-alertes-dietetiques.png)
+![The dietary alerts of the day: the resident concerned, in red when the alert is critical, their diets, and where the meal is served](https://widecare.eu/documentation/2026/en/_images/alertes-dietetiques-liste.webp)
 
 A critical alert blocks the plate
 
@@ -12834,6 +12950,8 @@ settings](https://widecare.eu/documentation/2026/en/configuration/reglages-repas
 
 The flags **Vegetarian**, **Gluten-Free** and **Diabetic-Safe** also appear as
 badges on the public menu.
+
+![A dish, Nutrition tab: the Ingredients tab beside it, the Compute Nutrition button, and the calories and proteins per portion](https://widecare.eu/documentation/2026/en/_images/plats-nutrition.webp)
 
 ## Going further
 
@@ -12984,7 +13102,7 @@ where relevant, an **ALERT**, **Warning**, **Served**, **Refused**, **Later** or
 **Amount to note** badge. The bar on top of each column shows how many are
 served, refused, later or still to serve.
 
-![Distribution board: three columns Absent, Dining room and In room, with one card per resident showing the room, the sector and the diet badge](https://widecare.eu/documentation/2026/en/_images/03-distribution.png)
+![The distribution round: the columns Absent, Dining room and In room with their progress bar, and one card per resident with the diet and the badges Served, Refused, Later and Amount to note](https://widecare.eu/documentation/2026/en/_images/distribution-cartes.webp)
 
 **Meals → Operations → Meal Services** shows the same places as a list, coloured
 by state (red for a critical alert, orange for a warning, green when served,
@@ -13090,6 +13208,8 @@ The boxes already reflect what is recorded: the place of the meal is filled in,
 one. Staff tick the rest during the round, the supervisor signs, then the round
 is recorded in WideCare.
 
+![The printed distribution sheet of a sector: the meal and the day, one line per resident with the boxes to tick, and the supervisor’s signature line](https://widecare.eu/documentation/2026/en/_images/distribution-feuille.webp)
+
 ## Key points to remember
 
 - Confirming the menu lays the places; residents away get none.
@@ -13164,6 +13284,8 @@ Then three lists, in the order of the round: **To serve**, **Served**, **Absent*
 - the plate, only when it is not the menu’s;
 - the state: served at what hour and how much, refused and why, later.
 
+![The Meals screen of the care app: the filters by place, the plates to serve, and a line with its texture and its diet](https://widecare.eu/documentation/2026/en/_images/telephone-liste.webp)
+
 ### Recording a plate
 
 - **Swipe right** — **Served**.
@@ -13193,6 +13315,8 @@ marked **To note**), smaller when it is optional.
 The sheet says beforehand which care it closes (for example the **Intake
 monitoring** care of the period). If the resident refused, tap **Refused? give
 the reason** instead.
+
+![A meal opened on the phone: how much was eaten, one tap, and the reason of a refusal](https://widecare.eu/documentation/2026/en/_images/telephone-quantite.webp)
 
 ## The resident’s meal sheet
 
@@ -13291,7 +13415,7 @@ targets, intake) only appear for the residents whose care the home follows; a
 resident the home only feeds keeps the diets, texture, allergies and
 preferences.
 
-![Nutrition tab: undernutrition status, latest MNA and the ESPEN targets](https://widecare.eu/documentation/2026/en/_images/nutrition-onglet.png)
+![The Nutrition tab of a resident: the weight and height, the New MNA button, the daily needs worked out from them, and what is really eaten and drunk](https://widecare.eu/documentation/2026/en/_images/suivi-nutritionnel-onglet.webp)
 
 ### The undernutrition risk status
 
@@ -13450,7 +13574,7 @@ floor with the **Hydration** screen of the care app, one tap per glass: see
 [Meals and drinks in the care app](https://widecare.eu/documentation/2026/en/repas/app-soins/). A glass logged there also
 marks done the **Hydration round** care of its period.
 
-![Hydration log grouped by resident, with the quantity drunk and the daily total](https://widecare.eu/documentation/2026/en/_images/hydratation-saisie.png)
+![The hydration log grouped by resident: the total of the day on the resident’s line, then one line per glass with the drink and the amount](https://widecare.eu/documentation/2026/en/_images/hydratation-liste.webp)
 
 ## On the Meals dashboard
 
@@ -13471,6 +13595,8 @@ out of the places expected. See [Meals](https://widecare.eu/documentation/2026/e
 To look back over several days, **Meals → Reporting → Meal Analysis** counts the
 places by meal type and by outcome (served, refused, absent…), over the last 30
 days by default.
+
+![The Nutrition follow-up card of the Meals dashboard: undernutrition risk, intake below target, drinking below target and amounts eaten to note, each with its number of residents](https://widecare.eu/documentation/2026/en/_images/suivi-nutritionnel-tableau.webp)
 
 ## The automatic alerts
 
@@ -13739,6 +13865,8 @@ The app is called **MR/MRS Billing**, and the dashboard adds the health insurers
 the eFact Cockpit, what is still to invoice to the mutualities, the
 insurability checks and the eAgreement requests. See
 [Billing a month in Belgium](https://widecare.eu/documentation/2026/en/belgique/facturation/).
+
+![The Billing dashboard: the buttons of the month next to the title, New on the right, and the Accommodation figures, invoices to validate and overdue ones included](https://widecare.eu/documentation/2026/en/_images/tableau-de-bord-hebergement.webp)
 
 ## The buttons next to the title
 
@@ -14034,6 +14162,8 @@ Before invoicing, read what was generated:
   presence days) and **Unbilled** (the residents absent for the whole month,
   not billed at all);
 - the **Info** tab and the messages WideCare posts in the period’s thread.
+
+![The Residents tab of a billing period: one line per resident with the room, the payer, the days of presence and absence, the resident’s share and the total](https://widecare.eu/documentation/2026/en/_images/facturer-un-mois-habitants.webp)
 
 ### The detail of a resident
 
@@ -15281,6 +15411,8 @@ in the accounting database; it never creates them. Before switching it on:
    user’s e-mail) and **API Key**. Click **Test the connection**.
 5. **Save**.
 
+![The settings of the accounting bridge: the box that connects the accounts, the choice of the accounting database, then its address, its database, its user and the button that tries the connection](https://widecare.eu/documentation/2026/en/_images/pont-comptable-reglages.webp)
+
 ## 3. Run the preflight check
 
 Click **Preflight check** (in the settings, or under **Invoicing →
@@ -15420,6 +15552,8 @@ pays, with a **Match** level:
 A payment registered on another journal (the cash box, for instance) is never
 proposed, but you can pick it by hand.
 
+![The bank transactions: the document proposed for each amount and how certain the match is, the buttons for the ticked lines, and Reconcile at the end of the line](https://widecare.eu/documentation/2026/en/_images/releves-bancaires-liste.webp)
+
 Select transactions in the list, then:
 
 - **Reconcile the certain ones** reconciles their **Certain** proposals;
@@ -15453,6 +15587,8 @@ resident or amount of a document.
 **Reconcile and next** reconciles and opens the next transaction, **Reconcile**
 stays on this one, **Undo the reconciliation** opens its documents again and
 **Accounting lines** shows the entry.
+
+![The reconciliation window: the partner and the search field, the open documents to tick, the rest still to allocate, and the Reconcile and next button](https://widecare.eu/documentation/2026/en/_images/releves-bancaires-reconcilier.webp)
 
 ### Duplicates
 
@@ -16023,8 +16159,8 @@ produces it in two complementary forms:
 - the **Summary Expense Note** — a table **per insurance organisation (O.A.)**
   that groups all residents of the same insurance fund.
 
-Both are generated from the **Print** button, from a **billing period** or a
-**per-resident billing record**.
+Both are generated from the **gear** menu beside the record’s name, on a
+**billing period** or a **per-resident billing record**.
 
 An official AViQ document
 
@@ -16036,8 +16172,8 @@ official form with your period’s data: you have nothing to copy out by hand.
 
 | Document | Scope | Printed template | Generated from |
 | --- | --- | --- | --- |
-| **Individual Expense Note** | One resident | `Annexe12_<resident>_<period>` | **Billing per resident** record → **Print** |
-| **Summary Expense Note** | One insurance organisation | `NoteRecap_<period>` | **Billing period** → **Print** |
+| **Individual Expense Note** | One resident | `Annexe12_<resident>_<period>` | **Billing per resident** record → **gear** menu |
+| **Summary Expense Note** | One insurance organisation | `NoteRecap_<period>` | **Billing period** → **gear** menu |
 
 The link between the two
 
@@ -16077,8 +16213,11 @@ insurance fund, not to set a different amount. See
 1. Open the month’s **billing period** (**Billing → Facturation → Periods → Billing Periods**
    application).
 2. Open the relevant **resident’s billing record** (“Billing per resident”).
-3. Click **Print → Annexe 12 — Note de Frais Individuelle**.
+3. Open the **gear** menu beside its name and choose **Annexe 12 — Note de Frais
+   Individuelle**.
 4. The PDF is generated in the name of the resident and the period.
+
+![The gear menu of a resident’s billing record, open on Annexe 12 — Note de Frais Individuelle](https://widecare.eu/documentation/2026/en/_images/annexe12-imprimer.webp)
 
 Give a copy to the resident
 
@@ -16119,8 +16258,11 @@ Manager** (date, name and signature).
 
 1. Open the month’s **billing period** (or select it in the **Billing periods**
    list).
-2. Click **Print → Annexe 12 — Note Récapitulative**.
+2. Open the **gear** menu beside its name and choose **Annexe 12 — Note
+   Récapitulative**; from the list, it is under **Print**.
 3. WideCare generates the PDF, **one page per insurance organisation**.
+
+![The summary note of one insurance fund: the house and the fund, one line per resident, and the total](https://widecare.eu/documentation/2026/en/_images/annexe12-recapitulative.webp)
 
 ## When to generate Annexe 12
 
@@ -16146,7 +16288,7 @@ Annexe 12. See [Departure and death](https://widecare.eu/documentation/2026/en/f
 
 - Annexe 12 exists in **two forms**: the **individual note** (per resident) and the
   **summary note** (per insurance organisation).
-- Both are generated from the **Print** button: the summary on the **period**, the
+- Both are generated from the **gear** menu: the summary on the **period**, the
   individual one on the **per-resident billing record**.
 - The individual note carries the **three mandatory amounts**: payable by O.A.,
   payable by patient and total.
@@ -16199,7 +16341,7 @@ Two notions must be distinguished:
   resident, their family, or the CPAS. This routing is driven by the **Billing
   contact** or by **maintenance debtors** (see below).
 
-![Resident record showing the default payer and the CPAS support details](https://widecare.eu/documentation/2026/en/_images/cpas-onglet.png)
+![The Invoicing tab of the resident’s contact: who gets the invoice, the CPAS that steps in and what it covers, and its decision with the monthly amount](https://widecare.eu/documentation/2026/en/_images/cpas-prise-en-charge.webp)
 
 ## 1. Declare the CPAS as an organisation
 
@@ -18442,7 +18584,7 @@ Rather than **printing, signing by hand and then scanning**, WideCare places you
 The **Annexe 7** (admission, readmission) is not signed:
 **Generate prefilled Annexe 7** fills it in and it is sent as is.
 
-![eAgreement request in Draft, with a signing button in the action bar and the Annexes section](https://widecare.eu/documentation/2026/en/_images/12-eagreement-signature.webp)
+![An end of stay in Draft: the Sign Annexe 11 button, the three statuses, the reason of the end, and the annexe already filled in](https://widecare.eu/documentation/2026/en/_images/annexe11-a-signer.webp)
 
 The path, on a request in **Draft**:
 
@@ -18732,6 +18874,8 @@ and records it itself:
 | **Refusal** | The request goes to **Refused**, with the insurer’s PDF as the decision letter: the reason is on that PDF. |
 | **Agreement** | The request goes to **Accepted** from its **Admission date decided here**, at the requested category. A banner and a to-do ask you to **Transcribe the OA letter**: type in the agreement number, the period, the category and CT1/CT2 from its PDF, or from its letter when it sent none. |
 | **End of stay** | The insurer answers an end of stay too. The request stays **Transmitted** and shows *The OA agreed with this end of stay*, or *The OA refused this end of stay* with a to-do: read the reason on the PDF and correct the end of stay. Billing is not touched. |
+
+![An admission request accepted electronically: the banner that says the letter is still to be transcribed, and the button that does it](https://widecare.eu/documentation/2026/en/_images/accord-a-transcrire.webp)
 
 An electronic decision replaces a tacit agreement, as the letter does. If the
 request already holds another decision, the electronic one is attached to it
@@ -19088,6 +19232,8 @@ mailbox is open on screen, it reads the box **every minute**, and **10 seconds**
 after you send a message — no need to click **Fetch**. Each new message raises a
 notification in the **Odoo bell** of every user of the mailbox, so nobody has to
 watch the folder.
+
+![The eHealthBox mailbox: the folders of each box, the messages with their sender and their resident, and the open message](https://widecare.eu/documentation/2026/en/_images/ehealthbox.webp)
 
 A banner warns you when the box is nearly **full**: archive or delete the
 messages you no longer need, the platform refuses new ones beyond the limit.
@@ -19714,6 +19860,8 @@ Everything is read at the **time of the control**. The staff list comes out
 for those who prepare the control: the head nurse, the medical manager, the
 management and the HR users.
 
+![The KAPPA control window: the date and hour of the control, the day care centre to include or not, and the Print button](https://widecare.eu/documentation/2026/en/_images/kappa-fenetre.webp)
+
 ## The movements
 
 ### The movement list (print)
@@ -19774,6 +19922,8 @@ Change the **Period** in the search bar, keep only the **Days without
 presence**, or group by **Sector**, **Room**, **Room Type**, **Month** or
 **Establishment**. The list view shows the same figures day by day.
 
+![The occupancy analysis as a pivot table: a sector then its rooms in rows, the four measures in columns](https://widecare.eu/documentation/2026/en/_images/occupation-pivot.webp)
+
 ## Occupancy by approval
 
 **Nursing Home → Reports → Occupancy by approval** counts the **residents** by
@@ -19815,6 +19965,8 @@ it concerns:
 **Care Quality** is also reachable from **Nursing Care → Reports → Care
 Quality**. The institutional allowance has its own dashboard — see
 [Simulations and live tracking](https://widecare.eu/documentation/2026/en/belgique/forfait/suivi-simulations/).
+
+![The Residents & Occupancy dashboard: the figures of the day, then the residents by Katz category and type of stay](https://widecare.eu/documentation/2026/en/_images/habitants-occupation.webp)
 
 ## Further reading
 
@@ -21000,6 +21152,8 @@ app. It shows how many files the folder holds — *Scans, signed agreements,
 letters received* — subfolders included. It only appears for users who have
 access to the Documents app.
 
+![The Documents tab of a resident: one tile per document to open or print, and the Documents button at the top of the record, which opens the folder](https://widecare.eu/documentation/2026/en/_images/onglet-documents.webp)
+
 With the open-source Documents app
 
 The shortcut is a **Documents** button at the top of the resident’s record,
@@ -21039,7 +21193,7 @@ Documents app, the team can open it, but an ordinary user cannot delete or
 rename it. This keeps you from losing a resident’s whole document structure by
 accident.
 
-![Documents app showing a resident folder and its three subfolders](https://widecare.eu/documentation/2026/en/_images/dossier-resident.png)
+![A resident’s folder in the Documents app: the folder and its three subfolders on the left, one card per file, and the Add button](https://widecare.eu/documentation/2026/en/_images/dossier-habitant.webp)
 
 ## Folders created for the facility
 
@@ -21173,7 +21327,7 @@ Every centralized document is filed in the **resident’s folder**, under the
 subfolders — **Medical documents**, **Administrative documents**, **Billing
 documents** — where you can move a document to sort it.
 
-![Documents app showing a resident folder and its three subfolders](https://widecare.eu/documentation/2026/en/_images/dossier-resident.png)
+![A resident’s folder in the Documents app: the folder and its three subfolders on the left, one card per file, and the Add button](https://widecare.eu/documentation/2026/en/_images/dossier-centralisation.webp)
 
 From the resident’s record
 
@@ -21514,6 +21668,8 @@ The technical team — the maintenance staff, the managers and the users of the
 Project app — has a **Technical** tile in **Apps**, with the number of requests
 still open, and closes a request from the phone with **Mark done**.
 
+![The Technical intervention screen on the phone: the open requests, the problem in one sentence and its photos](https://widecare.eu/documentation/2026/en/_images/telephone-demandes.webp)
+
 ## What’s next
 
 - [Technical interventions](https://widecare.eu/documentation/2026/en/interventions/)
@@ -21698,6 +21854,8 @@ has its own tile on the home screen and does not need the care records: the
 people who build the schedule and those who read it do not all work in the
 residents’ files.
 
+![A week of the schedule: one row per staff member under their role with their planned hours, one coloured bar per shift, the arrows to change week and the other views](https://widecare.eu/documentation/2026/en/_images/index-semaine.webp)
+
 ## How it works
 
 1. **Configure** the roles and periods to plan and, if you use them, schedule
@@ -21841,6 +21999,8 @@ shows it.
 New roles are created and renamed in the Employees app, under
 **Configuration → Roles**.
 
+![The roles of the schedule: the Add a role button, then one line per role with its team, its colour and the staff who may hold it](https://widecare.eu/documentation/2026/en/_images/configuration-roles.webp)
+
 ## Periods
 
 A **period** is a kind of shift, with its hours and its colour on the
@@ -21857,6 +22017,8 @@ them, or add your own:
 A shift lying for more than 80 % in a period takes it by itself, and so does a
 template line. On the shift form, the planner can pick another **Period**: it
 then stays when the shift is moved.
+
+![The periods Morning, Daytime, Afternoon and Night, with their start and end time, their colour, and the handle that changes their order](https://widecare.eu/documentation/2026/en/_images/configuration-periodes.webp)
 
 ## Breaks
 
@@ -21915,6 +22077,8 @@ When a **part-time** contract is planned beyond its hours this week or this
 month, a yellow banner appears at the top of the staff record: an amendment to
 the contract may be needed. A full-time contract never gets the banner: its
 extra hours are held over the period of the hours balance.
+
+![The Payroll/Planning tab of a staff record: the working hours beside the contract, the other roles, the scheduling preferences, and a day marked unavailable](https://widecare.eu/documentation/2026/en/_images/configuration-employe.webp)
 
 ## Scheduling preferences
 
@@ -22000,6 +22164,8 @@ screen, each line as many times as the busiest week had it. Tick **Keep the
 staff members** to keep the person of each line, then click **Create the
 template**.
 
+![A schedule template: applied to a week, a month or a quarter, then one line per shift with its day, hours, role and sector, and a line without a staff member, which stays open](https://widecare.eu/documentation/2026/en/_images/configuration-modele.webp)
+
 ## Users’ access
 
 On each **user**, the **Staff planning** field sets the access level: **No
@@ -22066,6 +22232,8 @@ the rooms of the time range’s sectors that day, **minus the residents away**
 that day (hospital stay, holiday). For a day care centre, they are the
 residents expected that day.
 
+![A time range: the Plan button, the dates it is valid, then one line per role with its days and the people needed hour by hour](https://widecare.eu/documentation/2026/en/_images/plages-horaires-fiche.webp)
+
 ## Critical periods
 
 A **critical period** is a time of day watched more closely: rising, lunch,
@@ -22127,6 +22295,8 @@ Note
 A draft shift you change by hand (person, hours or role) is yours:
 **Replace its drafts** no longer deletes it.
 
+![The Plan from a time range window: the time range, the box that replaces its drafts, the days to fill, and the Plan button](https://widecare.eu/documentation/2026/en/_images/plages-horaires-planifier.webp)
+
 ## Learn more
 
 - [Configure the planning](https://widecare.eu/documentation/2026/en/planning/configuration/)
@@ -22177,6 +22347,8 @@ On the chart:
 
 The chart also offers the **calendar**, **list**, **kanban**, **pivot** and
 **graph** views of the same shifts.
+
+![The schedule chart before it is sent: the number of shifts to check, a red square on a critical period, an open shift with a dashed outline, and a red shift during a leave](https://widecare.eu/documentation/2026/en/_images/construire-semaine.webp)
 
 Note
 
@@ -22345,6 +22517,8 @@ for** to read the email as they will receive it, then click **Send**.
   they do not receive the schedule and their shifts stay **To send**.
 
 A confirmed shift not sent yet shows a blue notice on its form.
+
+![The Send the schedule window: the recipients whose shifts changed, the preview of the email for the person chosen, and the Send button](https://widecare.eu/documentation/2026/en/_images/construire-envoyer.webp)
 
 ## 6. Send the open shifts
 
@@ -22684,6 +22858,8 @@ asks for during the period. When no critical period of a time range applies to
 the dates, WideCare says so. See [Time ranges and critical
 periods](https://widecare.eu/documentation/2026/en/planning/plages-horaires/).
 
+![The coverage of the critical periods: planned and needed hours, the gap, and a status that is red when people are missing, green when covered, orange beyond the need](https://widecare.eu/documentation/2026/en/_images/couverture-liste.webp)
+
 ## Planned versus attended
 
 When the **Attendances** app is installed, WideCare sets each shift against the
@@ -22726,6 +22902,8 @@ establishment has the setting on). The list opens on the alerts **To handle**;
 filter on **Not clocked in** or **Still clocked in**, or group by **Staff
 member** or **Alert**. On an alert, the **Shift** and **Attendance** buttons
 open them. Click **Handled** once it is dealt with, or **Reopen**.
+
+![The late alerts: the kind of alert, not clocked in or still clocked in, the hours of the shift, and the Handled button at the end of the line](https://widecare.eu/documentation/2026/en/_images/alertes-retard-liste.webp)
 
 ## Learn more
 
@@ -22772,6 +22950,8 @@ From then on:
   extra hour **regenerates the work entries of its day**, unless that day holds
   a validated work entry.
 
+![The Payroll/Planning tab of an employee: Work Entries From set to Attendances, and the work entry type of the extra hours](https://widecare.eu/documentation/2026/en/_images/prestations-presences.webp)
+
 ## Count an employee from their shifts
 
 With the Planning app, the work entries can also come from the **confirmed
@@ -22799,6 +22979,8 @@ From then on:
 - a shift confirmed or taken back to draft, moved or given to someone else
   **regenerates the work entries of the days it touches**, within the period
   already generated.
+
+![The same tab with Work Entries From set to Planning shifts: the hours come from the confirmed shifts](https://widecare.eu/documentation/2026/en/_images/prestations-planning.webp)
 
 ## Read the work entries
 
@@ -22858,6 +23040,8 @@ its country.
 
 The bands of a salary structure type also show on the structure, **Employees →
 Configuration → Salary Structure Types**, in its **Premium Hours** tab.
+
+![The Premium Hours list: one line per band with its days, its hours, the work entry type sent to payroll and its rate](https://widecare.eu/documentation/2026/en/_images/heures-a-supplement-liste.webp)
 
 ## 3. What is cut
 
@@ -22931,6 +23115,8 @@ house creates gets its code by hand.
 The browser downloads `SD.<last day of the month><time>.txt`. The file takes,
 for each employee selected, **all their work entries of the month**, ticked or
 not.
+
+![The work entries of the month, ticked, and the Actions menu open on Export to SD Worx](https://widecare.eu/documentation/2026/en/_images/actions.webp)
 
 ## The file
 
@@ -23028,6 +23214,8 @@ Each complaint gets a reference when it is saved (for example `CPL-2026-0001`).
 WideCare refuses to close a complaint without **Author told on**. A closed
 complaint can be **reopened**. Each change of status and date is kept in its
 history.
+
+![A complaint: who filed it, what it is about, what was done, the day the author was told, and the Close button](https://widecare.eu/documentation/2026/en/_images/plainte-fiche.webp)
 
 ## The residents’ council
 
@@ -23136,6 +23324,8 @@ Each situation records its own **Observer** and **Observed on** date. The
 **Documented**); the **Progress** block counts the situations documented and
 the alternatives written. **Add a situation** adds one of the resident’s own,
 beside those of the grid.
+
+![A situation observed: the three levels and what each one means, what the observer saw, the alternative, and Save and next](https://widecare.eu/documentation/2026/en/_images/situation-observee.webp)
 
 ## 3. Turn the alternatives into care
 
@@ -24360,11 +24550,15 @@ reminders: they avoid oversights on arrival.
 | **House Pharmacy** | Every resident’s orders and medication schedule go to it. | The home’s usual pharmacy. |
 | **The pharmacy’s basket leaves at** | Every morning from this hour, what is missing leaves for the pharmacy by itself, with the medication schedule. | **8:00** (default). |
 
+![The Prescriptions block of the settings: receiving them by e-mail, tracking the pillboxes, the hour the basket leaves for the pharmacy, and reading the lines off the PDF](https://widecare.eu/documentation/2026/en/_images/notes-medecin.webp)
+
 ### Clinical Records
 
 | Setting | What it does | Recommended value |
 | --- | --- | --- |
 | **Body location entry** | How the staff points at a place on the body: a **Drawing** to tap, or a **List** to pick from. | **Drawing** on tablets; **List** if staff prefer it. |
+
+![The Nursing Home tab of the settings: the Guided tours block, and the Demo Data block with its button](https://widecare.eu/documentation/2026/en/_images/reglages-visites-demo.webp)
 
 ## Going further
 
@@ -24388,6 +24582,8 @@ features. You configure them **once**, then they only change at the margins.
 You will find them under **Settings → Billing**, or from the Billing app,
 **Configuration → Settings**. The tab is only visible to the home’s
 **managers**.
+
+![The Billing tab of the settings: the Billing periods block with the automatic refresh and the choice at departure, then the Billing Journals block with the resident journal](https://widecare.eu/documentation/2026/en/_images/facturation-periodes-journaux.webp)
 
 In Belgium
 

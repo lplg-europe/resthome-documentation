@@ -44,7 +44,7 @@ The agreements for the daily allowance are not recorded here: they go through
 The care staff do not write the resident's record: the list is read only, and
 the agreements are added and opened with the buttons.
 
-<!-- screenshot to add: the Treatments tab with the Medical Adviser Agreements list and the Add an Agreement button -->
+![The agreements of the medical adviser on the resident’s Treatments tab: the button that adds one, then a line per agreement with its status](../assets/screenshots/accords-medecin-conseil/liste.webp)
 
 ## 2. Follow the agreements
 

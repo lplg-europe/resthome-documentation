@@ -28,7 +28,7 @@ living residence** screen of the [WideCare app](../soins-mobile/index.md) shows
 what is waiting and records each gesture in the [call register](appels.md) and
 the [service requests](demandes.md).
 
-<!-- screenshot to add: the Serviced living residence screen on the phone, with the Calls and Requests blocks -->
+![The serviced residence on the phone: the emergency calls and the button for a new one, then the requests of the residents](../assets/screenshots/residences-services/telephone-accueil.webp)
 
 ## Opening the screen
 

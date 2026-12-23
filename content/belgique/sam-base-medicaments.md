@@ -92,9 +92,11 @@ While the medicine is made from SAM, the identity of its package — **CNK
 Code**, **Active Ingredient**, **Form**, **Strength**, **Manufacturer**,
 **Prescription Required**, the SmPC and leaflet links — is read-only.
 
-<!-- screenshot to add: new medicine record with the Find the medicine in SAM field -->
+![A new medicine: the search in SAM by name or CNK, and the box for a product SAM does not list](../assets/screenshots/medicaments-sam/chercher.webp)
 
-<!-- screenshot to add: the products, then the packages, that Find the medicine in SAM lists (the former image showed the local SAM Database list, which is gone) -->
+![The products SAM knows under that name, one line each](../assets/screenshots/medicaments-sam/resultats.webp)
+
+![The packages of the product, with their size and their CNK: the first is already in the catalogue, the second is not](../assets/screenshots/medicaments-sam/conditionnements.webp)
 
 ## What the medicine record shows from SAM
 
@@ -126,7 +128,7 @@ one no longer commercialised is greyed out. Filters: **Supply problem**, **No
 longer commercialised**, **Without CNK**, **Unknown to SAM**, **Additional
 monitoring ▼**, **Narcotics**, **Chapter IV**, **With CNK**.
 
-<!-- screenshot to add: the SAM tab of a medicine of the catalogue (the former image showed the SAM Database record, which is gone) -->
+![The SAM tab of a medicine: its official identity, its status and how it is delivered](../assets/screenshots/medicaments-sam/onglet.webp)
 
 ## Check a medicine in SAM
 
@@ -135,6 +137,8 @@ now what its CNK names, and writes the answer on the medicine. In the
 catalogue list, tick several medicines and choose **Check in SAM** in the
 actions menu. The files for the pharmacy ask SAM the same way before they
 leave.
+
+![The Check in SAM button at the top of a medicine, and the CNK code SAM recognises it by](../assets/screenshots/medicaments-sam/verifier.webp)
 
 ## The catalogue without CNK
 

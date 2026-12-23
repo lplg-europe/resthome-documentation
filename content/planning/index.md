@@ -48,7 +48,7 @@ has its own tile on the home screen and does not need the care records: the
 people who build the schedule and those who read it do not all work in the
 residents' files.
 
-<!-- screenshot to add: the Planning schedule over a week, rows by role then staff member, open shifts on top, critical periods banner above -->
+![A week of the schedule: one row per staff member under their role with their planned hours, one coloured bar per shift, the arrows to change week and the other views](../assets/screenshots/planning/index-semaine.webp)
 
 ## How it works
 

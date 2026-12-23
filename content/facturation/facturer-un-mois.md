@@ -132,7 +132,7 @@ Before invoicing, read what was generated:
   not billed at all);
 - the **Info** tab and the messages WideCare posts in the period's thread.
 
-<!-- screenshot to add: the Residents tab of a generated period, with one yellow row -->
+![The Residents tab of a billing period: one line per resident with the room, the payer, the days of presence and absence, the resident’s share and the total](../assets/screenshots/facturation/facturer-un-mois-habitants.webp)
 
 ### The detail of a resident
 

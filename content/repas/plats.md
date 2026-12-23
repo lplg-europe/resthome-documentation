@@ -83,7 +83,7 @@ settings](../configuration/reglages-repas.md).
 The flags **Vegetarian**, **Gluten-Free** and **Diabetic-Safe** also appear as
 badges on the public menu.
 
-<!-- screenshot to add: dish form with the Ingredients tab and the Compute Nutrition button -->
+![A dish, Nutrition tab: the Ingredients tab beside it, the Compute Nutrition button, and the calories and proteins per portion](../assets/screenshots/repas/plats-nutrition.webp)
 
 ## Going further
 

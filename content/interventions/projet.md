@@ -132,7 +132,7 @@ The technical team — the maintenance staff, the managers and the users of the
 Project app — has a **Technical** tile in **Apps**, with the number of requests
 still open, and closes a request from the phone with **Mark done**.
 
-<!-- screenshot to add: the Technical intervention screen of the WideCare app, with the open requests, the problem and the photos -->
+![The Technical intervention screen on the phone: the open requests, the problem in one sentence and its photos](../assets/screenshots/interventions/telephone-demandes.webp)
 
 ## What's next
 

@@ -80,9 +80,17 @@ Réserver aux mises en garde / astuces utiles, sans en abuser.
 ## Images et captures
 
 - **Captures tutoriels annotées** pour chaque étape d'une fonctionnalité :
-  bandeau « Étape N » + titre, encadrés et pastilles numérotées sur ce qu'il
-  faut voir, notes (titre + 1 phrase) **dans les marges**, reliées par une
-  flèche fine. Rien ne recouvre l'écran : ni note, ni pastille sur du texte.
+  bandeau « Étape N » + titre, encadrés sur ce qu'il faut voir, notes
+  numérotées (titre + 1 phrase) **dans les marges**, chacune reliée à l'endroit
+  par une **flèche** dont la pointe touche l'encadré. Rien ne recouvre l'écran.
+- **Une image par bloc.** Un écran de plusieurs blocs (tableau de bord, longue
+  fiche) a une vue d'ensemble, puis une capture par bloc dont parle le texte,
+  placée juste après le paragraphe qui le décrit. Une page sans image est une
+  page à compléter : les lecteurs regardent d'abord les captures.
+- **Les mots des notes sont ceux de l'écran**, dans la langue de l'image ; les
+  numéros suivent l'ordre de lecture, les étapes l'ordre de la page.
+- **Un clic agrandit l'image** (`_static/rh-zoom.js`) : ne pas grossir l'écran
+  pour le rendre lisible, le garder entier et net.
 - **Nettes** : capturées à DPR 2 (téléphone : DPR 3, viewport 440 px) depuis le
   vrai écran, jamais une capture JPEG agrandie ; WebP qualité 90.
 - **Couleurs WideCare douces** : bleu #0F43FF en traits fins et voile léger,
@@ -94,11 +102,14 @@ Réserver aux mises en garde / astuces utiles, sans en abuser.
 - **Texte alt** = une phrase décrivant l'action, non répétitive.
 - Fichiers en **minuscules-avec-traits-d'union**, rangés sous `content/assets/…`.
 - Placeholder tant que la capture manque : `<!-- screenshot to add: … -->`.
-- **Outil** : `docs-ops/tutorial_shot.py` (Playwright du venv de la doc) capture
-  l'écran réel à DPR 2 dans les trois langues et compose le bandeau, les
-  encadrés, les pastilles et les notes ; voir sa docstring. La session vient
-  d'une session admin créée côté serveur sur une base de test locale : aucun
-  mot de passe n'est saisi.
+- **Outil** : `../widecare-docs/docs-ops/capture-annotated.py` rejoue les
+  captures dans les trois langues ; chacune est décrite en quelques lignes dans
+  `capture_scenes.py` (écran, encadrés, notes). Mode d'emploi :
+  `README-captures.md`, au même endroit. Le dessin (bandeau, encadrés, flèches,
+  notes) est fait par `docs-ops/tutorial_shot.py`. Aucun mot de passe n'est
+  saisi : la session est créée côté serveur, sur la base de travail locale.
+- **Personne de réel** : l'outil remplace les noms de la base par des noms
+  inventés et floute les numéros nationaux ; regarder quand même chaque image.
 
 ## Pays : pages communes et espaces pays
 

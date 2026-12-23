@@ -34,7 +34,7 @@ You will find them under **Settings → Billing**, or from the Billing app,
 **Configuration → Settings**. The tab is only visible to the home's
 **managers**.
 
-<!-- screenshot to update: Settings, Billing tab, with the three blocks -->
+![The Billing tab of the settings: the Billing periods block with the automatic refresh and the choice at departure, then the Billing Journals block with the resident journal](../assets/screenshots/configuration/facturation-periodes-journaux.webp)
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
