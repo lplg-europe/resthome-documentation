@@ -102,9 +102,8 @@ Smart buttons:
 | **Missed care** | Care nobody answered for |
 | **Care History** | Care stopped, revised or archived |
 | **Treatment History** | The resident's treatments that ended, were stopped, revised or cancelled |
-| **Objectives** | The objectives |
 | **Reviews** | The plan's past reviews |
-| **Prescriptions** | The resident's prescriptions |
+| **Physician Visit** | The resident's [prescriptions](prescriptions.md), in force or still a draft |
 | **To consider** / **Evidence** | What assessments and registers proposed for this plan |
 
 Tabs: **Care Lines**, **Objectives**, **Pathologies** (the resident's

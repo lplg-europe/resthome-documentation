@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-23 15:49+0200\n"
+"POT-Creation-Date: 2026-12-23 19:17+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: fr <LL@li.org>\n"
@@ -30,15 +30,15 @@ msgstr "Le traitement d'un habitant dans WideCare : la fenêtre Ajouter un trait
 
 #: ../../content/medicaments/traitements.md:13
 msgid "What is the difference between a prescription and a treatment?"
-msgstr "Quelle est la différence entre une ordonnance et un traitement ?"
+msgstr "Quelle est la différence entre une note médecin et un traitement ?"
 
 #: ../../content/medicaments/traitements.md:14
 msgid "The prescription is the physician's document. Each of its lines, once the prescription is confirmed, becomes a treatment: what the resident takes, every day, on the round."
-msgstr "L'ordonnance est le document du médecin. Chacune de ses lignes, une fois l'ordonnance confirmée, devient un traitement : ce que l'habitant prend, chaque jour, au tour."
+msgstr "La note médecin est le document du médecin. Chacune de ses lignes, une fois la note confirmée, devient un traitement : ce que l'habitant prend, chaque jour, au tour."
 
 #: ../../content/medicaments/traitements.md:16
 msgid "How do I add a treatment without a prescription document?"
-msgstr "Comment ajouter un traitement sans document d'ordonnance ?"
+msgstr "Comment ajouter un traitement sans note médecin ?"
 
 #: ../../content/medicaments/traitements.md:17
 msgid "Click **Add a Treatment** in the **Treatments** tab of the resident's record or of the Medicines workstation, or the **+** next to a resident's name on the workstation. Nurses and physicians can do it."
@@ -78,7 +78,7 @@ msgstr "Un traitement se crée de deux façons :"
 
 #: ../../content/medicaments/traitements.md:35
 msgid "by **confirming a prescription**: each line becomes a treatment (see [Prescriptions](../soins/prescriptions.md));"
-msgstr "en **confirmant une ordonnance** : chaque ligne devient un traitement (voir [Ordonnances](../soins/prescriptions.md)) ;"
+msgstr "en **confirmant une note médecin** : chaque ligne devient un traitement (voir [Notes médecin](../soins/prescriptions.md)) ;"
 
 #: ../../content/medicaments/traitements.md:37
 msgid "with **Add a Treatment**, in the **Treatments** tab of the resident's record, of the care plan or of the [Medicines workstation](index.md)."
@@ -106,7 +106,7 @@ msgstr "**En pause** — les traitements suspendus, avec jusqu'à quand et pourq
 
 #: ../../content/medicaments/traitements.md:55
 msgid "Each line reads the medicine, the pathology it treats, the dose at the hour of each moment, the days, the instructions, the period and what to **Watch** (the class of the medicine, a controlled substance, an allergy, another treatment of the same class). Choose more columns from the column menu (why it is out of the sachets, the dosage, the prescriber, the prescription, the units in the box, the stock alert)."
-msgstr "Chaque ligne indique le médicament, la pathologie qu'il traite, la dose à l'heure de chaque moment, les jours, les instructions, la période et les points de **Vigilance** (la classe du médicament, une substance contrôlée, une allergie, un autre traitement de la même classe). Choisissez d'autres colonnes dans le menu des colonnes (pourquoi il est hors sachets, la posologie, le prescripteur, l'ordonnance, les unités dans la boîte, l'alerte de stock)."
+msgstr "Chaque ligne indique le médicament, la pathologie qu'il traite, la dose à l'heure de chaque moment, les jours, les instructions, la période et les points de **Vigilance** (la classe du médicament, une substance contrôlée, une allergie, un autre traitement de la même classe). Choisissez d'autres colonnes dans le menu des colonnes (pourquoi il est hors sachets, la posologie, le prescripteur, la note médecin, les unités dans la boîte, l'alerte de stock)."
 
 #: ../../content/medicaments/traitements.md:62
 msgid "Above the lists:"
@@ -322,7 +322,7 @@ msgstr "**Tous les traitements** ouvre chaque traitement dans son formulaire, qu
 
 #: ../../content/medicaments/traitements.md:237
 msgid "**Prescription** — the prescription the treatment came from."
-msgstr "**Ordonnance** — l'ordonnance dont vient le traitement."
+msgstr "**Note médecin** — la note médecin dont vient le traitement."
 
 #: ../../content/medicaments/traitements.md:238
 msgid "**Administrations** and **Refusals** — the doses recorded."
@@ -337,113 +337,113 @@ msgid "Prescribed by an external physician"
 msgstr "Prescrit par un médecin externe"
 
 #: ../../content/medicaments/traitements.md:246
-msgid "What an **External Physician** adds, changes or confirms on a prescription is **To Accept** until a nurse or the head nurse accepts it. Until then it is not on the round, not ordered from the pharmacy, not in the sachets and not on the medication sheet. What a nurse or the coordinating physician prescribes starts at once."
-msgstr "Ce qu’un **Médecin externe** ajoute, modifie ou confirme sur une ordonnance est **À accepter** tant qu’un infirmier ou l’infirmier en chef ne l’a pas accepté. D’ici là, ce n’est ni dans le tour, ni commandé à la pharmacie, ni dans les sachets, ni sur la fiche de médication. Ce qu’un infirmier ou le médecin coordinateur prescrit commence tout de suite."
+msgid "What an **External Physician** adds, changes or confirms on a prescription is **To Accept** until a nurse or the head nurse accepts it. Until then it is not on the round, not ordered from the pharmacy, not in the sachets and not on the medication sheet. What a nurse or the coordinating physician prescribes starts at once. A treatment an external physician adds is in their own name: **Prescriber** is theirs and read-only."
+msgstr "Ce qu’un **Médecin externe** ajoute, modifie ou confirme sur une note médecin est **À accepter** tant qu’un infirmier ou l’infirmier en chef ne l’a pas accepté. D’ici là, ce n’est ni dans le tour, ni commandé à la pharmacie, ni dans les sachets, ni sur la fiche de médication. Ce qu’un infirmier ou le médecin coordinateur prescrit commence tout de suite. Un traitement ajouté par un médecin externe est à son nom : **Prescripteur** le porte, en lecture seule."
 
-#: ../../content/medicaments/traitements.md:252
+#: ../../content/medicaments/traitements.md:253
 msgid "While something waits, a **To Accept** tab comes first in the **Treatments** tab, on the Medicines workstation, the resident's record and the care plan. The head nurse on duty gets the activity **Accept the treatments prescribed**, and nurses see it under **To Do Now** on the workstation."
 msgstr "Tant que quelque chose attend, un onglet **À accepter** vient en premier dans l’onglet **Traitements**, sur le poste Médicaments, la fiche de l’habitant et le plan de soins. L’infirmier en chef de service reçoit l’activité **Accepter les traitements prescrits**, et les infirmiers la voient sous **À faire maintenant** sur le poste."
 
-#: ../../content/medicaments/traitements.md:257
+#: ../../content/medicaments/traitements.md:258
 msgid "**Accept** — the treatment starts. When its start date has passed, it starts today. One whose course is already over cannot be accepted: refuse it or change its last day."
 msgstr "**Accepter** — le traitement commence. Quand sa date de début est passée, il commence aujourd’hui. Un traitement dont la durée est déjà écoulée ne peut pas être accepté : refusez-le ou changez son dernier jour."
 
-#: ../../content/medicaments/traitements.md:260
+#: ../../content/medicaments/traitements.md:261
 msgid "**Refuse** — say why. The treatment is never given: it goes to the **Treatment History** with your name and the reason, and the physician gets a to-do."
 msgstr "**Refuser** — dites pourquoi. Le traitement n’est jamais donné : il part dans l’**Historique des traitements** avec votre nom et le motif, et le médecin reçoit une activité."
 
-#: ../../content/medicaments/traitements.md:264
+#: ../../content/medicaments/traitements.md:265
 msgid "A change to a running treatment leaves it given as before until it is accepted: the line shows **Revision to accept** under **Watch**. A prescription the physician confirms over a running treatment renews it the same way."
-msgstr "Une modification d’un traitement en cours le laisse donné comme avant jusqu’à son acceptation : la ligne affiche **Révision à accepter** sous **Vigilance**. Une ordonnance que le médecin confirme par-dessus un traitement en cours le renouvelle de la même façon."
+msgstr "Une modification d’un traitement en cours le laisse donné comme avant jusqu’à son acceptation : la ligne affiche **Révision à accepter** sous **Vigilance**. Une note médecin que le médecin confirme par-dessus un traitement en cours le renouvelle de la même façon."
 
-#: ../../content/medicaments/traitements.md:269
+#: ../../content/medicaments/traitements.md:270
 msgid "The external physician can still **Stop** or **Suspend** a treatment at once, and can withdraw a line not yet accepted with **Entered by Mistake**. The nurses decide on the pharmacy's sachets. When the stay ends, what was never accepted is cancelled."
 msgstr "Le médecin externe peut toujours **Arrêter** ou **Suspendre** un traitement tout de suite, et retirer une ligne pas encore acceptée avec **Saisi par erreur**. Les infirmiers décident des sachets de la pharmacie. À la fin du séjour, ce qui n’a jamais été accepté est annulé."
 
-#: ../../content/medicaments/traitements.md:274
+#: ../../content/medicaments/traitements.md:275
 msgid "The life of a treatment"
 msgstr "La vie d'un traitement"
 
-#: ../../content/medicaments/traitements.md:276
+#: ../../content/medicaments/traitements.md:277
 msgid "The states are **To Accept**, **Active**, **Paused**, **Completed** and **Cancelled**."
 msgstr "Les états sont **À accepter**, **Actif**, **En pause**, **Terminé** et **Annulé**."
 
-#: ../../content/medicaments/traitements.md:279
+#: ../../content/medicaments/traitements.md:280
 msgid "The gestures sit on top of the window, in the header of the treatment's form and as icons on each line of the lists. Nurses and physicians use them:"
 msgstr "Les gestes se trouvent en haut de la fenêtre, dans l'en-tête du formulaire du traitement et en icônes sur chaque ligne des listes. Les infirmiers et les médecins les utilisent :"
 
-#: ../../content/medicaments/traitements.md:282
+#: ../../content/medicaments/traitements.md:283
 msgid "**Stop** — asks the **Reason**: the treatment stops today, its doses still planned leave the round, and what was given stays on the record."
 msgstr "**Arrêter** — demande le **Motif** : le traitement s'arrête aujourd'hui, ses doses encore prévues quittent le tour, et ce qui a été donné reste enregistré."
 
-#: ../../content/medicaments/traitements.md:284
+#: ../../content/medicaments/traitements.md:285
 msgid "**Suspend** — **From** one day **Until** another, with the **Reason**: no dose on those days, and the treatment resumes by itself the day after the last; without a last day, until someone resumes it. Meanwhile it is listed under **Paused**. A suspension still to come is called off with **Cancel the Planned Suspension**."
 msgstr "**Suspendre** — d'un jour (**Du**) à un autre (**Jusqu’au**), avec le **Motif** : aucune dose ces jours-là, et le traitement reprend tout seul le lendemain du dernier jour ; sans dernier jour, jusqu'à ce que quelqu'un le reprenne. Entre-temps, il figure sous **En pause**. Une suspension encore à venir s'annule avec **Annuler la suspension prévue**."
 
-#: ../../content/medicaments/traitements.md:289
+#: ../../content/medicaments/traitements.md:290
 msgid "**Resume** — restarts a paused treatment now; only the moments still to come return on the round."
 msgstr "**Reprendre** — relance maintenant un traitement en pause ; seuls les moments encore à venir reviennent dans le tour."
 
-#: ../../content/medicaments/traitements.md:291
+#: ../../content/medicaments/traitements.md:292
 msgid "**Revise** — in the header of the form and on each line: opens the treatment in the window, to change it (see above)."
 msgstr "**Réviser** — dans l'en-tête du formulaire et sur chaque ligne : ouvre le traitement dans la fenêtre, pour le modifier (voir plus haut)."
 
-#: ../../content/medicaments/traitements.md:293
+#: ../../content/medicaments/traitements.md:294
 msgid "**Entered by Mistake** — cancels a treatment of which no dose was recorded. A treatment someone was given is stopped, never cancelled."
 msgstr "**Saisi par erreur** — annule un traitement dont aucune dose n'a été enregistrée. Un traitement qui a été donné à quelqu'un est arrêté, jamais annulé."
 
-#: ../../content/medicaments/traitements.md:296
+#: ../../content/medicaments/traitements.md:297
 msgid "A treatment that is over — stopped, cancelled, revised or past its last day — leaves the tab for the **Treatment History**, which says **How It Ended**: *Ended*, *Stopped*, *Revised* or *Cancelled*."
 msgstr "Un traitement terminé — arrêté, annulé, révisé ou passé son dernier jour — quitte l'onglet pour l’**Historique des traitements**, qui en indique la **Fin** : *Terminé*, *Arrêté*, *Révisé* ou *Annulé*."
 
-#: ../../content/medicaments/traitements.md:300
+#: ../../content/medicaments/traitements.md:301
 msgid "Changing a moment, the dates or the frequency replaces the doses still to come; a dose already prepared in a pillbox is then flagged to take out (see [Pillboxes and the pharmacy's sachets](piluliers.md))."
 msgstr "Modifier un moment, les dates ou la fréquence remplace les doses encore à venir ; une dose déjà préparée dans un pilulier est alors marquée à retirer (voir [Piluliers et sachets de la pharmacie](piluliers.md))."
 
-#: ../../content/medicaments/traitements.md:304
+#: ../../content/medicaments/traitements.md:305
 msgid "![Treatments tab of the resident's record: the buttons to add a treatment and to print the medication schedule, the Regular, If Needed and Paused lists, and the icons at the end of each line](../assets/screenshots/medicaments/traitements-onglet.webp)"
 msgstr "![Onglet Traitements du dossier de l’habitant : les boutons pour ajouter un traitement et imprimer le schéma de médication, les listes Réguliers, Si nécessaire et En pause, et les icônes en bout de ligne](../assets/screenshots/medicaments/traitements-onglet.webp)"
 
-#: ../../content/medicaments/traitements.md:304
+#: ../../content/medicaments/traitements.md:305
 msgid "Treatments tab of the resident's record: the buttons to add a treatment and to print the medication schedule, the Regular, If Needed and Paused lists, and the icons at the end of each line"
 msgstr "Onglet Traitements du dossier de l’habitant : les boutons pour ajouter un traitement et imprimer le schéma de médication, les listes Réguliers, Si nécessaire et En pause, et les icônes en bout de ligne"
 
-#: ../../content/medicaments/traitements.md:306
+#: ../../content/medicaments/traitements.md:307
 msgid "Hospitalisation: suspend, then resume"
 msgstr "Hospitalisation : suspendre, puis reprendre"
 
-#: ../../content/medicaments/traitements.md:308
+#: ../../content/medicaments/traitements.md:309
 msgid "When a resident goes to hospital, the hospital takes over the treatment."
 msgstr "Quand un habitant part à l'hôpital, l'hôpital prend le traitement en charge."
 
-#: ../../content/medicaments/traitements.md:310
+#: ../../content/medicaments/traitements.md:311
 msgid "On the resident's record, click **Hospital departure**, and enter the moment and the reason."
 msgstr "Sur la fiche de l'habitant, cliquez sur **Départ à l'hôpital**, et saisissez le moment et le motif."
 
-#: ../../content/medicaments/traitements.md:312
+#: ../../content/medicaments/traitements.md:313
 msgid "Confirm: every **active** treatment is **paused**, and the window says how many. The **liaison pack** prints on confirmation: the document the hospital asks for on admission (identity, treatments, allergies, dependency, the hospitalisation preferences of the [anamnesis](../soins/anamnese.md))."
 msgstr "Confirmez : chaque traitement **actif** est **mis en pause**, et la fenêtre dit combien. Le **dossier de liaison** s'imprime à la confirmation : le document que l'hôpital demande à l'admission (identité, traitements, allergies, dépendance, les préférences d'hospitalisation de l’[anamnèse](../soins/anamnese.md))."
 
-#: ../../content/medicaments/traitements.md:317
+#: ../../content/medicaments/traitements.md:318
 msgid "On the way back, **Return from hospital** resumes exactly the treatments the departure suspended — never one a physician suspended for a reason of their own — and the resident appears under **Back From Hospital** on the Medicines workstation, to reconcile the treatments with the discharge letter. See [Medication follow-up](suivi.md)."
 msgstr "Au retour, **Retour de l'hôpital** reprend exactement les traitements que le départ a suspendus — jamais un traitement qu'un médecin a suspendu pour une raison qui lui est propre — et l'habitant apparaît sous **Retour d'hôpital** sur le poste Médicaments, pour réconcilier les traitements avec la lettre de sortie. Voir [Le suivi de la médication](suivi.md)."
 
-#: ../../content/medicaments/traitements.md:323
+#: ../../content/medicaments/traitements.md:324
 msgid "Going further"
 msgstr "Pour aller plus loin"
 
-#: ../../content/medicaments/traitements.md:325
-msgid "[Prescriptions](../soins/prescriptions.md)"
-msgstr "[Ordonnances](../soins/prescriptions.md)"
-
 #: ../../content/medicaments/traitements.md:326
+msgid "[Prescriptions](../soins/prescriptions.md)"
+msgstr "[Notes médecin](../soins/prescriptions.md)"
+
+#: ../../content/medicaments/traitements.md:327
 msgid "[The medication round at the desk](tour.md)"
 msgstr "[Le tour des médicaments au bureau](tour.md)"
 
-#: ../../content/medicaments/traitements.md:327
+#: ../../content/medicaments/traitements.md:328
 msgid "[The medicine catalogue](catalogue.md)"
 msgstr "[Le catalogue des médicaments](catalogue.md)"
 
-#: ../../content/medicaments/traitements.md:328
+#: ../../content/medicaments/traitements.md:329
 msgid "[Medicines](index.md)"
 msgstr "[Médicaments](index.md)"

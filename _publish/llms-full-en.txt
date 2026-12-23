@@ -298,7 +298,7 @@ out like the home screen of a phone:
   arrivals and departures, in Meals the coming days — and, on some dashboards,
   shortcuts;
 - the **New** button creates what the dashboard is about (an observation, a
-  prescription, a menu…).
+  fall, a menu…).
 
 Where the dashboard follows the sectors of the house, choose a sector in the side
 panel to narrow it; **The whole house** shows everything.
@@ -6888,7 +6888,7 @@ Drug allergens protect prescribing
 
 For a drug allergen, **Critical** blocks the prescription of the medicine
 concerned; **High**, **Medium** or **Low** shows a warning. See
-[Prescriptions and medicines](https://widecare.eu/documentation/2026/en/soins/prescriptions/).
+[Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/).
 
 **Additional Allergy Notes** holds, in free text, what is not in the list.
 
@@ -6919,7 +6919,7 @@ A line opens in the treatment’s own window, with its gestures at the top:
 stopped, never deleted: **Entered by Mistake** is only offered while no dose of
 it was recorded. Ended and stopped treatments are on the care plan, under
 **Treatment History**. See [Treatments](https://widecare.eu/documentation/2026/en/medicaments/traitements/) and
-[Prescriptions and medicines](https://widecare.eu/documentation/2026/en/soins/prescriptions/).
+[Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/).
 
 ## The Wishes tab
 
@@ -6986,7 +6986,7 @@ The care tiles of the **Documents** tab:
 - [Care plans](https://widecare.eu/documentation/2026/en/soins/plans-de-soins/)
 - [Observations and vital signs](https://widecare.eu/documentation/2026/en/soins/observations/)
 - [Anamnesis](https://widecare.eu/documentation/2026/en/soins/anamnese/)
-- [Prescriptions and medicines](https://widecare.eu/documentation/2026/en/soins/prescriptions/)
+- [Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/)
 
 
 ---
@@ -7268,9 +7268,8 @@ Smart buttons:
 | **Missed care** | Care nobody answered for |
 | **Care History** | Care stopped, revised or archived |
 | **Treatment History** | The resident’s treatments that ended, were stopped, revised or cancelled |
-| **Objectives** | The objectives |
 | **Reviews** | The plan’s past reviews |
-| **Prescriptions** | The resident’s prescriptions |
+| **Physician Visit** | The resident’s [prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/), in force or still a draft |
 | **To consider** / **Evidence** | What assessments and registers proposed for this plan |
 
 Tabs: **Care Lines**, **Objectives**, **Pathologies** (the resident’s
@@ -8578,7 +8577,8 @@ hospitalisations included.
 
 - [Absences and hospitalisations](https://widecare.eu/documentation/2026/en/facturation/absences/)
 - [The resident’s medical record](https://widecare.eu/documentation/2026/en/soins/dossier-medical/)
-- [Prescriptions and medicines](https://widecare.eu/documentation/2026/en/soins/prescriptions/)
+- [Treatments](https://widecare.eu/documentation/2026/en/medicaments/traitements/)
+- [Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/)
 
 
 ---
@@ -8587,11 +8587,12 @@ Source: https://widecare.eu/documentation/2026/en/soins/prescriptions/
 
 # Prescriptions
 
-A **prescription** is the physician’s document. WideCare receives it, lets a
-nurse check its lines, and on confirmation turns each line into a **treatment**
-of the resident — what the round gives every day. Prescriptions are handled on
-the [Medicines workstation](https://widecare.eu/documentation/2026/en/medicaments/) (**Nursing Care →
-Medicines**), **Prescriptions** tab, and its **To Read** counter.
+A **prescription** is the physician’s document: the medicines, the care and a
+note for the team. WideCare receives it, lets a nurse check its lines, and on
+confirmation turns each line into a **treatment** of the resident — what the
+round gives every day. Prescriptions are handled on the [Medicines
+workstation](https://widecare.eu/documentation/2026/en/medicaments/) (**Nursing Care → Medicines**),
+**Prescriptions** tab, and its **To Read** counter.
 
 ## Before you start
 
@@ -8634,7 +8635,12 @@ A prescription arrives as a **Draft**:
 The resident is the one the PDF names when the name, and the birth date where
 one is read, point to a single resident. Otherwise choose the **Resident** by
 hand. The **Physician** is the resident’s attending physician until another is
-said (the sender of the e-mail, or the one you pick).
+said: the sender of the e-mail, the physician who opened **New Physician’s
+Note**, or the one you pick.
+
+An external physician writes in their own name: **Physician** is theirs and
+read-only, in a batch too. See [Coordinating and external
+physicians](https://widecare.eu/documentation/2026/en/soins/medecins-coordinateur-externe/).
 
 ### A PDF of several patients
 
@@ -8664,7 +8670,12 @@ Open a line to set:
   As** shows the name read when no medicine was matched;
 - **Dosage** — picked from the list of dosages (**Dosage Read** shows what the
   PDF said);
-- **Dosage Form**, **Meal Timing**, **End Date**;
+- **Dosage Form** and **Meal Timing**;
+- **Start Date** — the day the line was added, or a later one: past days are
+  greyed out;
+- **End Date** — left empty for a treatment with no end. A length read off the
+  PDF (*for 7 days*) counts from the start date: move the start and the end
+  follows, unless you typed another end;
 - **Schedule** — the **Frequency**, then the **Moments** (the house’s periods
   of the day) or **Specific Times**, or **At Any Time** for a treatment given
   at no moment in particular;
@@ -8678,13 +8689,16 @@ nearest in time. With no moment ticked, a line takes the usual moments of its
 At the top of the form: **Prescription Date**, **Expiry Date** and
 **Physician**.
 
+![Draft prescription: the lines read off the PDF, each with its start and end dates, and the physician's PDF beside the form](https://widecare.eu/documentation/2026/en/_images/prescriptions-brouillon-pdf.webp)
+
 ## 3. Confirm
 
 Click **Confirm**. WideCare asks for what is missing — the resident, the
 physician, at least one line, a medicine and a dose on each line. Then each
 line becomes a **treatment** of the resident, on the round from its start
-date, and the prescription moves to **In Force**. The **Treatments** smart
-button and tab show the treatments it started.
+date, or from today when that date has passed. The prescription moves to **In
+Force**; its **Treatments** smart button and tab show the treatments it
+started.
 
 When an **External Physician** confirms it, the treatments are **To Accept**:
 a nurse or the head nurse accepts or refuses each one before it is given. See
@@ -8698,10 +8712,11 @@ Each confirmed prescription read off its PDF teaches WideCare the medicines
 and the letterheads it recognised. See [The medicine
 catalogue](https://widecare.eu/documentation/2026/en/medicaments/catalogue/).
 
-## A physician’s note
+## Care and a note for the team
 
-On the Care dashboard, **New Physician’s Note** — for nurses and physicians —
-opens a prescription that holds more than medicines:
+A prescription holds more than medicines. On the Care dashboard, **New
+Physician’s Note** — for nurses and physicians — opens a new one, with three
+tabs:
 
 - **Lines** — the medicines;
 - **Prescribed Care** — each care with its **Frequency**, its moments and
@@ -8709,9 +8724,10 @@ opens a prescription that holds more than medicines:
 - **Physician’s Note** — what the physician saw and what the team must watch.
 
 On **Confirm**, the medicines become treatments, the cares go on the
-resident’s care plan (opened or put in force if needed) and the note becomes a
-**Doctor Visit** observation. A prescription with a care or a note can be
-confirmed with no medicine. A care whose end date is already past is refused.
+resident’s care plan (opened or put in force if needed) and the text of the
+**Physician’s Note** tab becomes a **Doctor Visit** observation. A prescription
+with a care or a text can be confirmed with no medicine. A care whose end date
+is already past is refused.
 
 Until you confirm, the team receives nothing. Your own drafts stay under
 **Notes to Confirm**, next to the button.
@@ -8746,12 +8762,16 @@ Filters **Open** (default), **Draft**, **In Force**, **Closed**, **Expired**
 and **Renewal Asked**; groupings **By Resident**, **By Physician** and **By
 State**.
 
+On a care plan, the **Physician Visit** button opens the resident’s
+prescriptions, in force or still a draft.
+
 ## Going further
 
 - [Treatments](https://widecare.eu/documentation/2026/en/medicaments/traitements/)
 - [Medicines](https://widecare.eu/documentation/2026/en/medicaments/)
 - [The medicine catalogue](https://widecare.eu/documentation/2026/en/medicaments/catalogue/)
 - [Care plans](https://widecare.eu/documentation/2026/en/soins/plans-de-soins/)
+- [Coordinating and external physicians](https://widecare.eu/documentation/2026/en/soins/medecins-coordinateur-externe/)
 
 
 ---
@@ -8786,8 +8806,8 @@ prescribe starts at once.
 The external physician works on their own patients only:
 
 - reads the resident’s record and family contacts;
-- writes prescriptions and physician’s notes, observations, care plans,
-  register entries, assessments and the care schedule;
+- writes prescriptions, observations, care plans, register entries,
+  assessments and the care schedule;
 - adds supplements to their patients’ envelopes, where supplements are managed;
 - countersigns a restraint where the law requires it;
 - reads, without changing them, the personalised support plan (PSP), the doses
@@ -8799,11 +8819,14 @@ stays, admissions, billing, contacts, the reporting dashboards and WideCare AI.
 
 ## What an external physician prescribes
 
+- They prescribe in their own name. On a prescription, **Physician** is theirs
+  and read-only, even when the resident has another attending physician; so is
+  **Prescriber** in **Add a Treatment**.
 - A medicine they add, change or confirm is **To Accept** until a nurse or the
   head nurse presses **Accept**, or **Refuse** with a reason. See
   [Treatments](https://widecare.eu/documentation/2026/en/medicaments/traitements/).
-- A care prescribed in a physician’s note goes on the care plan as soon as the
-  prescription is confirmed. See [Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/).
+- A care they prescribe goes on the care plan as soon as the prescription is
+  confirmed. See [Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/).
 
 In Belgium
 
@@ -8834,7 +8857,7 @@ catalogues are also reachable from **Care Tasks → Configuration**.
 | Block | Setting |
 | --- | --- |
 | **Falls** | How the head nurses are told of a fall to read: by an activity only, or also by email |
-| **Prescriptions** | See [Prescriptions and medicines](https://widecare.eu/documentation/2026/en/soins/prescriptions/) |
+| **Prescriptions** | See [Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/) |
 | **Clinical Records** | **Body location entry**: on a body drawing or in a list. **Restraint decision circuit**: see [Clinical registers](https://widecare.eu/documentation/2026/en/soins/registres/) |
 | **Care Tasks** | **Assign care tasks automatically** — see [Automatic assignment of care tasks](https://widecare.eu/documentation/2026/en/soins/assignation-automatique/) |
 
@@ -8880,7 +8903,7 @@ fewer doses a day than prescribed. See [Treatments](https://widecare.eu/document
 Under **Nursing Care → Configuration → Clinical Catalogues**: the medicine
 catalogue, the pathologies (ICD-10), the dosages, the allergens and the memory
 of prescription reading. See [The medicine catalogue](https://widecare.eu/documentation/2026/en/medicaments/catalogue/),
-[Prescriptions and medicines](https://widecare.eu/documentation/2026/en/soins/prescriptions/) and
+[Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/) and
 [The resident’s medical record](https://widecare.eu/documentation/2026/en/soins/dossier-medical/).
 
 ## Observation types
@@ -8978,7 +9001,7 @@ The facility’s **medication catalogue** is fed from **SAM** (Source Authentiqu
 des Médicaments), the official Belgian medication database. Rather than entering
 a medication by hand, you search for it in SAM and import it with its CNK code,
 active ingredient, ATC code and leaflets. It then serves as the source for
-prescriptions.
+treatments.
 
 A new medicine starts with **Find the medicine in SAM** in **Nursing Care →
 Configuration → Clinical Catalogues → Medicine Catalogue**, or with **Search in
@@ -9565,7 +9588,8 @@ What an **External Physician** adds, changes or confirms on a prescription is
 **To Accept** until a nurse or the head nurse accepts it. Until then it is not
 on the round, not ordered from the pharmacy, not in the sachets and not on the
 medication sheet. What a nurse or the coordinating physician prescribes starts
-at once.
+at once. A treatment an external physician adds is in their own name:
+**Prescriber** is theirs and read-only.
 
 While something waits, a **To Accept** tab comes first in the **Treatments**
 tab, on the Medicines workstation, the resident’s record and the care plan.
@@ -11426,7 +11450,7 @@ Source: https://widecare.eu/documentation/2026/en/soins-mobile/tour-medicaments/
 # Medication round
 
 The **Round** screen shows the doses to give at each moment of the day, taken
-from the prescriptions entered in the back office. It appears for whoever gives
+from the treatments entered in the back office. It appears for whoever gives
 medication.
 
 ![Round screen on the phone: the button that chooses the moment, Distribute all and All taken, then the doses of each resident](https://widecare.eu/documentation/2026/en/_images/tour-medicaments-ecran-tour.webp)
@@ -11456,7 +11480,7 @@ other doses, until they are recorded; each says which dose of the day it is
   to the meal;
 - **If needed**, **Narcotic**, and what changes the act: do not crush, in food,
   a glucose first…
-- the special instructions of the prescription.
+- the special instructions of the treatment.
 
 When the house tracks its pillboxes, a dose may also show **Not prepared**,
 **Issue at the check** or **Missing: the pharmacy is told**. See
@@ -11553,8 +11577,8 @@ the check of the pillboxes. See [Pillboxes](https://widecare.eu/documentation/20
 Note
 
 The administrations recorded here are the same as in the back office: they
-feed the resident’s history and the refusal counters of the prescription. See
-[Prescriptions](https://widecare.eu/documentation/2026/en/soins/prescriptions/).
+feed the resident’s history and the refusal counters of the treatment. See
+[Treatments](https://widecare.eu/documentation/2026/en/medicaments/traitements/).
 
 ## Going further
 

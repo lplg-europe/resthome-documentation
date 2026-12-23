@@ -46,8 +46,8 @@ prescribe starts at once.
 The external physician works on their own patients only:
 
 - reads the resident's record and family contacts;
-- writes prescriptions and physician's notes, observations, care plans,
-  register entries, assessments and the care schedule;
+- writes prescriptions, observations, care plans, register entries,
+  assessments and the care schedule;
 - adds supplements to their patients' envelopes, where supplements are managed;
 - countersigns a restraint where the law requires it;
 - reads, without changing them, the personalised support plan (PSP), the doses
@@ -59,11 +59,14 @@ stays, admissions, billing, contacts, the reporting dashboards and WideCare AI.
 
 ## What an external physician prescribes
 
+- They prescribe in their own name. On a prescription, **Physician** is theirs
+  and read-only, even when the resident has another attending physician; so is
+  **Prescriber** in **Add a Treatment**.
 - A medicine they add, change or confirm is **To Accept** until a nurse or the
   head nurse presses **Accept**, or **Refuse** with a reason. See
   [Treatments](../medicaments/traitements.md).
-- A care prescribed in a physician's note goes on the care plan as soon as the
-  prescription is confirmed. See [Prescriptions](prescriptions.md).
+- A care they prescribe goes on the care plan as soon as the prescription is
+  confirmed. See [Prescriptions](prescriptions.md).
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be

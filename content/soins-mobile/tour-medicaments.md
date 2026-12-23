@@ -27,7 +27,7 @@ I recorded the wrong dose. Can I correct it?
 :::
 
 The **Round** screen shows the doses to give at each moment of the day, taken
-from the prescriptions entered in the back office. It appears for whoever gives
+from the treatments entered in the back office. It appears for whoever gives
 medication.
 
 ![Round screen on the phone: the button that chooses the moment, Distribute all and All taken, then the doses of each resident](../assets/screenshots/soins-mobile/tour-medicaments-ecran-tour.webp)
@@ -57,7 +57,7 @@ other doses, until they are recorded; each says which dose of the day it is
   to the meal;
 - **If needed**, **Narcotic**, and what changes the act: do not crush, in food,
   a glucose first…
-- the special instructions of the prescription.
+- the special instructions of the treatment.
 
 When the house tracks its pillboxes, a dose may also show **Not prepared**,
 **Issue at the check** or **Missing: the pharmacy is told**. See
@@ -152,8 +152,8 @@ the check of the pillboxes. See [Pillboxes](piluliers.md).
 
 :::{note}
 The administrations recorded here are the same as in the back office: they
-feed the resident's history and the refusal counters of the prescription. See
-[Prescriptions](../soins/prescriptions.md).
+feed the resident's history and the refusal counters of the treatment. See
+[Treatments](../medicaments/traitements.md).
 :::
 
 ## Going further

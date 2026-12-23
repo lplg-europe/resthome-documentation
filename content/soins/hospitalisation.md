@@ -90,4 +90,5 @@ hospitalisations included.
 
 - [Absences and hospitalisations](../facturation/absences.md)
 - [The resident's medical record](dossier-medical.md)
-- [Prescriptions and medicines](prescriptions.md)
+- [Treatments](../medicaments/traitements.md)
+- [Prescriptions](prescriptions.md)

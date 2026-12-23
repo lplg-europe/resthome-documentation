@@ -247,7 +247,8 @@ What an **External Physician** adds, changes or confirms on a prescription is
 **To Accept** until a nurse or the head nurse accepts it. Until then it is not
 on the round, not ordered from the pharmacy, not in the sachets and not on the
 medication sheet. What a nurse or the coordinating physician prescribes starts
-at once.
+at once. A treatment an external physician adds is in their own name:
+**Prescriber** is theirs and read-only.
 
 While something waits, a **To Accept** tab comes first in the **Treatments**
 tab, on the Medicines workstation, the resident's record and the care plan.

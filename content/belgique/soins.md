@@ -14,7 +14,7 @@ Where is the Katz category shown in the resident's medical record?
 : In the Dependency section of the Care tab, read-only: the current Katz category (O, A, B, C, Cd), the end of validity of the Katz assessment and the active care plan. A Katz button above the tab opens the resident's assessments.
 
 Where does the medication catalogue come from in Belgium?
-: From SAM, the official Belgian medication database. It provides the name, form and dosage of each medication, with its CNK code, active ingredient and ATC code, and serves as the source for prescriptions.
+: From SAM, the official Belgian medication database. It provides the name, form and dosage of each medication, with its CNK code, active ingredient and ATC code, and serves as the source for treatments.
 
 Does the undernutrition status change the INAMI allowance?
 : No. The dependency allowance follows the resident's Katz category, not their nutritional status. Undernutrition monitoring triggers assessments (MNA) and alerts, but has no effect on billing.
@@ -68,7 +68,7 @@ The facility's **medication catalogue** is fed from **SAM** (Source Authentique
 des Médicaments), the official Belgian medication database. Rather than entering
 a medication by hand, you search for it in SAM and import it with its CNK code,
 active ingredient, ATC code and leaflets. It then serves as the source for
-prescriptions.
+treatments.
 
 A new medicine starts with **Find the medicine in SAM** in **Nursing Care →
 Configuration → Clinical Catalogues → Medicine Catalogue**, or with **Search in

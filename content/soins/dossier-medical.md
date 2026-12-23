@@ -157,7 +157,7 @@ of the [care plan](plans-de-soins.md).
 
 For a drug allergen, **Critical** blocks the prescription of the medicine
 concerned; **High**, **Medium** or **Low** shows a warning. See
-[Prescriptions and medicines](prescriptions.md).
+[Prescriptions](prescriptions.md).
 :::
 
 **Additional Allergy Notes** holds, in free text, what is not in the list.
@@ -189,7 +189,7 @@ A line opens in the treatment's own window, with its gestures at the top:
 stopped, never deleted: **Entered by Mistake** is only offered while no dose of
 it was recorded. Ended and stopped treatments are on the care plan, under
 **Treatment History**. See [Treatments](../medicaments/traitements.md) and
-[Prescriptions and medicines](prescriptions.md).
+[Prescriptions](prescriptions.md).
 
 ## The Wishes tab
 
@@ -258,4 +258,4 @@ The care tiles of the **Documents** tab:
 - [Care plans](plans-de-soins.md)
 - [Observations and vital signs](observations.md)
 - [Anamnesis](anamnese.md)
-- [Prescriptions and medicines](prescriptions.md)
+- [Prescriptions](prescriptions.md)

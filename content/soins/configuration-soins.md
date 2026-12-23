@@ -30,7 +30,7 @@ catalogues are also reachable from **Care Tasks → Configuration**.
 | Block | Setting |
 |---|---|
 | **Falls** | How the head nurses are told of a fall to read: by an activity only, or also by email |
-| **Prescriptions** | See [Prescriptions and medicines](prescriptions.md) |
+| **Prescriptions** | See [Prescriptions](prescriptions.md) |
 | **Clinical Records** | **Body location entry**: on a body drawing or in a list. **Restraint decision circuit**: see [Clinical registers](registres.md) |
 | **Care Tasks** | **Assign care tasks automatically** — see [Automatic assignment of care tasks](assignation-automatique.md) |
 
@@ -76,7 +76,7 @@ fewer doses a day than prescribed. See [Treatments](../medicaments/traitements.m
 Under **Nursing Care → Configuration → Clinical Catalogues**: the medicine
 catalogue, the pathologies (ICD-10), the dosages, the allergens and the memory
 of prescription reading. See [The medicine catalogue](../medicaments/catalogue.md),
-[Prescriptions and medicines](prescriptions.md) and
+[Prescriptions](prescriptions.md) and
 [The resident's medical record](dossier-medical.md).
 
 ## Observation types

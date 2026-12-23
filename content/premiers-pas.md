@@ -99,7 +99,7 @@ out like the home screen of a phone:
   arrivals and departures, in Meals the coming days — and, on some dashboards,
   shortcuts;
 - the **New** button creates what the dashboard is about (an observation, a
-  prescription, a menu…).
+  fall, a menu…).
 
 Where the dashboard follows the sectors of the house, choose a sector in the side
 panel to narrow it; **The whole house** shows everything.
