@@ -44,7 +44,7 @@ WideCare does it in one step.
 For a day-centre user, the sheet also asks where they left from (**The day
 centre** or **Home**).
 
-<!-- screenshot to add: the Hospitalization sheet for a departure, with the summary of what will be suspended and cancelled -->
+![Hospitalization window for a departure: the hospital, the reason, and the summary of the prescriptions suspended and the cares cancelled](../assets/screenshots/soins/hospitalisation-depart-fenetre.webp)
 
 ## 2. While the resident is in hospital
 

@@ -242,10 +242,10 @@ See: [Admitting a resident in Belgium](admission.md)
 
 ## No Katz
 
-What a resident's row shows in a billing period when they have **no validated Katz
-assessment**: their accommodation is billed, but no INAMI allowance. Validate the
-assessment, then regenerate the period.
-See: [The Katz assessment](katz.md)
+What a resident's row shows in a billing period when they have **no validated
+Katz assessment**: their accommodation is billed, but no INAMI allowance.
+Validate the assessment: the months still open update on their own when
+**Automatic billing refresh** is on. See: [The Katz assessment](katz.md)
 
 ## Noon rule
 

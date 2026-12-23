@@ -99,7 +99,8 @@ below it; on a batch, the **Follow-ups** button opens its resends and correction
 To see what was refused, click the batch's **Lines** button and filter on
 **Rejected**. On each refused line, the **Rejected Amount** says what the OA
 does not pay, and the **Rejection Code** with its **Rejection Reason** in plain
-language point to the cause.
+language point to the cause. To look a code up, open **eHealth → Configuration
+→ eFact Tools → eFact Reject Codes** (eHealth managers).
 
 ![Batch lines filtered on Rejected, with the rejected amount, the rejection code and the rejection reason of each line](../../assets/screenshots/ehealth/13-efact-lignes-rejetees.webp)
 

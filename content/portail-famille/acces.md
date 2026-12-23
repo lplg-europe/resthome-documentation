@@ -95,7 +95,10 @@ Grant Access is refused when:
 
 - the relative has **no e-mail address**;
 - the **Valid Until** date has already passed — extend it first;
-- the address is already the login of another user.
+- the address is already the login of another user;
+- the relative is a resident: a resident is followed, not invited;
+- the relative's contact record is filed under a resident, who appears as their
+  company: empty that field first.
 
 The access then follows the person: **Account** reads **No account**,
 **Invited, never signed in** or **Signed in**, and **Latest Authentication**

@@ -38,7 +38,7 @@ Is there a deadline to send the eFact?
 : No longer: the former "20th of the following month" sending deadline was abolished. What still runs is the insurer's payment deadline, which opens the right to late-payment interest — see [Payment tracking](ehealth/efact-paiements.md).
 
 What happens to a resident without a validated Katz?
-: Their accommodation is billed, but no INAMI allowance: the period shows **No Katz** on their row and its thread names them. Validate their Katz, then regenerate the period.
+: Their accommodation is billed, but no INAMI allowance: the period shows **No Katz** on their row and its thread names them. Validate their Katz: the months still open update on their own when **Automatic billing refresh** is on.
 :::
 
 The monthly billing described in [Billing](../facturation/index.md) is the same
@@ -96,9 +96,10 @@ steps:
    **Load MDA Pending**) pre-fill the residents whose insurability was already
    checked, for instance by a batch MDA run at the start of the month. The
    allowance is computed on the days of presence over the **INAMI intervention
-   period**, with the billed Katz category. The period becomes **Generated**.
-   A resident without a validated Katz gets no allowance: their row shows **No
-   Katz**, and the thread asks you to validate their Katz and regenerate.
+   period**, with the billed Katz category. The period becomes **Generated**. A
+   resident without a validated Katz gets no allowance: their row shows **No
+   Katz**, and the thread asks you to validate their Katz; the months still
+   open update on their own when **Automatic billing refresh** is on.
 3. **Check insurability** — click **Check MDA**: one request per resident of the
    period, sent as a batch. The step is done as soon as every resident billed to
    a mutuality has a request — the responses may come later. Fix the flagged

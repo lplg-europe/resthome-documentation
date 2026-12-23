@@ -69,7 +69,7 @@ At the top of the card, a banner says what the last check found:
 - **Resident hospitalised**, or **Palliative status**, when the mutuality said
   so.
 
-The button **Verify Insurability** asks the mutuality now; the **MDA History**
+The button **Verify Insurability** asks the mutuality now; the **MDA** smart
 button lists the checks. See [Insurability (MDA)](assurabilite.md).
 
 When the mutuality reported them, the card also shows the **Reference

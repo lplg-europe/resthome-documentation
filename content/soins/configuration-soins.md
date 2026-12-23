@@ -31,7 +31,7 @@ catalogues are also reachable from **Care Tasks → Configuration**.
 |---|---|
 | **Falls** | How the head nurses are told of a fall to read: by an activity only, or also by email |
 | **Prescriptions** | See [Prescriptions and medicines](prescriptions.md) |
-| **Clinical Records** | **Body location entry**: on a body drawing or in a list |
+| **Clinical Records** | **Body location entry**: on a body drawing or in a list. **Restraint decision circuit**: see [Clinical registers](registres.md) |
 | **Care Tasks** | **Assign care tasks automatically** — see [Automatic assignment of care tasks](assignation-automatique.md) |
 
 ## Care catalogues
@@ -86,6 +86,13 @@ order in which the meeting reads them, and tick **Critical** for those that
 bring a resident up in the next meeting. Falls and incidents are always
 critical.
 
+## Restraint types
+
+**Nursing Care → Configuration → General → Restraint Types** (managers): the types
+the restraint register offers. Add your own to the list. Tick **Medication** on
+a chemical restraint: the restraint then asks for the **Linked Medication**
+instead of the limbs.
+
 ## Care plan templates
 
 **Nursing Care → Configuration → Templates → Care Plan Templates** (head nurses and
@@ -101,7 +108,7 @@ WideCare comes with sample templates — falls, undernutrition, pressure sores,
 cognitive disorders, end of life, life project — to adapt. Applying a template
 is described under [Care plans](plans-de-soins.md).
 
-<!-- screenshot to add: a care plan template with its Objectives and Cares tabs -->
+![Care plan template: the residents it is written for, what it assumes, and the Cares tab with the type, the objective and the frequency of each care](../assets/screenshots/soins/configuration-soins-plan-de-soins-type.webp)
 
 ## Evaluation templates
 

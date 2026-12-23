@@ -1416,42 +1416,45 @@ msgid ""
 "**Configuration → eFact Tools** (eHealth managers): **eFact Decoder** (reads"
 " an eFact file zone by zone), **eFact Queue** (the messages waiting in the "
 "insurers' mailbox) and **Recover eFact queue** (reads that mailbox again "
-"without removing anything from it)."
+"without removing anything from it). **eFact Reject Codes**, in the same "
+"menu, lists the reject codes and can be searched by code or wording."
 msgstr ""
 "**Configuration → Outils eFact** (gestionnaires eHealth) : **Décodeur "
 "eFact** (lit un fichier eFact zone par zone), **File eFact** (les messages "
 "qui attendent dans la boîte des organismes assureurs) et **Récupérer la file"
-" eFact** (relit cette boîte sans rien en retirer)."
+" eFact** (relit cette boîte sans rien en retirer). **Codes de rejet eFact**,"
+" dans le même menu, liste les codes de rejet et se cherche par code ou par "
+"libellé."
 
-#: ../../content/belgique/ehealth/efact.md:425
+#: ../../content/belgique/ehealth/efact.md:426
 msgid "Prerequisites"
 msgstr "Prérequis"
 
-#: ../../content/belgique/ehealth/efact.md:427
+#: ../../content/belgique/ehealth/efact.md:428
 msgid "To check before sending"
 msgstr "À vérifier avant d'envoyer"
 
-#: ../../content/belgique/ehealth/efact.md:429
+#: ../../content/belgique/ehealth/efact.md:430
 msgid "**Insurability (MDA)** requested for the period (**Check MDA**)."
 msgstr "**Assurabilité (MDA)** demandée pour la période (**Vérifier MDA**)."
 
-#: ../../content/belgique/ehealth/efact.md:430
+#: ../../content/belgique/ehealth/efact.md:431
 msgid "Correct **mutuality** on each resident."
 msgstr "**Mutuelle** correcte sur chaque habitant."
 
-#: ../../content/belgique/ehealth/efact.md:431
+#: ../../content/belgique/ehealth/efact.md:432
 msgid "A **Katz** assessment for every resident billed to a mutuality."
 msgstr "Une évaluation **Katz** pour chaque habitant facturé à une mutuelle."
 
-#: ../../content/belgique/ehealth/efact.md:432
+#: ../../content/belgique/ehealth/efact.md:433
 msgid "Active **eHealth certificate**."
 msgstr "**Certificat eHealth** actif."
 
-#: ../../content/belgique/ehealth/efact.md:435
+#: ../../content/belgique/ehealth/efact.md:436
 msgid "Key points to remember"
 msgstr "Points clés à retenir"
 
-#: ../../content/belgique/ehealth/efact.md:437
+#: ../../content/belgique/ehealth/efact.md:438
 msgid ""
 "The period always follows the order **Draft → Generated → Invoiced → "
 "Closed**."
@@ -1459,12 +1462,12 @@ msgstr ""
 "La période suit toujours l'ordre **Brouillon → Générée → Facturée → "
 "Clôturée**."
 
-#: ../../content/belgique/ehealth/efact.md:438
+#: ../../content/belgique/ehealth/efact.md:439
 msgid "**Check before invoicing**: handle every self-check message."
 msgstr ""
 "**Vérifiez avant de facturer** : traitez chaque message d'autocontrôle."
 
-#: ../../content/belgique/ehealth/efact.md:439
+#: ../../content/belgique/ehealth/efact.md:440
 msgid ""
 "**Check MDA, then Generate eFact, then Create Invoices** — no third-party "
 "payment without valid insurability."
@@ -1472,11 +1475,11 @@ msgstr ""
 "**Vérifier MDA, puis Générer eFact, puis Créer les factures** — pas de tiers"
 " payant sans assurabilité valide."
 
-#: ../../content/belgique/ehealth/efact.md:441
+#: ../../content/belgique/ehealth/efact.md:442
 msgid "**One eFact batch per union** of mutualities, not per mutuality."
 msgstr "**Un lot eFact par union** de mutuelles, pas par mutuelle."
 
-#: ../../content/belgique/ehealth/efact.md:442
+#: ../../content/belgique/ehealth/efact.md:443
 msgid ""
 "The sending deadline was **abolished**, but send as soon as the month is "
 "billed: the insurer's payment deadline runs from the sending."
@@ -1485,7 +1488,7 @@ msgstr ""
 "facturé : l'échéance de paiement de l'organisme assureur court à partir de "
 "l'envoi."
 
-#: ../../content/belgique/ehealth/efact.md:444
+#: ../../content/belgique/ehealth/efact.md:445
 msgid ""
 "A **rejection** is fixed then **resent** — the Resends counter avoids "
 "duplicates."
@@ -1493,7 +1496,7 @@ msgstr ""
 "Un **rejet** se corrige puis se **renvoie** — le compteur Renvois évite les "
 "doublons."
 
-#: ../../content/belgique/ehealth/efact.md:446
+#: ../../content/belgique/ehealth/efact.md:447
 msgid ""
 "**One envoi per month per insurer**: what cannot leave now waits on "
 "**Services on hold** and leaves with the next ordinary envoi."

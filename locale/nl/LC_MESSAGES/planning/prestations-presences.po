@@ -28,37 +28,37 @@ msgstr "Werkboekingen op basis van aanwezigheden of diensten"
 msgid "Draw each employee's work entries from their attendances or from their confirmed shifts instead of their working schedule, with approved extra hours and public holidays worked as work entries of their own."
 msgstr "Bereken de werkboekingen van elke werknemer op basis van zijn aanwezigheden of van zijn bevestigde diensten in plaats van zijn werktijden, met de goedgekeurde extra uren en de gewerkte feestdagen als aparte werkboekingen."
 
-#: ../../content/planning/prestations-presences.md:12
+#: ../../content/planning/prestations-presences.md:13
 msgid "What does \"work entries from attendances\" change?"
 msgstr "Wat verandert \"werkboekingen op basis van aanwezigheden\"?"
 
-#: ../../content/planning/prestations-presences.md:13
+#: ../../content/planning/prestations-presences.md:14
 msgid "For the employees concerned, the work entry of a day is the time between their check-ins and check-outs of that day, instead of the hours of their working schedule."
 msgstr "Voor de betrokken werknemers is de werkboeking van een dag de tijd tussen hun in- en uitklokken van die dag, in plaats van de uren van hun werktijden."
 
-#: ../../content/planning/prestations-presences.md:15
+#: ../../content/planning/prestations-presences.md:16
 msgid "Is the lunch break deducted?"
 msgstr "Wordt de middagpauze afgetrokken?"
 
-#: ../../content/planning/prestations-presences.md:16
+#: ../../content/planning/prestations-presences.md:17
 msgid "No. An employee counted from attendances clocks out and back in for the break; nothing else is deducted."
 msgstr "Nee. Een werknemer die op basis van aanwezigheden geteld wordt, klokt uit en weer in voor de pauze; verder wordt er niets afgetrokken."
 
-#: ../../content/planning/prestations-presences.md:18
+#: ../../content/planning/prestations-presences.md:19
 msgid "How are extra hours counted?"
 msgstr "Hoe worden extra uren geteld?"
 
-#: ../../content/planning/prestations-presences.md:19
+#: ../../content/planning/prestations-presences.md:20
 msgid "The extra hours of the Attendances app are taken out of the attendance work entry. Once approved, they come back as a work entry of the type chosen on the employee; refused or still to approve, they are not counted."
 msgstr "De extra uren van de app Aanwezigheden worden uit de aanwezigheidsboeking gehaald. Eenmaal goedgekeurd komen ze terug als werkboeking van het type dat op de werknemer gekozen is; geweigerd of nog goed te keuren worden ze niet geteld."
 
-#: ../../content/planning/prestations-presences.md:21
+#: ../../content/planning/prestations-presences.md:22
 msgid "What happens to time off and public holidays?"
 msgstr "Wat gebeurt er met verlof en feestdagen?"
 
 #: ../../content/planning/prestations-presences.md:23
-msgid "With work entries from attendances, they keep the hours of the working schedule, as before. With work entries from shifts, the hours of a shift on a public holiday get a type of their own."
-msgstr "Met werkboekingen op basis van aanwezigheden behouden ze de uren van de werktijden, zoals voorheen. Met werkboekingen op basis van diensten krijgen de uren van een dienst op een feestdag een eigen type."
+msgid "With work entries from attendances, they keep the hours of the working schedule, as before. With work entries from shifts, time off takes the hours of the shifts it covers, and the hours of a shift on a public holiday get a type of their own."
+msgstr "Met werkboekingen op basis van aanwezigheden behouden ze de uren van de werktijden, zoals voorheen. Met werkboekingen op basis van diensten neemt een verlof de uren van de diensten die het dekt, en krijgen de uren van een dienst op een feestdag een eigen type."
 
 #: ../../content/planning/prestations-presences.md:25
 msgid "Can the work entries come from the schedule?"
@@ -68,11 +68,11 @@ msgstr "Kunnen de werkboekingen uit het rooster komen?"
 msgid "Yes, with the Planning app: choose Planning shifts as the employee's work entry source. Their confirmed shifts become their work entries, and the hours of a shift on a public holiday are typed Public holiday worked by default."
 msgstr "Ja, met de app Planning: kies Diensten van de planning als bron van de werkboekingen van de werknemer. Zijn bevestigde diensten worden zijn werkboekingen, en de uren van een dienst op een feestdag krijgen standaard het type Gewerkte feestdag."
 
-#: ../../content/planning/prestations-presences.md:24
+#: ../../content/planning/prestations-presences.md:28
 msgid "Can I change the attendances of a day already validated?"
 msgstr "Kan ik de aanwezigheden van een al gevalideerde dag wijzigen?"
 
-#: ../../content/planning/prestations-presences.md:25
+#: ../../content/planning/prestations-presences.md:29
 msgid "The work entries of a day that holds a validated work entry are not regenerated."
 msgstr "De werkboekingen van een dag met een gevalideerde werkboeking worden niet opnieuw aangemaakt."
 
@@ -80,7 +80,7 @@ msgstr "De werkboekingen van een dag met een gevalideerde werkboeking worden nie
 msgid "By default, an employee's **work entries** follow their **working schedule**: the hours they are supposed to work. For staff whose hours vary from day to day, WideCare can draw the work entries from the **attendances** they clock, or from their **confirmed shifts** in the Planning app, instead."
 msgstr "Standaard volgen de **werkboekingen** van een werknemer zijn **werktijden**: de uren die hij geacht wordt te werken. Voor personeel van wie de uren van dag tot dag verschillen, kan WideCare de werkboekingen in plaats daarvan berekenen op basis van de **aanwezigheden** die het klokt, of van zijn **bevestigde diensten** in de app Planning."
 
-#: ../../content/planning/prestations-presences.md:32
+#: ../../content/planning/prestations-presences.md:37
 msgid "Note"
 msgstr "Opmerking"
 
@@ -88,7 +88,7 @@ msgstr "Opmerking"
 msgid "Work entries from attendances are for databases on the Community edition of Odoo. The Enterprise edition has its own attendance-based work entries."
 msgstr "Werkboekingen op basis van aanwezigheden zijn bedoeld voor databases met de Community-editie van Odoo. De Enterprise-editie heeft haar eigen werkboekingen op basis van aanwezigheden."
 
-#: ../../content/planning/prestations-presences.md:37
+#: ../../content/planning/prestations-presences.md:42
 msgid "Count an employee from their attendances"
 msgstr "Een werknemer tellen op basis van zijn aanwezigheden"
 
@@ -96,31 +96,31 @@ msgstr "Een werknemer tellen op basis van zijn aanwezigheden"
 msgid "Open the employee's record, tab **Payroll** (**Payroll/Planning** with the Planning app; HR managers)."
 msgstr "Open de werknemersfiche, tabblad **Loonstrook** (**Loon/Planning** met de app Planning; HR-verantwoordelijken)."
 
-#: ../../content/planning/prestations-presences.md:40
+#: ../../content/planning/prestations-presences.md:46
 msgid "In **Work Entries From**, choose **Attendances**."
 msgstr "Kies in **Werkboekingen op basis van** de waarde **Aanwezigheden**."
 
-#: ../../content/planning/prestations-presences.md:41
+#: ../../content/planning/prestations-presences.md:47
 msgid "In **Overtime Work Entry Type**, choose the type the approved extra hours become. Leave it empty to count every hour attended as attendance (*Counted as attendance*)."
 msgstr "Kies in **Werkboekingstype voor overuren** het type waarin de goedgekeurde extra uren omgezet worden. Laat leeg om elk aanwezig uur als aanwezigheid te tellen (*Geteld als aanwezigheid*)."
 
-#: ../../content/planning/prestations-presences.md:45
+#: ../../content/planning/prestations-presences.md:51 ../../content/planning/prestations-presences.md:75
 msgid "From then on:"
 msgstr "Vanaf dan geldt:"
 
-#: ../../content/planning/prestations-presences.md:47
+#: ../../content/planning/prestations-presences.md:53
 msgid "the attendance work entry of a day is the time between the check-ins and check-outs of that day; **nothing is deducted for lunch**, the employee clocks the break; the Attendances app reads these employees the same way;"
 msgstr "de aanwezigheidsboeking van een dag is de tijd tussen het in- en uitklokken van die dag; **er wordt niets afgetrokken voor het middagmaal**, de werknemer klokt zijn pauze; de app Aanwezigheden leest deze werknemers op dezelfde manier;"
 
-#: ../../content/planning/prestations-presences.md:50
+#: ../../content/planning/prestations-presences.md:56
 msgid "the **extra hours** computed by the Attendances app are taken out of the attendance work entry; **approved**, they become a work entry of the overtime type; refused or still to approve, they are not counted;"
 msgstr "de **extra uren** die de app Aanwezigheden berekent, worden uit de aanwezigheidsboeking gehaald; **goedgekeurd** worden ze een werkboeking van het type voor overuren; geweigerd of nog goed te keuren worden ze niet geteld;"
 
-#: ../../content/planning/prestations-presences.md:53
+#: ../../content/planning/prestations-presences.md:59
 msgid "**time off** and **public holidays** keep the hours of the working schedule;"
 msgstr "**verlof** en **feestdagen** behouden de uren van de werktijden;"
 
-#: ../../content/planning/prestations-presences.md:54
+#: ../../content/planning/prestations-presences.md:60
 msgid "a check-in, a check-out, a corrected attendance or an approved or refused extra hour **regenerates the work entries of its day**, unless that day holds a validated work entry."
 msgstr "een inklokking, een uitklokking, een gecorrigeerde aanwezigheid of een goedgekeurd of geweigerd extra uur **maakt de werkboekingen van die dag opnieuw aan**, tenzij die dag een gevalideerde werkboeking bevat."
 
@@ -141,41 +141,53 @@ msgid "Under **Schedule**, beside the contract, set **Work Entries From** (or **
 msgstr "Zet onder **Werkrooster**, naast het contract, **Werkboekingen op basis van** (of **Bron werkboekingen**) op **Diensten van de planning**."
 
 #: ../../content/planning/prestations-presences.md:77
-msgid "the work entries of a day are the confirmed shifts of the employee; a night shift is cut at midnight between its two days;"
-msgstr "de werkboekingen van een dag zijn de bevestigde diensten van de werknemer; een nachtdienst wordt om middernacht gesplitst tussen zijn twee dagen;"
+msgid "the work entries of a day are the confirmed shifts of the employee; a night shift is cut at midnight between its two days, and an unpaid break is left out;"
+msgstr "de werkboekingen van een dag zijn de bevestigde diensten van de werknemer; een nachtdienst wordt om middernacht gesplitst tussen zijn twee dagen, en een onbetaalde pauze wordt weggelaten;"
 
-#: ../../content/planning/prestations-presences.md:79
+#: ../../content/planning/prestations-presences.md:80
+msgid "**time off** takes the hours of the confirmed shifts it covers, under the type of the time off; in a week where it covers a shift, its days without one give nothing;"
+msgstr "een **verlof** neemt de uren van de bevestigde diensten die het dekt, onder het type van het verlof; in een week waarin het een dienst dekt, geven de dagen zonder dienst niets;"
+
+#: ../../content/planning/prestations-presences.md:83
+msgid "a **public holiday** without a shift gives nothing in a week where the person has shifts;"
+msgstr "een **feestdag** zonder dienst geeft niets in een week waarin de persoon diensten heeft;"
+
+#: ../../content/planning/prestations-presences.md:85
+msgid "in a week not planned yet, time off and public holidays give the hours of the working schedule (nothing on a flexible schedule);"
+msgstr "in een week die nog niet gepland is, geven verlof en feestdagen de uren van de werktijden (niets bij een flexibel uurrooster);"
+
+#: ../../content/planning/prestations-presences.md:87
 msgid "the hours of a shift on a public holiday get the type chosen in **Planning → Configuration → Settings**, block **Work entries**, setting **Shift on a public holiday**: **Public holiday worked** by default;"
 msgstr "de uren van een dienst op een feestdag krijgen het type dat gekozen is in **Planning → Configuratie → Instellingen**, blok **Werkboekingen**, instelling **Dienst op een feestdag**: standaard **Gewerkte feestdag**;"
 
-#: ../../content/planning/prestations-presences.md:82
+#: ../../content/planning/prestations-presences.md:90
 msgid "a shift confirmed or taken back to draft, moved or given to someone else **regenerates the work entries of the days it touches**, within the period already generated."
 msgstr "een dienst die bevestigd of naar concept teruggezet, verplaatst of aan iemand anders gegeven wordt, **genereert de werkboekingen van de dagen die hij raakt opnieuw**, binnen de periode die al gegenereerd is."
 
-#: ../../content/planning/prestations-presences.md:60
+#: ../../content/planning/prestations-presences.md:96
 msgid "Read the work entries"
 msgstr "De werkboekingen lezen"
 
-#: ../../content/planning/prestations-presences.md:62
-msgid "The **Employees** app gets a **Work Entries** menu (HR officers), with:"
-msgstr "De app **Werknemers** krijgt een menu **Werkboekingen** (HR-medewerkers), met:"
+#: ../../content/planning/prestations-presences.md:98
+msgid "With the work entries from attendances installed, the **Employees** app gets a **Work Entries** menu (HR officers), with:"
+msgstr "Wanneer de werkboekingen op basis van aanwezigheden geïnstalleerd zijn, krijgt de app **Werknemers** een menu **Werkboekingen** (HR-medewerkers), met:"
 
-#: ../../content/planning/prestations-presences.md:64
+#: ../../content/planning/prestations-presences.md:101
 msgid "**Work Entries** — the work entries of every employee;"
 msgstr "**Werkboekingen** — de werkboekingen van alle werknemers;"
 
-#: ../../content/planning/prestations-presences.md:65
+#: ../../content/planning/prestations-presences.md:102
 msgid "**Work Entry Types** — the types they use, the overtime type included."
 msgstr "**Werkboekingstypes** — de types die ze gebruiken, ook het type voor overuren."
 
-#: ../../content/planning/prestations-presences.md:67
+#: ../../content/planning/prestations-presences.md:104
 msgid "Learn more"
 msgstr "Verder"
 
-#: ../../content/planning/prestations-presences.md:69
+#: ../../content/planning/prestations-presences.md:106
 msgid "[Hours, balance and coverage](heures-et-couverture.md)"
 msgstr "[Uren, saldo en dekking](heures-et-couverture.md)"
 
-#: ../../content/planning/prestations-presences.md:70
+#: ../../content/planning/prestations-presences.md:107
 msgid "[Staff planning](index.md)"
 msgstr "[Personeelsplanning](index.md)"

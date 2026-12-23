@@ -20,7 +20,7 @@ How are extra hours counted?
 : The extra hours of the Attendances app are taken out of the attendance work entry. Once approved, they come back as a work entry of the type chosen on the employee; refused or still to approve, they are not counted.
 
 What happens to time off and public holidays?
-: With work entries from attendances, they keep the hours of the working schedule, as before. With work entries from shifts, the hours of a shift on a public holiday get a type of their own.
+: With work entries from attendances, they keep the hours of the working schedule, as before. With work entries from shifts, time off takes the hours of the shifts it covers, and the hours of a shift on a public holiday get a type of their own.
 
 Can the work entries come from the schedule?
 : Yes, with the Planning app: choose Planning shifts as the employee's work entry source. Their confirmed shifts become their work entries, and the hours of a shift on a public holiday are typed Public holiday worked by default.
@@ -75,7 +75,15 @@ shifts** of the schedule:
 From then on:
 
 - the work entries of a day are the confirmed shifts of the employee; a night
-  shift is cut at midnight between its two days;
+  shift is cut at midnight between its two days, and an unpaid break is left
+  out;
+- **time off** takes the hours of the confirmed shifts it covers, under the type
+  of the time off; in a week where it covers a shift, its days without one give
+  nothing;
+- a **public holiday** without a shift gives nothing in a week where the person
+  has shifts;
+- in a week not planned yet, time off and public holidays give the hours of the
+  working schedule (nothing on a flexible schedule);
 - the hours of a shift on a public holiday get the type chosen in **Planning →
   Configuration → Settings**, block **Work entries**, setting **Shift on a
   public holiday**: **Public holiday worked** by default;
@@ -87,7 +95,8 @@ From then on:
 
 ## Read the work entries
 
-The **Employees** app gets a **Work Entries** menu (HR officers), with:
+With the work entries from attendances installed, the **Employees** app gets a
+**Work Entries** menu (HR officers), with:
 
 - **Work Entries** — the work entries of every employee;
 - **Work Entry Types** — the types they use, the overtime type included.

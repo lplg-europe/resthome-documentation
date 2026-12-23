@@ -52,7 +52,7 @@ Fill in:
 
 Each consultation gets a reference that follows the year: `CONS/2026/00001`.
 
-<!-- screenshot to add: a consultation in progress with its SOAP note -->
+![Consultation in progress: the Close Consultation button, the patient, the reason and the place, then the SOAP note](../assets/screenshots/medecins/consultations-note-soap.webp)
 
 ## The SOAP note
 

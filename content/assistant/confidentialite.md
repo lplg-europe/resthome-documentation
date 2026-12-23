@@ -11,7 +11,7 @@ What WideCare AI sends to a language model and what it never sends, the privacy 
 
 :::{rh-faq}
 What does the assistant send to a language model?
-: For a question: the question, with the names and identification numbers removed, and the passages of the documentation found. For a dictation or a document: only to the house's local server or an engine in the European Union.
+: For a question: the question, with the names and identification numbers removed, and the passages of the documentation found. When the engine reads the database or the day's data, also what it reads to answer, residents and staff as codes. That, a dictation or a document only goes to the house's local server or an engine in the European Union.
 
 How do I know what was sent?
 : **AI → Privacy → Privacy log** lists every call: when, by whom, to which engine and model, for what purpose, and whether it was sent or refused. Never its content.
@@ -32,6 +32,7 @@ may leave the database, and writes down every call.
 | A dictation, a sentence that prepares a record | The house's local server or an engine in the European Union only |
 | A dropped document | The same; a picture is never sent elsewhere, and the text of a PDF has its names and numbers removed before it leaves |
 | The checks and the agents | Nothing: they read the database with written rules |
+| A question when the engine reads the database or the day's data | The question and what the engine reads to answer it, with the person's rights, residents and staff as codes: the house's local server or an engine in the European Union only |
 
 An engine outside the house's network needs the administrator's confirmation in
 the settings; it lapses when the engine or its address changes. A call that

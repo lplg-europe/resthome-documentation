@@ -48,7 +48,6 @@ What the round and the pillboxes read:
 - **Do Not Crush** — the treatment refuses a crushed intake;
 - **Glucose Before Giving** — the care app asks the blood glucose before the
   dose (an insulin);
-- **Discard After Opening (days)** — sets the discard date of an opened box;
 - **Never in the Pharmacy's Sachets** — the pharmacist leaves it out of the
   sachets prepared per moment;
 - **Food Supplement**.

@@ -81,6 +81,10 @@ NISS. See [Admitting a resident in Belgium](../belgique/admission.md).
 - **Stay start date** — today by default.
 - **Notes** — what was agreed with the family; copied into the stay's
   admission reason.
+- **Invoice Address** — with billing installed: who receives the accommodation
+  invoices. It is required, and proposed for you: the resident's billing
+  contact, else the contact person, else the resident. It is not asked when the
+  invoice type splits the bill between debtors.
 
 Depending on the modules installed, the wizard also carries the **invoice type**
 and the [split billing debtors](../facturation-partagee/index.md). For a

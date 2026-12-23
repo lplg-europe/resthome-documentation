@@ -89,142 +89,145 @@ msgid "**Sectors** — where the residents present are counted and the shifts re
 msgstr "**Secteurs** — là où les habitants présents sont comptés et les postes lus ; vide, tout l'établissement."
 
 #: ../../content/planning/plages-horaires.md:43
-msgid "**Valid** — the first and last day the time range applies; empty, always."
-msgstr "**Valable** — le premier et le dernier jour où la plage horaire s'applique ; vide, toujours."
+msgid "**Valid** — the first and last day the time range applies; empty, always. A time range with dates (a summer, for example) replaces, on its days, the lines of the same role and department of a time range without dates that covers the same department and sectors."
+msgstr "**Valable** — le premier et le dernier jour où la plage horaire s’applique ; vide, toujours. Une plage horaire avec des dates (un été, par exemple) remplace, sur ses jours, les lignes du même rôle et du même département d’une plage horaire sans dates qui couvre le même département et les mêmes secteurs."
 
-#: ../../content/planning/plages-horaires.md:44
+#: ../../content/planning/plages-horaires.md:47
 msgid "In the **Staff needed per hour** tab, add one line per role."
 msgstr "Dans l'onglet **Personnel nécessaire par heure**, ajoutez une ligne par rôle."
 
-#: ../../content/planning/plages-horaires.md:46
+#: ../../content/planning/plages-horaires.md:49
 msgid "Each line holds:"
 msgstr "Chaque ligne contient :"
 
-#: ../../content/planning/plages-horaires.md:48
+#: ../../content/planning/plages-horaires.md:51
 msgid "**Department** — the department of the line, the time range's by default;"
 msgstr "**Département** — le département de la ligne, celui de la plage horaire par défaut ;"
 
-#: ../../content/planning/plages-horaires.md:49
+#: ../../content/planning/plages-horaires.md:52
 msgid "**Role** — a role the planning plans;"
 msgstr "**Rôle** — un rôle que le planning planifie ;"
 
-#: ../../content/planning/plages-horaires.md:50
+#: ../../content/planning/plages-horaires.md:53
 msgid "**Days** — the days of the week the line applies to;"
 msgstr "**Jours** — les jours de la semaine auxquels la ligne s'applique ;"
 
-#: ../../content/planning/plages-horaires.md:51
+#: ../../content/planning/plages-horaires.md:54
 msgid "**Rule** — **Headcount**: each cell gives the people needed. **Per residents present**: each cell gives the people needed for the number of residents in **Residents**, and follows the residents present that day, rounded up;"
 msgstr "**Règle** — **Effectif** : chaque case donne les personnes nécessaires. **Selon les habitants présents** : chaque case donne les personnes nécessaires pour le nombre d'habitants indiqué dans **Habitants**, et suit les habitants présents ce jour-là, arrondi à l'unité supérieure ;"
 
-#: ../../content/planning/plages-horaires.md:54
+#: ../../content/planning/plages-horaires.md:57
 msgid "one cell per hour, from **0h** to **23h** — the people of the role needed at the same time in that hour (**0h** is midnight to one in the morning)."
 msgstr "une case par heure, de **0h** à **23h** — les personnes du rôle nécessaires en même temps pendant cette heure (**0h** va de minuit à une heure du matin)."
 
-#: ../../content/planning/plages-horaires.md:57
+#: ../../content/planning/plages-horaires.md:60
 msgid "The foot of the grid gives the total of each hour. Two lines of the same role and department that apply on the same day add up."
 msgstr "Le pied de la grille donne le total de chaque heure. Deux lignes du même rôle et du même département qui s'appliquent le même jour s'additionnent."
 
-#: ../../content/planning/plages-horaires.md:60
-#: ../../content/planning/plages-horaires.md:122
+#: ../../content/planning/plages-horaires.md:63 ../../content/planning/plages-horaires.md:128
 msgid "Note"
 msgstr "Remarque"
 
-#: ../../content/planning/plages-horaires.md:61
+#: ../../content/planning/plages-horaires.md:64
 msgid "With **Per residents present**, the residents counted are those staying in the rooms of the time range's sectors that day, **minus the residents away** that day (hospital stay, holiday). For a day care centre, they are the residents expected that day."
 msgstr "Avec **Selon les habitants présents**, les habitants comptés sont ceux qui séjournent ce jour-là dans les chambres des secteurs de la plage horaire, **moins les habitants absents** ce jour-là (hospitalisation, vacances). Pour un centre de soins de jour, ce sont les habitants attendus ce jour-là."
 
-#: ../../content/planning/plages-horaires.md:69
+#: ../../content/planning/plages-horaires.md:72
 msgid "Critical periods"
 msgstr "Plages critiques"
 
-#: ../../content/planning/plages-horaires.md:71
+#: ../../content/planning/plages-horaires.md:74
 msgid "A **critical period** is a time of day watched more closely: rising, lunch, bedtime. In the **Critical periods** tab of the time range, add one line per period:"
 msgstr "Une **plage critique** est un moment de la journée surveillé de plus près : lever, repas de midi, coucher. Dans l'onglet **Plages critiques** de la plage horaire, ajoutez une ligne par plage :"
 
-#: ../../content/planning/plages-horaires.md:75
+#: ../../content/planning/plages-horaires.md:78
 msgid "a name (rising, lunch, bedtime…);"
 msgstr "un nom (lever, repas de midi, coucher…) ;"
 
-#: ../../content/planning/plages-horaires.md:76
+#: ../../content/planning/plages-horaires.md:79
 msgid "**From** and **To** — an end before the start means the period ends the next day;"
 msgstr "**De** et **À** — une fin avant le début signifie que la plage se termine le lendemain ;"
 
-#: ../../content/planning/plages-horaires.md:78
+#: ../../content/planning/plages-horaires.md:81
 msgid "**Days** — the days it applies to."
 msgstr "**Jours** — les jours auxquels elle s'applique."
 
-#: ../../content/planning/plages-horaires.md:80
-msgid "A critical period has no staff needed of its own: it reads them from the grid of its time range, role by role, and applies only while its time range is valid. Above the schedule, it shows the hours planned of each role against the hours the grid asks for. Only shifts held by someone count. See [Build the schedule](construire-le-planning.md) and [Hours, balance and coverage](heures-et-couverture.md)."
-msgstr "Une plage critique n'a pas de personnel nécessaire à elle : elle le lit dans la grille de sa plage horaire, rôle par rôle, et ne s'applique que tant que sa plage horaire est valable. Au-dessus du planning, elle montre les heures planifiées de chaque rôle en regard des heures que demande la grille. Seuls les postes tenus par quelqu'un comptent. Voir [Construire le planning](construire-le-planning.md) et [Heures, solde et couverture](heures-et-couverture.md)."
+#: ../../content/planning/plages-horaires.md:83
+msgid "A critical period has no staff needed of its own: it reads them from the grid of its time range, role by role, and applies only while its time range is valid. Above the schedule, it shows the hours planned of each role against the hours the grid asks for. Only shifts held by someone count. Drafts count too, provisionally: a period covered only thanks to drafts shows **Provisional**, in blue. See [Build the schedule](construire-le-planning.md) and [Hours, balance and coverage](heures-et-couverture.md)."
+msgstr "Une plage critique n’a pas de personnel nécessaire à elle : elle le lit dans la grille de sa plage horaire, rôle par rôle, et ne s’applique que tant que sa plage horaire est valable. Au-dessus du planning, elle montre les heures planifiées de chaque rôle en regard des heures que demande la grille. Seuls les postes tenus par quelqu’un comptent. Les brouillons comptent aussi, à titre provisoire : une plage couverte seulement grâce à des brouillons s’affiche **Provisoire**, en bleu. Voir [Construire le planning](construire-le-planning.md) et [Heures, solde et couverture](heures-et-couverture.md)."
 
-#: ../../content/planning/plages-horaires.md:87
+#: ../../content/planning/plages-horaires.md:91
 msgid "Plan from a time range"
 msgstr "Planifier depuis une plage horaire"
 
-#: ../../content/planning/plages-horaires.md:89
+#: ../../content/planning/plages-horaires.md:93
 msgid "Open the time range and click **Plan**, or click **Plan**, then **From a time range**, at the top of the schedule chart."
 msgstr "Ouvrez la plage horaire et cliquez sur **Planifier**, ou cliquez sur **Planifier**, puis sur **Depuis une plage horaire**, en haut du diagramme du planning."
 
-#: ../../content/planning/plages-horaires.md:91
+#: ../../content/planning/plages-horaires.md:95
 msgid "Check the **Time range** and the days, **From** and **To** (three months at most). From the time range, the window offers next week; from the chart, the days on screen."
 msgstr "Vérifiez la **Plage horaire** et les jours, **De** et **À** (trois mois au plus). Depuis la plage horaire, la fenêtre propose la semaine prochaine ; depuis le diagramme, les jours affichés."
 
-#: ../../content/planning/plages-horaires.md:94
+#: ../../content/planning/plages-horaires.md:98
 msgid "To plan these days again, tick **Replace its drafts**: the draft shifts an earlier run of this time range made over these days are deleted first."
 msgstr "Pour planifier à nouveau ces jours, cochez **Remplacer ses brouillons** : les postes en brouillon qu'une planification précédente de cette plage horaire a créés sur ces jours sont d'abord supprimés."
 
-#: ../../content/planning/plages-horaires.md:96
+#: ../../content/planning/plages-horaires.md:100
 msgid "Click **Plan**."
 msgstr "Cliquez sur **Planifier**."
 
-#: ../../content/planning/plages-horaires.md:98
+#: ../../content/planning/plages-horaires.md:102
 msgid "WideCare then:"
 msgstr "WideCare ensuite :"
 
-#: ../../content/planning/plages-horaires.md:100
+#: ../../content/planning/plages-horaires.md:104
 msgid "gives the open shifts of these days, for the roles of the time range, to someone first, as **Auto plan** does;"
 msgstr "attribue d'abord à quelqu'un les postes ouverts de ces jours, pour les rôles de la plage horaire, comme le fait **Planification auto** ;"
 
-#: ../../content/planning/plages-horaires.md:102
+#: ../../content/planning/plages-horaires.md:106
 msgid "counts every shift already planned, held or open: a second run adds nothing;"
 msgstr "compte chaque poste déjà planifié, tenu ou ouvert : une deuxième planification n'ajoute rien ;"
 
-#: ../../content/planning/plages-horaires.md:104
+#: ../../content/planning/plages-horaires.md:108
+msgid "asks on a public holiday for the staff of a Sunday, and creates nothing in hours already begun;"
+msgstr "demande un jour férié le personnel d'un dimanche, et ne crée rien dans des heures déjà entamées ;"
+
+#: ../../content/planning/plages-horaires.md:110
 msgid "wherever a line still lacks people, creates a shift that lasts as long as the need, within the **Min. working time/day** and **Max. working time/day** of the person's contract (4 to 8 hours when the contract sets none);"
 msgstr "partout où il manque encore des personnes sur une ligne, crée un poste qui dure aussi longtemps que le besoin, dans les limites du **Temps de travail min./j** et du **Temps de travail max./j** du contrat de la personne (4 à 8 heures quand le contrat n'en fixe pas) ;"
 
-#: ../../content/planning/plages-horaires.md:108
+#: ../../content/planning/plages-horaires.md:114
 msgid "gives it to someone holding the role, and of the line's department when it names one, whom the leaves, the contract, the hard preferences, the rest, the week's maximum and the contract hours of the period allow, never with two shifts on the same day;"
 msgstr "l'attribue à une personne qui détient le rôle, et du département de la ligne quand elle en nomme un, que permettent les congés, le contrat, les préférences dures, le repos, le maximum de la semaine et les heures du contrat sur la période, jamais avec deux postes le même jour ;"
 
-#: ../../content/planning/plages-horaires.md:112
+#: ../../content/planning/plages-horaires.md:118
 msgid "among them, prefers the person who holds the fewest less wanted shifts this calendar quarter (weekends, nights, a start before 07:00, an end after 20:00), then the soft preferences, the home sector and the hours left;"
 msgstr "parmi elles, préfère la personne qui tient le moins de postes moins prisés ce trimestre civil (week-ends, nuits, début avant 07:00, fin après 20:00), puis les préférences souples, le secteur d'attache et les heures restantes ;"
 
-#: ../../content/planning/plages-horaires.md:115
+#: ../../content/planning/plages-horaires.md:121
 msgid "turns the hours nobody can take into **open shifts** of 4 to 8 hours."
 msgstr "transforme les heures que personne ne peut prendre en **postes ouverts** de 4 à 8 heures."
 
-#: ../../content/planning/plages-horaires.md:117
+#: ../../content/planning/plages-horaires.md:123
 msgid "The shifts are created **in draft**, in the time range's sector when it has only one. A message says how many shifts were planned and, for those left open, why. Then correct, confirm and send the schedule as usual. See [Build the schedule](construire-le-planning.md)."
 msgstr "Les postes sont créés **en brouillon**, dans le secteur de la plage horaire quand elle n'en a qu'un. Un message indique combien de postes ont été planifiés et, pour ceux restés ouverts, pourquoi. Corrigez, confirmez et envoyez ensuite le planning comme d'habitude. Voir [Construire le planning](construire-le-planning.md)."
 
-#: ../../content/planning/plages-horaires.md:123
+#: ../../content/planning/plages-horaires.md:129
 msgid "A draft shift you change by hand (person, hours or role) is yours: **Replace its drafts** no longer deletes it."
 msgstr "Un poste en brouillon que vous modifiez à la main (personne, heures ou rôle) devient le vôtre : **Remplacer ses brouillons** ne le supprime plus."
 
-#: ../../content/planning/plages-horaires.md:129
+#: ../../content/planning/plages-horaires.md:135
 msgid "Learn more"
 msgstr "Pour aller plus loin"
 
-#: ../../content/planning/plages-horaires.md:131
+#: ../../content/planning/plages-horaires.md:137
 msgid "[Configure the planning](configuration.md)"
 msgstr "[Configurer le planning](configuration.md)"
 
-#: ../../content/planning/plages-horaires.md:132
+#: ../../content/planning/plages-horaires.md:138
 msgid "[Build the schedule](construire-le-planning.md)"
 msgstr "[Construire le planning](construire-le-planning.md)"
 
-#: ../../content/planning/plages-horaires.md:133
+#: ../../content/planning/plages-horaires.md:139
 msgid "[Hours, balance and coverage](heures-et-couverture.md)"
 msgstr "[Heures, solde et couverture](heures-et-couverture.md)"

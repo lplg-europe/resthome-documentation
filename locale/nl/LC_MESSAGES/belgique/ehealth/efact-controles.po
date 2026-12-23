@@ -409,6 +409,65 @@ msgstr ""
 "niet gefactureerd mogen worden. Genereer daarna de eFact opnieuw."
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "**First day not reimbursed at this admission time** *(warning)*"
+msgstr "**Eerste dag niet terugbetaald op dit opnameuur** *(waarschuwing)*"
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid ""
+"The admission is after noon on the first billed day (reject **300553**)."
+msgstr ""
+"De opname is na 12 uur op de eerste gefactureerde dag (verwerping "
+"**300553**)."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid ""
+"Check the admission time on the stay. If it is right, bill from the next "
+"day."
+msgstr ""
+"Controleer het opnameuur op het verblijf. Klopt het, factureer dan vanaf de "
+"volgende dag."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "**Last day not reimbursed at this departure time** *(warning)*"
+msgstr "**Laatste dag niet terugbetaald op dit vertrekuur** *(waarschuwing)*"
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid ""
+"The departure is before 14:00 on the last billed day (reject **300653**). "
+"With no departure time recorded, 12:00 is sent."
+msgstr ""
+"Het vertrek is vóór 14 uur op de laatste gefactureerde dag (verwerping "
+"**300653**). Zonder genoteerd vertrekuur wordt 12.00 uur verzonden."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid ""
+"Record the real departure time on the stay. If it is before 14:00, the last "
+"billed day is the day before."
+msgstr ""
+"Noteer het werkelijke vertrekuur op het verblijf. Is het vóór 14 uur, dan is"
+" de laatste gefactureerde dag de dag ervoor."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "**Admission date unknown to the mutual insurer** *(warning)*"
+msgstr "**Opnamedatum onbekend bij het ziekenfonds** *(waarschuwing)*"
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid ""
+"The admission date declared matches none that the OA accepted (reject "
+"**200520**)."
+msgstr ""
+"De aangegeven opnamedatum komt met geen enkele door de VI aanvaarde datum "
+"overeen (verwerping **200520**)."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid ""
+"Correct the admission date of the stay, or send the admission request for "
+"that date."
+msgstr ""
+"Verbeter de opnamedatum van het verblijf, of verstuur de opnameaanvraag voor"
+" die datum."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
 msgid "**Sector not licensed for this INAMI number**"
 msgstr "**Sector niet erkend voor dit RIZIV-nummer**"
 
@@ -522,7 +581,7 @@ msgstr ""
 msgid "Nothing, unless one was excluded by mistake."
 msgstr "Niets, tenzij er een per vergissing werd uitgesloten."
 
-#: ../../content/belgique/ehealth/efact-controles.md:57
+#: ../../content/belgique/ehealth/efact-controles.md:60
 msgid ""
 "The wording above is the check's **Problem**; its **What to do** column on "
 "screen gives the exact action for your case."
@@ -530,11 +589,11 @@ msgstr ""
 "De bovenstaande omschrijving is het **Probleem** van de controle; de kolom "
 "**Te doen** op het scherm geeft de precieze actie voor uw geval."
 
-#: ../../content/belgique/ehealth/efact-controles.md:60
+#: ../../content/belgique/ehealth/efact-controles.md:63
 msgid "When the MDA coverage blocks"
 msgstr "Als de MDA-dekking blokkeert"
 
-#: ../../content/belgique/ehealth/efact-controles.md:62
+#: ../../content/belgique/ehealth/efact-controles.md:65
 msgid ""
 "Each batch carries an **MDA Coverage** badge — **OK**, **Partial (not "
 "insured)**, **Missing** or **Pending** — with a count of the residents that "
@@ -546,7 +605,7 @@ msgstr ""
 " dat werkelijk verzendbaar is (*« 5/7 verzendbaar »*). Dezelfde indicator "
 "staat in het eHealth-tabblad van de periode."
 
-#: ../../content/belgique/ehealth/efact-controles.md:67
+#: ../../content/belgique/ehealth/efact-controles.md:70
 msgid ""
 "The **Send** button stays hidden until coverage is **OK**. When part of the "
 "batch blocks the envoi, you do not have to choose between delaying everyone "
@@ -557,7 +616,7 @@ msgstr ""
 "tussen iedereen uitstellen en een bestand verzenden dat het ziekenfonds zal "
 "terugsturen:"
 
-#: ../../content/belgique/ehealth/efact-controles.md:71
+#: ../../content/belgique/ehealth/efact-controles.md:74
 msgid ""
 "**Hold back what blocks the envoi** — the main button as soon as a service "
 "blocks. It moves every service the insurer would reject (MDA answered *\"not"
@@ -570,7 +629,7 @@ msgstr ""
 "wachtlijst, elk met de reden die ze zal vrijgeven. De rest van de zending "
 "kan dan vertrekken."
 
-#: ../../content/belgique/ehealth/efact-controles.md:75
+#: ../../content/belgique/ehealth/efact-controles.md:78
 msgid ""
 "**Put non-insured on the waiting list** — the narrower gesture: only the "
 "services the MDA answered *\"not insured\"* for."
@@ -578,7 +637,7 @@ msgstr ""
 "**Niet-verzekerden op de wachtlijst zetten** — de beperktere handeling: "
 "alleen de prestaties waarvoor de MDA *\"niet verzekerd\"* antwoordde."
 
-#: ../../content/belgique/ehealth/efact-controles.md:77
+#: ../../content/belgique/ehealth/efact-controles.md:80
 msgid ""
 "**Re-run MDA** (eHealth managers) — asks the insurers again for the "
 "residents that need it. The requests are queued and sent one at a time: a "
@@ -593,7 +652,7 @@ msgstr ""
 "de wachtrij staan. Klik op **Vernieuwen** om hem bij te werken en genereer "
 "het bericht opnieuw zodra de wachtrij leeg is."
 
-#: ../../content/belgique/ehealth/efact-controles.md:83
+#: ../../content/belgique/ehealth/efact-controles.md:86
 msgid ""
 "![Draft eFact batch blocked by a not-insured resident, with the Hold back "
 "what blocks the envoi and Put non-insured on the waiting list "
@@ -604,7 +663,7 @@ msgstr ""
 "wachtlijst zetten](../../assets/screenshots/efact/efact-retenir-"
 "bloquant.webp)"
 
-#: ../../content/belgique/ehealth/efact-controles.md:83
+#: ../../content/belgique/ehealth/efact-controles.md:86
 msgid ""
 "Draft eFact batch blocked by a not-insured resident, with the Hold back what"
 " blocks the envoi and Put non-insured on the waiting list buttons"
@@ -613,7 +672,7 @@ msgstr ""
 "de knoppen Tegenhouden wat de zending blokkeert en Niet-verzekerden op de "
 "wachtlijst zetten"
 
-#: ../../content/belgique/ehealth/efact-controles.md:85
+#: ../../content/belgique/ehealth/efact-controles.md:88
 msgid ""
 "The held services leave with a later envoi, with their own dates, once the "
 "insurer has answered — see [Services on hold (eFact waiting list)](efact-"
@@ -623,11 +682,11 @@ msgstr ""
 " data, zodra de verzekeringsinstelling geantwoord heeft — zie [Prestaties in"
 " wacht (eFact-wachtlijst)](efact-attente.md)."
 
-#: ../../content/belgique/ehealth/efact-controles.md:88
+#: ../../content/belgique/ehealth/efact-controles.md:91
 msgid "Batches held before the waiting list"
 msgstr "Loten die vóór de wachtlijst werden tegengehouden"
 
-#: ../../content/belgique/ehealth/efact-controles.md:91
+#: ../../content/belgique/ehealth/efact-controles.md:94
 msgid ""
 "A batch held as a whole (state shown by the **Held batch** banner) dates "
 "from before the waiting list. **Release Held** puts it back into circulation"
@@ -642,19 +701,19 @@ msgstr ""
 "lot van de juiste verzekeringsinstelling omgeleid. Nieuwe generaties maken "
 "geen tegengehouden loten meer aan."
 
-#: ../../content/belgique/ehealth/efact-controles.md:98
+#: ../../content/belgique/ehealth/efact-controles.md:101
 msgid "Going further"
 msgstr "Meer weten"
 
-#: ../../content/belgique/ehealth/efact-controles.md:100
+#: ../../content/belgique/ehealth/efact-controles.md:103
 msgid "[Electronic invoicing (eFact)](efact.md)"
 msgstr "[Elektronische facturatie (eFact)](efact.md)"
 
-#: ../../content/belgique/ehealth/efact-controles.md:101
+#: ../../content/belgique/ehealth/efact-controles.md:104
 msgid "[Services on hold (eFact waiting list)](efact-attente.md)"
 msgstr "[Prestaties in wacht (eFact-wachtlijst)](efact-attente.md)"
 
-#: ../../content/belgique/ehealth/efact-controles.md:102
+#: ../../content/belgique/ehealth/efact-controles.md:105
 msgid "[eFact rejections](efact-rejets.md)"
 msgstr "[eFact-weigeringen](efact-rejets.md)"
 

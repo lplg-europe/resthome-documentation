@@ -103,9 +103,9 @@ Click **Start Stay** on the user's first day. WideCare then:
 - checks that the day place has a price: a place at 0.00 EUR bills the user
   no day price, and a note on the file says so.
 
-Nothing is subscribed under the **Conventions** tab: the day price is the
-place's, billed on the days attended. See
-[Setting up a day care centre](configuration.md).
+The day price needs no recurring supplement under the **Supplements** button of
+the file: it is the place's, billed on the days attended. See [Setting up a day
+care centre](configuration.md).
 
 ![The file of a day care user: the Add a day of attendance button in the header, the CSJ marker and the category badge F next to the name](../../assets/screenshots/centre-de-jour/06-fiche-usager.png)
 <!-- screenshot to update: the file now carries the Attendance days smart button -->

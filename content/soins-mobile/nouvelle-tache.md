@@ -37,7 +37,7 @@ A task written on the spot covers what no plan foresaw. Open it:
 The kinds of task offered depend on your account. When only one is offered, the
 choice does not show.
 
-<!-- screenshot to add: the New task screen with the Care act, Other task and Unplanned medication choices -->
+![The New task screen on the phone, on Care act: the kinds of task at the top, the resident to search, then What was done and the moments](../assets/screenshots/soins-mobile/nouvelle-tache-acte-de-soin.webp)
 
 
 ## Care act
@@ -52,7 +52,9 @@ A care act nobody planned, for a resident.
 4. Choose a **Moment (optional)**.
 5. Add a word if useful.
 6. Leave **Already done now** ticked to record it as done now. Untick it to
-   create a care to do; **Assign it to me** then puts it on your list.
+   create a care to do: choose the **Day of the care**, today or a day of the
+   coming week — for today, only the moments not over yet are offered. **Assign
+   it to me** puts it on your list.
 7. Tap **Record as done** or **Create the task**.
 
 ## Other task
@@ -68,7 +70,7 @@ move-in.
    project, the technical kind is not offered: choose **Technical** instead
    (see below).
 5. Choose the **Team** — any team of the house, or **Usual team**.
-6. Choose **By**: **Today** or **Tomorrow**.
+6. Choose **By**: **Today**, **Tomorrow** or a day of the coming week.
 7. Tick **Already done now** if it is done, or **Assign it to me**.
 8. Tap **Create the task** (or **Record as done**).
 
@@ -97,7 +99,7 @@ technical requests** lists those already open, in the room or in the whole
 house, so that a problem is not reported twice. The technical team has its own **Technical** tile in
 **Apps**, and closes a request there with **Mark done**.
 
-<!-- screenshot to add: the Technical intervention screen, with the open technical requests, the problem described and a photo -->
+![The Technical intervention screen on the phone: What is the problem?, Take a photo, and the Send to the technical team button](../assets/screenshots/soins-mobile/nouvelle-tache-technique.webp)
 
 ## Unplanned medication
 

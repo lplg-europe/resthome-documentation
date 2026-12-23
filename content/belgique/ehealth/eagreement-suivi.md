@@ -7,7 +7,7 @@ sectors: [mr, csj]
 # Following a request: deadlines and decision
 
 :::{rh-description}
-What happens after an eAgreement Light request is sent: the two acknowledgement levels, the 14-day legal deadline, the 15-day tacit agreement, how to record the insurer's paper decision in WideCare, and its electronic decision with eAgreement Light v2.
+What happens after an eAgreement Light request is sent: the two acknowledgement levels, the legal sending deadline, the 15-day tacit agreement, how to record the insurer's paper decision in WideCare, and its electronic decision with eAgreement Light v2.
 :::
 
 :::{rh-faq}
@@ -18,7 +18,7 @@ What is the difference between "Sent (platform)" and "Awaiting the OA"?
 : "Sent (platform)" means the broker accepted the message: it is on its way, but you have no proof yet that the insurer received it. "Awaiting the OA" means the legal acknowledgement came back — you now have proof of receipt, and you are waiting for the insurer's decision.
 
 How long do I have to send an eAgreement request?
-: 14 calendar days from the resident's admission. WideCare computes the deadline and flags the request when it approaches or passes. The send is never blocked — a late request can still be regularised on a later invoice.
+: 14 calendar days from the resident's admission in Wallonia, 7 in Brussels: the federated entity of the stay's approval decides. WideCare computes the deadline and flags the request when it approaches or passes. The send is never blocked — a late request can still be regularised on a later invoice.
 
 What happens if the insurer never replies?
 : After 15 days without a response, the agreement is considered **tacitly granted** under the applicable regulation. WideCare tracks the deadline and lets you record the outcome as "Tacit agreement" — with the same effect as an acceptance.
@@ -71,11 +71,11 @@ of the allowance — it is a transport failure: correct what is reported and sen
 again.
 :::
 
-## Deadline 1 — sending: 14 days from admission
+## Deadline 1 — sending, counted from admission
 
 Regulation gives the institution **14 calendar days from the resident's
-admission** to transmit the request. WideCare computes the deadline from the
-admission date and shows a status:
+admission** to transmit the request in Wallonia, and **7 days** in Brussels.
+WideCare computes the deadline from the admission date and shows a status:
 
 | Status | Meaning |
 |---|---|
@@ -169,7 +169,7 @@ acceptance; fill in the agreement dates and category as you requested them.
 
 The request's **Regulatory start date** shows where the regulation starts the
 agreement: on the day of admission when the request was sent within 14 days of
-it, otherwise on the day it was sent.
+it (7 in Brussels), otherwise on the day it was sent.
 
 ### Common to all three
 

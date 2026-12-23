@@ -30,8 +30,7 @@ The **Round** screen shows the doses to give at each moment of the day, taken
 from the prescriptions entered in the back office. It appears for whoever gives
 medication.
 
-![The Round screen on the phone: the moment of the round, then each resident with the medication, the dose and the route](../assets/screenshots/soins-mobile/phone-04-tour.png)
-<!-- screenshot to update: the Round with the moment button beside the title, the Distribute all and All taken buttons, and rows without buttons -->
+![Round screen on the phone: the button that chooses the moment, Distribute all and All taken, then the doses of each resident](../assets/screenshots/soins-mobile/tour-medicaments-ecran-tour.webp)
 
 ## Choosing the moment
 
@@ -47,7 +46,7 @@ Its doses also show on every round, under **At any time** after the resident's
 other doses, until they are recorded; each says which dose of the day it is
 (1/2, 2/2).
 
-<!-- screenshot to add: a round with the At any time heading under a resident -->
+![Doses of a resident on the round: under the At any time heading, two doses marked 1/2 and 2/2](../assets/screenshots/soins-mobile/tour-medicaments-a-tout-moment.webp)
 
 ## What a dose shows
 
@@ -116,8 +115,7 @@ is never ordered — it is noted on its delivery and the pharmacy is told.
 For a dose already distributed, the sheet asks **Distributed, and not taken
 because**: choose the reason and tap **Record not taken**.
 
-![The window of a dose not given: the refusal reasons, the remark field, Record refusal, and the reasons a dose is not given](../assets/screenshots/soins-mobile/phone-05-tour-non-donnee.png)
-<!-- screenshot to update: the not-given sheet with Not Available, Resident Hospitalized and Skipped, and the line under them -->
+![The sheet of a dose not given: the refusal reasons, the remark, Record refusal, then Not Available, Resident Hospitalized and Skipped](../assets/screenshots/soins-mobile/tour-medicaments-dose-non-donnee.webp)
 
 ## A dose given earlier
 

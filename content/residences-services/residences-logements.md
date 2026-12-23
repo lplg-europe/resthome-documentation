@@ -1,6 +1,6 @@
 ---
 howto_auto: true
-modules: [serviced_living_billing]
+modules: [serviced_living_billing, serviced_living_care]
 sectors: [rs]
 ---
 

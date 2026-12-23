@@ -76,8 +76,8 @@ holiday worked**: it is not cut again.
 | Shift | Work entries |
 |---|---|
 | Saturday 14:00 → 22:00 | 6 h Saturday, 2 h night |
-| Wednesday 21:00 → Thursday 07:00 | Wednesday 3 h night; Thursday 6 h night, 1 h attendance |
-| Friday 12:00 → 20:00 | 6 h attendance, 2 h evening |
+| Wednesday 21:00 → Thursday 07:00 | Wednesday 3 h night; Thursday 7 h night |
+| Friday 12:00 → 20:00 | 7 h attendance, 1 h evening |
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
@@ -86,7 +86,8 @@ The bands of joint committee 330 come with the Belgian pack: Sunday or public
 holiday at night, public holiday, Sunday, night (20:00 → 07:00), Saturday,
 evening (19:00 → 20:00) and morning (07:00 → 08:00), each with its work entry
 type. Check the rates with your social secretariat. With the export to SD
-Worx, each type carries its SD Worx code: see
+Worx, these types carry their SD Worx code, except the morning one, which you
+type yourself: see
 [Export of the work entries to SD Worx](../belgique/export-sdworx.md).
 :::
 

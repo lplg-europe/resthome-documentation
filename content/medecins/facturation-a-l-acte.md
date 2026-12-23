@@ -56,7 +56,7 @@ positive.
 WideCare prices the acts not priced yet, then creates the invoice. The
 **Invoices** button of the consultation opens it.
 
-<!-- screenshot to add: the Acts tab of a consultation with two acts and their totals -->
+![Acts tab of a finished consultation: two acts with their fee and their patient share, the totals, and the Create Invoice button](../assets/screenshots/medecins/facturation-acte-onglet-actes.webp)
 
 ## The billable acts
 

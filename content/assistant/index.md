@@ -14,7 +14,7 @@ How do I ask the assistant a question?
 : Click the assistant's icon in the top bar, type your question in plain words, then press Enter. The answer comes with the pages it is drawn from.
 
 Is the assistant an artificial intelligence?
-: Yes. The window says so, and every answer written by a language model carries the label **Written by AI** with the name of the model. It can be wrong: check an answer before acting on it.
+: Yes. The window says so when a conversation starts, and a copied answer says it was written by WideCare AI. It can be wrong: check an answer before acting on it.
 
 Does the assistant give medical advice?
 : No. It refuses any medical, care or pharmaceutical advice and refers you to the physician, the nurse or the pharmacist.
@@ -26,8 +26,8 @@ What happens when the daily limit of written answers is reached?
 : The assistant falls back to the documentation search, which always answers.
 :::
 
-**WideCare AI** is the assistant of WideCare. It opens from the top bar of every
-screen and does four things:
+**WideCare AI** is the assistant of WideCare. It opens from the top bar and does
+four things:
 
 - it **answers** "how do I do this?" from the published WideCare documentation,
   with the pages it comes from;
@@ -47,12 +47,20 @@ actions
 documents
 agents
 confidentialite
+
+app-terrain
 :::
 
 ## Ask a question
 
-1. Click the assistant's icon in the top bar, available to every user. The
-   window opens with **How can I help?** and a few examples.
+The house's staff and the administrators have the assistant. An external
+physician does not. Anyone else, an outside provider for instance, gets it when
+an administrator gives their user the right **WideCare AI: ask the
+documentation**. The assistant offers the checks and opens the screens of your
+own menus only.
+
+1. Click the assistant's icon in the top bar. The window opens with **How can I
+   help?** and a few examples.
 2. Type your question in plain words — the name of the screen or of the step
    works best.
 3. Press **Enter** or click **Send**.
@@ -62,9 +70,9 @@ pages of the documentation it comes from, each with its link. When the
 documentation does not answer, the assistant says so and lists the nearest
 pages under **See also**: try other words.
 
-An answer written by a language model carries the label **Written by AI**
-with the name of the model. **Copy the answer and its sources** puts it on the
-clipboard, with the same mention.
+**Copy** puts the answer and its sources on the clipboard. The copied text ends
+with **Written by WideCare AI (artificial intelligence): check it before
+acting.**
 
 <!-- screenshot to add: WideCare AI window with a question, the answer, its Sources and the Written by AI label -->
 
@@ -76,16 +84,17 @@ without searching the documentation or counting towards the daily limit.
 The button **Model, length of the answers, usage** at the top of the window
 sets:
 
-- the **length** of the answers: **Concise** (the essentials, in a few lines —
-  the default), **Standard** (the steps, complete) or **In depth** (more
+- the **length** of the answers: **Concise** (the essentials, in a few lines),
+  **Standard** (the steps, complete — the default) or **In depth** (more
   passages read, every detail);
 - the **Model** that writes the answers, among those the administrator offers;
   the house's model always reads the records and the documents;
 - the **Usage today**: the calls of the day against the daily limit, yours and
   the house's, over 7 days, and the average time of a call.
 
-A click outside the window or **Esc** reduces it to a round button at the bottom
-right: the conversation is kept, and a blue dot shows when an answer arrives.
+**Minimise**, a click outside the window or **Esc** turns it into a bubble at the
+bottom right, with the chat bubbles: the conversation is kept, and a dot shows
+when an answer arrives. **Expand** makes the window larger.
 
 ## Configure the assistant
 
@@ -103,10 +112,41 @@ section **WideCare AI**):
 - **Model** — the engine's model; for a local server, **List the models
   installed** shows the ones it has. Several models can be offered in the
   window.
-- **Written answers per day** — the limit for the whole database; beyond it,
-  the assistant falls back to the documentation search.
+- **Consumption** — how much a paid engine may cost: **None** (no paid engine is
+  called), **Saving** (the default: a cheaper model, shorter exchanges) or
+  **Full** (the best model). Choosing a level writes the number of answers a
+  day — 50 for **Saving**, 200 for **Full** — which you can change.
+- **Written answers per day** — the limit for the whole database; once it is
+  spent, the assistant answers from the documentation.
+- **Search by meaning** (local server only; on by default) — a question also
+  finds its page in other words or another language. **Index now** prepares
+  it.
 - **Documentation index** — the documentation loaded; reload it after an update
   of the application.
+
+### Where the assistant works
+
+In the same settings, the block **Where the assistant works** opens more to the
+assistant. The first four need a local server or Mistral, and are off by
+default:
+
+- **The engine reads the database** — in the window, the assistant answers
+  about what you may see, residents and rooms for instance, with your rights
+  and names replaced by codes. It prepares cards that you confirm, such as new
+  rooms or a change of room, and opens screens. An administrator can also ask
+  about a setting: it changes only after **Yes, change it**.
+- **Figures and charts** (with the setting above) — ask for a count or a list:
+  the chart is drawn under the answer, with a button that opens the same
+  figures on screen.
+- **Skills** (with the first setting) — the house's own instructions, written
+  in **AI → Agents → Skills**. The assistant reads them before it answers on
+  their subject, and says so under the answer.
+- **Resident file summary** (with the first setting) — an **AI summary** button
+  on the resident's record sums up the last 7 days: observations, doses not
+  given and cares not done. It reports and never advises.
+
+The same block holds **In the field app**: see
+[WideCare AI on the phone](app-terrain.md).
 
 **AI → Documentation** lists the sections the assistant searches, by language,
 page and heading, with the link to each page. The assistant only proposes the
@@ -128,4 +168,5 @@ house's local server or by an engine in the European Union. See
 - [Documents dropped in the assistant](documents.md)
 - [Agents and checks](agents.md)
 - [Privacy of the assistant](confidentialite.md)
+- [WideCare AI on the phone](app-terrain.md)
 - [Getting started](../premiers-pas.md)

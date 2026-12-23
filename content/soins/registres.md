@@ -20,7 +20,7 @@ What is the difference between a register and an assessment scale?
 : A register records events — a fall, a wound, an isolation. A scale measures a state at a given moment: Braden, MNA, Tinetti, MMSE, the pain scales. The scales are described under [Geriatric assessments](../residents/evaluations.md).
 
 Who can reopen a closed register?
-: A head nurse (the management for some registers). A register stays open as long as the situation lasts and is closed when it is over.
+: A head nurse for restraints, falls and infections, the management for wounds. Continence, procedure and isolation entries have no **Reopen**: open a new one. A register stays open as long as the situation lasts and is closed when it is over.
 
 Does a register change the care plan by itself?
 : No. **Add to the care plan** proposes a care built from what the register observed; you decide what goes on the plan.
@@ -55,38 +55,87 @@ are described under [Geriatric assessments](../residents/evaluations.md).
 
 ## What every register shares
 
-- A state: **Active** or **Closed**.
+- A state: **Active** or **Closed**. A restraint that is over reads **Ended**.
 - **Re-evaluation Every** (weeks), with the **Next Evaluation** and the **Last
   Evaluation**. A register due for re-evaluation shows up in the list's filter
   and in the [multidisciplinary meeting](reunion-pluridisciplinaire.md).
 - An **Evaluations** tab: each re-evaluation records what was seen and the
   **Decision** taken.
-- **Close** when the situation is over; **Reopen** (head nurse) if it comes
-  back.
+- **Close** when the situation is over (**Close the infection** on an
+  infection, **Lift Isolation** on an isolation, **Close / Stop** on a
+  restraint). **Reopen** a restraint, fall or infection (head nurse) or a wound
+  (management) if it comes back.
 - **Add to the care plan** (restraint, fall, wound): turns what the register
   observed into a proposed care; you decide. **Care Lines** shows the care
   that came from it.
+- Beside the list, a graph and a pivot table count the entries, month by month
+  and by type.
 
 ## Restraint
 
 1. Pick the **Restraint Type**: Bed Rails, Pelvic Belt, Wheelchair Tray, Wrist
    Restraint, Vest Restraint, Probe / Staple, Chemical Restraint (Medication),
-   Other.
+   Other. The managers change this list under **Nursing Care → Configuration →
+   General → Restraint Types**.
 2. Write the reasons and the **Danger Assessment**, the **Limbs concerned** and
    the **Alternative Measures** tried first.
-3. Record the **Medical Prescription** (its date and planned duration in days),
-   the **Monitoring** and the **Consent** — from the resident, their legal
+3. Record the **Medical Prescription** — the **Prescribing Physician**, the
+   date, the planned duration in days, **When** the restraint applies and how
+   often it is checked — and the **Consent**, from the resident, their legal
    representative or a family member.
 4. The **Logs** tab notes each placement, removal and check, with the skin and
-   comfort.
+   comfort. The [WideCare app](../soins-mobile/habitants.md) writes them from
+   the bedside.
+
+Once the restraint is **Active**, **Add to the care plan** proposes a
+**Restraint check** care at the moments it applies. However the restraint ends, these checks stop; those already
+done or missed stay on record.
+
+:::{admonition} In Belgium
+:class: rh-country rh-country-be
+
+A restraint decision runs 7 days at most: renew it after re-evaluating. The
+treating physician countersigns it, recorded with **Countersign**; on a **To
+Confirm** restraint this also puts it in force. Changing the resident, the type,
+**When** or the duration erases the countersignature.
+:::
 
 **New Evaluation** re-evaluates the measure: maintain, stop or change the
 modality. **Close / Stop** ends it. Where the law requires the physician's
-countersignature, **Countersign** records it. Filters: **Active**, **Needs
-Re-evaluation**, **Closed**.
+countersignature, **Countersign** records it (a nurse or a physician).
+Filters: **Active**, **Needs Re-evaluation**, **Ended**.
 
-![A restraint entry: the resident, the type of restraint, the danger assessment and the limbs concerned](../assets/screenshots/soins/registre-contentions-fiche.png)
-<!-- screenshot to update: header now shows New Evaluation, Add to the care plan and Close / Stop -->
+An **Ended** restraint can no longer be changed: a head nurse can **Reopen**
+it to correct it. When a stay ends or the resident dies, the restraint in
+force ends that day.
+
+![A restraint entry: the buttons New Evaluation, Close / Stop, Add to the care plan and Countersign, then the resident, the type of restraint and the danger assessment](../assets/screenshots/soins/registres-contention-fiche.webp)
+
+### The decision circuit
+
+With **Restraint decision circuit** ticked in **Nursing Care → Configuration →
+General → Settings**, block **Clinical Records**, a new restraint is followed
+from the request to its end:
+
+1. It starts **New**. Describe the **Alternative Measures**, choose the
+   **Prescribing Physician**, then click **Inform the physician**: they receive
+   an e-mail and the restraint is **To Confirm**.
+2. Once the physician has confirmed, click **Activate**: the restraint is
+   **Active**. In an emergency, **Activate** a **New** one without waiting.
+3. **Inform the family** e-mails the resident's contact persons and ticks
+   **Family Informed**.
+4. **Close / Stop** makes it **Ended**.
+
+**Cancel** drops a **New** or **To Confirm** restraint. Once the physician or
+the family has been informed, a restraint is cancelled, not deleted.
+
+The circuit adds **Objective**, **Release Periods** and **Lifted When**, which
+the e-mails carry, and the filters **New**, **To Confirm** and **Cancelled**. The
+restraint is re-evaluated every week. An e-mail that could not be delivered
+shows a warning on the restraint.
+
+With the setting off, a new restraint is **Active** at once and a **Monitoring**
+block holds the re-evaluation rhythm and its notes.
 
 ## Falls
 
@@ -167,8 +216,9 @@ precautions, lift. **Lift Isolation** closes it.
 - An observation of a fall or a wound offers **Open in the fall register** or
   **Open in the wound register**.
 - The [multidisciplinary meeting](reunion-pluridisciplinaire.md) can ask for a
-  new entry (Register a fall, Open a wound register, New restraint…) as a care
-  task to plan.
+  new entry (**Register a fall**, **Open a wound register**…) as a care task to
+  plan. A restraint is different: the meeting opens, evaluates and lifts it on
+  the spot.
 
 ## Going further
 

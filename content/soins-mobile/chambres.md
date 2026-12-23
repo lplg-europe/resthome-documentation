@@ -16,6 +16,9 @@ Where does the list of rooms come from?
 How do I mark a room ready?
 : Swipe the room to the right: **Start** when you begin, then **Ready** when it is done.
 
+What if a room cannot be done today?
+: Swipe it to the left and say why, or press and hold it and choose **Postpone to another day**. The room stays on the board, and the desk reads your words.
+
 Why does a room say "Handled at the desk"?
 : It was put on the board by hand at the desk, with no task behind it: the desk moves it on.
 
@@ -40,8 +43,8 @@ The rooms are grouped:
 - **To prepare** — before an arrival: the line says whose arrival and when;
 - **To clean** — after a departure or a room change.
 
-Each room shows its sector, the residents concerned, and **Late** when the
-deadline has passed.
+Each room shows its sector, its building and floor, its occupancy, the residents
+concerned, **Late** when the deadline has passed, and the day it was put off to.
 
 ### Precautions
 
@@ -58,7 +61,21 @@ A message offers **Undo** for a few seconds. The housekeeping board of the back
 office follows each step, and the other way round: a room the desk moves to
 ready leaves the list.
 
+A room with two tasks — a departure to clean, then an arrival to prepare — stays
+on the list until both are done.
+
 When every room is done, the screen says **Every room is ready**.
+
+## A room not done, or put off
+
+Swipe the room to the left for **Not done, say why**, and write the reason. The
+room stays on the list, and the desk sees why.
+
+Press and hold a room for every choice, among them:
+
+- **Ready, with a comment** — the room is ready, with a word for the desk;
+- **Postpone to another day** — choose a day of the coming week: the room stays
+  on the list, with that day.
 
 :::{note}
 A room is started and marked ready with the connection on: the stage of the room

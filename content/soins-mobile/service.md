@@ -26,8 +26,7 @@ The screen says nothing is waiting, but my colleagues still have cares. Why?
 **My shift** is the first screen of the [WideCare app](index.md). It answers the
 question of the start of a shift: where things stand, and what comes next.
 
-![The shift screen on the phone: the cards, presence, movements, the day's cares by period and the next items](../assets/screenshots/soins-mobile/phone-01-service.png)
-<!-- screenshot to update: the new look of My shift (initials button, cards with Tasks, meals, hydration and rooms) -->
+![My shift on the phone: the initials button, then one card per subject: my cares, doses due, missed cares, tasks, rooms, meal in progress and hydration](../assets/screenshots/soins-mobile/service-ecran-cartes.webp)
 
 ## Cards
 

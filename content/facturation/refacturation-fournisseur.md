@@ -30,8 +30,8 @@ Can I cancel a recharge?
 The home pays **one** bill — the doctor's co-payment summary, the hairdresser's
 or the chiropodist's monthly statement — and then has to pass each line on to
 the resident it concerns. The **Vendor-bill recharges** screen does it in one
-document: the bill's lines come in on their own, you say who each one is for,
-and validation writes one supplement on each resident's envelope.
+document: the bill's lines are copied in if you wish, you say who each one is
+for, and validation writes one supplement on each resident's envelope.
 
 :::{admonition} Where the charges land
 :class: info
@@ -62,8 +62,11 @@ on it.
 ## 1. Start the recharge from the bill
 
 Open the posted vendor bill in the Invoicing app and click **Recharge to
-residents**. WideCare creates the recharge, pre-filled with one line per
-eligible bill line — product, wording and untaxed amount — and opens it.
+residents**. A window asks whether to **Copy the bill lines** or **Start
+empty**. Copying pre-fills the recharge with one line per eligible bill line —
+product, wording and untaxed amount. Starting empty lets you key the lines
+yourself; you can still copy them later from the Action menu of the recharge. A
+bill that already has a draft recharge reopens it.
 
 ![Posted vendor bill with the Recharge to residents button in the header](../assets/screenshots/facturation/10-facture-fournisseur-bouton.png)
 

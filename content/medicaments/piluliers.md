@@ -95,10 +95,10 @@ is never ordered (see below). See [Pharmacy orders](pharmacie.md).
 
 When the pharmacy prepares the medicines in a sachet per moment:
 
-- **In the Pharmacy's Sachets** on the treatment says which medicines the
-  sachets hold. A liquid, an *as needed* medicine, a dose prepared at the
-  moment or a medicine marked **Never in the Pharmacy's Sachets** stay with the
-  house.
+- **In the Pharmacy's Sachets**, ticked on the treatment by the nurse or by
+  itself on the day set in **Into PMI On**, says which medicines the sachets
+  hold. A liquid, an *as needed* medicine, a dose prepared at the moment or a
+  medicine marked **Never in the Pharmacy's Sachets** stay with the house.
 - The sachets are **received in the care app**, on the Pillboxes screen: the
   delivery date, the days covered, the lot or series number printed on the
   sachet and the number of sachets. The doses they hold are marked as prepared
@@ -107,8 +107,8 @@ When the pharmacy prepares the medicines in a sachet per moment:
   **Treatments in the Sachets** tab: only their doses are the pharmacy's. A
   line new, revised or put in the sachets during the week stays with the house
   to prepare until the next sachets.
-- Ticking or unticking **In the Pharmacy's Sachets** under a running delivery
-  tells the pharmacy, as a change of treatment does.
+- Ticking or unticking **In the Pharmacy's Sachets** while a delivery is
+  running tells the pharmacy, as any change of treatment does.
 - The pharmacy's sachets are never ordered. A sachet not available on the
   round or missing from a pillbox is noted on its delivery, in **Missing
   Sachets**, and the pharmacy is told: the head nurse on duty gets an activity

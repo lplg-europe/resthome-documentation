@@ -186,7 +186,7 @@ msgstr "Aanbevolen waarde"
 
 #: ../../content/configuration/reglages-facturation.md:39
 msgid "**Automatic billing refresh**"
-msgstr "**Automatische verversing van de facturatie**"
+msgstr "**Automatische facturatievernieuwing**"
 
 #: ../../content/configuration/reglages-facturation.md:39
 msgid ""
@@ -382,6 +382,19 @@ msgstr ""
 "afpunting en de opvolging per betaler."
 
 #: ../../content/configuration/reglages-facturation.md:97
+msgid ""
+"On a sales journal (**Invoicing → Configuration → Accounting → Journals**), "
+"**Hide Send and Preview buttons** removes **Send** and **Preview** from its "
+"invoices: they cannot be shared by link and are left out of a grouped send. "
+"It is off unless you tick it."
+msgstr ""
+"Op een verkoopdagboek (**Facturatie → Configuratie → Boekhouding → "
+"Dagboeken**) haalt **Knoppen Verzenden en Voorbeeld verbergen** de knoppen "
+"**Verzenden** en **Voorbeeld** van de facturen weg: ze kunnen niet via een "
+"link gedeeld worden en blijven buiten een gegroepeerde verzending. De optie "
+"staat uit zolang u ze niet aanvinkt."
+
+#: ../../content/configuration/reglages-facturation.md:102
 msgid "Optional features"
 msgstr "Optionele functies"
 
@@ -430,6 +443,40 @@ msgstr ""
 "facturatie draagt. Zichtbaar zodra gedeelde facturatie geïnstalleerd is."
 
 #: ../../content/configuration/reglages-facturation.md:89
+msgid "**Laundry tasks**"
+msgstr "**Wasserijtaken**"
+
+#: ../../content/configuration/reglages-facturation.md:89
+msgid ""
+"Plans the linen changes of the residents who pay a laundry supplement; the "
+"**Laundry team** receives the tasks. See "
+"[Supplements](../facturation/supplements.md)."
+msgstr ""
+"Plant de linnenwissels van de bewoners die een wasserijsupplement betalen; "
+"het **Wasserijteam** krijgt de taken. Zie "
+"[Supplementen](../facturation/supplements.md)."
+
+#: ../../content/configuration/reglages-facturation.md:89
+msgid "On if the home bills a laundry supplement."
+msgstr "Aan als het huis een wasserijsupplement aanrekent."
+
+#: ../../content/configuration/reglages-facturation.md:89
+msgid "**Supplements per physician**"
+msgstr "**Supplementen per arts**"
+
+#: ../../content/configuration/reglages-facturation.md:89
+msgid ""
+"Each supplement names its physicians, and a physician's catalog opens on "
+"their own services (**My Services** filter)."
+msgstr ""
+"Elk supplement vermeldt zijn artsen, en de catalogus van een arts opent op "
+"zijn eigen prestaties (filter **Mijn prestaties**)."
+
+#: ../../content/configuration/reglages-facturation.md:89
+msgid "On only when physicians have their own tariff."
+msgstr "Alleen aan als artsen een eigen tarief hebben."
+
+#: ../../content/configuration/reglages-facturation.md:89
 msgid "**Other supplement**"
 msgstr "**Ander supplement**"
 
@@ -448,11 +495,11 @@ msgid "Empty until the home has decided — the safer default."
 msgstr ""
 "Leeg zolang het huis niet heeft beslist — de veiligste standaardwaarde."
 
-#: ../../content/configuration/reglages-facturation.md:106
+#: ../../content/configuration/reglages-facturation.md:113
 msgid "What the split billing checkbox does"
 msgstr "Wat het vakje voor gedeelde facturatie doet"
 
-#: ../../content/configuration/reglages-facturation.md:109
+#: ../../content/configuration/reglages-facturation.md:116
 msgid ""
 "Ticking installs the feature and unticking uninstalls it. Once installed, "
 "the split is set per resident. See [Setting up a split](../facturation-"
@@ -462,11 +509,11 @@ msgstr ""
 "geïnstalleerd wordt de verdeling per bewoner ingesteld. Zie [Een verdeling "
 "instellen](../facturation-partagee/configuration.md)."
 
-#: ../../content/configuration/reglages-facturation.md:114
+#: ../../content/configuration/reglages-facturation.md:121
 msgid "What is set elsewhere"
 msgstr "Wat elders wordt ingesteld"
 
-#: ../../content/configuration/reglages-facturation.md:116
+#: ../../content/configuration/reglages-facturation.md:123
 msgid ""
 "**Absences** — the discount granted for an absence is set under **Billing → "
 "Configuration → Rates and Rules → Absence Discount Rules**. Whether a day "
@@ -482,7 +529,7 @@ msgstr ""
 " als aanwezigheidsdag, tenzij het landenpakket eigen drempels toepast. Zie "
 "[Afwezigheden en hospitalisaties](../facturation/absences.md)."
 
-#: ../../content/configuration/reglages-facturation.md:121
+#: ../../content/configuration/reglages-facturation.md:128
 msgid ""
 "**Prices** — the supplement prices and their yearly increase. See [Price "
 "indexation](../facturation/indexation-des-prix.md)."
@@ -490,7 +537,7 @@ msgstr ""
 "**Prijzen** — de supplementprijzen en hun jaarlijkse verhoging. Zie "
 "[Prijsindexering](../facturation/indexation-des-prix.md)."
 
-#: ../../content/configuration/reglages-facturation.md:123
+#: ../../content/configuration/reglages-facturation.md:130
 msgid ""
 "**The invoice type** of each resident (in advance or in arrears) — on the "
 "resident's contact. See [Invoice type](../facturation/type-de-facture.md)."
@@ -499,7 +546,17 @@ msgstr ""
 "contact van de bewoner. Zie [Factuurtype](../facturation/type-de-"
 "facture.md)."
 
-#: ../../content/configuration/reglages-facturation.md:125
+#: ../../content/configuration/reglages-facturation.md:132
+msgid ""
+"**Dates of the supplements** — **Date the supplements added**, under "
+"**Settings → Sales → Quotations & Orders**. See "
+"[Supplements](../facturation/supplements.md)."
+msgstr ""
+"**Datums van de supplementen** — **Toegevoegde supplementen dateren**, onder"
+" **Instellingen → Verkoop → Offertes & Orders**. Zie "
+"[Supplementen](../facturation/supplements.md)."
+
+#: ../../content/configuration/reglages-facturation.md:133
 msgid ""
 "**The accounting bridge** — under **Settings → Sync**. See [Accounting "
 "bridge](../facturation/pont-comptable.md)."
@@ -507,25 +564,25 @@ msgstr ""
 "**De boekhoudkundige brug** — onder **Instellingen → Synchronisatie**. Zie "
 "[Boekhoudkundige brug](../facturation/pont-comptable.md)."
 
-#: ../../content/configuration/reglages-facturation.md:128
+#: ../../content/configuration/reglages-facturation.md:136
 msgid "Going further"
 msgstr "Verder gaan"
 
-#: ../../content/configuration/reglages-facturation.md:130
+#: ../../content/configuration/reglages-facturation.md:138
 msgid "[Configuration](index.md) — rooms, rates, health insurers, facility."
 msgstr ""
 "[Configuratie](index.md) — kamers, tarieven, zorgverzekeraars, instelling."
 
-#: ../../content/configuration/reglages-facturation.md:131
+#: ../../content/configuration/reglages-facturation.md:139
 msgid "[Billing overview](../facturation/index.md)"
 msgstr "[Overzicht van de facturatie](../facturation/index.md)"
 
-#: ../../content/configuration/reglages-facturation.md:132
+#: ../../content/configuration/reglages-facturation.md:140
 msgid "[Billing a month, step by step](../facturation/facturer-un-mois.md)"
 msgstr ""
 "[Een maand factureren, stap voor stap](../facturation/facturer-un-mois.md)"
 
-#: ../../content/configuration/reglages-facturation.md:133
+#: ../../content/configuration/reglages-facturation.md:141
 msgid "[Split billing](../facturation-partagee/index.md)"
 msgstr "[Gedeelde facturatie](../facturation-partagee/index.md)"
 

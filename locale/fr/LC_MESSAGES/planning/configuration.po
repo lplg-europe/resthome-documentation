@@ -167,8 +167,22 @@ msgid "The email each staff member receives with their shifts."
 msgstr "L'e-mail que chaque membre du personnel reçoit avec ses postes."
 
 #: ../../content/planning/configuration.md:12
-msgid "**Open shifts**"
-msgstr "**Postes ouverts**"
+msgid "**Staff exchange their shifts**"
+msgstr "**Le personnel échange ses postes**"
+
+#: ../../content/planning/configuration.md:12
+msgid ""
+"A staff member asks a colleague of the same role to exchange a published "
+"shift; the colleague accepts, then a manager validates. See [Shifts for the "
+"staff](postes-du-personnel.md)."
+msgstr ""
+"Un membre du personnel demande à un collègue du même rôle d’échanger un "
+"poste publié ; le collègue accepte, puis un responsable valide. Voir [Les "
+"postes du personnel](postes-du-personnel.md)."
+
+#: ../../content/planning/configuration.md:12
+msgid "**Staff take open shifts**"
+msgstr "**Le personnel prend les postes ouverts**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
@@ -179,22 +193,67 @@ msgstr ""
 "rôle. Activé par défaut."
 
 #: ../../content/planning/configuration.md:12
-msgid "**Rest between two working days**"
-msgstr "**Repos entre deux journées de travail**"
+msgid "**Minimum rest between two working days**"
+msgstr "**Repos minimum entre deux journées de travail**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
-"The hours the automatic planning leaves between the end of a working day and"
-" the start of the next one. 11:00 by default. Taking an open shift respects "
-"the same rest."
+"The hours kept between the end of a working day and the start of the next "
+"one. 11:00 by default."
 msgstr ""
-"Les heures que la planification automatique laisse entre la fin d'une "
-"journée de travail et le début de la suivante. 11:00 par défaut. Prendre un "
-"poste ouvert respecte le même repos."
+"Les heures laissées entre la fin d’une journée de travail et le début de la "
+"suivante. 11:00 par défaut."
 
 #: ../../content/planning/configuration.md:12
-msgid "**Hours balance**"
-msgstr "**Solde d'heures**"
+msgid "**Days in a row at most**"
+msgstr "**Jours d'affilée au plus**"
+
+#: ../../content/planning/configuration.md:12
+msgid "The most days a person works in a row. 6 by default; 0: no limit."
+msgstr ""
+"Le plus de jours qu'une personne travaille d'affilée. 6 par défaut ; 0 : pas"
+" de limite."
+
+#: ../../content/planning/configuration.md:12
+msgid "**Hours of work per day at most**"
+msgstr "**Heures de travail par jour au plus**"
+
+#: ../../content/planning/configuration.md:12
+msgid ""
+"9:00 by default; 11:00 when the company's social agreements provide them; 0:"
+" no limit."
+msgstr ""
+"9:00 par défaut ; 11:00 quand les accords sociaux de l'entreprise le "
+"prévoient ; 0 : pas de limite."
+
+#: ../../content/planning/configuration.md:12
+msgid "**Hours of work per week at most**"
+msgstr "**Heures de travail par semaine au plus**"
+
+#: ../../content/planning/configuration.md:12
+msgid ""
+"The most hours a person works in one week, whatever their contract, whose "
+"hours are then held over the period of the hours balance. 50:00 by default; "
+"0: the week of the contract."
+msgstr ""
+"Le plus d'heures qu'une personne travaille en une semaine, quel que soit son"
+" contrat, dont les heures sont alors tenues sur la période du solde "
+"d'heures. 50:00 par défaut ; 0 : la semaine du contrat."
+
+#: ../../content/planning/configuration.md:12
+msgid "**Weekly rest**"
+msgstr "**Repos hebdomadaire**"
+
+#: ../../content/planning/configuration.md:12
+msgid ""
+"The hours in a row each week keeps free. 35:00 by default; 0: not checked."
+msgstr ""
+"Les heures d'affilée que chaque semaine garde libres. 35:00 par défaut ; 0 :"
+" non vérifié."
+
+#: ../../content/planning/configuration.md:12
+msgid "**Hours balance over**"
+msgstr "**Solde d'heures calculé sur**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
@@ -210,13 +269,13 @@ msgstr "**Souplesse hebdomadaire**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
-"How far a full-time contract may be planned above its week (5:00 by "
-"default); its hours are then held over the period of the hours balance. A "
-"part-time contract gets none."
+"Shown only with **Hours of work per week at most** at 0: how far a full-time"
+" contract may be planned above its week (5:00 by default). A part-time "
+"contract gets none."
 msgstr ""
-"De combien un contrat à temps plein peut être planifié au-dessus de sa "
-"semaine (5:00 par défaut) ; ses heures sont alors reportées sur la période "
-"du solde d'heures. Un contrat à temps partiel n'en a pas."
+"Affiché seulement avec **Heures de travail par semaine au plus** à 0 : de "
+"combien un contrat à temps plein peut être planifié au-dessus de sa semaine "
+"(5:00 par défaut). Un contrat à temps partiel n’en a pas."
 
 #: ../../content/planning/configuration.md:12
 msgid "**Late alerts**"
@@ -252,7 +311,19 @@ msgstr ""
 "personnel dont les prestations viennent de ses postes. Voir [Prestations "
 "calculées sur les présences ou les postes](prestations-presences.md)."
 
-#: ../../content/planning/configuration.md:52
+#: ../../content/planning/configuration.md:57
+msgid ""
+"The automatic planning, the time ranges, the schedule templates and **Take**"
+" keep these rules of the schedule. A shift that breaks the rest, the days in"
+" a row, the hours of a day or the contract hours of the period is also "
+"marked **To check**."
+msgstr ""
+"La planification automatique, les plages horaires, les modèles de planning "
+"et **Prendre** respectent ces règles du planning. Un poste qui enfreint le "
+"repos, les jours d’affilée, les heures d’une journée ou les heures du "
+"contrat sur la période est aussi marqué **À vérifier**."
+
+#: ../../content/planning/configuration.md:62
 msgid ""
 "The **Configuration** block of the same page links to the **Roles**, "
 "**Periods**, **Time ranges** and **Schedule templates**."
@@ -260,11 +331,11 @@ msgstr ""
 "Le bloc **Configuration** de la même page mène aux **Rôles**, aux "
 "**Périodes**, aux **Plages horaires** et aux **Modèles de planning**."
 
-#: ../../content/planning/configuration.md:55
+#: ../../content/planning/configuration.md:65
 msgid "Roles to plan"
 msgstr "Rôles à planifier"
 
-#: ../../content/planning/configuration.md:57
+#: ../../content/planning/configuration.md:67
 msgid ""
 "A shift is always planned for a **role** (nurse, care assistant…). The roles"
 " are the **staff roles** of the Employees app; Planning only says which of "
@@ -274,11 +345,11 @@ msgstr ""
 " Les rôles sont les **rôles du personnel** de l'app Employés ; Planning dit "
 "seulement lesquels il planifie."
 
-#: ../../content/planning/configuration.md:61
+#: ../../content/planning/configuration.md:71
 msgid "Open **Planning → Configuration → Roles**."
 msgstr "Ouvrez **Planning → Configuration → Rôles**."
 
-#: ../../content/planning/configuration.md:62
+#: ../../content/planning/configuration.md:72
 msgid ""
 "Click **Add a role**, pick the role from the list, then choose its **Team** "
 "and its **Colour**."
@@ -286,11 +357,11 @@ msgstr ""
 "Cliquez sur **Ajouter un rôle**, choisissez le rôle dans la liste, puis son "
 "**Équipe** et sa **Couleur**."
 
-#: ../../content/planning/configuration.md:64
+#: ../../content/planning/configuration.md:74
 msgid "Click **Add**."
 msgstr "Cliquez sur **Ajouter**."
 
-#: ../../content/planning/configuration.md:66
+#: ../../content/planning/configuration.md:76
 msgid ""
 "In the list, drag the rows to set the order of the roles in the schedule, "
 "and change the team or colour in place. To stop planning a role, select it "
@@ -302,7 +373,7 @@ msgstr ""
 "planifier un rôle, sélectionnez-le et cliquez sur **Retirer du planning** : "
 "le rôle reste un rôle du personnel, le planning ne l'affiche plus."
 
-#: ../../content/planning/configuration.md:71
+#: ../../content/planning/configuration.md:81
 msgid ""
 "**Team** — the team an open shift of this role belongs to until someone "
 "takes it. It decides which users see the shift."
@@ -310,7 +381,7 @@ msgstr ""
 "**Équipe** — l'équipe à laquelle appartient un poste ouvert de ce rôle tant "
 "que personne ne l'a pris. Elle décide quels utilisateurs voient le poste."
 
-#: ../../content/planning/configuration.md:73
+#: ../../content/planning/configuration.md:83
 msgid ""
 "**Colour** — the colour of the role's shifts in the schedule, when they have"
 " no period."
@@ -318,7 +389,7 @@ msgstr ""
 "**Couleur** — la couleur des postes du rôle dans le planning, quand ils "
 "n'ont pas de période."
 
-#: ../../content/planning/configuration.md:76
+#: ../../content/planning/configuration.md:86
 msgid ""
 "New roles are created and renamed in the Employees app, under "
 "**Configuration → Roles**."
@@ -326,11 +397,11 @@ msgstr ""
 "Les nouveaux rôles se créent et se renomment dans l'app Employés, sous "
 "**Configuration → Rôles**."
 
-#: ../../content/planning/configuration.md:81
+#: ../../content/planning/configuration.md:91
 msgid "Periods"
 msgstr "Périodes"
 
-#: ../../content/planning/configuration.md:83
+#: ../../content/planning/configuration.md:93
 msgid ""
 "A **period** is a kind of shift, with its hours and its colour on the "
 "schedule. Open **Planning → Configuration → Periods**. Four come ready: "
@@ -344,7 +415,7 @@ msgstr ""
 "(14:00–22:00) et **Nuit** (21:00–07:00). Renommez-les, changez leur couleur "
 "ou leur ordre, archivez-les, ou ajoutez les vôtres :"
 
-#: ../../content/planning/configuration.md:89
+#: ../../content/planning/configuration.md:99
 msgid ""
 "**Hours** — the start and end time; an end before the start means the period"
 " ends the next day;"
@@ -352,15 +423,15 @@ msgstr ""
 "**Heures** — l'heure de début et de fin ; une fin avant le début signifie "
 "que la période se termine le lendemain ;"
 
-#: ../../content/planning/configuration.md:91
+#: ../../content/planning/configuration.md:101
 msgid "**Colour** — the colour of its shifts on the schedule;"
 msgstr "**Couleur** — la couleur de ses postes dans le planning ;"
 
-#: ../../content/planning/configuration.md:92
+#: ../../content/planning/configuration.md:102
 msgid "**Establishment** — empty, every establishment."
 msgstr "**Établissement** — vide, tous les établissements."
 
-#: ../../content/planning/configuration.md:94
+#: ../../content/planning/configuration.md:104
 #, python-format
 msgid ""
 "A shift lying for more than 80 % in a period takes it by itself, and so does"
@@ -372,78 +443,134 @@ msgstr ""
 " choisir une autre **Période** : elle reste alors quand le poste est "
 "déplacé."
 
-#: ../../content/planning/configuration.md:100
+#: ../../content/planning/configuration.md:110
+msgid "Breaks"
+msgstr "Pauses"
+
+#: ../../content/planning/configuration.md:112
+msgid ""
+"A **break** is taken out of the hours of a shift: the planned hours, the "
+"hours balance and the work entries leave it out, unless it is work time. The"
+" breaks are set per salary structure type, in **Employees → Configuration → "
+"Salary Structure Types** (HR managers), tab **Breaks**. Each line gives the "
+"**Roles** (empty: every role), the shifts it applies to by their length "
+"(**Shift from**, **Shift up to**), the **Break** and, when it is paid, "
+"**Work time**. A shift longer than every line takes the break of the "
+"longest. The **Public holidays** button of the structure shows those of its "
+"working schedule."
+msgstr ""
+"Une **pause** est retirée des heures d’un poste : les heures planifiées, le "
+"solde d’heures et les prestations ne la comptent pas, sauf si elle est du "
+"temps de travail. Les pauses se règlent par type de structure salariale, "
+"dans **Employés → Configuration → Types de structure salariale** "
+"(responsables RH), onglet **Pauses**. Chaque ligne donne les **Rôles** (vide"
+" : tous les rôles), les postes concernés selon leur durée (**Poste à partir "
+"de**, **Poste jusqu’à**), la **Pause** et, quand elle est payée, **Temps de "
+"travail**. Un poste plus long que toutes les lignes prend la pause de la "
+"plus longue. Le bouton **Jours fériés** de la structure montre ceux de son "
+"horaire de travail."
+
+#: ../../content/planning/configuration.md:121
+msgid "In Belgium"
+msgstr "En Belgique"
+
+#: ../../content/planning/configuration.md:124
+msgid ""
+"The Belgian pack sets a **Legal minimum** of 15 minutes of unpaid break on a"
+" shift of more than 6 hours: on the structure of joint committee 330, and on"
+" those of joint committee 200 that had no break line. A line of your own "
+"takes its place when its unpaid break is at least as long."
+msgstr ""
+"Le pack belge pose un **Minimum légal** de 15 minutes de pause non payée sur"
+" un poste de plus de 6 heures : sur la structure de la commission paritaire "
+"330, et sur celles de la commission paritaire 200 qui n’avaient aucune ligne"
+" de pause. Une ligne à vous prend sa place quand sa pause non payée est au "
+"moins aussi longue."
+
+#: ../../content/planning/configuration.md:130
 msgid "Staff records"
 msgstr "Fiches du personnel"
 
-#: ../../content/planning/configuration.md:102
+#: ../../content/planning/configuration.md:132
 msgid ""
 "The schedule plans **staff members** (employees). On each staff record:"
 msgstr ""
 "Le planning planifie des **membres du personnel** (employés). Sur chaque "
 "fiche du personnel :"
 
-#: ../../content/planning/configuration.md:104
+#: ../../content/planning/configuration.md:134
 msgid "**Work** tab — the person's **Role**. It is planned as it is."
 msgstr ""
 "Onglet **Travail** — le **Rôle** de la personne. Il est planifié tel quel."
 
-#: ../../content/planning/configuration.md:105
+#: ../../content/planning/configuration.md:135
 msgid ""
 "**Payroll/Planning** tab, **Schedule** (HR managers) — beside the contract "
 "overview, the **Working Hours** of the contract, with its **Min. working "
 "time/day** and **Max. working time/day**: the shortest and longest working "
-"day the automatic planning gives the person."
+"day the automatic planning gives the person. The overview shows the **Hourly"
+" Wage** in place of the monthly one (except with the Payroll app): from it, "
+"the planning administrators get the **Salary cost** of the shifts, a measure"
+" of the pivot and graph views of **Planning → Schedule**."
 msgstr ""
-"Onglet **Paie/Planning**, **Horaire** (responsables RH) — à côté de l'aperçu"
+"Onglet **Paie/Planning**, **Horaire** (responsables RH) — à côté de l’aperçu"
 " du contrat, les **Heures de travail** du contrat, avec son **Temps de "
 "travail min./j** et son **Temps de travail max./j** : la journée de travail "
 "la plus courte et la plus longue que la planification automatique donne à la"
-" personne."
+" personne. L’aperçu montre le **Salaire horaire** à la place du salaire "
+"mensuel (sauf avec l’app Paie) : les administrateurs du planning en tirent "
+"le **Coût salarial** des postes, une mesure des vues pivot et graphique de "
+"**Planning → Planning**."
 
-#: ../../content/planning/configuration.md:109
+#: ../../content/planning/configuration.md:142
 msgid ""
 "**Payroll/Planning** tab, **Roles** — **Other planning roles**: the roles "
-"the person can also stand in for, besides their own."
+"the person can also stand in for, besides their own. Planning managers also "
+"find **Schedule link**, which gives the link of the person's personal page "
+"to pass on, and **Renew the link**, after which the old one opens nothing."
 msgstr ""
 "Onglet **Paie/Planning**, **Rôles** — **Autres rôles de planning** : les "
-"rôles que la personne peut aussi remplacer, en plus du sien."
+"rôles que la personne peut aussi remplacer, en plus du sien. Les "
+"responsables du planning y trouvent aussi **Lien du planning**, qui donne le"
+" lien de la page personnelle à transmettre, et **Renouveler le lien**, après"
+" quoi l’ancien n’ouvre plus rien."
 
-#: ../../content/planning/configuration.md:111
+#: ../../content/planning/configuration.md:146
 msgid ""
 "**Payroll/Planning** tab, **Hours** — choose **Hours over**: **Week**, "
 "**Month** or **Quarter** (your choice is kept for the next records). The "
 "read-only figures follow it: **Planned**, **Due** (the hours the working "
 "schedule of the contract asks for) and, with the Attendances app, "
-"**Performed**. Then come the **Contract hours per week**, **Part time** and "
-"the **Hours balance** with the date it is counted from."
+"**Performed** (the hours attended). Then come the **Contract hours per "
+"week**, **Part time** and the **Hours balance** with the date it is counted "
+"from."
 msgstr ""
 "Onglet **Paie/Planning**, **Heures** — choisissez **Heures sur** : "
 "**Semaine**, **Mois** ou **Trimestre** (votre choix est conservé pour les "
 "fiches suivantes). Les chiffres en lecture seule le suivent : **Planifié**, "
-"**Dû** (les heures que demande l'horaire de travail du contrat) et, avec "
-"l'app Présences, **Presté**. Viennent ensuite les **Heures du contrat par "
-"semaine**, **Temps partiel** et le **Solde d'heures** avec la date depuis "
-"laquelle il est compté."
+"**Heures du contrat** (les heures que demande l’horaire de travail du "
+"contrat) et, avec l’app Présences, **Présences** (les heures pointées). "
+"Viennent ensuite les **Heures du contrat par semaine**, **Temps partiel** et"
+" le **Solde d’heures** avec la date depuis laquelle il est compté."
 
-#: ../../content/planning/configuration.md:117
+#: ../../content/planning/configuration.md:152
 msgid ""
 "**Payroll/Planning** tab, **Scheduling preferences** — **Preferred Shift**, "
 "**Personal weekly maximum** (the most hours this person may be planned in "
-"one week; 00:00 = the contract plus the weekly flexibility for a full time),"
-" **Can Work Night Shifts** (a night: a shift with three hours, or half of "
-"its hours, between 22:00 and 06:00), **Can Work Weekends**, **Can Work Split"
-" Shifts** (see below), then the person's preferences."
+"one week; 00:00 = no limit of their own, the rules of the schedule apply), "
+"**Can Work Night Shifts** (a night: a shift with three hours, or half of its"
+" hours, between 22:00 and 06:00), **Can Work Weekends**, **Can Work Split "
+"Shifts** (see below), then the person's preferences."
 msgstr ""
 "Onglet **Paie/Planning**, **Préférences de planning** — **Préférence "
-"horaire**, **Maximum hebdomadaire personnel** (le plus d'heures que cette "
-"personne peut être planifiée en une semaine ; 00:00 = le contrat plus la "
-"souplesse hebdomadaire pour un temps plein), **Peut travailler de nuit** "
-"(une nuit : un poste dont trois heures, ou la moitié des heures, tombent "
-"entre 22:00 et 06:00), **Peut travailler le week-end**, **Peut travailler en"
-" postes coupés** (voir plus bas), puis les préférences de la personne."
+"horaire**, **Maximum hebdomadaire personnel** (le plus d’heures que cette "
+"personne peut être planifiée en une semaine ; 00:00 = pas de limite propre, "
+"les règles du planning s’appliquent), **Peut travailler de nuit** (une nuit "
+": un poste dont trois heures, ou la moitié des heures, tombent entre 22:00 "
+"et 06:00), **Peut travailler le week-end**, **Peut travailler en postes "
+"coupés** (voir plus bas), puis les préférences de la personne."
 
-#: ../../content/planning/configuration.md:123
+#: ../../content/planning/configuration.md:158
 msgid ""
 "**Nursing Home** tab, **Sectors** — the **Assigned Sectors**: the automatic "
 "planning prefers a person in the sector they are assigned to."
@@ -452,17 +579,17 @@ msgstr ""
 "planification automatique préfère une personne dans le secteur auquel elle "
 "est assignée."
 
-#: ../../content/planning/configuration.md:126
+#: ../../content/planning/configuration.md:161
 msgid ""
 "A **Shifts** button at the top of the record opens the person's shifts."
 msgstr ""
 "Un bouton **Postes** en haut de la fiche ouvre les postes de la personne."
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "Contract amendment warning"
 msgstr "Avertissement d'avenant au contrat"
 
-#: ../../content/planning/configuration.md:131
+#: ../../content/planning/configuration.md:166
 msgid ""
 "When a **part-time** contract is planned beyond its hours this week or this "
 "month, a yellow banner appears at the top of the staff record: an amendment "
@@ -475,11 +602,11 @@ msgstr ""
 "temps plein n'a jamais ce bandeau : ses heures supplémentaires sont "
 "reportées sur la période du solde d'heures."
 
-#: ../../content/planning/configuration.md:139
+#: ../../content/planning/configuration.md:174
 msgid "Scheduling preferences"
 msgstr "Préférences de planning"
 
-#: ../../content/planning/configuration.md:141
+#: ../../content/planning/configuration.md:176
 msgid ""
 "Preferences are entered on the staff record (**Payroll/Planning** tab) or "
 "for everyone in **Planning → Staff preferences**, grouped by staff member."
@@ -488,19 +615,19 @@ msgstr ""
 "**Paie/Planning**) ou pour tout le monde dans **Planning → Préférences du "
 "personnel**, regroupées par membre du personnel."
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "Field"
 msgstr "Champ"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "Meaning"
 msgstr "Signification"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "**Strength**"
 msgstr "**Force**"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid ""
 "**Hard**: the automatic planning never breaks it. **Soft**: it only weighs "
 "on the choice."
@@ -508,55 +635,67 @@ msgstr ""
 "**Dure** : la planification automatique ne l'enfreint jamais. **Souple** : "
 "elle ne fait que peser sur le choix."
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "**Availability**"
 msgstr "**Disponibilité**"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "**Unavailable** or **Available**."
 msgstr "**Indisponible** ou **Disponible**."
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "**Day**"
 msgstr "**Jour**"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "The day of the week; empty = every day."
 msgstr "Le jour de la semaine ; vide = tous les jours."
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
+msgid "**Weeks**"
+msgstr "**Semaines**"
+
+#: ../../content/planning/configuration.md:163
+msgid ""
+"**Even weeks** or **Odd weeks**, by the week number of the year; empty = "
+"every week."
+msgstr ""
+"**Semaines paires** ou **Semaines impaires**, d'après le numéro de la "
+"semaine dans l'année ; vide = toutes les semaines."
+
+#: ../../content/planning/configuration.md:163
 msgid "**From** / **To**"
 msgstr "**De** / **À**"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "The hours concerned."
 msgstr "Les heures concernées."
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "**Sector**"
 msgstr "**Secteur**"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "Only shifts of this sector; empty = any sector."
 msgstr "Seulement les postes de ce secteur ; vide = n'importe quel secteur."
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "**Valid from** / **Valid until**"
 msgstr "**Valable du** / **Valable jusqu'au**"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "Limits the preference to a period."
 msgstr "Limite la préférence à une période."
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "**Note**"
 msgstr "**Note**"
 
-#: ../../content/planning/configuration.md:128
+#: ../../content/planning/configuration.md:163
 msgid "A free comment."
 msgstr "Un commentaire libre."
 
-#: ../../content/planning/configuration.md:154
+#: ../../content/planning/configuration.md:190
 msgid ""
 "A hard **Available** preference restricts that day to the shifts that start "
 "within its hours. A hard unavailability shows in red in the list, an "
@@ -566,11 +705,30 @@ msgstr ""
 "dans ses heures. Une indisponibilité dure s'affiche en rouge dans la liste, "
 "une disponibilité en vert."
 
-#: ../../content/planning/configuration.md:158
+#: ../../content/planning/configuration.md:194
+msgid ""
+"With **Staff enter their preferences** ticked in **Employees → Configuration"
+" → Settings**, each staff member enters their own in **Planning → My "
+"preferences**. Such a preference is **To approve** and counts for nothing "
+"until their manager, a planner or an HR officer clicks **Approve**; the "
+"manager gets a To Do. Changing it asks for approval again, changing only its"
+" note does not. A staff member cannot change or remove a preference someone "
+"else set for them, apart from its note."
+msgstr ""
+"Avec **Le personnel saisit ses préférences** coché dans **Employés → "
+"Configuration → Paramètres**, chaque membre du personnel saisit les siennes "
+"dans **Planning → Mes préférences**. Une telle préférence est **À "
+"approuver** et ne compte pas tant que son responsable, un planificateur ou "
+"un agent RH n’a pas cliqué sur **Approuver** ; le responsable reçoit une "
+"activité à faire. La modifier redemande l’approbation, modifier seulement sa"
+" note non. Un membre du personnel ne peut ni modifier ni supprimer une "
+"préférence que quelqu’un d’autre lui a fixée, hormis sa note."
+
+#: ../../content/planning/configuration.md:202
 msgid "Split shifts"
 msgstr "Postes coupés"
 
-#: ../../content/planning/configuration.md:160
+#: ../../content/planning/configuration.md:204
 msgid ""
 "A **split shift** is two shifts the same working day with a break between "
 "them — 07:00 to 11:00, then 16:00 to 20:00. Nobody gets one unless their "
@@ -584,7 +742,7 @@ msgstr ""
 "coupés** sur la fiche du membre du personnel (onglet **Paie/Planning**, "
 "**Préférences de planning**). La case est décochée par défaut."
 
-#: ../../content/planning/configuration.md:165
+#: ../../content/planning/configuration.md:209
 msgid ""
 "The automatic planning gives a split shift only to a person whose box is "
 "ticked; for the others, it leaves the shift open and says why: **does not "
@@ -594,7 +752,7 @@ msgstr ""
 "case est cochée ; pour les autres, il laisse le poste ouvert et dit pourquoi"
 " : **ne travaille pas en postes coupés**."
 
-#: ../../content/planning/configuration.md:168
+#: ../../content/planning/configuration.md:212
 msgid ""
 "Two pieces of one shift cut by a leave — two hours at the doctor — are not a"
 " split shift. Neither are two shifts that follow each other without a break,"
@@ -604,7 +762,7 @@ msgstr ""
 "médecin — ne sont pas un poste coupé. Deux postes qui se suivent sans pause "
 "non plus, ni une nuit."
 
-#: ../../content/planning/configuration.md:171
+#: ../../content/planning/configuration.md:215
 msgid ""
 "The box shows on the person's card in the schedule chart: **Can work split "
 "shifts:** yes or no."
@@ -612,11 +770,11 @@ msgstr ""
 "La case s'affiche sur la carte de la personne dans le graphique du planning "
 ": **Peut travailler en postes coupés :** oui ou non."
 
-#: ../../content/planning/configuration.md:174
+#: ../../content/planning/configuration.md:218
 msgid "Critical periods"
 msgstr "Plages critiques"
 
-#: ../../content/planning/configuration.md:176
+#: ../../content/planning/configuration.md:220
 msgid ""
 "A **critical period** is a time of day when enough staff must be present: "
 "rising, lunch, bedtime. The critical periods and the staff each role needs, "
@@ -633,7 +791,7 @@ msgstr ""
 "nécessaire dans la grille de sa plage horaire. Voir [Plages horaires et "
 "plages critiques](plages-horaires.md)."
 
-#: ../../content/planning/configuration.md:183
+#: ../../content/planning/configuration.md:227
 msgid ""
 "The schedule then shows, above the shifts, whether each period is covered. "
 "See [Build the schedule](construire-le-planning.md) and [Hours, balance and "
@@ -643,11 +801,11 @@ msgstr ""
 "couverte. Voir [Construire le planning](construire-le-planning.md) et "
 "[Heures, solde et couverture](heures-et-couverture.md)."
 
-#: ../../content/planning/configuration.md:187
+#: ../../content/planning/configuration.md:231
 msgid "Schedule templates"
 msgstr "Modèles de planning"
 
-#: ../../content/planning/configuration.md:189
+#: ../../content/planning/configuration.md:233
 msgid ""
 "A **schedule template** holds the shifts a typical week needs. Open "
 "**Planning → Configuration → Schedule templates** and create one:"
@@ -656,7 +814,7 @@ msgstr ""
 "besoin. Ouvrez **Planning → Configuration → Modèles de planning** et créez-"
 "en un :"
 
-#: ../../content/planning/configuration.md:192
+#: ../../content/planning/configuration.md:236
 msgid ""
 "**Applied to** — **Week** (applied to one week), **Month** or **Quarter** "
 "(applied to every day of a month or of a calendar quarter, week after week)."
@@ -665,7 +823,7 @@ msgstr ""
 "**Trimestre** (appliqué à chaque jour d'un mois ou d'un trimestre civil, "
 "semaine après semaine)."
 
-#: ../../content/planning/configuration.md:194
+#: ../../content/planning/configuration.md:238
 msgid ""
 "One line per shift: **Day**, **From**, **To** (an end before the start = a "
 "night ending the next day), **Role**, **Sector**, **Period**, **Staff "
@@ -677,15 +835,24 @@ msgstr ""
 "**Membre du personnel** (vide, le poste est ouvert) et **Quantité** (postes "
 "identiques à créer)."
 
-#: ../../content/planning/configuration.md:198
+#: ../../content/planning/configuration.md:242
 msgid "**Shifts per week** counts the shifts the template lays."
 msgstr "**Postes par semaine** compte les postes que le modèle pose."
 
-#: ../../content/planning/configuration.md:199
+#: ../../content/planning/configuration.md:243
+msgid ""
+"A public holiday takes the shifts of Sunday. The person of a line gets the "
+"shift only if the rules of the schedule allow it; otherwise it stays open."
+msgstr ""
+"Un jour férié reçoit les postes du dimanche. La personne d'une ligne ne "
+"reçoit le poste que si les règles du planning le permettent ; sinon il reste"
+" ouvert."
+
+#: ../../content/planning/configuration.md:245
 msgid "A note says what the template is for."
 msgstr "Une note dit à quoi sert le modèle."
 
-#: ../../content/planning/configuration.md:201
+#: ../../content/planning/configuration.md:247
 msgid ""
 "Applying a template never touches existing shifts. See [Build the "
 "schedule](construire-le-planning.md)."
@@ -693,59 +860,60 @@ msgstr ""
 "Appliquer un modèle ne touche jamais aux postes existants. Voir [Construire "
 "le planning](construire-le-planning.md)."
 
-#: ../../content/planning/configuration.md:204
+#: ../../content/planning/configuration.md:250
 msgid ""
 "A planning manager can also make a template from a schedule already built: "
 "in the schedule chart, open the **Actions** menu (gear) and choose **Turn "
-"into a schedule template (n)**. The shifts on screen become the lines of a "
-"new template, applied to a week, a month or a quarter depending on the days "
-"on screen, each line as many times as the busiest week had it. Tick **Keep "
-"the staff members** to keep the person of each line, then click **Create the"
-" template**."
+"into a schedule template**. The shifts on screen become the lines of a new "
+"template, applied to a week, a month or a quarter depending on the days on "
+"screen, each line as many times as the busiest week had it. Tick **Keep the "
+"staff members** to keep the person of each line, then click **Create the "
+"template**."
 msgstr ""
-"Un responsable du planning peut aussi créer un modèle à partir d'un planning"
+"Un responsable du planning peut aussi créer un modèle à partir d’un planning"
 " déjà construit : dans le diagramme du planning, ouvrez le menu **Actions** "
-"(roue dentée) et choisissez **Transformer en modèle de planning (n)**. Les "
-"postes affichés deviennent les lignes d'un nouveau modèle, appliqué à une "
+"(roue dentée) et choisissez **Transformer en modèle de planning**. Les "
+"postes affichés deviennent les lignes d’un nouveau modèle, appliqué à une "
 "semaine, un mois ou un trimestre selon les jours affichés, chaque ligne "
-"autant de fois que la semaine la plus chargée l'avait. Cochez **Conserver "
+"autant de fois que la semaine la plus chargée l’avait. Cochez **Conserver "
 "les assignations** pour garder la personne de chaque ligne, puis cliquez sur"
 " **Créer le modèle**."
 
-#: ../../content/planning/configuration.md:214
+#: ../../content/planning/configuration.md:260
 msgid "Users' access"
 msgstr "Accès des utilisateurs"
 
-#: ../../content/planning/configuration.md:216
+#: ../../content/planning/configuration.md:262
 msgid ""
 "On each **user**, the **Staff planning** field sets the access level: **No "
 "access**, **User — own published shifts and the open shifts of their role**,"
 " **User — their team, published shifts**, **Manager — every shift, no "
-"settings** or **Administrator — everything and the settings**. See [Staff "
-"planning](index.md)."
+"settings** or **Administrator — everything and the settings**. What each "
+"level sees and does: [Staff planning](index.md)."
 msgstr ""
 "Sur chaque **utilisateur**, le champ **Planning du personnel** règle le "
-"niveau d'accès : **Aucun accès**, **Utilisateur — ses postes publiés et les "
-"postes ouverts de son rôle**, **Utilisateur — son équipe, postes publiés**, "
-"**Responsable — tous les postes, sans les réglages** ou **Administrateur — "
-"tout, réglages compris**. Voir [Planning du personnel](index.md)."
+"niveau d’accès : **Aucun accès**, **Utilisateur — ses postes confirmés et "
+"les postes ouverts de son rôle**, **Utilisateur — son département, postes "
+"confirmés**, **Responsable — tous les postes, sans les réglages** ou "
+"**Administrateur — tout, réglages compris**. Ce que chaque niveau voit et "
+"fait : [Planning du personnel](index.md)."
 
-#: ../../content/planning/configuration.md:222
+#: ../../content/planning/configuration.md:268
 msgid "Learn more"
 msgstr "Pour aller plus loin"
 
-#: ../../content/planning/configuration.md:224
+#: ../../content/planning/configuration.md:270
 msgid "[Time ranges and critical periods](plages-horaires.md)"
 msgstr "[Plages horaires et plages critiques](plages-horaires.md)"
 
-#: ../../content/planning/configuration.md:225
+#: ../../content/planning/configuration.md:271
 msgid "[Build the schedule](construire-le-planning.md)"
 msgstr "[Construire le planning](construire-le-planning.md)"
 
-#: ../../content/planning/configuration.md:226
+#: ../../content/planning/configuration.md:272
 msgid "[Shifts for the staff](postes-du-personnel.md)"
 msgstr "[Les postes du personnel](postes-du-personnel.md)"
 
-#: ../../content/planning/configuration.md:227
+#: ../../content/planning/configuration.md:273
 msgid "[Hours, balance and coverage](heures-et-couverture.md)"
 msgstr "[Heures, solde et couverture](heures-et-couverture.md)"

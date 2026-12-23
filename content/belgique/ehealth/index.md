@@ -6,12 +6,12 @@ sectors: [mr, csj]
 # eHealth
 
 :::{rh-description}
-The eHealth services of WideCare for Belgian nursing homes: MDA insurability, eFact electronic invoicing, eAgreement agreements, the eHealthBox, the Health Directory, consent and MediPrima.
+The eHealth services of WideCare for Belgian nursing homes: MDA insurability, eFact electronic invoicing, eAgreement agreements, the eHealthBox, the Health Directory, consent, MediPrima, therapeutic links, Recip-e and Chapter IV.
 :::
 
 :::{rh-faq}
 Which eHealth services does WideCare use?
-: The insurability check (MDA), the electronic invoicing of the INAMI allowance (eFact), the agreements and notifications (eAgreement Light), the eHealthBox secure mailbox, the Health Directory and CoBRHA, the patient consent and MediPrima. Each one is described on its own page.
+: The insurability check (MDA), the electronic invoicing of the INAMI allowance (eFact), the agreements and notifications (eAgreement Light), the eHealthBox secure mailbox, the Health Directory and CoBRHA, the patient consent, MediPrima, therapeutic links and, for prescribers, Recip-e and Chapter IV. Each one is described on its own page.
 
 What do I need before the first exchange?
 : An eHealth certificate installed on the home's approval, with a successful connection test. The residents need a NISS and a mutuality.
@@ -44,6 +44,9 @@ vacances-collectives
 ehealthbox
 annuaire-sante
 consentement
+chapitre-iv
+recip-e
+lien-therapeutique
 :::
 
 WideCare is connected to the Belgian e-health ecosystem (eHealth, MyCareNet,
@@ -104,6 +107,24 @@ where you need them, on the resident's record or in the billing period.
 
   → [CPAS coverage](../cpas.md)
 
+- **Therapeutic link**
+
+  Tells the eHealth platform that a caregiver treats a patient.
+
+  → [Therapeutic link](lien-therapeutique.md)
+
+- **Recip-e — Electronic prescriptions**
+
+  Files a doctor's, dentist's or midwife's prescription for the pharmacy.
+
+  → [Electronic prescriptions](recip-e.md)
+
+- **Chapter IV**
+
+  Asks the mutuality's medical advisor to agree to the reimbursement of a medicine.
+
+  → [Chapter IV agreements](chapitre-iv.md)
+
 ## Prerequisites
 
 :::{admonition} To check before sending
@@ -140,6 +161,7 @@ Configuration → Monitoring → Communication logs** for the eHealth managers.
   refresh.
 - **Consent** and **MediPrima** are practitioner services: their menus show for
   the eHealth practitioners and managers only.
+- The **Therapeutic links** menu shows for the eHealth practitioners and managers, **Recip-e** for doctors, dentists and midwives, **Chapter IV** for doctors.
 
 ## What's next
 

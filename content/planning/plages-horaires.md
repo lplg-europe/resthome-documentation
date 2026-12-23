@@ -40,7 +40,10 @@ Open **Planning → Time ranges** (planning managers) and create one:
    names its own, or none.
 4. **Sectors** — where the residents present are counted and the shifts
    read; empty, the whole establishment.
-5. **Valid** — the first and last day the time range applies; empty, always.
+5. **Valid** — the first and last day the time range applies; empty, always. A
+   time range with dates (a summer, for example) replaces, on its days, the lines
+   of the same role and department of a time range without dates that covers the
+   same department and sectors.
 6. In the **Staff needed per hour** tab, add one line per role.
 
 Each line holds:
@@ -80,9 +83,10 @@ period:
 A critical period has no staff needed of its own: it reads them from the grid
 of its time range, role by role, and applies only while its time range is
 valid. Above the schedule, it shows the hours planned of each role against the
-hours the grid asks for. Only shifts held by someone count. See [Build the
-schedule](construire-le-planning.md) and [Hours, balance and
-coverage](heures-et-couverture.md).
+hours the grid asks for. Only shifts held by someone count. Drafts count too,
+provisionally: a period covered only thanks to drafts shows **Provisional**, in
+blue. See [Build the schedule](construire-le-planning.md) and [Hours, balance
+and coverage](heures-et-couverture.md).
 
 ## Plan from a time range
 
@@ -101,6 +105,8 @@ WideCare then:
   someone first, as **Auto plan** does;
 - counts every shift already planned, held or open: a second run adds
   nothing;
+- asks on a public holiday for the staff of a Sunday, and creates nothing in
+  hours already begun;
 - wherever a line still lacks people, creates a shift that lasts as long as
   the need, within the **Min. working time/day** and **Max. working
   time/day** of the person's contract (4 to 8 hours when the contract sets

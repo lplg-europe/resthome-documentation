@@ -56,18 +56,19 @@ columns, the stay start, the admission time and the date of birth.
 
 - **Present**, **Expected**, **Left** and **Deceased** — the list opens on
   **Present**;
-- the left panel filters by **Gender** and by **Sector** (the stay type);
+- the left panel filters by **Gender** and by **Sector** (the stay type), and by
+  dependency category where the country has one. With billing installed,
+  **Presence** separates **Present**, **Away** (any absence) and **Expected**;
 - **Group By** **Room** or **Sector/Floor**;
 - search by name, resident code, room or sector.
 
 ## The resident record
 
-![Resident record: the category and stay type badges, the Identity tab and the current stay](../assets/screenshots/residents/05-fiche-resident.png)
+![Resident record: the smart buttons, the name with the room, the age, the stay type, the dependency category and the allergies, then the tabs from Identity to Notes](../assets/screenshots/residents/gerer-un-resident-fiche.webp)
 
-<!-- screenshot to update: the record now has the Evaluation, Stay Agreement, Documents and Notes tabs, and the admission guide button in the header -->
-
-At the top: the photo, the name, the resident code, the age, the sex and the
-stay type. Ribbons flag an **Expected** resident (arrival booked), a resident
+At the top: the photo, the name, the room, the age, the sex and the stay type.
+Where medication is followed, the **Allergies** show below in orange, for those
+who have access to medication. Ribbons flag an **Expected** resident (arrival booked), a resident
 **In hospital**, and a banner a **deceased** resident. The smart buttons open
 the resident's **Tasks**, their **Supplements** and supplements **Envelopes**
 and, depending on the apps installed, their **Pocket money**
@@ -85,7 +86,7 @@ hospital**, which comes first in the bar while the resident is away. See
 
 | Tab | Content |
 |---|---|
-| **Identity** | Date and place of birth, gender, marital status, nationality, **ID Card Number** and expiry, languages, religion, phone, e-mail, **Attending Physician** and **Deputy Physician**; the **Current Stay** (room, stay, stay start, admission dates, stay type); the **Contact Persons** and the **Key Contacts**. |
+| **Identity** | Resident code, date and place of birth, gender, marital status, nationality, **ID Card Number** and expiry, languages, religion, phone, e-mail, **Attending Physician** and **Deputy Physician**; the **Current Stay** (room, stay, stay start, admission dates, stay type); the **Contact Persons** and the **Key Contacts**. |
 | **Evaluation** | The geriatric scales — see [Geriatric assessments](evaluations.md). |
 | **Stay Agreement** | Every stay of the resident, the **Recurring supplements** agreed with them (**Close supplements** / **Reopen supplements**), and their private furniture — see [The resident's private furniture](mobilier.md). |
 | **Documents** | Everything printed or opened for the resident, in one place. |

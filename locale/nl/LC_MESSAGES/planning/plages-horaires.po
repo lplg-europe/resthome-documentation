@@ -89,142 +89,145 @@ msgid "**Sectors** — where the residents present are counted and the shifts re
 msgstr "**Sectoren** — waar de aanwezige bewoners geteld en de diensten gelezen worden; leeg, de hele instelling."
 
 #: ../../content/planning/plages-horaires.md:43
-msgid "**Valid** — the first and last day the time range applies; empty, always."
-msgstr "**Geldig** — de eerste en de laatste dag waarop het tijdvak van toepassing is; leeg, altijd."
+msgid "**Valid** — the first and last day the time range applies; empty, always. A time range with dates (a summer, for example) replaces, on its days, the lines of the same role and department of a time range without dates that covers the same department and sectors."
+msgstr "**Geldig** — de eerste en de laatste dag waarop het tijdvak van toepassing is; leeg, altijd. Een tijdvak met datums (een zomer bijvoorbeeld) vervangt op zijn dagen de regels van dezelfde rol en afdeling van een tijdvak zonder datums dat dezelfde afdeling en sectoren dekt."
 
-#: ../../content/planning/plages-horaires.md:44
+#: ../../content/planning/plages-horaires.md:47
 msgid "In the **Staff needed per hour** tab, add one line per role."
 msgstr "Voeg in het tabblad **Benodigd personeel per uur** één regel per rol toe."
 
-#: ../../content/planning/plages-horaires.md:46
+#: ../../content/planning/plages-horaires.md:49
 msgid "Each line holds:"
 msgstr "Elke regel bevat:"
 
-#: ../../content/planning/plages-horaires.md:48
+#: ../../content/planning/plages-horaires.md:51
 msgid "**Department** — the department of the line, the time range's by default;"
 msgstr "**Afdeling** — de afdeling van de regel, standaard die van het tijdvak;"
 
-#: ../../content/planning/plages-horaires.md:49
+#: ../../content/planning/plages-horaires.md:52
 msgid "**Role** — a role the planning plans;"
 msgstr "**Rol** — een rol die de planning plant;"
 
-#: ../../content/planning/plages-horaires.md:50
+#: ../../content/planning/plages-horaires.md:53
 msgid "**Days** — the days of the week the line applies to;"
 msgstr "**Dagen** — de dagen van de week waarop de regel van toepassing is;"
 
-#: ../../content/planning/plages-horaires.md:51
+#: ../../content/planning/plages-horaires.md:54
 msgid "**Rule** — **Headcount**: each cell gives the people needed. **Per residents present**: each cell gives the people needed for the number of residents in **Residents**, and follows the residents present that day, rounded up;"
 msgstr "**Regel** — **Vast aantal**: elke cel geeft de benodigde personen. **Per aanwezige bewoners**: elke cel geeft de benodigde personen voor het aantal bewoners in **Bewoners**, en volgt de aanwezige bewoners van die dag, naar boven afgerond;"
 
-#: ../../content/planning/plages-horaires.md:54
+#: ../../content/planning/plages-horaires.md:57
 msgid "one cell per hour, from **0h** to **23h** — the people of the role needed at the same time in that hour (**0h** is midnight to one in the morning)."
 msgstr "één cel per uur, van **0u** tot **23u** — de personen van de rol die tegelijk nodig zijn tijdens dat uur (**0u** loopt van middernacht tot één uur 's nachts)."
 
-#: ../../content/planning/plages-horaires.md:57
+#: ../../content/planning/plages-horaires.md:60
 msgid "The foot of the grid gives the total of each hour. Two lines of the same role and department that apply on the same day add up."
 msgstr "Onderaan het raster staat het totaal van elk uur. Twee regels van dezelfde rol en afdeling die op dezelfde dag van toepassing zijn, worden opgeteld."
 
-#: ../../content/planning/plages-horaires.md:60
-#: ../../content/planning/plages-horaires.md:122
+#: ../../content/planning/plages-horaires.md:63 ../../content/planning/plages-horaires.md:128
 msgid "Note"
 msgstr "Opmerking"
 
-#: ../../content/planning/plages-horaires.md:61
+#: ../../content/planning/plages-horaires.md:64
 msgid "With **Per residents present**, the residents counted are those staying in the rooms of the time range's sectors that day, **minus the residents away** that day (hospital stay, holiday). For a day care centre, they are the residents expected that day."
 msgstr "Met **Per aanwezige bewoners** zijn de getelde bewoners zij die die dag in de kamers van de sectoren van het tijdvak verblijven, **min de afwezige bewoners** van die dag (ziekenhuisopname, vakantie). Voor een dagverzorgingscentrum zijn het de bewoners die die dag verwacht worden."
 
-#: ../../content/planning/plages-horaires.md:69
+#: ../../content/planning/plages-horaires.md:72
 msgid "Critical periods"
 msgstr "Kritieke periodes"
 
-#: ../../content/planning/plages-horaires.md:71
+#: ../../content/planning/plages-horaires.md:74
 msgid "A **critical period** is a time of day watched more closely: rising, lunch, bedtime. In the **Critical periods** tab of the time range, add one line per period:"
 msgstr "Een **kritieke periode** is een moment van de dag dat nauwer opgevolgd wordt: opstaan, middagmaal, slapengaan. Voeg in het tabblad **Kritieke periodes** van het tijdvak één regel per periode toe:"
 
-#: ../../content/planning/plages-horaires.md:75
+#: ../../content/planning/plages-horaires.md:78
 msgid "a name (rising, lunch, bedtime…);"
 msgstr "een naam (opstaan, middagmaal, slapengaan…);"
 
-#: ../../content/planning/plages-horaires.md:76
+#: ../../content/planning/plages-horaires.md:79
 msgid "**From** and **To** — an end before the start means the period ends the next day;"
 msgstr "**Van** en **Tot** — een einde vóór het begin betekent dat de periode de volgende dag eindigt;"
 
-#: ../../content/planning/plages-horaires.md:78
+#: ../../content/planning/plages-horaires.md:81
 msgid "**Days** — the days it applies to."
 msgstr "**Dagen** — de dagen waarop ze van toepassing is."
 
-#: ../../content/planning/plages-horaires.md:80
-msgid "A critical period has no staff needed of its own: it reads them from the grid of its time range, role by role, and applies only while its time range is valid. Above the schedule, it shows the hours planned of each role against the hours the grid asks for. Only shifts held by someone count. See [Build the schedule](construire-le-planning.md) and [Hours, balance and coverage](heures-et-couverture.md)."
-msgstr "Een kritieke periode heeft geen eigen benodigd personeel: ze leest het uit het raster van haar tijdvak, rol per rol, en geldt alleen zolang haar tijdvak geldig is. Boven het rooster toont ze de geplande uren van elke rol tegenover de uren die het raster vraagt. Alleen diensten die iemand invult, tellen mee. Zie [Het rooster opstellen](construire-le-planning.md) en [Uren, saldo en dekking](heures-et-couverture.md)."
+#: ../../content/planning/plages-horaires.md:83
+msgid "A critical period has no staff needed of its own: it reads them from the grid of its time range, role by role, and applies only while its time range is valid. Above the schedule, it shows the hours planned of each role against the hours the grid asks for. Only shifts held by someone count. Drafts count too, provisionally: a period covered only thanks to drafts shows **Provisional**, in blue. See [Build the schedule](construire-le-planning.md) and [Hours, balance and coverage](heures-et-couverture.md)."
+msgstr "Een kritieke periode heeft geen eigen benodigd personeel: ze leest het uit het raster van haar tijdvak, rol per rol, en geldt alleen zolang haar tijdvak geldig is. Boven het rooster toont ze de geplande uren van elke rol tegenover de uren die het raster vraagt. Alleen diensten die iemand invult, tellen mee. Concepten tellen voorlopig ook mee: een periode die alleen dankzij concepten gedekt is, toont **Voorlopig**, in het blauw. Zie [Het rooster opstellen](construire-le-planning.md) en [Uren, saldo en dekking](heures-et-couverture.md)."
 
-#: ../../content/planning/plages-horaires.md:87
+#: ../../content/planning/plages-horaires.md:91
 msgid "Plan from a time range"
 msgstr "Plannen vanuit een tijdvak"
 
-#: ../../content/planning/plages-horaires.md:89
+#: ../../content/planning/plages-horaires.md:93
 msgid "Open the time range and click **Plan**, or click **Plan**, then **From a time range**, at the top of the schedule chart."
 msgstr "Open het tijdvak en klik op **Plannen**, of klik bovenaan het roosterdiagram op **Plannen** en daarna op **Vanuit een tijdvak**."
 
-#: ../../content/planning/plages-horaires.md:91
+#: ../../content/planning/plages-horaires.md:95
 msgid "Check the **Time range** and the days, **From** and **To** (three months at most). From the time range, the window offers next week; from the chart, the days on screen."
 msgstr "Controleer het **Tijdvak** en de dagen, **Van** en **Tot** (hoogstens drie maanden). Vanuit het tijdvak stelt het venster volgende week voor; vanuit het diagram de getoonde dagen."
 
-#: ../../content/planning/plages-horaires.md:94
+#: ../../content/planning/plages-horaires.md:98
 msgid "To plan these days again, tick **Replace its drafts**: the draft shifts an earlier run of this time range made over these days are deleted first."
 msgstr "Om deze dagen opnieuw te plannen, vinkt u **De concepten ervan vervangen** aan: de conceptdiensten die een eerdere planning van dit tijdvak over deze dagen aanmaakte, worden eerst verwijderd."
 
-#: ../../content/planning/plages-horaires.md:96
+#: ../../content/planning/plages-horaires.md:100
 msgid "Click **Plan**."
 msgstr "Klik op **Plannen**."
 
-#: ../../content/planning/plages-horaires.md:98
+#: ../../content/planning/plages-horaires.md:102
 msgid "WideCare then:"
 msgstr "WideCare doet daarna het volgende:"
 
-#: ../../content/planning/plages-horaires.md:100
+#: ../../content/planning/plages-horaires.md:104
 msgid "gives the open shifts of these days, for the roles of the time range, to someone first, as **Auto plan** does;"
 msgstr "geeft eerst de open diensten van deze dagen, voor de rollen van het tijdvak, aan iemand, zoals **Automatisch plannen** doet;"
 
-#: ../../content/planning/plages-horaires.md:102
+#: ../../content/planning/plages-horaires.md:106
 msgid "counts every shift already planned, held or open: a second run adds nothing;"
 msgstr "telt elke dienst die al gepland is, ingevuld of open: een tweede planning voegt niets toe;"
 
-#: ../../content/planning/plages-horaires.md:104
+#: ../../content/planning/plages-horaires.md:108
+msgid "asks on a public holiday for the staff of a Sunday, and creates nothing in hours already begun;"
+msgstr "vraagt op een feestdag het personeel van een zondag, en maakt niets aan in uren die al begonnen zijn;"
+
+#: ../../content/planning/plages-horaires.md:110
 msgid "wherever a line still lacks people, creates a shift that lasts as long as the need, within the **Min. working time/day** and **Max. working time/day** of the person's contract (4 to 8 hours when the contract sets none);"
 msgstr "maakt, waar een regel nog personen tekortkomt, een dienst aan die zo lang duurt als de behoefte, binnen de **Min. arbeidstijd/dag** en **Max. arbeidstijd/dag** van het contract van de persoon (4 tot 8 uur wanneer het contract er geen vastlegt);"
 
-#: ../../content/planning/plages-horaires.md:108
+#: ../../content/planning/plages-horaires.md:114
 msgid "gives it to someone holding the role, and of the line's department when it names one, whom the leaves, the contract, the hard preferences, the rest, the week's maximum and the contract hours of the period allow, never with two shifts on the same day;"
 msgstr "geeft hem aan iemand met de rol, en van de afdeling van de regel wanneer die er een noemt, die de verloven, het contract, de harde voorkeuren, de rust, het weekmaximum en de contracturen van de periode toelaten, nooit met twee diensten op dezelfde dag;"
 
-#: ../../content/planning/plages-horaires.md:112
+#: ../../content/planning/plages-horaires.md:118
 msgid "among them, prefers the person who holds the fewest less wanted shifts this calendar quarter (weekends, nights, a start before 07:00, an end after 20:00), then the soft preferences, the home sector and the hours left;"
 msgstr "geeft onder hen de voorkeur aan de persoon die dit kalenderkwartaal de minste minder gewilde diensten heeft (weekends, nachten, een begin vóór 07:00, een einde na 20:00), daarna aan de zachte voorkeuren, de eigen sector en de resterende uren;"
 
-#: ../../content/planning/plages-horaires.md:115
+#: ../../content/planning/plages-horaires.md:121
 msgid "turns the hours nobody can take into **open shifts** of 4 to 8 hours."
 msgstr "maakt van de uren die niemand kan opnemen **open diensten** van 4 tot 8 uur."
 
-#: ../../content/planning/plages-horaires.md:117
+#: ../../content/planning/plages-horaires.md:123
 msgid "The shifts are created **in draft**, in the time range's sector when it has only one. A message says how many shifts were planned and, for those left open, why. Then correct, confirm and send the schedule as usual. See [Build the schedule](construire-le-planning.md)."
 msgstr "De diensten worden aangemaakt **als concept**, in de sector van het tijdvak wanneer het er maar één heeft. Een bericht zegt hoeveel diensten gepland zijn en, voor de diensten die open blijven, waarom. Corrigeer, bevestig en verstuur daarna het rooster zoals gewoonlijk. Zie [Het rooster opstellen](construire-le-planning.md)."
 
-#: ../../content/planning/plages-horaires.md:123
+#: ../../content/planning/plages-horaires.md:129
 msgid "A draft shift you change by hand (person, hours or role) is yours: **Replace its drafts** no longer deletes it."
 msgstr "Een conceptdienst die u met de hand wijzigt (persoon, uren of rol), is van u: **De concepten ervan vervangen** verwijdert hem niet meer."
 
-#: ../../content/planning/plages-horaires.md:129
+#: ../../content/planning/plages-horaires.md:135
 msgid "Learn more"
 msgstr "Verder"
 
-#: ../../content/planning/plages-horaires.md:131
+#: ../../content/planning/plages-horaires.md:137
 msgid "[Configure the planning](configuration.md)"
 msgstr "[De planning configureren](configuration.md)"
 
-#: ../../content/planning/plages-horaires.md:132
+#: ../../content/planning/plages-horaires.md:138
 msgid "[Build the schedule](construire-le-planning.md)"
 msgstr "[Het rooster opstellen](construire-le-planning.md)"
 
-#: ../../content/planning/plages-horaires.md:133
+#: ../../content/planning/plages-horaires.md:139
 msgid "[Hours, balance and coverage](heures-et-couverture.md)"
 msgstr "[Uren, saldo en dekking](heures-et-couverture.md)"

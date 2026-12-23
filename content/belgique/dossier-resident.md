@@ -11,7 +11,7 @@ What the Belgian pack adds to the resident's file in WideCare: the NISS and the 
 
 :::{rh-faq}
 Is the NISS mandatory to create a resident?
-: No. You can create a resident without a NISS, but insurability checks (MDA) and agreements (eAgreement) cannot be sent without it, so fill it in as soon as possible.
+: No. You can create a resident without a NISS, but agreements (eAgreement) cannot be sent without it, so fill it in as soon as possible. An insurability check (MDA) can also be made with the mutuality membership number.
 
 What is a BIS number?
 : The number the Crossroads Bank issues to someone who is not in the National Register — a cross-border worker, a person under MediPrima. It has the NISS shape, with the birth month shifted by 20 or 40, and eHealth accepts it where a NISS is asked. WideCare recognises it and shows it in the NISS type field.
@@ -26,7 +26,7 @@ Is a short stay (court séjour) a sector?
 : No. It is a modality of an MR bed: tick Short stay on an MR stay, or choose CS at admission. WideCare refuses the short-stay flag on an MRS stay.
 
 What happens if the resident has no validated Katz assessment?
-: They have no Katz category: no INAMI allowance is billed for them, and the billing period shows **No Katz** on their row until a Katz is validated and the period regenerated.
+: They have no Katz category: no INAMI allowance is billed for them, and the billing period shows **No Katz** on their row until a Katz is validated.
 :::
 
 In Belgium, the resident's file carries what the health insurers and eHealth
@@ -47,12 +47,13 @@ can find a resident by typing their NISS.
 - **Not a valid number** — the **NISS type** field flags a number that has
   neither shape.
 
-:::{admonition} The NISS is required for eHealth
+:::{admonition} The NISS is required for agreements
 :class: warning
 
-Without a NISS, insurability verification (MDA) and agreements (eAgreement)
-cannot be sent. You can create the resident without a NISS, but remember to fill
-it in as soon as possible.
+Without a NISS, agreements (eAgreement) cannot be sent. An insurability check
+(MDA) can still be made with the **Insurance Member Code**: the mutuality then
+answers with the NISS. You can create the resident without a NISS, but remember
+to fill it in as soon as possible.
 :::
 
 The NISS identifies the **person** for life; the **ID Card Number** identifies
@@ -94,12 +95,13 @@ Before billing, check that the resident is properly insured:
 
 1. Open the resident record, or the month's billing period.
 2. Run the MDA check (MyCareNet/WalCareNet insurability): **Verify
-   Insurability** in the header of the record — shown once the NISS is filled
-   in — or **Check MDA** on the period, for every resident at once.
+   Insurability** in the header of the record — shown once the NISS or the
+   **Insurance Member Code** is filled in — or **Check MDA** on the period, for
+   every resident at once.
 3. WideCare automatically updates the **Health Insurance** and the **BIM
    Status** where applicable.
 
-The **MDA History** button on the record lists the resident's past requests.
+The **MDA** smart button on the record lists the resident's past requests.
 
 When the mutuality reports a **palliative status**, WideCare ticks **Palliative
 Care** in the resident's **Wishes** tab, with its start date, and leaves a note
@@ -153,13 +155,26 @@ Depending on the modules installed, the record also carries:
 - **Find in the Health Directory**, under the attending physician: looks the
   doctor up in the eHealth directory — see [Health Directory and
   CoBRHA](ehealth/annuaire-sante.md);
+- the **Voting certificate** tile, on the **Documents** tab: it prints the certificate the attending physician signs when the resident cannot go to vote. Fill in the attending physician first.
 - the **Consent** smart button: the resident's consent to share health
   data — see [eHealth consent](ehealth/consentement.md);
 - the **MediPrima** smart button: the medical card a CPAS granted — see [CPAS
-  coverage](cpas.md).
+  coverage](cpas.md);
+- the **eFact** smart button, next to the invoices: the resident's lines claimed
+  from the mutuality, for those who bill — see [eFact](ehealth/efact.md).
 
 Validated assessments — Katz and the geriatric scales alike — cannot be deleted:
 health data must be retained under the GDPR and the INAMI rules.
+
+## The voting certificate
+
+When the resident's health keeps them from going to vote, their attending
+physician certifies it. On the record, **Documents** tab, click **Voting
+certificate**. WideCare prints the certificate with the names of the physician
+and of the resident; the physician dates, signs and stamps it.
+
+The record must name an **Attending Physician**, otherwise WideCare asks for one
+first. It prints in French or in Dutch, following the resident's language.
 
 ## Annexes at admission and transfer
 
@@ -175,9 +190,9 @@ billing; the **Admission Date** is the start of the **INAMI intervention** — t
 | **Worsening of dependency** | The agreement update (**Annexe 10**), with the new Katz assessment. |
 | **Absence / hospitalization** | The forfait is adjusted, and an eHealth notification (**Annexe 11**) can be generated. |
 
-The **Stay Type** is read-only once the stay is confirmed: a bare edit would
-produce no document for the mutualité. The **Internal Transfer** button is the
-only way to change sector — see [Internal transfer (MR ↔ MRS)](ehealth/eagreement-transfert.md).
+The **Stay Type** is read-only once the stay has started: a bare edit would
+produce no document for the mutualité. The **Internal Transfer** button is then
+the only way to change sector — see [Internal transfer (MR ↔ MRS)](ehealth/eagreement-transfert.md).
 
 ## What's next
 

@@ -32,6 +32,9 @@ Can a staff member take a free shift?
 configuration
 plages-horaires
 construire-le-planning
+
+conges
+
 postes-du-personnel
 heures-et-couverture
 prestations-presences
@@ -72,11 +75,14 @@ an **open shift** when one is offered to their role.
 - **Schedule** — every shift, opened on the schedule chart, with the calendar,
   list, kanban, pivot and graph views.
 - **My shifts** — your own published shifts.
+- **Exchange requests** — the exchanges of shifts asked between colleagues,
+  while the setting **Staff exchange their shifts** is on.
 - **Open shifts** — the confirmed shifts that still have nobody.
 - **Time ranges** — the staff needed hour by hour and the critical periods
   (managers). → [Time ranges and critical periods](plages-horaires.md)
 - **Staff preferences** — the availabilities and wishes of each staff member
   (managers).
+- **My preferences** — your own, when the staff enter their preferences.
 - **Reporting** — **Planned hours**, **Critical period coverage** and, with the
   Attendances app, **Planned versus attended** and **Late alerts** (managers).
   → [Hours, balance and coverage](heures-et-couverture.md)
@@ -91,8 +97,8 @@ field:
 | Level | Sees | Does |
 | --- | --- | --- |
 | **No access** | Nothing | — |
-| **User — own published shifts and the open shifts of their role** | Their own confirmed shifts and the confirmed open shifts of their roles | Takes an open shift of their role |
-| **User — their team, published shifts** | The confirmed shifts of their team, their own shifts and the shifts without a team | Takes an open shift of their role |
+| **User — own published shifts and the open shifts of their role** | Their own confirmed shifts and the confirmed open shifts of their roles | Takes an open shift of their role and asks for exchanges, when the settings allow it |
+| **User — their team, published shifts** | The confirmed shifts of their team, their own shifts and the shifts without a team | Takes an open shift of their role and asks for exchanges, when the settings allow it |
 | **Manager — every shift, no settings** | Every shift | Keeps the time ranges, applies templates, plans automatically, confirms, sends the schedule, edits preferences |
 | **Administrator — everything and the settings** | Everything | Also the settings, roles, periods and schedule templates |
 
@@ -102,8 +108,8 @@ every confirmed shift.
 :::
 
 At the **User — own published shifts and the open shifts of their role**
-level, a staff member sees no draft, no shift of a colleague and no critical
-period above the schedule.
+level, a staff member sees no draft, no shift or leave of a colleague and no
+critical period above the schedule.
 
 ## Care tasks and the schedule
 
@@ -117,6 +123,7 @@ screens. See [Automatic assignment of care tasks](../soins/assignation-automatiq
 - [Configure the planning](configuration.md)
 - [Time ranges and critical periods](plages-horaires.md)
 - [Build the schedule](construire-le-planning.md)
+- [Leave and the schedule](conges.md)
 - [Shifts for the staff](postes-du-personnel.md)
 - [Hours, balance and coverage](heures-et-couverture.md)
 - [Work entries from attendances or shifts](prestations-presences.md)

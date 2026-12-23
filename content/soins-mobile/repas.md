@@ -28,24 +28,31 @@ opens it with the meal card of the [shift screen](service.md), or from a
 resident's sheet. It shows the couverts the kitchen laid when it confirmed its
 menu: the phone lays nothing.
 
-<!-- screenshot to add: the Meals screen with the meal buttons, the counts, Dining room / Room / All and the To serve list -->
+<!-- screenshot to add: the Meals screen with the meal buttons, the counts, Dining room / Room / All places and the To serve list -->
 
 ## Choosing the meal and the place
 
 - The **meal** buttons at the top — breakfast, lunch, dinner… with their hour.
   The dishes of the menu show under them, with the alternatives.
-- **Dining room**, **Room** or **All** — where the couverts are served.
+- **Dining room**, **Room** or **All places** — where the couverts are served.
+- **Name or room** — the search field finds a resident in the lists.
 
-A line counts the couverts **to serve**, **served** and **absent**, and, after
-the meal, the amounts still to note.
+A line counts the couverts **to serve**, **served**, **refused** and **absent**,
+and, after the meal, the amounts still to note. A meal button also carries the
+number of amounts still to note for that meal.
+
+When amounts were missed the day before, a line counts the **amount(s) still to
+note from yesterday**: tap it to open yesterday's meals. **Back to today**
+returns to the meals of the day.
 
 When the kitchen has not confirmed the meal, or has cancelled it, the screen
 says so.
 
 ## What a couvert shows
 
-The couverts are in three lists: **To serve**, **Served** and **Absent**. Each
-line shows the resident, and what to know at the table:
+The couverts are in three lists: **To serve**, **Served or refused** and
+**Absent from meal**. Each line shows the resident, and what to know at the
+table:
 
 - the **texture**, highlighted when it is modified;
 - the **diets**, the help needed at the table, the medical devices, the food
@@ -59,21 +66,23 @@ line shows the resident, and what to know at the table:
 ## Serving
 
 - **Swipe right** — **Served**.
-- **Swipe left** — **Refused**: choose why, add a word, tap **Refused**.
+- **Swipe left** — **Meal refused**: choose why, add a word (asked for when the
+  reason is **Other**), tap **Meal refused**.
 - **Press and hold** — every choice:
   - **In room** or **Dining room** — moves the couvert;
   - **Later** — stays to serve, not late: fasting for an exam, not up yet;
-  - **Absent** — absent from the table;
+  - **Absent from meal** — absent from the table;
   - **Change dish** — the dishes of the menu with no warning for this resident;
   - **Note the amount** — see below;
-  - **Undo** — takes the last act back.
+  - **Undo this gesture** — takes the last act back.
 
 A plate with a critical dietary warning cannot be served as it is: change the
 dish first.
 
 **Serve all** marks every couvert still to serve as served, after a
 confirmation. The absent, the residents away, the plates put off to later and
-the plates with a critical dietary warning are left out.
+the plates with a critical dietary warning are left out. The button shows
+neither after the meal nor during a search.
 
 ## Noting the amount eaten
 

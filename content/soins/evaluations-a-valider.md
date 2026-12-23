@@ -32,7 +32,7 @@ one list, all those still waiting.
 Each line shows the resident, the scale, the date, the evaluator and the
 state.
 
-<!-- screenshot to add: the Evaluations to Validate list grouped by scale -->
+![Evaluations to Validate list grouped by scale: one line per scale with the number of evaluations waiting, and one group open](../assets/screenshots/soins/evaluations-a-valider-par-echelle.webp)
 
 ## Work through it
 

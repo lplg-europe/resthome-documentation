@@ -121,10 +121,13 @@ msgid "**Clinical Records**"
 msgstr "**Dossiers cliniques**"
 
 #: ../../content/soins/configuration-soins.md:12
-msgid "**Body location entry**: on a body drawing or in a list"
+msgid ""
+"**Body location entry**: on a body drawing or in a list. **Restraint "
+"decision circuit**: see [Clinical registers](registres.md)"
 msgstr ""
 "**Saisie de la localisation corporelle** : sur un schéma corporel ou dans "
-"une liste"
+"une liste. **Circuit de décision des contentions** : voir [Registres "
+"cliniques](registres.md)"
 
 #: ../../content/soins/configuration-soins.md:12
 msgid "**Care Tasks**"
@@ -269,10 +272,26 @@ msgstr ""
 " incidents sont toujours critiques."
 
 #: ../../content/soins/configuration-soins.md:89
+msgid "Restraint types"
+msgstr "Types de contention"
+
+#: ../../content/soins/configuration-soins.md:91
+msgid ""
+"**Nursing Care → Configuration → General → Restraint Types** (managers): the"
+" types the restraint register offers. Add your own to the list. Tick "
+"**Medication** on a chemical restraint: the restraint then asks for the "
+"**Linked Medication** instead of the limbs."
+msgstr ""
+"**Soins → Configuration → Général → Types de contention** (responsables) : "
+"les types que propose le registre des contentions. Ajoutez les vôtres à la "
+"liste. Cochez **Médicament** sur une contention chimique : la contention "
+"demande alors le **Médicament lié** au lieu des membres."
+
+#: ../../content/soins/configuration-soins.md:96
 msgid "Care plan templates"
 msgstr "Plans de soins types"
 
-#: ../../content/soins/configuration-soins.md:91
+#: ../../content/soins/configuration-soins.md:98
 msgid ""
 "**Nursing Care → Configuration → Templates → Care Plan Templates** (head "
 "nurses and managers). A template holds:"
@@ -280,30 +299,30 @@ msgstr ""
 "**Soins → Configuration → Modèles → Plans de soins types** (infirmiers en "
 "chef et responsables). Un plan type contient :"
 
-#: ../../content/soins/configuration-soins.md:94
+#: ../../content/soins/configuration-soins.md:101
 msgid "its name and the **Dependency Category** it is written for;"
 msgstr ""
 "son nom et la **Catégorie de dépendance** pour laquelle il est écrit ;"
 
-#: ../../content/soins/configuration-soins.md:95
+#: ../../content/soins/configuration-soins.md:102
 msgid "**Written for**: any stay, a stay overnight or a day-care stay;"
 msgstr ""
 "**Écrit pour** : tout séjour, un séjour avec nuitée ou un séjour en centre "
 "de jour ;"
 
-#: ../../content/soins/configuration-soins.md:96
+#: ../../content/soins/configuration-soins.md:103
 msgid "**Builds on**: another template it completes;"
 msgstr "**S'appuie sur** : un autre plan type qu'il complète ;"
 
-#: ../../content/soins/configuration-soins.md:97
+#: ../../content/soins/configuration-soins.md:104
 msgid "**What this template assumes**, shown before applying it;"
 msgstr "**Ce que ce plan type suppose**, affiché avant de l'appliquer ;"
 
-#: ../../content/soins/configuration-soins.md:98
+#: ../../content/soins/configuration-soins.md:105
 msgid "the **Objectives** and the **Cares** it adds to a plan."
 msgstr "les **Objectifs** et les **Soins** qu'il ajoute à un plan."
 
-#: ../../content/soins/configuration-soins.md:100
+#: ../../content/soins/configuration-soins.md:107
 msgid ""
 "WideCare comes with sample templates — falls, undernutrition, pressure "
 "sores, cognitive disorders, end of life, life project — to adapt. Applying a"
@@ -314,11 +333,31 @@ msgstr ""
 "L'application d'un plan type est décrite sous [Plans de soins](plans-de-"
 "soins.md)."
 
-#: ../../content/soins/configuration-soins.md:106
+#: ../../content/soins/configuration-soins.md:111
+msgid ""
+"![Care plan template: the residents it is written for, what it assumes, and "
+"the Cares tab with the type, the objective and the frequency of each "
+"care](../assets/screenshots/soins/configuration-soins-plan-de-soins-"
+"type.webp)"
+msgstr ""
+"![Plan de soins type : les habitants pour qui il est écrit, ce qu’il "
+"suppose, et l’onglet Soins avec le type, l’objectif et la fréquence de "
+"chaque soin](../assets/screenshots/soins/configuration-soins-plan-de-soins-"
+"type.webp)"
+
+#: ../../content/soins/configuration-soins.md:111
+msgid ""
+"Care plan template: the residents it is written for, what it assumes, and "
+"the Cares tab with the type, the objective and the frequency of each care"
+msgstr ""
+"Plan de soins type : les habitants pour qui il est écrit, ce qu’il suppose, "
+"et l’onglet Soins avec le type, l’objectif et la fréquence de chaque soin"
+
+#: ../../content/soins/configuration-soins.md:113
 msgid "Evaluation templates"
 msgstr "Modèles d'évaluation"
 
-#: ../../content/soins/configuration-soins.md:108
+#: ../../content/soins/configuration-soins.md:115
 msgid ""
 "**Nursing Care → Configuration → Templates → Evaluation Templates** "
 "(managers): the house's own evaluation tools — sections, questions, a score "
@@ -330,11 +369,11 @@ msgstr ""
 "— remplis pour un habitant comme une échelle. Voir [Modèles "
 "d'évaluation](modeles-evaluation.md)."
 
-#: ../../content/soins/configuration-soins.md:112
+#: ../../content/soins/configuration-soins.md:119
 msgid "Recurring meetings and PSP observation methods"
 msgstr "Réunions récurrentes et méthodes d'observation du PAP"
 
-#: ../../content/soins/configuration-soins.md:114
+#: ../../content/soins/configuration-soins.md:121
 msgid ""
 "**Recurring Meetings** — see [Multidisciplinary meetings](reunion-"
 "pluridisciplinaire.md)."
@@ -342,7 +381,7 @@ msgstr ""
 "**Réunions récurrentes** — voir [Réunions pluridisciplinaires](reunion-"
 "pluridisciplinaire.md)."
 
-#: ../../content/soins/configuration-soins.md:116
+#: ../../content/soins/configuration-soins.md:123
 msgid ""
 "**PSP Observation Methods** — see [The personalised support plan "
 "(PSP)](projet-de-vie.md)."
@@ -350,14 +389,14 @@ msgstr ""
 "**Méthodes d'observation du PAP** — voir [Le plan d'accompagnement "
 "personnalisé (PAP)](projet-de-vie.md)."
 
-#: ../../content/soins/configuration-soins.md:118
+#: ../../content/soins/configuration-soins.md:125
 msgid "Going further"
 msgstr "Pour aller plus loin"
 
-#: ../../content/soins/configuration-soins.md:120
+#: ../../content/soins/configuration-soins.md:127
 msgid "[Care plans](plans-de-soins.md)"
 msgstr "[Plans de soins](plans-de-soins.md)"
 
-#: ../../content/soins/configuration-soins.md:121
+#: ../../content/soins/configuration-soins.md:128
 msgid "[Care tasks](taches-de-soins.md)"
 msgstr "[Tâches de soins](taches-de-soins.md)"

@@ -31,8 +31,7 @@ available for that resident, then, under **Specific**, the house's evaluation
 templates. A task that asks for a scale or a template — **To fill in** on the
 [Tasks](soins.md) list — opens it directly.
 
-![The Evaluations screen on the phone: the scales of the resident, the date and result of the last one, and the To do and To validate labels](../assets/screenshots/soins-mobile/phone-11-evaluations.png)
-<!-- screenshot to update: the Evaluations list with the "Saved as a draft" line at the top -->
+![The Evaluations screen on the phone: the line saying a draft is confirmed at the desk, then the scales with the date, the status and the result of the last one, and the To do and To validate labels](../assets/screenshots/soins-mobile/evaluations-liste.webp)
 
 ## The list of scales
 

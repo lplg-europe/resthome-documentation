@@ -58,8 +58,8 @@ Click **Check**. **View MDA request** opens the request it created.
 ## The list of checks
 
 **Practice → Insurability** lists every check of the practice, with its
-patient, its day and the mutuality's answer. On a patient card, the **MDA
-History** button lists that patient's checks.
+patient, its day and the mutuality's answer. On a patient card, the **MDA**
+button, shown once a check exists, lists that patient's checks.
 
 ## The one-day rule
 

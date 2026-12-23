@@ -81,16 +81,15 @@ record one from the admission guide.
 The basket (an order **To Order**) receives a line, with **Why** and **Said
 By**, whenever:
 
-- a **new treatment** needs its first box (not a renewal, and not what the
-  pharmacy's sachets already bring);
+- a **new prescription** starts a treatment that needs its first box (not a
+  renewal, and not what the pharmacy's sachets already bring);
 - a dose is **not available** on the round;
 - a medicine is **missing** from a pillbox;
 - someone clicks **Order From the Pharmacy** on a treatment;
-- a box the house counts runs **low**, is **expired** or was **opened too
-  long**.
+- a box the house counts runs **low**.
 
 In the **Pharmacy** tab of the [Medicines workstation](index.md), **To Order**
-lists the boxes running low, expired or opened too long: **Prepare the Orders**
+lists the boxes running low: **Prepare the Orders**
 puts them into the basket at once; otherwise they join it by themselves in the
 morning. A box already on an open order is not proposed again.
 
@@ -125,8 +124,8 @@ An order goes through four steps, shown at its top: **To Order** → **Sent** �
 
 Open the basket from the workstation (**Baskets**, or **Orders** in the
 **Pharmacy** tab). Each line shows the resident, the medicine, the dose, **Why**
-(*First box*, *Missing*, *Missing from a delivery*, *Running low*, *Expired*,
-*Opened too long*), **Said By** and the number of **Boxes**.
+(*First box*, *Missing*, *Missing from a delivery*, *Running low*), **Said By**
+and the number of **Boxes**.
 
 Add a **note** for the pharmacist if needed (a delivery hour, a substitution
 refused…).

@@ -87,10 +87,9 @@ configure a coordinating physician in the eHealth settings.
 :class: info
 
 If no one in the chain has a usable NIHII, WideCare falls back on the **Generic
-nurse NIHII** set in the eHealth settings — the number the federated entity
-gives a nurse without their own. This is a safety net: for a correct identity, enter the
-caregiver's personal NIHII, or at least a fallback head nurse and coordinating
-physician.
+nurse NIHII** of the federated entity: the number it gives a nurse without
+their own. This is a safety net: for a correct identity, enter the caregiver's
+personal NIHII, or at least a fallback head nurse and coordinating physician.
 :::
 
 ## Where identities are stored (employee record)
@@ -131,9 +130,12 @@ NIHII when the Katz assessor does not have their own.
 |---|---|
 | **Head Nurse** | Their NIHII identifies the responsible practitioner when the assessor (nurse, care assistant) has no personal NIHII. |
 | **Coordinating Physician** | Fallback when no nurse NIHII is available, and **mandatory** for a Katz category D. |
-| **Generic nurse NIHII** | The last resort, when nobody above has a NIHII: the number the federated entity gives a nurse without their own. |
 
-See also [eHealth and eFact settings](../reglages-ehealth.md).
+The last resort, the **Generic nurse NIHII**, is not in these settings: it
+belongs to the federated entity of the approval (**eHealth → Configuration →
+General → Federated entities**). Wallonia comes with one. In Brussels there is
+none: a practitioner with a NIHII is needed. See also [eHealth and eFact
+settings](../reglages-ehealth.md).
 
 :::{admonition} The Katz category is for declaring, not for setting the amount
 :class: note

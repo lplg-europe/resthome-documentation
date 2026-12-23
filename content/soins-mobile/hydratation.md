@@ -28,8 +28,6 @@ sector. Open it with the **Hydration** card of the [shift screen](service.md),
 with the **Drink** button of a resident's sheet, or from a **hydration round**
 care of the [Tasks](soins.md) list.
 
-<!-- screenshot to add: the Hydration screen with a resident's total, the bar against the target and the amount buttons -->
-
 ## The residents' drinks
 
 Each resident shows:
@@ -38,8 +36,8 @@ Each resident shows:
 - the hour of the last drink, or **No drink recorded today**;
 - **Below target these last days** when the resident has drunk too little.
 
-The buttons at the top narrow the list: **All**, **No drink yet**, **Below
-target**.
+The buttons at the top narrow the list: **All residents**, **No drink yet**,
+**Below target**.
 
 ## Recording a drink
 
@@ -56,6 +54,8 @@ care of its period.
 From a resident's sheet, or a hydration round care, the screen shows that
 resident only, with **Today's drinks**: each glass, its hour, its amount, its
 kind and who recorded it. **Every resident** goes back to the whole sector.
+
+![One resident's drinks on the phone: the day's total against the target with its bar, the kind of drink and the amount buttons, then Today's drinks with each glass](../assets/screenshots/soins-mobile/hydratation-boissons.webp)
 
 - **Swipe left** — **Delete** the glass.
 - **Press and hold** — **Edit** the glass: the kind, the amount, the hour it

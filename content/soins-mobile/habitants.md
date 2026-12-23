@@ -46,16 +46,14 @@ the day's admissions… — the list shows only those residents, with a button
 recalling the figure; tap its cross to see everyone again. In a large house, a
 line says when the list is cut: narrow your search.
 
-![The Residents screen on the phone: the search field, then the residents with their photo and room](../assets/screenshots/soins-mobile/phone-06-habitants.png)
-<!-- screenshot to update: the Residents screen with the sector and team strip and the bell -->
+![Residents screen on the phone: the sector and team strip, the bell, the search field, then the residents with their photo and room](../assets/screenshots/soins-mobile/habitants-liste-bandeau.webp)
 
 ## Resident sheet
 
 The sheet gathers what the staff needs in front of the resident. What it shows
 depends on your account: the kitchen does not see the medication, for example.
 
-![A resident sheet on the phone: photo, room, allergies strip, the quick buttons, then the day's cares and medication](../assets/screenshots/soins-mobile/phone-07-fiche-habitant.png)
-<!-- screenshot to update: the sheet with the "in brief" block, the pathologies, the Today and Observations tabs -->
+![Resident's sheet on the phone: what matters in brief with the numbers to call, the allergies, the pathologies, the quick buttons, then the Today and Observations tabs](../assets/screenshots/soins-mobile/habitants-fiche-en-bref.webp)
 
 ### Top of the sheet
 
@@ -92,6 +90,8 @@ Above the allergies, the lines that must not be forgotten:
 
 - the house's **warning** for the staff, always first: *hard of hearing, speak
   on the right*…;
+- **Restraint in force**: its type, when it applies, how often it is checked,
+  since when, and whether the physician's countersignature is still awaited;
 - **To do:** a scale awaited — tap it to fill it in;
 - a scale **to validate at the desk** — already filled in, waiting for the desk;
 - **Back from hospital: treatments to reconcile at the desk**;
@@ -101,6 +101,13 @@ The warning is written in the back office, on the resident's record: in the
 **Notes** tab, tick **Show a Note to the Staff** and write the **Warning**, 60
 characters at most. It then heads the sheet and follows the resident's name on
 the lists of the app. Untick the box and it shows nowhere.
+
+### Restraint log
+
+While a restraint is in force, the sheet carries its **Restraint log**. Tap
+**Placed**, **Removed** or **Check / Observation**, note the **Skin Condition**,
+the **Comfort Level** and a word if useful, then tap **Record in the log**. The
+buttons show to those who may write in the register.
 
 ### Stools and urine
 

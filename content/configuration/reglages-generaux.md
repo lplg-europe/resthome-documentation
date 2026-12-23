@@ -3,15 +3,15 @@ modules: [healthcare_base, healthcare_accommodation, healthcare_medical, healthc
 sectors: [mr, csj, rs]
 ---
 
-# General settings (residents, rooms)
+# General settings (rooms, stays)
 
 :::{rh-description}
-Configure the general settings of a nursing home in WideCare: residents, guided tours, demonstration data, accommodation, and the Medical tab (dashboard, falls, prescriptions, clinical records).
+Configure the general settings of a nursing home in WideCare: guided tours, demonstration data, accommodation, and the Medical tab (dashboard, falls, prescriptions, clinical records).
 :::
 
 :::{rh-faq}
 Where are the general settings?
-: In Settings → Nursing Home (residents, guided tours, demonstration data, accommodation) and in Settings → Medical (dashboard, falls, prescriptions, clinical records). These screens are reserved for the establishment's managers.
+: In Settings → Nursing Home (guided tours, demonstration data, accommodation) and in Settings → Medical (dashboard, falls, prescriptions, clinical records). These screens are reserved for the establishment's managers.
 
 Who receives the room preparation when a resident arrives?
 : A room task is created for the housekeeping team. Fill in Named on room tasks to name one person on those tasks instead.
@@ -33,13 +33,12 @@ What does "Hide Empty Stat Cards" do?
 :::
 
 This page covers the settings that structure the day-to-day running of your
-home: how **residents** are managed, the **guided tours**, the **demonstration
-data**, **accommodation** (stay duration, capacity, who is named on the move-in
-tasks) and the **Medical** tab.
+home: the **guided tours**, the **demonstration data**, **accommodation** (stay
+duration, capacity, who is named on the move-in tasks) and the **Medical** tab.
 
 You will find them in the **Settings** application:
 
-- **Settings → Nursing Home** — residents, guided tours, demonstration data,
+- **Settings → Nursing Home** — guided tours, demonstration data,
   accommodation;
 - **Settings → Medical** — dashboard, falls, prescriptions, clinical records.
 
@@ -58,16 +57,6 @@ establishment's INAMI numbers, its MR/MRS approvals and their beds) and a
 These settings are only visible to users who hold the establishment
 **manager** role. They are set once and then rarely change afterwards.
 :::
-
-## Residents
-
-*Settings → Nursing Home → Residents.* Two options frame the creation and
-follow-up of residents.
-
-| Setting | What it does | Recommended value |
-|---|---|---|
-| **Medical Information** | Makes medical information mandatory for all residents. | Establishment-specific — turn it on if the head nurse requires a complete medical file from admission onwards. |
-| **Family Notifications** | Sends automatic notifications to the resident's family. | Establishment-specific — turn it on if you communicate with families from WideCare. |
 
 ## Guided tours
 

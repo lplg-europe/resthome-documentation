@@ -42,7 +42,9 @@ A treatment is created two ways:
 The resident's record, the care plan and the Medicines workstation show the
 treatments the same way, in their **Treatments** tab. On the resident's record
 and the care plan, the tab names the resident's **Documented Allergies** first.
-The treatments are sorted in three lists:
+The treatments are sorted in three lists, after a **To Accept** list while a
+treatment waits for a nurse (see
+“Prescribed by an external physician” below):
 
 - **Regular** — the treatments given at their moments, those **Outside the
   Sachets** first, then those **In the Pharmacy's Sachets**;
@@ -93,6 +95,9 @@ Treatment** window, its gestures on top; anyone else reads its form.
    Timing** (*Before Meal*, *With Meal*, *After Meal*, *Regardless of Meals*,
    *On Empty Stomach*), the **Prescription Reason**, the resident's
    **Pathology** it treats and the **Special Instructions**.
+6. **The Resident's Box** — the **Doses Left in the Box**, which fill **Units
+   in the Box**, and **Into PMI On** when the treatment is to move to the
+   pharmacy's sachets later. An external physician does not see this step.
 
 Click **Add the Treatment**, or **Add and Another** to go on with the same
 resident. The treatment is on the round from its start date.
@@ -143,6 +148,10 @@ Open the treatment from the **Treatments** tab: the window shows it as it is.
   treatment running today is **revised**: it ends, and a new line takes over
   from the day in **Changes From**; what it gave stays on the record. A
   treatment that starts later is changed itself.
+- **Save** first opens **Confirm the Changes**: a table with each thing that
+  changes, **Before** and **After**, the doses moment by moment. Nothing is
+  saved until you click **Confirm**; **Back** returns to the window with what
+  you typed. The same table is noted on the treatment and on the care plan.
 - What the house completes over time — **At the Moment of Giving** and **The
   Resident's Box**, below — is written on the treatment itself, without a
   revision.
@@ -188,14 +197,18 @@ deduce clinical information that nobody recorded.
 The **The Resident's Box** group follows the box the resident uses:
 
 - **In the Pharmacy's Sachets** — the nurse ticks it when the pharmacy prepares
-  this medicine in a sachet per moment; WideCare never ticks it. What the
-  sachets cannot hold greys it out, and **Out of the Sachets Because** says
-  why. Once ticked, it hides the fields of the box below: the pharmacy keeps
-  the stock.
+  this medicine in a sachet per moment; WideCare ticks it by itself only on
+  the day set in **Into PMI On**. What the sachets cannot hold greys it out,
+  and **Out of the Sachets Because** says why. Once ticked, it hides the
+  fields of the box below: the pharmacy keeps the stock.
 - **Units in the Box** — counted down at each dose given (two for *2 tablets*,
-  one every two doses for *½ tablet*). **Reorder Below**, **Box Expires On**,
-  **Opened On** and **Discard After** set when the box must be ordered again.
-- **Stock Alert** — *To reorder*, *Expired* or *Opened too long*.
+  one every two doses for *½ tablet*). When it falls to **Reorder Below**
+  (7 unless changed), the box is to be ordered again.
+- **Into PMI On** — the day the treatment goes into the pharmacy's sachet
+  order by itself. Choose it with the pharmacy's delivery time in mind, so
+  that the box lasts until the first sachets arrive. Until then the box is
+  ordered again only once it is empty.
+- **Stock Alert** — *To reorder*.
 - **At the Pharmacy** — where the box is when it was ordered.
 
 **Order From the Pharmacy**, among the treatment's gestures, puts the box into
@@ -228,9 +241,40 @@ pharmacy link](../belgique/medicaments-lien-pharmacie.md).
 
 <!-- screenshot to add: treatment form with the At the Moment of Giving, Checks and The Resident's Box groups -->
 
+## Prescribed by an external physician
+
+What an **External Physician** adds, changes or confirms on a prescription is
+**To Accept** until a nurse or the head nurse accepts it. Until then it is not
+on the round, not ordered from the pharmacy, not in the sachets and not on the
+medication sheet. What a nurse or the coordinating physician prescribes starts
+at once.
+
+While something waits, a **To Accept** tab comes first in the **Treatments**
+tab, on the Medicines workstation, the resident's record and the care plan.
+The head nurse on duty gets the activity **Accept the treatments
+prescribed**, and nurses see it under **To Do Now** on the workstation.
+
+- **Accept** — the treatment starts. When its start date has passed, it
+  starts today. One whose course is already over cannot be accepted: refuse
+  it or change its last day.
+- **Refuse** — say why. The treatment is never given: it goes to the
+  **Treatment History** with your name and the reason, and the physician gets
+  a to-do.
+
+A change to a running treatment leaves it given as before until it is
+accepted: the line shows **Revision to accept** under **Watch**. A
+prescription the physician confirms over a running treatment renews it the
+same way.
+
+The external physician can still **Stop** or **Suspend** a treatment at once,
+and can withdraw a line not yet accepted with **Entered by Mistake**. The
+nurses decide on the pharmacy's sachets. When the stay ends, what was never
+accepted is cancelled.
+
 ## The life of a treatment
 
-The states are **Active**, **Paused**, **Completed** and **Cancelled**.
+The states are **To Accept**, **Active**, **Paused**, **Completed** and
+**Cancelled**.
 
 The gestures sit on top of the window, in the header of the treatment's form
 and as icons on each line of the lists. Nurses and physicians use them:
@@ -257,8 +301,7 @@ Changing a moment, the dates or the frequency replaces the doses still to come;
 a dose already prepared in a pillbox is then flagged to take out (see
 [Pillboxes and the pharmacy's sachets](piluliers.md)).
 
-![Active prescriptions list: resident, medication, dosage, frequency, route, dates and status](../assets/screenshots/soins/05-prescriptions.png)
-<!-- screenshot to update: the list is now the Treatments tab (Regular, If Needed, Paused); there is no interactions indicator any more -->
+![Treatments tab of the resident's record: the buttons to add a treatment and to print the medication schedule, the Regular, If Needed and Paused lists, and the icons at the end of each line](../assets/screenshots/medicaments/traitements-onglet.webp)
 
 ## Hospitalisation: suspend, then resume
 

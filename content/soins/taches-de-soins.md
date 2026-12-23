@@ -38,8 +38,7 @@ the work of the care staff, in the **Care Tasks** app.
 - **Care Tasks → Care Tasks → All Care → To Assign** — today's care with nobody assigned yet.
 - **Care Tasks → Care Tasks → All Care → Care Schedule** — the calendar of care.
 
-![Today's care as cards, one per care task](../assets/screenshots/soins/03-soins-du-jour.png)
-<!-- screenshot to update: cards now show the room, the sector, the moment of the day and the "No staff planned" ribbon when it applies -->
+![Care tasks as cards: the care and its moment, the resident with the room and the sector, the time and the type, and the No staff planned ribbon](../assets/screenshots/soins/taches-de-soins-cartes.webp)
 
 Each card shows the resident, the room, the care, the moment of the day or
 the hour, the criticality and the status.
@@ -134,8 +133,7 @@ when, and who validated it.
 Dragging a recurring care asks **Move a recurring care**: **The whole series**
 or **This care only**.
 
-![Care schedule on a calendar](../assets/screenshots/soins/02-planning-des-soins.png)
-<!-- screenshot to update: current calendar with moments of the day and the residents' rooms -->
+![One resident's care schedule on a calendar: the scale at the top, the week hour by hour with a care task to click or drag, and the month on the right](../assets/screenshots/soins/taches-de-soins-planning.webp)
 
 ## Search and group
 

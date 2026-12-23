@@ -6,52 +6,63 @@ sectors: [mr, csj]
 # Observations
 
 :::{rh-description}
-Writing an observation from the WideCare app: general, behaviour, pain, fall with witnesses and photos, change, wound with body map and photo, family — and reading the observations someone must read.
+Writing an observation from the WideCare app: what you saw, a pain, a fall or an incident with witnesses and photos, a wound with body map and photo, an infection, a family visit — and reading the observations someone must read.
 :::
 
 :::{rh-faq}
 Which types of observation does the app offer?
-: General, Behaviour, Pain, Fall, Change, Wound and Family. Some types ask a few extra questions.
+: General Observation, Behavior, Pain, Fall, Incident (not a fall), Continence, Wound Care, Infection and Family Visit. Some types ask a few extra questions.
 
 How do I make sure a colleague reads my observation?
 : Switch on **Someone must read this**. The observation appears in your colleagues' bell until each one presses **I have read it**.
 
 Can I photograph a wound or a fall?
-: Yes. Tap **Take a photo**: the phone camera opens. A fall takes up to three photos, a wound one.
+: Yes. Tap **Take a photo**: the phone camera opens. A fall or an incident takes up to three photos, a wound one.
 
 Can I write an observation about a precise care?
 : Yes. Open the care from the **Tasks** list or the resident's sheet and tap **Observation**: the observation is filed under that care.
 :::
 
 An observation is written from the resident's sheet, with the **Observation**
-button, or from a care, with the **Observation** button of its detail.
+button, from a care, with the **Observation** button of its detail, or with the
+**+** of the bottom bar.
 
 ## Writing an observation
 
-1. Choose the type at the top: **General**, **Behaviour**, **Pain**, **Fall**,
-   **Change**, **Wound** or **Family**.
+1. Choose the type at the top: **General Observation**, **Behavior**, **Pain**,
+   **Fall**, **Incident (not a fall)**, **Continence**, **Wound Care**,
+   **Infection** or **Family Visit**.
 2. Write what you saw, in your words.
-3. Switch on **Someone must read this** if the team must know.
+3. Switch on **Someone must read this** if the team must know. A fall and an
+   incident are always to be read, ticked or not.
 4. Answer the extra questions, if the type asks for them.
 5. Tap **Save**.
+
+![A new observation on the phone: the types at the top with General Observation already chosen, the text to write, and the Someone must read this switch](../assets/screenshots/soins-mobile/notes-nouvelle-observation.webp)
+
+At the bottom of the screen, **This past year** lists the resident's
+observations of the chosen type over the last 365 days. Tap one to open it
+whole.
 
 ## Extra questions by type
 
 The app only asks what the record needs for that type.
 
-- **Pain** — **How bad, 0 to 10**: tap the score.
-- **Fall** — see below.
-- **Change** — **What kind**, and **How often** the first time only: the answer
-  is then kept in the continence register.
-- **Wound** — see below.
+- **Pain** — **How bad, 0 to 10**, always asked: tap the score. **Where on the
+  body it hurts**: tap the zone on the drawing.
+- **Fall** and **Incident (not a fall)** — see below.
+- **Continence** — **What kind**, and **How often** the first time only: the
+  answer is then kept in the continence register.
+- **Wound Care** and **Infection** — see below.
 
-## Fall
+## Fall or incident
 
-- **What happened** — a fall without injury, with a minor, moderate or major
-  injury, or another incident.
-- **Where** — tap a usual place (the resident's room, the places the house
-  often records, bedroom, bathroom, corridor, dining room…) or type it under
-  **Somewhere else? Type it here**.
+- **What happened** — always asked. For a fall: without injury, or with a minor,
+  moderate or major injury. For an incident: an aggression, a medication error,
+  a wandering off, or another one.
+- **Where** — always asked: tap a usual place (the resident's room, the places
+  the house often records, bedroom, bathroom, corridor, dining room…) or type it
+  under **Somewhere else? Type it here**.
 - **Witnesses** — who saw it, if anyone.
 - **Where on the body** — for a fall with an injury, tap the zone on the
   drawing.
@@ -59,6 +70,11 @@ The app only asks what the record needs for that type.
   one off.
 
 The fall is recorded in the fall register, where the head nurse reads it.
+
+When a care plan line says what to give after a fall, the app proposes it once
+the fall is saved, under **If needed: the fall calls for a medicine**: tap
+**Give** or **Do not give**. This needs the connection. See
+[Care plans](../soins/plans-de-soins.md).
 
 ## Wound
 
@@ -72,16 +88,27 @@ For a new wound:
   the drawing** and say where;
 - **Where it comes from**.
 
-![A Wound observation on the phone: the choice of the wound, the type of wound and the body drawing to tap the zone](../assets/screenshots/soins-mobile/phone-08-note-plaie.png)
-<!-- screenshot to update: the New observation screen with the General type first -->
+![The body drawing of a new wound on the phone: the sacrum tapped on the back view, its name under the drawing, and the Elsewhere, not on the drawing button](../assets/screenshots/soins-mobile/notes-plaie-dessin.webp)
 
 Then, for a new wound as for a wound followed:
 
 - **Photo** — **Take a photo**, **Retake** to replace it;
 - **Measured today, in cm** — length, width, depth;
-- **Stage** when the type of wound has one, **Exudate** and **Edges**.
+- **Stage** for a new pressure ulcer, **Exudate** and **Edges**.
 
 For a wound already followed, **And now** records the decision of the day.
+
+## Infection
+
+Under **Which infection**, choose an infection already followed, **A new
+infection**, or **Signs watched, nothing declared**.
+
+- **Where it shows** — always asked for a new infection, which opens its entry
+  in the infection register;
+- **Sample taken** — tick it once a sample is taken;
+- **This infection is over** — for an infection already followed, when you may
+  write in the infection register: confirm with **Close the infection and
+  save**. A head nurse can reopen it in the register.
 
 ## Reading an observation
 
@@ -95,8 +122,7 @@ photos (tap one to enlarge it) and the attached files.
 - For an observation marked **Someone must read this**, tap **I have read it**
   once it is read. The observation then says who read it.
 
-![An observation opened whole on the phone, with its text, its author and the read button](../assets/screenshots/soins-mobile/phone-09-transmission.png)
-<!-- screenshot to update: the observation read whole with Newer / Older and "I have read it" -->
+![An observation opened whole on the phone: Newer and Older at the top, the text with its type, its time and its author, and the I have read it button](../assets/screenshots/soins-mobile/notes-observation-ouverte.webp)
 
 The observations also appear in the back office, in the resident's nursing
 notes. See [Observations and vital signs](../soins/observations.md).

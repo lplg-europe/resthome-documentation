@@ -19,11 +19,14 @@ Do I need to log in to read my schedule on my phone?
 How do I take an open shift?
 : In the Open shifts menu of Planning, click Take this shift, or tap Take on your personal page. The shift becomes yours at once.
 
+How do I exchange a shift with a colleague?
+: When the establishment allows it, open your shift in My shifts and click Request an exchange. Your colleague accepts, then a manager validates.
+
 Why did I receive an Open shifts email?
 : The planner offers the shifts that still have nobody to the staff of their role. The email lists the ones you can take; its Take an open shift button opens your personal page.
 
 Why can I not take an open shift?
-: It may ask for a role you do not hold, overlap one of your shifts, leave you less rest than the establishment requires, have already started, or the establishment may not let the staff take open shifts.
+: It may ask for a role you do not hold, fall during one of your shifts or leaves, break a rule of the schedule or one of your hard preferences, have already started, or the establishment may not let the staff take open shifts.
 :::
 
 The staff see only the **confirmed** shifts: what the planner is still preparing
@@ -39,7 +42,7 @@ Depending on their access level, a user also sees the confirmed shifts of
 their team (**User — their team, published shifts**), so they can read who
 works with them in **Planning → Schedule**, or only their own shifts and the
 open shifts of their role (**User — own published shifts and the open shifts of
-their role**).
+their role**). Only planning managers and administrators see the drafts.
 
 ## The schedule email
 
@@ -61,6 +64,11 @@ The page needs no login. It is personal: keep its link to yourself. If you are
 already logged in to WideCare in the same browser, **Open WideCare ›** takes
 you to the application.
 
+The link works for 120 days after it was last sent to you. It also stops
+working when a planning manager renews it, when your email address changes or
+when your contract ends. The page then says **This link no longer opens your
+schedule**: ask your planner to send your schedule again.
+
 ![The personal page of a nurse: no shift of her own yet, and three open shifts she can take, each with a Take button](../assets/screenshots/planning/page-personnelle-shifts-ouverts.webp)
 
 <!-- screenshot to update: the personal page now opens on the Week view, with the Week / List switch, the week arrows, the My shifts and Open shifts rows and their Take buttons -->
@@ -81,7 +89,7 @@ has taken in the meantime is no longer on your page.
 ## Take an open shift
 
 An **open shift** is a confirmed shift that still has nobody. When the setting
-**Open shifts** is on, anyone holding its role can take it:
+**Staff take open shifts** is on, anyone holding its role can take it:
 
 - in the **Open shifts** menu of **Planning**, click **Take this shift** on the card or in the
   list; or
@@ -93,19 +101,56 @@ has started can no longer be taken.
 
 ![The personal page once a shift is taken: the confirmation at the top, and the shift now under My shifts](../assets/screenshots/planning/shift-ouvert-pris.webp)
 
-WideCare refuses the shift when:
+WideCare refuses the shift, and says why, when:
 
 - it is already taken, not published yet or already started;
-- it asks for a role you do not hold;
-- you already have a shift at that time;
-- it would leave you less rest between two working days than the establishment
-  requires;
+- it asks for a role you do not hold, or belongs to another team;
+- you already have a shift at that time, or are on leave;
+- it would break a rule of the schedule: the rest, the days in a row, the weekly
+  rest, the hours of a day or a week, your contract or its hours over the
+  period;
+- it runs right before or after one of your shifts, or would split your working
+  day while you do not work split shifts;
+- it breaks one of your hard preferences, or "no nights" or "no weekends" on
+  your record;
 - the establishment does not let the staff take open shifts.
 
 :::{note}
 To take a shift from the back office, your user must be linked to your staff
-record. Your scheduling preferences do not block a shift you choose yourself.
+record. A hard scheduling preference also blocks a shift you choose yourself,
+as do **Can Work Night Shifts** or **Can Work Weekends** unticked on your
+record; a soft preference does not.
 :::
+
+## Exchange a shift
+
+When the setting **Staff exchange their shifts** is on (**Planning →
+Configuration → Settings**), you can ask a colleague of the same role to
+exchange a published shift with one of theirs. The shifts change hands only
+once the colleague has accepted and a manager has validated.
+
+1. Open your shift in **Planning → My shifts** and click **Request an
+   exchange**. The shift must be confirmed, not started yet and not kept during
+   a leave.
+2. Choose the **Colleague**, then tick the one shift of theirs you would take.
+   You can add a **Message**. Only colleagues who log in to WideCare are
+   offered; when none of their shifts can be exchanged with yours, the window
+   says why.
+3. Click **Send the request**.
+
+- The colleague gets a To Do on your shift exchange, and answers from the shift
+  with **Validate the exchange** or **Refuse the exchange**.
+- Once the colleague has accepted, your manager (or else the planner) gets a To
+  Do and validates or refuses in the same way. A planning manager can validate
+  any request of the establishment.
+- You can withdraw your request with **Cancel the request**.
+- A request is cancelled by itself when one of the two shifts changes, is
+  deleted or starts, or when the setting is switched off; you are both told.
+
+**Planning → Exchange requests** lists the requests: yours for a staff member,
+all of them for a planning manager. A shift in a running request shows
+**Exchange requested**, on the schedule and on your personal page. An exchange
+is not asked from the personal page.
 
 ## Learn more
 

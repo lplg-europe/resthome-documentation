@@ -35,18 +35,19 @@ shown to nurses.
 
 ## Setting it up
 
-*Settings > Medical*, **Track the pillboxes**. With the setting on:
+**Nursing Care → Configuration → General → Settings**, block
+**Prescriptions**, **Track the pillboxes** (managers). With the setting on:
 
 - each dose records who prepared it and who checked it;
 - a care assistant gives only a prepared dose;
 - a nurse prepares an unprepared dose on the spot, at the round.
 
-Without the setting, the screen still works, and says that a care assistant may
-still give an unprepared dose.
+Without the setting, the **pillboxes** button is not shown and there is no
+pillbox to prepare or check.
 
 ## Choosing the day
 
-The days at the top go from **Today** to seven days ahead. Choose the day of the
+The days at the top cover seven days, starting **Today**. Choose the day of the
 boxes to prepare or to check.
 
 Each resident shows the box moment by moment (morning, noon, evening…), with the
@@ -56,10 +57,9 @@ fix**, with who prepared or checked it.
 
 ## Preparing the boxes
 
-On the **Prepare** tab, choose who prepared the doses under **Prepared by**:
-
-- **the house** — the nurses fill the boxes;
-- **the pharmacy** — the pharmacy delivers sachets.
+One list shows the whole day of each resident: what the house prepares, moment
+by moment, then, framed apart under **From the pharmacy's sachets**, what the
+pharmacy prepares.
 
 ### Prepared by the house
 
@@ -73,17 +73,19 @@ prepared when they are given.
 
 ### Received from the pharmacy
 
-The sachets hold what the pharmacy may put in them; a medicine marked **house**
-stays yours to prepare.
+The sachets hold what the pharmacy may put in them; the rest stays yours to
+prepare.
 
-1. Tap **Sachets received and stored** under the resident.
+1. Tap **Sachets received and stored**, in the frame of the sachets.
 2. Fill in **Delivered on**, **Sachets until**, the **Lot or series, printed on
    the sachet** and the **Number of sachets**, and a remark if useful.
 3. Tap **Sachets received and stored**.
 
-The resident's box then shows the delivery: its date, its lot, and the day the
-sachets must be used by. A sachet past its use-by date is shown, to prepare
-again.
+The frame then shows the delivery: its date, its lot, and the day the sachets
+must be used by. A sachet past its use-by date is shown, to prepare again.
+
+While no sachets have been received for the day, **Pillbox prepared** fills
+their doses from the house's stock too: such a dose then shows **house**.
 
 ## Checking the boxes
 

@@ -24,7 +24,7 @@ How do I cut a shift in two?
 : Open the shift and click Split. Choose the time in Split at and who takes the second part in Second part for; left empty, the second part is an open shift.
 
 What does a red shift mean?
-: The shift is To check: it overlaps another shift of the same person, falls during a leave, asks for a role the person does not hold, or breaks a hard preference. Saving is not blocked; the reason is written on the shift.
+: The shift is To check: it overlaps another shift of the same person, falls during a leave, asks for a role the person does not hold, or breaks a hard preference or a rule of the schedule. Saving is not blocked; the reason is written on the shift.
 
 Does Auto plan keep each person in their sector?
 : Not always. The sector, the preferred shift and the soft preferences only weigh on the choice: when nobody suitable is free, the shift goes to another person holding the role. The obligations are listed under step 2: the role, the contract, leaves, other shifts, rest, the weekly and daily limits, "no nights", "no weekends" and the hard preferences.
@@ -33,7 +33,7 @@ Who receives the schedule email?
 : Only the staff whose shifts changed since the last sending: a new shift, a changed shift, or a shift removed or taken back to draft. Nobody else is written to.
 
 Who receives the open shifts email?
-: The staff holding the role each open shift asks for, and only for the shifts they can actually take: not busy at that time, with enough rest, the shift not started yet.
+: The staff holding the role each open shift asks for, and only for the shifts they can actually take: not busy or on leave, within the rules of the schedule and their hard preferences, the shift not started yet.
 :::
 
 The schedule is built by a **planning manager**, usually one week at a time:
@@ -45,8 +45,11 @@ Open **Planning → Schedule**. The chart shows the current week:
 
 - **one row per role**, then **one row per staff member** holding that role; the
   **open shifts** (without anyone) come first in each role;
-- on each staff row, the **hours planned against the hours of the contract**;
-- the person's **leaves** grey their row;
+- on each staff row, the **hours planned against the hours of the contract**:
+  orange below the contract, green at it, blue above it, red when one of the
+  weeks passes the weekly maximum (the staff see their own hours only);
+- the person's **leaves** grey their row, and a shift kept during a leave turns
+  dark grey, marked **Leave** (see [Leave and the schedule](conges.md));
 - each shift takes the colour of its **period** (of its role when it has
   none);
 - a **draft** shift is hatched, an **open** shift has a dashed outline, a shift
@@ -99,12 +102,13 @@ critical periods](plages-horaires.md).
 
 Over a week or a day, each role row shows **one square per critical period**,
 in the colour of its coverage: **red** = not enough staff, **orange** = more than
-needed, **green** = covered. Click a square to read the period, its hours, the
-role, the department when its line names one, the **Planned / needed**
-hours and, for a rule per residents, the **Residents present**. Over a month or
-a quarter, the role's cell of each day takes the colour of its critical
-periods; hover it to read the figures. Over a month, open **Critical periods**
-in the banner to read them as a table by role and day.
+needed, **green** = covered, **blue** = provisional, covered only with drafts.
+Click a square to read the period, its hours, the role, the department when its
+line names one, the **Planned / needed** hours and, for a rule per residents,
+the **Residents present**. Over a month or a quarter, the role's cell of each
+day takes the colour of its critical periods; hover it to read the figures. Over
+a month, open **Critical periods** in the banner to read them as a table by role
+and day.
 
 ### A staff member's preferences
 
@@ -140,21 +144,28 @@ From the list view, the **Apply a template** button does the same.
 
 ## 2. Plan the open shifts automatically
 
-Click **Plan**, then **Auto plan**. WideCare fills the open shifts
-of the period on screen, earliest first. A message says how many shifts were
-planned and, for those left open, why (nobody holds the role, on leave, weekly
-maximum reached…).
+Click **Plan**, then **Auto plan**. WideCare fills the open shifts of the
+period on screen week by week, weekends and public holidays first. When nobody
+can take a shift, it tries to move one shift it has just given to make room. A
+message says how many shifts were planned, why the others stay open and which
+critical periods are still short. The form of each shift left open keeps the
+reason for each person, under **Left open by the automatic planning:**. A
+shift already started is left alone.
 
 The automatic planning **never** breaks:
 
-- the role of the shift;
-- the dates of the person's contract;
+- the role of the shift, and its department when the shift names one of its own;
+- the dates of the person's contract (a contract without working hours gets no
+  shift);
 - the person's leaves and their other shifts at the same time;
 - no back-to-back shifts: never the shift right before or after one the person
   already holds;
-- the rest between two working days;
-- the week's maximum: the contract, plus the weekly flexibility for a full time,
-  limited by the personal weekly maximum when one is filled;
+- the rest between two working days, the days in a row, the weekly rest and the
+  hours of work per day;
+- no split shift, unless the person's record allows it;
+- the week's maximum: **Hours of work per week at most**, or the personal weekly
+  maximum when it is lower; with that setting at 0, the contract, plus the
+  weekly flexibility for a full time;
 - the hours of the contract over the period of the hours balance;
 - the **Min. working time/day** and **Max. working time/day** of the contract;
 - "no nights" and "no weekends" on the staff record;
@@ -177,8 +188,10 @@ Open a shift, or drag it on the chart, to change the person or the time. In
 **Staff member**, only the people holding the shift's role are offered.
 
 A shift that breaks a rule turns **red** and shows the reason at the top of its
-form (*overlaps another shift*, *during a leave*, *role not held*, *breaks a
-hard preference*). Use the **To check** filter to find them all.
+form (*overlaps another shift*, *during a leave*, *role not held*, the hard
+preference broken, too short a rest, too many days in a row, too many hours in
+the day, more than the contract hours of the period, *does not work split
+shifts*). Use the **To check** filter to find them all.
 
 The shift form holds the **Sector**, the **Dates**, the **Hours**, the
 **Period**, **Notes** for the handover, the **Role**, the **Staff member** and
@@ -201,8 +214,8 @@ at once as an open shift.
 ## 4. Confirm
 
 Click **Confirm (n)** at the top of the chart: the drafts of the period on screen
-become **Confirmed** and the staff can see them. The button reappears as soon as
-new drafts exist.
+become **Confirmed** and the staff can see them. The message says how many of
+them are still to check. The button reappears as soon as new drafts exist.
 
 When some drafts have nobody, a window says how many and offers:
 
@@ -227,7 +240,7 @@ for** to read the email as they will receive it, then click **Send**.
   to announce**).
 - The email goes to the person's work email, or to their private email when
   the record has no work email. Staff with neither are listed in a warning:
-  they do not receive the schedule and their shifts stay "not sent".
+  they do not receive the schedule and their shifts stay **To send**.
 
 A confirmed shift not sent yet shows a blue notice on its form.
 
@@ -252,7 +265,8 @@ shift (any planning role when the shift asks for none). Choose a person in
 ![The Send the open shifts window: the nurses and physiotherapists who receive the email, and the preview of the email for one nurse with her three open shifts](../assets/screenshots/planning/envoyer-shifts-ouverts-fenetre.webp)
 
 - Each person receives only the open shifts **they can take**: the same check as
-  **Take** — their role, no other shift at that time, enough rest.
+  **Take** — their role and team, no other shift or leave at that time, the
+  rules of the schedule and their hard preferences.
 - The email has a **Take an open shift** button to their personal page, where
   one tap assigns the shift. → [Shifts for the staff](postes-du-personnel.md)
 - First come, first served: a shift taken by someone disappears from the page of
@@ -266,16 +280,17 @@ shift (any planning role when the shift asks for none). Choose a person in
 ## Useful filters
 
 In the search bar: **My shifts**, **Open shifts**, **Draft**, **Confirmed**,
-**Not sent yet**, **To check**, **Upcoming**, **Public holidays**, and groupings
-by **Role**, **Sector**, **Period**, **Staff member**, **Team**, **Status** and
-**Day**. The **Actions** menu of the list also offers **Confirm**, **Send the
-schedule**, **Send the open shifts** and **Auto plan** on the selected shifts.
+**To send**, **To check**, **Upcoming**, **Public holidays**, **Exchange
+requested** (when the staff exchange their shifts), and groupings by **Role**,
+**Sector**, **Period**, **Staff member**, **Team**, **Status** and **Day**. The
+**Actions** menu of the list also offers **Confirm**, **Send the schedule**,
+**Send the open shifts** and **Auto plan** on the selected shifts.
 
 The **Actions** menu (gear) of the schedule chart acts on every shift of the
-period on screen: **Confirm the shifts (n)**, **Send the schedule (n)** (to
+period on screen: **Confirm the shifts**, **Send the whole schedule again** (to
 everyone planned in the period, whether their shifts changed or not), **Send
-the open shifts (n)** (again, as a reminder) and **Turn into a schedule
-template (n)**.
+all the open shifts again** (as a reminder) and **Turn into a schedule
+template**.
 
 ## Learn more
 

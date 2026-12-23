@@ -69,7 +69,7 @@ msgid ""
 " not filed yet. Select them and use Actions → Send to accounting."
 msgstr ""
 "Facturation → Pont comptable → Envoyer en comptabilité liste les factures "
-"comptabilisées pas encore déposées. Sélectionnez-les et utilisez Actions → "
+"comptabilisées pas encore classées. Sélectionnez-les et utilisez Actions → "
 "Envoyer en comptabilité."
 
 #: ../../content/facturation/pont-comptable.md:22
@@ -83,8 +83,8 @@ msgid ""
 "Settled On date."
 msgstr ""
 "Le pont relit l'état de paiement dans la base comptable. La facture affiche "
-"l'État de paiement en comptabilité, le Solde en comptabilité et la date "
-"Réglée en comptabilité le."
+"l'État de paiement en comptabilité, le Reste dû en comptabilité et la date "
+"Réglé en comptabilité le."
 
 #: ../../content/facturation/pont-comptable.md:25
 msgid "Does the bridge create missing accounts or journals over there?"
@@ -95,8 +95,8 @@ msgid ""
 "No. It looks them up and stops when one is missing. Run the Preflight check "
 "first: it lists everything the accounting database still lacks."
 msgstr ""
-"Non. Il les recherche et s'arrête quand l'un d'eux manque. Lancez d'abord la"
-" Vérification préalable : elle liste tout ce qui manque encore à la base "
+"Non. Il les recherche et s'arrête quand l'un d'eux manque. Lancez d'abord le"
+" Contrôle préalable : il liste tout ce qui manque encore à la base "
 "comptable."
 
 #: ../../content/facturation/pont-comptable.md:29
@@ -299,12 +299,13 @@ msgstr ""
 #: ../../content/facturation/pont-comptable.md:89
 msgid ""
 "For a **Standard Odoo**, fill in the **Standard Odoo connection** block: "
-"**Odoo URL**, **Database**, **Login** (the bridge user's e-mail) and **API "
-"Key**. Click **Test the connection**."
+"**Odoo URL** (starting with https://), **Database**, **Login** (the bridge "
+"user's e-mail) and **API Key**. Click **Test the connection**."
 msgstr ""
-"Pour un **Odoo standard**, remplissez le bloc **Connexion Odoo standard** : "
-"**URL Odoo**, **Base de données**, **Identifiant** (l'e-mail de "
-"l'utilisateur du pont) et **Clé API**. Cliquez sur **Tester la connexion**."
+"Pour un **Odoo standard**, remplissez le bloc **Connexion à l'Odoo "
+"standard** : **URL d'Odoo** (qui commence par https://), **Base de "
+"données**, **Identifiant** (l'e-mail de l'utilisateur du pont) et **Clé "
+"API**. Cliquez sur **Tester la connexion**."
 
 #: ../../content/facturation/pont-comptable.md:92
 msgid "**Save**."
@@ -312,7 +313,7 @@ msgstr "**Enregistrez**."
 
 #: ../../content/facturation/pont-comptable.md:96
 msgid "3. Run the preflight check"
-msgstr "3\\. Lancer la vérification préalable"
+msgstr "3\\. Lancer le contrôle préalable"
 
 #: ../../content/facturation/pont-comptable.md:98
 msgid ""
@@ -322,12 +323,11 @@ msgid ""
 "taxes — and lists everything missing at once. Create what is missing over "
 "there, then click **Check again** until nothing blocks."
 msgstr ""
-"Cliquez sur **Vérification préalable** (dans les réglages, ou sous "
-"**Facturation → Pont comptable**). Elle pose à la base comptable toutes les "
-"questions que le pont posera — le journal par son code, les comptes par "
-"leurs codes, les taxes — et liste d'un coup tout ce qui manque. Créez là-bas"
-" ce qui manque, puis cliquez sur **Revérifier** jusqu'à ce que plus rien ne "
-"bloque."
+"Cliquez sur **Contrôle préalable** (dans les réglages, ou sous **Facturation"
+" → Pont comptable**). Il pose à la base comptable toutes les questions que "
+"le pont posera — le journal par son code, les comptes par leurs codes, les "
+"taxes — et liste d'un coup tout ce qui manque. Créez là-bas ce qui manque, "
+"puis cliquez sur **Vérifier à nouveau** jusqu'à ce que plus rien ne bloque."
 
 #: ../../content/facturation/pont-comptable.md:104
 msgid "4. Send the invoices"
@@ -351,14 +351,14 @@ msgid ""
 msgstr ""
 "**Envoyer en comptabilité** — les factures et notes de crédit "
 "comptabilisées, filtrées sur **À envoyer**. Sélectionnez-les et utilisez "
-"**Actions → Envoyer en comptabilité**. Les colonnes **Déposée**, **Déposée "
+"**Actions → Envoyer en comptabilité**. Les colonnes **Classé**, **Classé "
 "le**, **État en comptabilité** et **Encore ouvert** suivent chacune d'elles "
-"; les filtres **Déjà déposées** et **Encore ouvertes en comptabilité** "
+"; les filtres **Déjà classé** et **Encore ouvert en comptabilité** "
 "retrouvent le reste."
 
 #: ../../content/facturation/pont-comptable.md:114
 msgid "**Preflight check** — the check above."
-msgstr "**Vérification préalable** — la vérification ci-dessus."
+msgstr "**Contrôle préalable** — le contrôle ci-dessus."
 
 #: ../../content/facturation/pont-comptable.md:115
 msgid "**Billing identities** — the customers already sent."
@@ -371,7 +371,7 @@ msgid ""
 "present over there, posted, with the same total."
 msgstr ""
 "Sur une facture comptabilisée, le bouton **Envoyer en comptabilité** fait de"
-" même pour ce seul document. Une fois déposée, **Vérifier en comptabilité** "
+" même pour ce seul document. Une fois classée, **Vérifier en comptabilité** "
 "confirme qu'elle est présente là-bas, comptabilisée, avec le même total."
 
 #: ../../content/facturation/pont-comptable.md:121
@@ -396,8 +396,8 @@ msgstr ""
 "Un document que la base comptable refuse (un compte manquant, par exemple) "
 "reste en file d'attente et est réessayé automatiquement. La notification "
 "après l'envoi indique combien sont passés, combien seront réessayés et "
-"combien n'ont pas pu être déposés. Lancez la vérification préalable pour "
-"voir ce qui manque."
+"combien n'ont pas pu être classés. Lancez le contrôle préalable pour voir ce"
+" qui manque."
 
 #: ../../content/facturation/pont-comptable.md:133
 msgid "5. Follow the payments"
@@ -421,15 +421,15 @@ msgstr ""
 
 #: ../../content/facturation/pont-comptable.md:140
 msgid "**Ledger Residual** — what is still open over there;"
-msgstr "**Solde en comptabilité** — ce qui reste ouvert là-bas ;"
+msgstr "**Reste dû en comptabilité** — ce qui reste ouvert là-bas ;"
 
 #: ../../content/facturation/pont-comptable.md:141
 msgid "**Ledger Settled On** — the date of the last settlement;"
-msgstr "**Réglée en comptabilité le** — la date du dernier règlement ;"
+msgstr "**Réglé en comptabilité le** — la date du dernier règlement ;"
 
 #: ../../content/facturation/pont-comptable.md:142
 msgid "**Filed in the accounts on** and **Id in the accounting database**."
-msgstr "**Déposée en comptabilité le** et **Id dans la base comptable**."
+msgstr "**Classé en comptabilité le** et **Id dans la base comptable**."
 
 #: ../../content/facturation/pont-comptable.md:144
 msgid ""
@@ -439,7 +439,7 @@ msgid ""
 msgstr ""
 "Avec un **Odoo appairé**, les mêmes informations apparaissent sous **Moteur "
 "de synchronisation → Supervision** : **Règlements**, **Identités de "
-"facturation** et **Vérification préalable comptable**."
+"facturation** et **Contrôle préalable comptable**."
 
 #: ../../content/facturation/pont-comptable.md:148
 msgid "Pocket money needs the accounting in WideCare"

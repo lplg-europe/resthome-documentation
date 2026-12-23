@@ -33,8 +33,7 @@ its own.
 Menu: **Nursing Care → Evaluations → Follow-up → Anamneses**, or **New →
 Anamnesis** on the [care dashboard](tableau-de-bord.md).
 
-![Anamnesis form: the resident, the discipline and the date, and its tabs](../assets/screenshots/soins/anamnese-fiche.png)
-<!-- screenshot to update: the tabs are now Physical, Autonomy, Wishes and Notes; the smart buttons are Allergies, Treatments and Evaluations -->
+![Anamnesis form: the resident, the discipline and the date, the buttons that open the record, and the six tabs](../assets/screenshots/soins/anamnese-fiche-onglets.webp)
 
 ## The principle: compose, never re-enter
 

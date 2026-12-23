@@ -11,7 +11,7 @@ The settings the Belgian pack adds to WideCare: the approvals and their INAMI nu
 
 :::{rh-faq}
 Where are the MR/MRS billing settings located?
-: In Settings > MR/MRS Billing (MR/MRS/CSJ Billing when the day care centre is installed). The tab is only visible to managers. On top of the common billing settings, it holds the INAMI Journal, the Cc accreditation and the Katz activity assignee.
+: In Settings > MR/MRS Billing (MR/MRS/CSJ Billing when the day care centre is installed). The tab is only visible to managers. On top of the common billing settings, it holds the INAMI Journal, the Cc accreditation, the Katz activity assignee and the option that prints the mutuelle share on the invoice.
 
 What is the difference between the INAMI Journal and the Resident Journal?
 : The INAMI Journal receives the invoices for the insurer share (the dependency allowance sent via eFact); the Resident Journal receives those for the resident share (accommodation and supplements). These are two sales journals of your facility, preferably kept separate for clear accounting tracking.
@@ -36,8 +36,8 @@ their **pseudo-codes**, and the lists of **health insurers** and **CPAS**. This
 page gathers them; the common settings are described under
 [Configuration](../configuration/index.md).
 
-The eHealth certificate, the CIN license and the eFact header are described
-on their own page: see [eHealth and eFact settings](reglages-ehealth.md).
+The eHealth certificate and the eFact header are described on their own page:
+see [eHealth and eFact settings](reglages-ehealth.md).
 
 ## Where the Belgian settings are
 
@@ -109,11 +109,10 @@ numbers, so **two** approvals, each with its own certificate. See
 
 ## Billing: journal, accreditation and Katz
 
-*Settings > MR/MRS Billing.* Next to the common blocks (see
-[Billing settings](../configuration/reglages-facturation.md)), the Belgian pack
-adds three settings. This tab contains **no secret data**: the eHealth
-certificate, the CIN license and the health-insurer credentials are set in the
-[eHealth and eFact settings](reglages-ehealth.md).
+*Settings > MR/MRS Billing.* Next to the common blocks (see [Billing
+settings](../configuration/reglages-facturation.md)), the Belgian pack adds
+four settings. This tab contains **no secret data**: the eHealth certificate is
+set in the [eHealth and eFact settings](reglages-ehealth.md).
 
 ### INAMI Journal
 
@@ -169,6 +168,13 @@ assessment**. The assigned activity acts as a reminder. See
 [Absences and hospitalizations](../facturation/absences.md).
 :::
 
+### Mutuelle share on the invoice
+
+With **Mutuelle share on the invoice** ticked (under **Optional features**),
+the resident's invoice also states, for information, what the mutuality is
+billed for the resident for the same period, and that this amount is not
+charged to them. Credit notes do not carry this sentence.
+
 ## INAMI rates and pseudo-codes
 
 *Billing → Configuration → Rates and Rules → INAMI Rates.* The rate grid carries the amounts of
@@ -180,8 +186,11 @@ accommodation, dated by **Start Date** and **End Date**.
   configurable per category if a convention requires it.
 - **Stay Type**: the sector the rate prices (MR, MRS, CSJ). A rate left empty
   applies whatever the sector; the sector-specific one wins when both exist.
-- **Generate a year**, above the list, creates the rates of a whole year from
-  the amounts you enter once; **New** adds a single row.
+- **Generate a year**, above the list, creates the rates of a year from the
+  amounts you enter once, for one establishment. They start on 1 January
+  (**Valid From**) and have no end date: the next rate of that establishment
+  closes them the day before. For an indexation during the year, run it again
+  with the new start date and amounts. **New** adds a single row.
 
 When an eFact is built for a year that has no rate yet, WideCare stops and
 offers to open or create the INAMI rates of that year.

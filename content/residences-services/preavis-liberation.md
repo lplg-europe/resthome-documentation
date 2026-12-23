@@ -1,6 +1,6 @@
 ---
 howto_auto: true
-modules: [serviced_living_billing]
+modules: [serviced_living_billing, serviced_living_inspection]
 sectors: [rs]
 ---
 
@@ -59,6 +59,10 @@ Click **Release the unit**. The contract becomes **Ended**, the occupants leave
 on that date, and **Unit released on** shows on the contract. The billing of the
 months already invoiced is corrected by itself at the next generation — see
 [Billing a residence](facturation.md).
+
+With condition reports installed, a task asks for the unit's
+[exit condition report](../residents/etat-des-lieux.md) when the last occupant
+leaves, at the latest when the unit is released. An owner-occupier has none.
 
 :::{admonition} Released before the end of the notice
 :class: warning

@@ -6,7 +6,7 @@ sectors: [mr, csj]
 # eHealth and eFact settings
 
 :::{rh-description}
-Configure the eHealth exchanges of a nursing home (MR/MRS): environment, approvals and certificate, federated entity, MDA, eAgreement responsible practitioner, eFact, CIN licence, Account C and invoicing header.
+Configure the eHealth exchanges of a nursing home (MR/MRS): environment, approvals, certificate and federated entity, MDA, eAgreement responsible practitioner, eFact, Account C and invoicing header.
 :::
 
 :::{rh-faq}
@@ -19,11 +19,11 @@ Should I choose the Acceptance or Production environment?
 Where is the eHealth certificate set?
 : On the approval: each INAMI number has its own certificate, on the **eHealth** tab of its approval. Import the .p12 file under **eHealth → Configuration → Identity and Certificates → Certificates**, then choose it on the approval.
 
-Where do I get the CIN package licence?
-: From the software publisher: the **Contact WideCare support** button under **Get a License** prepares the request. The licence (username and password) is issued by the CIN/NIC for the accredited software.
+Do I have to enter a CIN software licence?
+: No. The software licences of the CIN come with WideCare: there is nothing to type. You only need your own eHealth certificate.
 
 Should stub mode be disabled?
-: Stub mode simulates eHealth responses so you can test without a real call. Leave it on during the test phase; turn it off in production, which requires a valid eHealth certificate and a configured package licence.
+: Stub mode simulates eHealth responses so you can test without a real call. Leave it on during the test phase; turn it off in production, which requires a valid eHealth certificate.
 
 Why fill in a coordinating physician?
 : Their NIHII acts as the responsible practitioner on eAgreement requests when the Katz assessor and the head nurse have no NIHII. It is mandatory for a category D Katz, which requires a physician.
@@ -43,11 +43,10 @@ the Belgian eHealth ecosystem (eHealth, MyCareNet, WalCareNet):
 
 They are spread over three places:
 
-- **Settings → eHealth** tab: the environment, the approvals, the federated
-  entity, the MDA, eAgreement and eFact choices, the logs, the service desk and
-  the CIN licence;
-- each **approval** (**eHealth → Configuration → General → Approvals**): its INAMI number
-  and its **eHealth certificate**;
+- **Settings → eHealth** tab: the environment, the approvals, the MDA,
+  eAgreement and eFact choices, the logs and the service desk;
+- each **approval** (**eHealth → Configuration → General → Approvals**): its
+  INAMI number, its **eHealth certificate** and its **Federated entity**;
 - **Settings → MR/MRS Billing** tab: **Account C** and the **eFact header**.
 
 The **eHealth** tab is only visible to **eHealth managers**. Most values are
@@ -56,10 +55,9 @@ set **once**, at start-up.
 :::{admonition} Sensitive fields: no value is ever copied from documentation
 :class: warning
 
-The **.p12 certificate**, the **CIN package licence** and the **passwords**
-are secrets **specific to your establishment**. This page explains what they are
-for and where to obtain them, never their content. Enter them only from the
-official source.
+The **.p12 certificate** and its **password** are secrets **specific to your
+establishment**. This page explains what they are for and where to obtain them,
+never their content. Enter them only from the official source.
 :::
 
 ## eHealth platform
@@ -67,7 +65,7 @@ official source.
 | Setting | What it is for | Recommended value |
 |---|---|---|
 | **Environment** | **Acceptance**: the eHealth test servers (simulated data). **Production**: the live servers (real billing). | **Acceptance** until accreditation, then **Production**. |
-| **Stub Mode (Development)** | Simulated responses, without any real call. | On while testing; off in production (requires a valid certificate and the package licence). |
+| **Stub Mode (Development)** | Simulated responses, without any real call. | On while testing; off in production (requires a valid certificate). |
 
 :::{admonition} Start cautiously
 :class: tip
@@ -89,7 +87,8 @@ On the **eHealth** tab of an approval:
 
 - **Certificate**: the establishment's **.p12**, imported first under
   **eHealth → Configuration → Identity and Certificates → Certificates** (or straight from the field);
-- its state and its expiry date, shown once a certificate is chosen.
+- its state and its expiry date, shown once a certificate is chosen;
+- **Federated entity**: which entity finances this approval — Wallonia (AViQ), proposed by default, or Brussels (Iriscare). The **eHealth platform** it uses is shown beside it.
 
 Each stay sends and reads its flows — insurability, agreements, eFact — under
 the approval of its sector, with that approval's own certificate.
@@ -97,10 +96,7 @@ the approval of its sector, with that approval's own certificate.
 On the certificate record, **Test connection** checks that the certificate
 reaches the eHealth platform before any real sending.
 
-The **Federated entity** setting says which entity finances your MR/MRS:
-Wallonia (AViQ), Brussels (Iriscare)… It decides the eHealth platform, the region
-code written in the eFact file, whether Account C applies and which pseudo-codes
-are billed. The platform it implies is shown under the field.
+The federated entity decides the eHealth platform, the region code written in the eFact file, whether Account C applies, which pseudo-codes are billed, how many days you have to send an agreement request and the generic nurse number. The entities are listed under **eHealth → Configuration → General → Federated entities**.
 
 ## Nursing home — MyCareNet
 
@@ -137,9 +133,9 @@ the request borrows the identity of the people set here, in this order.
 |---|---|
 | **Head Nurse** | Their NIHII identifies the responsible practitioner when the Katz assessor (nurse, care assistant) has no NIHII. |
 | **Coordinating Physician** | Used when no nurse NIHII is available, and **mandatory** for a category D Katz, which requires a physician. |
-| **Generic nurse NIHII** | The last resort: the number the federated entity gives a nurse without their own, shared by every home of the entity. |
 
-See [Responsible practitioner and annex
+The last resort, the **Generic nurse NIHII**, is not set here: it belongs to
+the federated entity of the approval. See [Responsible practitioner and annex
 signatures](ehealth/eagreement-signature.md).
 
 The same block holds **eAgreement Light v2**, off by default: switched on, the
@@ -160,23 +156,6 @@ proof of each eFact sending.
 with an exchange. Its name, e-mail, phone and logo are used by the
 **Contact WideCare support** button on eAgreement requests. Leave the default
 contact.
-
-## CIN Package License
-
-The credentials that allow WideCare to send eFact and MDA requests.
-
-| Setting | What it is for |
-|---|---|
-| **Package License Username** | The username of the software licence, required for eFact and MDA. |
-| **Package License Password** | Its password (masked field). Secret: never share it. |
-| **Get a License** | **Contact WideCare support** prepares the request to the software publisher. |
-
-:::{admonition} No licence, no real sending
-:class: info
-
-The package licence has **no default value**. As long as it is not configured
-and stub mode is on, nothing real leaves.
-:::
 
 ## Account C (Wallonia)
 

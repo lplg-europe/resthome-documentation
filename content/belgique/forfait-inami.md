@@ -26,7 +26,7 @@ Who pays for the dependency allowance?
 : The allowance is covered 100% by the health insurance fund (third-party payer, via eFact). Accommodation (the room) is a separate line, charged to the resident.
 
 Is the allowance billed for a resident without a validated Katz?
-: No. Without a validated Katz there is no category and no allowance; the period shows **No Katz** on the resident's row. Validate the Katz, then regenerate the period.
+: No. Without a validated Katz there is no category and no allowance; the period shows **No Katz** on the resident's row. Validate the Katz: the months still open update on their own when **Automatic billing refresh** is on.
 :::
 
 The **dependency allowance** is the **daily** amount covered by the health
@@ -83,8 +83,9 @@ convention requires it.
 A resident without a **validated** Katz assessment has **no category**: when
 the period is generated, their accommodation is billed but **no allowance**,
 their row shows **No Katz**, and the period's thread names them. Validate the
-Katz assessment, then **regenerate** the period: the allowance is billed with
-the right category.
+Katz assessment: the months still open update on their own when **Automatic
+billing refresh** is on, and the allowance is billed with the right category.
+For a month already invoiced or sent, click **Refresh** on the period.
 :::
 
 :::{admonition} Comatose patient
@@ -180,7 +181,8 @@ to open or create the rates of that year.
   period, minus absences).
 - We bill the **category agreed with the health insurance fund** (agreement), not
   necessarily the latest clinical assessment.
-- **No validated Katz, no allowance**: validate it, then regenerate the period.
+- **No validated Katz, no allowance**: validate it; the months still open
+  update on their own when **Automatic billing refresh** is on.
 - **Allowance = health insurance fund**, **accommodation = resident**, over the
   same period.
 

@@ -34,11 +34,14 @@ code, with the hours in hundredths.
 | The work entry type | **SD Worx Code** | 4 letters or digits. |
 
 The usual Belgian work entry types come with their SD Worx code (attendance
-`7010`, paid time off `T010`, sick time off `T900`…), and so do the premium
-hours (Saturday `7011`, night `7012`, Sunday `7014`, public holiday `7015`).
-Check them with your social secretariat: **Employees → Work Entries → Work Entry
-Types** shows the **SD Worx Code** column. A type the house creates gets its code
-by hand.
+`7010`, paid time off `T010`, sick time off `T900`…), and so do most premium
+hours (Saturday `7011`, night `7012`, Sunday `7014`, public holiday `7015`,
+Sunday or public holiday at night `7016`, evening `7030`). The morning premium
+hours come without a code: type it on their work entry type, or an export that
+holds morning hours is refused. Check the codes with your social secretariat:
+**Employees → Work Entries → Work Entry Types**, a menu that comes with the
+work entries from attendances, shows the **SD Worx Code** column. A type the
+house creates gets its code by hand.
 
 ## 2. Export the month
 

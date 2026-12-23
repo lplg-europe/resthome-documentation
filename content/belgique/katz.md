@@ -14,13 +14,13 @@ How do I calculate a resident's Katz category?
 : Rate the six activities of daily living (washing, dressing, transfer and mobility, going to the toilet, continence, eating) and the orientation in time and space from 1 to 4. WideCare derives the category (O, A, B, C, Cd, D), which is declared to the mutuality for the INAMI allowance.
 
 Why can't I validate my assessment?
-: An assessment is signed before it is validated. Click **Sign**, then **Validate**. Validating is reserved to a head nurse or a physician; a nurse can sign, and the assessment then waits for their validation.
+: An assessment is signed before it is validated. Click **Sign**, then **Validate**. Validating is reserved to a head nurse or the coordinating physician; a nurse can sign, except when a physician’s signature is required, and the assessment then waits for their validation.
 
 What does category O mean?
 : Category O corresponds to an independent resident. Under the AViQ tariffs, the dependency allowance is the same amount for every category, including O.
 
 What happens if a resident has no validated Katz?
-: They have no category at all: no INAMI allowance is billed for them and the billing period shows **No Katz** on their row. Validate their Katz, then regenerate the period.
+: They have no category at all: no INAMI allowance is billed for them and the billing period shows **No Katz** on their row. Validate their Katz: the months still open update on their own when **Automatic billing refresh** is on.
 
 How do I handle a worsening of dependency?
 : Enter a new Katz assessment. When the category gets worse, the form asks for the reason; WideCare prepares Annexe 10 with it, and the new category is only billed once the mutuality agrees.
@@ -86,8 +86,11 @@ allowance](forfait-inami.md)).
 
 A resident who has no **validated** Katz has **no category**. When the period
 is generated, no INAMI allowance is billed for them, their row shows **No
-Katz**, and the period's thread names them: validate their Katz, then
-regenerate. The **Katz à faire** counter of the period lists them.
+Katz**, and the period's thread names them: validate their Katz, and the months
+still open update on their own when **Automatic billing refresh** is on. For a
+month already invoiced or sent, click **Refresh** on the period. Cancelling a
+validated Katz takes the allowance back from the open months in the same way.
+The **Katz à faire** counter of the period lists them.
 :::
 
 ## Entering an assessment
@@ -98,16 +101,22 @@ regenerate. The **Katz à faire** counter of the period lists them.
    elsewhere** and fill in **Assessed by** and **Institution**.
 3. Click **Confirm**.
 4. Click **Sign**: draw the signature, or tick **Use my saved signature** if
-   your employee record carries one. **Save as my signature** keeps a drawing
-   for the next assessments and for the eAgreement annexes.
+   your employee record carries one. **Load an image** takes a picture of a
+   signature instead and **Clear** starts again. **Save as my signature** keeps
+   it for the next assessments and for the eAgreement annexes. To sign on paper,
+   tick **Manual signature**: print **Annexe 10 to sign (PDF)**, have it signed,
+   scan it and add it under **Signed Annexe 10**. That PDF is then the one
+   printed and sent with the eAgreement.
 5. Click **Validate**.
 
-![Katz assessment form: the rating grid, the resulting category and score, and the Draft, Confirmed, Validated, Sent status bar](../assets/screenshots/katz/02-evaluation-form.png)
-<!-- screenshot to update: the header now shows Sign before Validate on a confirmed assessment -->
+![A confirmed Katz evaluation, not signed yet: the Sign button, the status bar from Draft to Sent, the rating grid, and the category with its score](../assets/screenshots/katz/evaluation-confirmee-a-signer.webp)
 
 The assessment then moves through **Draft → Confirmed → Validated → Sent
-(eAgreement)**. A nurse can confirm and sign; **Validate** is reserved to a
-**head nurse** or a **physician**, and a banner **Awaiting validation** says so
+(eAgreement)**. A nurse can confirm and sign, except when a physician's
+signature is required: category D, Cd or Ccoma, or a worsening within six
+months of the previous assessment. Then only a physician can sign on screen.
+**Validate** is reserved to a **head nurse** or the **coordinating
+physician**, and a banner **Awaiting validation** says so
 to everyone else. A **Current** ribbon marks the assessment in force; a
 **Category Changed** ribbon marks one whose category differs from the previous
 one.
@@ -169,7 +178,7 @@ assessment and on the MRS stay **as soon as the assessment reads O or A**, even
 before it is validated; once it is validated, the banner also stays on the
 resident's record until the sector is changed:
 
-![Banner on the resident's record: Katz A in an MRS bed, with the Internal transfer button](../assets/screenshots/katz/04-secteur-a-changer-fiche.png)
+![Banner on the resident's record: Katz A in an MRS bed, with its Internal Transfer button](../assets/screenshots/katz/04-secteur-a-changer-fiche.png)
 
 The **Internal Transfer** button on the banner opens the transfer wizard with
 the destination already set to MR — see

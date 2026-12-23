@@ -17,7 +17,7 @@ What does "To read" mean on an observation?
 : The observation waits for a head nurse to read it. A fall always does; the head nurse clicks **I have read it**. A fall written by a head nurse waits for another head nurse.
 
 How do I record blood pressure, temperature or weight?
-: With **Vital Signs** on the resident's form or on the care dashboard. Out-of-range values show an alert at once; **Trends** draws the curves.
+: With **Vital Signs** on the resident's form or on the care dashboard. Out-of-range values show an alert at once; **Trends**, on the resident's form, draws the curves.
 
 Can I correct an observation after saving it?
 : Only its author can, while it is open. Once read by a head nurse or resolved, it is closed: a head nurse can **Reopen** it, with a reason, so that the author corrects it.
@@ -40,8 +40,7 @@ resident's history.
 On the resident's care plan, opened with **Care Plan** at the top of their form,
 **Observations** lists theirs, as a list or on a calendar.
 
-![List of observations with the resident, the type, the priority and the author](../assets/screenshots/soins/notes-infirmieres.png)
-<!-- screenshot to update: the list of observations with the "To read" ribbon and the current filters -->
+![List of observations: the date, the resident, the type, the title, the priority and the author, with the To read label for the head nurse and the tick that records your own reading](../assets/screenshots/soins/observations-liste.webp)
 
 ## 1. Write an observation
 
@@ -80,6 +79,11 @@ An observation written from a care task or an objective stays linked to it.
   resolved, it is closed: to add something, log a note in its thread.
 - **Reopen** (head nurse, physician or management) lets the author correct a
   closed observation; the reason stays in its thread.
+- A vital signs observation with a value outside the norms shows an **Out of
+  Range** button: whoever may resolve it clicks it to mark it resolved.
+- When a care of the plan names a medicine that a reading calls for, the
+  observation shows **If needed: the reading calls for a medicine**, with
+  **Give**. See [Care plans](plans-de-soins.md).
 
 :::{admonition} A fall always waits for a head nurse
 :class: warning
@@ -118,8 +122,9 @@ resident's record and their BMI.
 
 ### Trends
 
-**Trends** on the resident's form opens **Vital Signs Trends**: pick the
-measure, then **View Trends** to see its curve over time.
+**Trends** on the resident's form, or the **Vital Signs Trends** tile of the
+[care dashboard](tableau-de-bord.md), opens **Vital Signs Trends**: pick the
+resident and the measure, then **View Trends** to see its curve over time.
 
 ## Configure the observations
 
@@ -127,7 +132,8 @@ measure, then **View Trends** to see its curve over time.
   the order the meeting reads them, and mark which are **Critical**. Falls and
   incidents are always critical.
 - **Nursing Care → Configuration → General → Settings** — **Body location entry**
-  (drawing or list) and the **Falls** reading.
+  (drawing or list) and how a **Falls** reading is signalled: by activity only, or
+  also by email.
 
 ## Going further
 

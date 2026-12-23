@@ -56,8 +56,8 @@ A dose goes through these statuses:
 
 ## Recording from the desk
 
-Open the **Round** tab of the workstation, or **The Round** / **The Whole
-Round** for the full list (by default: today, still to give, grouped by
+Open the **Round** tab of the workstation, or **The Whole Round** for the full
+list (by default: today, still to give, grouped by
 moment). On each dose:
 
 - **Distributed** — in the resident's hands now, by you; the intake is ticked

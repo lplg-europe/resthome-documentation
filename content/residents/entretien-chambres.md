@@ -32,6 +32,9 @@ two different questions.
 
 Menu: **Nursing Home → Accommodation → Housekeeping**.
 
+The **Accommodation** menu is shown to administrative staff, managers,
+cleaning staff and maintenance staff.
+
 :::{admonition} Why two separate states
 :class: note
 

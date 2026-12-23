@@ -94,6 +94,11 @@ journals. Keeping one journal per payer makes reconciliation and per-payer
 tracking easier.
 :::
 
+On a sales journal (**Invoicing → Configuration → Accounting → Journals**),
+**Hide Send and Preview buttons** removes **Send** and **Preview** from its
+invoices: they cannot be shared by link and are left out of a grouped send. It
+is off unless you tick it.
+
 ## Optional features
 
 | Setting | What it does | Recommended value |
@@ -101,6 +106,8 @@ tracking easier.
 | **Split Billing (food debtors)** | Splits the resident's share of the monthly invoice among several debtors. Ticking it **installs** the feature. | Tick it **if** debtors share the resident's share. |
 | **Split Billing Journal** | Sales journal, with its own sequence, of the split-billing resident statements. Shown once split billing is installed. | A journal used for nothing else. |
 | **Split Billing Suspense Account** | The suspense account carrying every line of the split-billing resident statements. Shown once split billing is installed. | Ask your accountant. |
+| **Laundry tasks** | Plans the linen changes of the residents who pay a laundry supplement; the **Laundry team** receives the tasks. See [Supplements](../facturation/supplements.md). | On if the home bills a laundry supplement. |
+| **Supplements per physician** | Each supplement names its physicians, and a physician's catalog opens on their own services (**My Services** filter). | On only when physicians have their own tariff. |
 | **Other supplement** | Product charged when a [recharged vendor bill](../facturation/refacturation-fournisseur.md) line names no supplement of its own. Empty, such a line stops the recharge instead. | Empty until the home has decided — the safer default. |
 
 :::{admonition} What the split billing checkbox does
@@ -122,6 +129,7 @@ split is set per resident. See
   [Price indexation](../facturation/indexation-des-prix.md).
 - **The invoice type** of each resident (in advance or in arrears) — on the
   resident's contact. See [Invoice type](../facturation/type-de-facture.md).
+- **Dates of the supplements** — **Date the supplements added**, under **Settings → Sales → Quotations & Orders**. See [Supplements](../facturation/supplements.md).
 - **The accounting bridge** — under **Settings → Sync**. See
   [Accounting bridge](../facturation/pont-comptable.md).
 

@@ -58,9 +58,7 @@ Morning Snack, Lunch, Afternoon Snack and Dinner are provided. For each type:
    - **Notes** — a word for the kitchen.
 4. Click **Confirm**.
 
-![Menu form: the date, the meal type and the Dishes tab listing each dish with its category](../assets/screenshots/repas/05-menu-form.png)
-
-<!-- screenshot to update: menu header now shows Confirm, Mark as Served, Lay Missing Couverts, Cancel -->
+![Menu form: the buttons Mark as Served, Lay Missing Couverts and Cancel, the date and the meal type, and the Dishes tab with the category and the Alternative box of each dish](../assets/screenshots/repas/menus-regimes-fiche.webp)
 
 The **Menus** list opens on this week's menus (the **This Week** filter),
 grouped by day, with what is **On the Menu** (the dishes, alternatives left out)
@@ -86,9 +84,7 @@ portal and the care app show the menus of the home concerned.
 | **Served** | The meal is over (**Mark as Served**). |
 | **Cancelled** | The meal is not served. |
 
-![Menus list: one row per date and meal type, with the Draft, Confirmed or Served status](../assets/screenshots/repas/02-menus.png)
-
-<!-- screenshot to update: the Menus list now opens on this week grouped by day, with the On the Menu and Alerts columns and the Confirm button -->
+![Menus list grouped by day: the meal type, the dishes on the menu, the number of dietary alerts and the status of each meal](../assets/screenshots/repas/menus-regimes-liste.webp)
 
 - **Confirm** lays a place for every resident served at that meal, with the
   menu's dishes. Nobody in hospital or away that day gets one, and a resident who

@@ -59,6 +59,11 @@ list. A day to come shows what is planned for it.
   says some are waiting. Today only, for the care staff.
 - **Done** — the tasks closed that day.
 
+Today, in **To do** and **Mine**, a resident with a critical care still open comes
+first, under **Critical today**, with all their open cares, whatever moment is
+filtered. Once the critical care is answered, they go back to their moments.
+Within a moment, a resident with a high-priority or critical care comes first.
+
 ## Filters
 
 The **filter** button narrows the list:
@@ -133,8 +138,7 @@ At the top of this sheet, **Not done**, **Alternative care given** and
 recorded as not done, given another way, or moved. A task of the house offers
 **Not done** and **Postpone**, and asks for a word rather than a reason.
 
-![The window asking why the care was not done](../assets/screenshots/soins-mobile/phone-03-soins-pas-fait.png)
-<!-- screenshot to update: the "Not done — why?" sheet with its list of reasons and the Record as not done button -->
+![The “Not done — why?” sheet: not done, alternative care given or postpone, the list of reasons, and the Record as not done button](../assets/screenshots/soins-mobile/soins-pas-fait-motifs.webp)
 
 A care answered **Not done** leaves **Missed**: it has its answer. The head nurse
 reads the reason in the back office. It can still be marked done or postponed

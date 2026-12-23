@@ -17,7 +17,7 @@ Is a refused or missed dose billed?
 : No. Only the doses recorded as **Given** are billed, and each one only once.
 
 How do I pass the pharmacy's invoice on to the residents?
-: Make the vendor bill from the pharmacy invoice and post it, then click **Recharge to residents**: WideCare proposes one line per resident, with the amount the pharmacy states for them.
+: Make the vendor bill from the pharmacy invoice and post it, then click **Recharge to residents** and **Copy the bill lines**: WideCare proposes one line per resident, with the amount the pharmacy states for them.
 
 Why is there no VAT on the recharged medicines?
 : The medicines are bought in the resident's name, under their pharmacy mandate, and passed on as they are: the amount the pharmacy states already includes its VAT.
@@ -62,10 +62,11 @@ When the pharmacy sends its invoice by eHealthBox with one block per resident
 1. On the **Pharmacy Invoice**, check the residents, then click **Make the
    Vendor Bill**.
 2. Post the vendor bill.
-3. Click **Recharge to residents**. WideCare proposes **one line per resident**
-   the invoice names, with the amount the pharmacy states for them, on the
-   product **Medicines (pharmacy invoice)**, which carries no VAT. The house's
-   own block and a resident the house does not know are left out.
+3. Click **Recharge to residents**, then **Copy the bill lines**. WideCare
+   proposes **one line per resident** the invoice names, with the amount the
+   pharmacy states for them, on the product **Medicines (pharmacy invoice)**,
+   which carries no VAT. The house's own block and a resident the house does
+   not know are left out.
 4. Validate the recharge: each resident's part becomes a supplement on their
    invoice.
 

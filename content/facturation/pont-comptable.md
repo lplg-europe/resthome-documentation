@@ -87,8 +87,8 @@ in the accounting database; it never creates them. Before switching it on:
      instance) where nothing can be installed; WideCare drives it with a user
      and an API key.
 4. For a **Standard Odoo**, fill in the **Standard Odoo connection** block:
-   **Odoo URL**, **Database**, **Login** (the bridge user's e-mail) and
-   **API Key**. Click **Test the connection**.
+   **Odoo URL** (starting with https://), **Database**, **Login** (the bridge
+   user's e-mail) and **API Key**. Click **Test the connection**.
 5. **Save**.
 
 <!-- screenshot to add: Settings, Sync tab, Accounting bridge and Standard Odoo connection blocks -->

@@ -63,6 +63,7 @@ icon, top left). They are listed in the order of a resident's journey:
 | **Meals** | Menus, diets, textures and the meal round. See [Meals](repas/index.md). |
 | **Supplements** | The supplements billed to residents (hairdresser, telephone…). See [The Supplements app](facturation/application-supplements.md). |
 | **Planning** | The staff schedule. See [Staff planning](planning/index.md). |
+| **Sign** | Documents signed online or on the spot. See [Electronic signature](documents/signature.md). |
 | **Serviced Living** | Serviced residences: units, contracts, calls and requests. See [Serviced residences](residences-services/index.md). |
 | **WideCare** | The field app of the staff, on a phone or a tablet. See [WideCare app](soins-mobile/index.md). |
 | **WideCare AI** | Questions to the documentation without leaving WideCare. See [WideCare AI assistant](assistant/index.md). |

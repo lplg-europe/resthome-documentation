@@ -17,10 +17,10 @@ What is the hours balance?
 : The hours performed minus the hours due by the contract, leaves deducted, since the start of the balance period chosen in the settings (month, quarter or year). Positive: ahead of the contract; negative: behind it.
 
 How do I know whether there were enough staff at lunch every day last week?
-: Open Planning → Reporting → Critical period coverage, choose the dates and click Show. Each day, period and role is marked Under-planned, As needed or Over-planned.
+: Open Planning → Reporting → Critical period coverage, choose the dates and click Show. Each day, period and role is marked Not enough staff, Provisional, Covered or More than needed.
 
 How do I see who did not come to a planned shift?
-: With the Attendances app installed, each past shift shows its worked hours and an Attendance badge: Worked, Partly worked or No attendance. Planning → Reporting → Planned versus attended sums it up per staff member and day.
+: With the Attendances app installed, each past shift shows its attended hours and an Attendance badge: Worked, Partly worked, No attendance or On leave. Planning → Reporting → Planned versus attended sums it up per staff member and day.
 
 Who is told when a staff member has not clocked in?
 : With the Attendances app and the Late alerts setting on, the staff member's manager receives a message some minutes after the start of a shift nobody clocked in for, or after the end of a shift the person is still clocked in on. Planning → Reporting → Late alerts lists them.
@@ -41,8 +41,10 @@ Open **Planning → Reporting → Planned hours**. Per **staff member** and **da
 - **Difference** — planned minus contract.
 
 The report opens as a pivot table by week; switch to the graph or the list.
-Filter on **Confirmed shifts** or **This week**, and group by **Staff member**,
-**Role**, **Sector**, **Team**, **Week** or **Day**.
+Filter on **Confirmed shifts**, **Without leave** or **This week**, and group by
+**Staff member**, **Role**, **Sector**, **Team**, **Week** or **Day**. A shift
+kept during a leave counts its hours of leave, and its replacement those of
+whoever works them: **Without leave** shows the hours worked only.
 
 :::{note}
 The contract hours belong to a person, not to a role or a sector: grouped by
@@ -54,13 +56,13 @@ role or sector, they fall under "None".
 The **Payroll/Planning** tab of each staff record shows the person's figures.
 Choose **Hours over**: the current **Week**, **Month** or **Quarter**; the
 **Planned** and **Due** hours follow it, and, with the Attendances app, the
-**Performed** hours. Below come the **Contract hours per week** and the **Hours
-balance**, counted since the date shown beside it.
+**Performed** hours (those attended). Below come the **Contract hours per week**
+and the **Hours balance**, counted since the date shown beside it.
 
 - The **hours balance** is the hours performed minus the hours due by the
   contract, leaves deducted, since the start of the balance period (setting
-  **Hours balance**: month, quarter or year), or since the first shift if it
-  came later.
+  **Hours balance over**: month, quarter or year), or since the first shift if
+  it came later.
 - Without the Attendances app, the hours performed are those of the confirmed
   shifts already finished. With it, they are the hours of the attendances.
 - A **part-time** contract planned beyond its hours shows a warning on the
@@ -74,8 +76,8 @@ gets priority, a person ahead steps back.
 Open **Planning → Reporting → Critical period coverage**:
 
 1. Choose the dates (three months at most).
-2. Tick or untick **Count draft shifts** (unticked: only the confirmed shifts
-   count, as the staff see them).
+2. Tick or untick **Count draft shifts** (ticked by default; unticked: only the
+   confirmed shifts count, as the staff see them).
 3. Click **Show**.
 
 Each line gives a **day**, a **Critical period**, a **Role**, its **Department**
@@ -83,13 +85,15 @@ Each line gives a **day**, a **Critical period**, a **Role**, its **Department**
 hours, the **Gap**, the **Residents present** (for a rule per residents) and a
 **Status**:
 
-- **Under-planned** (red) — not enough staff;
-- **As needed** (green);
-- **Over-planned** (orange) — more than needed.
+- **Not enough staff** (red);
+- **Provisional** (blue) — covered only by counting drafts, which still have to
+  be confirmed;
+- **Covered** (green);
+- **More than needed** (orange).
 
-Filter on **Under-planned** or **Over-planned**, or switch to the pivot table.
-The same colours appear on the schedule chart, period by period. See [Build the
-schedule](construire-le-planning.md).
+Filter on **Not enough staff** or **More than needed**, or switch to the pivot
+table. The same colours appear on the schedule chart, period by period. See
+[Build the schedule](construire-le-planning.md).
 
 The **Needed** hours are those the grid of the critical period's time range
 asks for during the period. When no critical period of a time range applies to
@@ -103,12 +107,13 @@ periods](plages-horaires.md).
 When the **Attendances** app is installed, WideCare sets each shift against the
 attendances of its staff member (managers only):
 
-- on the shift, **Worked** gives the hours of attendance within the shift, and an
-  **Attendance** badge says **Upcoming**, **Worked**, **Partly worked** or **No
-  attendance**; the **Attendances** button opens the attendances concerned;
+- on the shift, **Attended hours** gives the hours of attendance within the
+  shift, and an **Attendance** badge says **Upcoming**, **Worked**, **Partly
+  worked**, **No attendance** or **On leave**; the **Attendances** button opens
+  the attendances concerned;
 - the shift list shows the same two columns;
-- the staff record adds **Performed** to its hours: the hours attended in the
-  week, month or quarter chosen in **Hours over**.
+- the staff record adds **Performed** to its hours: the hours of attendance in
+  the week, month or quarter chosen in **Hours over**.
 
 **Planning → Reporting → Planned versus attended** sets the **Planned** hours
 against the **Attended** hours per staff member and day, with the
@@ -125,7 +130,7 @@ Configuration → Settings**, block **Attendances**) warns of a planned staff
 member who is late, or who forgot to clock out:
 
 - **Not clocked in** — nobody clocked in some minutes after the start of a
-  confirmed shift (15 by default);
+  confirmed shift (15 by default), unless the person is on leave then;
 - **Still clocked in** — the person is still clocked in some minutes after the
   end of their shift (15 by default).
 

@@ -111,7 +111,7 @@ an **unannounced absence**:
 Each line carries its **Reason** — **Did not come, not announced** or
 **Announced too late** — and **Billable**, ticked by default.
 
-<!-- screenshot to add: the Unannounced absences list, with the Reason and Billable columns -->
+![Unannounced absences list, with the Reason column and the Billable switch of each line](../../assets/screenshots/centre-de-jour/absences-non-annoncees-motif-facturable.webp)
 
 An unannounced absence is refused:
 

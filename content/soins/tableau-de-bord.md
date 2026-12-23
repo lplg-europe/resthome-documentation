@@ -58,12 +58,16 @@ Each figure opens the matching list.
 
 ## The tiles
 
+**Medicines** and **Care Plans** have cards of their own, always shown under
+the figures at the top. The **Care Plans** card sums up the reviews overdue or
+coming, the drafts and the plans being revised.
+
 The tiles are grouped in three blocks:
 
 | Block | Tiles |
 |---|---|
-| **Today** | Medicines, Today's Care, My Assigned Care, To Assign, Observations, Vital Signs |
-| **Follow-up** | Care Plans, Objectives, Record Reviews, Multidisciplinary Meetings, Evaluations to Validate |
+| **Today** | Today's Care, My Assigned Care, To Assign, Observations, Observations to read, Vital Signs |
+| **Follow-up** | Vital Signs Trends, Objectives, Record Reviews, Multidisciplinary Meetings, Evaluations to Validate |
 | **Record** | Residents, Medical Record, Allergies, Anamneses, and the registers: Falls, Wounds, Restraints, Continence, Infections, Procedures, Isolations |
 
 Click the star of a tile to pin it under **Favourites**.
@@ -78,6 +82,10 @@ Click **New** at the top of the dashboard and choose:
 - **Hospital departure or return** — see
   [Hospital departure and return](hospitalisation.md);
 - **Anamnesis**.
+
+Next to the title, nurses and physicians also have **New Physician's Note**
+(see [Prescriptions](prescriptions.md)) and, while they have drafts, **Notes to
+Confirm**. **Round Sheet**, beside them, prints the care of the day.
 
 ## Going further
 

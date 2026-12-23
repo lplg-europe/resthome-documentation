@@ -18,7 +18,7 @@ Where does the attendance go?
 : Each resident who came has their care done; the others are marked not done, absent. The group activity reads in the resident's care history like any other care.
 
 Can I record an activity that was not planned?
-: Yes. Create a session by hand, with the activity and the moment, then add the residents who came.
+: Yes. Create a session by hand, with the activity and the moment, add the residents, then take the attendance.
 :::
 
 A **group activity** is a care given to several residents at once. WideCare
@@ -51,21 +51,24 @@ On the session:
    or **All Present** for everybody.
 3. Write how it went in the **Note** tab, if needed.
 
-**Add Participants** adds residents who came without being planned: each gets a
-care of their own, done. The session moves from **Planned** to **Attendance
-Taken**. **Cancel Session** cancels it.
+**Add Participants** adds residents to the session. Before the attendance is
+taken, they join the list and are ticked with the others; once it is taken,
+they count as present. Attendance can be taken from the day of the session,
+not before. The session moves from **Planned** to **Attendance Taken** once
+everyone has an answer. **Cancel Session** cancels it.
 
 <!-- screenshot to add: a group activity session with its participants, Mark Present and Mark Absent -->
 
 ## On the phone
 
-The **Group activities** screen of the WideCare app lists today's sessions.
-Open one: **Who came?** lists the participants; tick **Came** or **Did not come**,
-add a resident who came by their name or room, then **Save the attendance**.
+The **Group activities** screen of the WideCare app lists today's sessions. Open
+one: **Who came?** lists the participants; tick **Came** or **Did not come**, or
+**Everyone came** at once, add a resident who came by their name or room, then
+**Save the attendance**.
 
-**New group activity** records a session that was not planned: the activity,
-the start time (now when empty) and the place. A group activity is made while
-online.
+**New group activity** records a session that was not planned: the activity, the
+start time (now when empty) and the place, then **Create and take the
+attendance**. A group activity is made while online.
 
 ## Going further
 

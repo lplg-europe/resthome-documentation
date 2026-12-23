@@ -148,4 +148,5 @@ def write_menus(dirs, manifests):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # console Windows en cp1252
     main(*(sys.argv[1:] or ["../widecare-odoo/widecare/addons", "../widecare-odoo/widecare-enterprise"]))

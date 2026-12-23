@@ -50,8 +50,8 @@ In the header:
   opens a new plan. Once a plan exists, the button reads **Care Plan** and opens
   it. It is not offered for a resident who has left for good or has died. See
   [Care plans](plans-de-soins.md).
-- **Vital Signs** — records a set of measurements; **Trends** draws their
-  curves. See [Observations and vital signs](observations.md).
+- **Vital Signs** — records a set of measurements; the **Trends** button
+  draws their curves. See [Observations and vital signs](observations.md).
 - **Hospital departure** (or **Return from hospital** while the resident is in
   hospital) — see [Hospital departure and return](hospitalisation.md).
 
@@ -91,8 +91,7 @@ the Katz assessment, and a **Katz** button opens the assessments. See
 [Care in Belgium](../belgique/soins.md).
 :::
 
-![Care tab of the resident record: measurements and BMI, dependency, clinical status, senses and risks](../assets/screenshots/soins/dossier-medical-onglet.png)
-<!-- screenshot to update: the tab is now named "Care"; Medical Devices shows "Gastric Tube"; the Stools and Urine groups follow the senses -->
+![Care tab of the resident's record: the measurements and the dependency, the stools and the urine with their Record buttons, the medical devices](../assets/screenshots/soins/dossier-medical-onglet-soins.webp)
 
 ### Clinical status, senses and risks
 
@@ -210,8 +209,7 @@ What the resident wants for a hospitalisation and for the end of life:
 These wishes are usually gathered with the [anamnesis](anamnese.md), which
 writes into the same fields.
 
-![The resident's wishes: advance directives and DNR order](../assets/screenshots/soins/directives-anticipees.png)
-<!-- screenshot to update: the advance directives now sit at the top of the "Wishes" tab -->
+![Wishes tab of the resident's record: the advance directives and the DNR order first, then the special attentions and the end-of-life wishes](../assets/screenshots/soins/dossier-medical-onglet-volontes.webp)
 
 :::{admonition} The DNR is flagged everywhere
 :class: warning

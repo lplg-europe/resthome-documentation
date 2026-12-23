@@ -23,7 +23,7 @@ Why does a care show "No staff planned"?
 : Nobody of the role this care needs is on a confirmed shift at its hour. Plan someone, or assign the care by hand.
 
 Does it replace an assignment done by hand?
-: No. Only care tasks still unassigned are shared.
+: No. Only care tasks still unassigned are shared, and those it gave itself whose carer no longer works then.
 :::
 
 When the house plans its staff in the **Planning** app, WideCare can share the
@@ -38,6 +38,17 @@ role, on duty at its hour, in the resident's sector.
 
 Each night, the care tasks of the coming day are then assigned. Switched off,
 none of what follows shows on screen.
+
+Who counts as at work:
+
+- a care at a set hour goes to someone on duty at that hour, or else to someone
+  who starts before its moment of the day ends;
+- a care with only a moment of the day goes to someone there for at least half
+  of the time it can still be done in that moment;
+- someone on leave or sick is not at work, even if their shift is still on the
+  planning;
+- a care shared out automatically is shared again the next night when its carer
+  no longer works then. A care assigned by hand stays.
 
 ## Who may do which care
 
@@ -72,6 +83,8 @@ a yellow banner on the care task say why:
 - nobody on the planning at this hour;
 - nobody of its role on the planning at this hour (in the sector);
 - the person assigned is not on the planning at this hour;
+- the people planned are on leave that day;
+- the people planned are there for less than half of the period;
 - people are on the planning but without access to the care tasks, or to the
   resident's sector.
 

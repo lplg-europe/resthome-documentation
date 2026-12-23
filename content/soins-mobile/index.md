@@ -23,7 +23,7 @@ Where are the meals, the rooms or the condition reports?
 : In **Apps**, the grid button at the top of every list: one tile per space your account may open, at any hour.
 
 Who can use the app?
-: Every member of the house's staff. Each account sees only the screens its rights open: a carer sees the cares and the round, a cook the meals, a housekeeper the rooms and the house's tasks.
+: Every member of the house's staff. Each account sees only the screens its rights open: a carer sees the cares and the round, a cook the meals, a housekeeper the rooms and the house's tasks. An external physician does not use it.
 
 Why do I not see the back office in the menu?
 : The **Back office** entry only appears for the roles that work at a desk: head nurse, nurse, physician, direction, administration, and the kitchen, housekeeping, maintenance and activities staff. Care assistants do not see it.
@@ -128,7 +128,7 @@ request**, which open their own screen. Otherwise, an observation, the vital
 signs and stools and urine first ask who it is about: search by **Name or
 room** and tap the resident.
 
-<!-- screenshot to add: the bottom bar with the + in the middle, and the "What do you want to record?" sheet -->
+![The sheet of the + button on the phone, What do you want to record?, with one tile per choice: observation, vital signs, stools and urine, hydration, care act, meals, supplements…](../assets/screenshots/soins-mobile/index-bouton-plus.webp)
 
 ## Sector, team, apps and bell
 
@@ -151,10 +151,11 @@ hour, even when the shift screen has no card for it: **Tasks**, **Round**,
 [Rooms](chambres.md), [États des lieux](etats-des-lieux.md),
 **Technical** for the technical team, **Supplements**, **Attendance** in a day
 care centre, [Serviced living residence](../residences-services/app-terrain.md),
-**Residents** and **My settings**. A number on a tile says how many things are
-waiting there.
+**Residents**, [WideCare AI](../assistant/app-terrain.md),
+[Group activities](../soins/activites-de-groupe.md) and **My settings**. A
+number on a tile says how many things are waiting there.
 
-<!-- screenshot to add: the Apps screen on the phone, with its grid of tiles -->
+![The Apps screen on the phone: one tile per space, and a number on the tiles where something is waiting](../assets/screenshots/soins-mobile/index-apps.webp)
 
 ### The bell
 
@@ -173,8 +174,7 @@ whoever may act on it:
 A line leaves the bell once it is settled: the dose given, the care done, the
 observation read by you.
 
-![The bell open on the phone, at the observations to read: the resident, the text of the observation and its read button](../assets/screenshots/soins-mobile/phone-12-cloche.png)
-<!-- screenshot to update: the bell with the new look, the "Observations to read" group and its "I have read it" button -->
+![The bell open on the phone: the missed doses and the missed cares, one line each, then an observation to read, with the resident, its text and its button](../assets/screenshots/soins-mobile/index-cloche.webp)
 
 ## Gestures on a row
 

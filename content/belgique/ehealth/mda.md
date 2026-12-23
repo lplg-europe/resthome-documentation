@@ -82,6 +82,9 @@ most **5 years** of history, and a standard MDA doesn't go beyond the current mo
 
 ## Individual check
 
+**Verify Insurability** is shown to the head nurse, the administrative staff
+and the management.
+
 1. On the resident's record, click **Verify Insurability** (shown once the
    NISS or the **Insurance Member Code** is filled in). The check runs at
    once, for the current month, insurability only: there is nothing to fill in.
@@ -135,6 +138,9 @@ and the hospital, so the allowance is not billed over the hospitalised days.
 
 For a whole period, run the **batch** check: select the residents (you can
 **paste a column** of names/NISS), the period, and send the whole batch at once.
+
+When the selected residents belong to different approvals, WideCare makes one
+batch per approval.
 
 - **Immediate send (Sync)**: for small volumes.
 - **Grouped send (Async)**: for **large monthly batches** — the request goes out,

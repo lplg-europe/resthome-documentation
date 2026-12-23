@@ -26,7 +26,7 @@ Before day-to-day use, a few basic settings give WideCare its structure. They ar
 
 The **Settings** menu brings together all the parameters, organized by tab. For a nursing home, follow these guides — each one details **every field** and its **recommended value**:
 
-- [General settings (residents, rooms)](reglages-generaux.md)
+- [General settings (rooms, stays)](reglages-generaux.md)
 - [Billing settings](reglages-facturation.md)
 - [Meals and nutrition settings](reglages-repas.md)
 - [Document settings](reglages-documents.md)

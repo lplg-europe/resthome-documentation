@@ -20,7 +20,7 @@ Can a relative answer the team?
 : Yes. The liaison notebook works both ways: a relative who can read it can reply, and the team reads the reply.
 
 Where do I see who reads a resident's file from home?
-: On the resident's record, **Identity** tab: each line of **Contact Persons** shows its **Portal Access** status. The **Family Portal** button at the top counts the active accesses.
+: On the resident's record, **Identity** tab: each line of **Contact Persons** shows its **Portal Access** status. The **Family Portal** button at the top, shown to administrative staff, managers and directors, counts the active accesses.
 :::
 
 :::{toctree}

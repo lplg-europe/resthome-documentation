@@ -94,7 +94,7 @@ and billing kept separate.
 Open **Residents**, click **New**, fill in at least the name, the date of birth,
 the gender and the **national identification number** if known, select the
 resident's health insurer, then **Save**. Without the national identification
-number, the electronic exchanges with the health insurer, where the country has
+number, most electronic exchanges with the health insurer, where the country has
 them, cannot be sent — but you can create the resident and complete the number
 later.
 → [Managing a resident](residents/gerer-un-resident.md)
@@ -126,8 +126,9 @@ dashboard.
 ### How do I change a resident's room or sector?
 
 On the **stay**, use the **Change Room** action, give the new room and the
-date/time, then confirm. WideCare splits the billing on the right date, at the matching
-rate; this is not a new admission and the care allowance stays continuous.
+change date, then confirm. WideCare splits the billing on the right date, at the
+matching rate; this is not a new admission and the care allowance stays
+continuous. To change sector, use **Internal Transfer** instead.
 → [Room change and transfer](residents/changement-chambre.md)
 
 ### Does WideCare exchange data electronically with the health insurer?

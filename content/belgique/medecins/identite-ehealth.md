@@ -38,16 +38,14 @@ your name**, as a doctor. WideCare needs your **eHealth certificate**, and your
 
 ## Import your certificate
 
-1. Open **eHealth → Configuration → Identity and Certificates → My eHealth identity**. Without a
-   certificate yet, a new one opens, with the quality **Doctor (natural
-   person)** and your name as **Practitioner**.
+1. Open **eHealth → Configuration → Identity and Certificates → My eHealth identity**. Without a certificate yet, the **My eHealth Certificate** window opens. **Add My Certificate (.p12)** in **My Preferences** opens the same window.
 2. Fill in:
+   - **Certificate File (.p12)** and its **Password**;
+   - **Quality**: **Doctor (natural person)** is proposed for a doctor;
    - **INAMI Number**: your 11-digit number;
-   - **SSIN**: your national number, as on your eID card;
-   - **Environment**: **Acceptance** to test, **Production** for real calls;
-   - **Certificate File (.p12)** and its **Password**.
-3. Save, then click **Activate**.
-4. Click **Test connection** to check that the eHealth platform accepts it.
+   - **National Number**: you can leave it empty, it is then read from the certificate.
+3. Click **Save My Certificate**: the certificate is active at once. WideCare refuses the certificate of an organisation or of another person, and an expired one.
+4. Open **My eHealth identity** again and click **Test connection** to check that the eHealth platform accepts it.
 
 The certificate becomes **your** practitioner certificate at once: your
 preferences show it under **My practitioner certificate**, and the eHealth
@@ -83,7 +81,8 @@ software are installed and that the card is inserted, then try again.
 Your own preferences (**My Preferences** in your user menu) show, in the
 **eHealth** group:
 
-- **My practitioner certificate** and its **eHealth quality**;
+- **My practitioner certificate** and its **eHealth quality**, with **Add My
+  Certificate (.p12)** or, once you have one, **Replace My Certificate**;
 - **eHealth sign-in valid until** and **Sign in with my eID card**.
 
 ## The test mode of the practice

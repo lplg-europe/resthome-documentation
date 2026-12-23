@@ -143,6 +143,16 @@ rooms: not the catalog of the house, not what a colleague recorded, not the
 invoices. A service already covered by an active convention of the resident is
 refused, as at the desk.
 
+To record a service in the app, open **Supplements**:
+
+1. Under **Who was it for?**, tap the resident, or search by **Name or room**.
+2. Tap **+** beside each service given; **−** takes one back.
+3. Tap **Record**: the button carries the total.
+
+**Recorded today** lists the day's lines above the residents, with the month
+each is billed in and the **Total of the day**. The arrow at the end of a line,
+**Remove this line**, takes back a service recorded by mistake.
+
 In the **One-time supplements** list, the **Recorded in the field app** filter
 finds these lines, and **Recorded by** groups them by provider.
 

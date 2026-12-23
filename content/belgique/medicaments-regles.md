@@ -124,8 +124,8 @@ link](medicaments-lien-pharmacie.md)). Once it is given:
   product is taken out of them, and named on the link;
 - a chronic treatment whose product is in it shows **Available in PMI** at
   that pharmacy, and **Add a Treatment** offers **Move to PMI** at its **How
-  Long** step. The nurse decides: WideCare never ticks **In the Pharmacy's
-  Sachets** itself.
+  Long** step. The nurse decides: WideCare ticks **In the Pharmacy's
+  Sachets** by itself only on the day set in **Into PMI On**.
 
 ## Going further
 

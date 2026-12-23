@@ -115,7 +115,7 @@ residence:
 
 - **Admissions** — the request asks for the stay type first. **RS** shows the
   free units of the residence (for example *6/8 free*), and choosing it fills in
-  the **Residence**; the quick-create card asks the same.
+  the **Residence**.
 - **Billing** — the residents of the RS join the month's period beside the MR,
   MRS and CSJ residents. Their row and their lines show the unit and the
   contract, without Katz category, INAMI share or pseudo-code. See

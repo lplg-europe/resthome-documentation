@@ -420,7 +420,8 @@ In the **eHealth** application:
 - **Configuration → eFact Tools** (eHealth managers): **eFact Decoder** (reads
   an eFact file zone by zone), **eFact Queue** (the messages waiting in the
   insurers' mailbox) and **Recover eFact queue** (reads that mailbox again
-  without removing anything from it).
+  without removing anything from it). **eFact Reject Codes**, in the same menu,
+  lists the reject codes and can be searched by code or wording.
 
 ## Prerequisites
 

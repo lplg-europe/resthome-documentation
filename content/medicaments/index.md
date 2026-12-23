@@ -97,12 +97,12 @@ round in **Round**, the pillboxes in **Pillboxes**, a prescription in
 ## The smart buttons
 
 Each counter opens the list it counts, for the chosen sector. A button with
-nothing to count stays hidden when it is optional.
+nothing to count is not shown.
 
 | Button | What it opens |
 | --- | --- |
 | **To Read** | The prescriptions still in draft. |
-| **To Order** | The boxes running low, expired or opened too long, not yet on an order. |
+| **To Order** | The boxes running low, not yet on an order. |
 | **Baskets** | The pharmacy orders not sent yet. |
 | **Doses to Give** | The round. |
 | **Treatment History** | The treatments that ended, were stopped, revised or cancelled, the latest ended first. |
@@ -131,6 +131,10 @@ prescriptions, reconcile, order and prepare pillboxes; a care assistant sees
 the doses and the treatments of their sectors, without the prescriptions to
 read or the pillbox buttons. **Incidents** is for the medication manager and
 the head nurse.
+
+The **Medicines** entry is for the house's staff. An external physician does
+not have it: they work on their own patients from the resident's record, the
+care plan and **New Physician's Note**.
 :::
 
 :::{admonition} In Belgium

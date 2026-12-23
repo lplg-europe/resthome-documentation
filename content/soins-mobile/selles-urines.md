@@ -26,8 +26,6 @@ Does saving tick the care?
 The **Stools / urine** button of the resident's sheet opens the screen. A
 stools or urine care of the [Tasks](soins.md) list opens it too, for that kind.
 
-<!-- screenshot to add: the Stools and urine screen with the kind, Passed?, the Bristol type and the volume -->
-
 ## Recording an observation
 
 1. Choose **Stools** or **Urine**. The line below says where the follow-up
@@ -38,6 +36,8 @@ stools or urine care of the [Tasks](soins.md) list opens it too, for that kind.
 4. For urine, enter the **Volume (mL), if measured**.
 5. Add a remark under **Anything to add**: pad change, catheter bag, aspect…
 6. Tap **Save** (or **Save and tick the care**).
+
+![The Stools and urine screen on the phone: Stools or Urine with the time of the last one, Passed?, then the Bristol type from 1 to 7](../assets/screenshots/soins-mobile/selles-urines-formulaire.webp)
 
 ## The follow-up
 

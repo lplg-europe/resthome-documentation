@@ -61,6 +61,9 @@ you see appear are the automatic reflection of what you have just done.
 
 ## What you need before sending
 
+The agreement requests are sent by the head nurse, the administrative staff or
+the management.
+
 :::{admonition} To check
 :class: warning
 

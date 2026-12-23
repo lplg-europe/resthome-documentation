@@ -142,28 +142,35 @@ msgstr "4 lettres ou chiffres."
 #: ../../content/belgique/export-sdworx.md:36
 msgid ""
 "The usual Belgian work entry types come with their SD Worx code (attendance "
-"`7010`, paid time off `T010`, sick time off `T900`…), and so do the premium "
-"hours (Saturday `7011`, night `7012`, Sunday `7014`, public holiday `7015`)."
-" Check them with your social secretariat: **Employees → Work Entries → Work "
-"Entry Types** shows the **SD Worx Code** column. A type the house creates "
-"gets its code by hand."
+"`7010`, paid time off `T010`, sick time off `T900`…), and so do most premium"
+" hours (Saturday `7011`, night `7012`, Sunday `7014`, public holiday `7015`,"
+" Sunday or public holiday at night `7016`, evening `7030`). The morning "
+"premium hours come without a code: type it on their work entry type, or an "
+"export that holds morning hours is refused. Check the codes with your social"
+" secretariat: **Employees → Work Entries → Work Entry Types**, a menu that "
+"comes with the work entries from attendances, shows the **SD Worx Code** "
+"column. A type the house creates gets its code by hand."
 msgstr ""
 "Les types de prestation belges courants viennent avec leur code SD Worx "
-"(présence `7010`, congé payé `T010`, maladie `T900`…), tout comme les heures"
-" à supplément (samedi `7011`, nuit `7012`, dimanche `7014`, jour férié "
-"`7015`). Vérifiez-les avec votre secrétariat social : **Employés → "
-"Prestations → Types de prestation** montre la colonne **Code SD Worx**. Un "
-"type créé par la maison reçoit son code à la main."
+"(présence `7010`, congé payé `T010`, maladie `T900`…), tout comme la plupart"
+" des heures à supplément (samedi `7011`, nuit `7012`, dimanche `7014`, jour "
+"férié `7015`, dimanche ou jour férié la nuit `7016`, soir `7030`). Les "
+"heures à supplément du matin arrivent sans code : saisissez-le sur leur type"
+" de prestation, sinon un export qui contient des heures du matin est refusé."
+" Vérifiez les codes avec votre secrétariat social : **Employés → Prestations"
+" → Types de prestation**, un menu qui vient avec les prestations calculées "
+"sur les présences, montre la colonne **Code SD Worx**. Un type créé par la "
+"maison reçoit son code à la main."
 
-#: ../../content/belgique/export-sdworx.md:43
+#: ../../content/belgique/export-sdworx.md:46
 msgid "2. Export the month"
 msgstr "2\\. Exporter le mois"
 
-#: ../../content/belgique/export-sdworx.md:45
+#: ../../content/belgique/export-sdworx.md:48
 msgid "Open **Employees → Work Entries** (the list of work entries)."
 msgstr "Ouvrez **Employés → Prestations** (la liste des prestations)."
 
-#: ../../content/belgique/export-sdworx.md:46
+#: ../../content/belgique/export-sdworx.md:49
 msgid ""
 "Filter on the month and select the work entries — those of the employees to "
 "send. An archived employee is hidden by the **Active** filter: remove it to "
@@ -173,11 +180,11 @@ msgstr ""
 "envoyer. Un employé archivé est caché par le filtre **Actif** : retirez-le "
 "pour l'inclure."
 
-#: ../../content/belgique/export-sdworx.md:49
+#: ../../content/belgique/export-sdworx.md:52
 msgid "Click **Actions → Export to SD Worx**."
 msgstr "Cliquez sur **Actions → Exporter vers SD Worx**."
 
-#: ../../content/belgique/export-sdworx.md:51
+#: ../../content/belgique/export-sdworx.md:54
 msgid ""
 "The browser downloads `SD.<last day of the month><time>.txt`. The file "
 "takes, for each employee selected, **all their work entries of the month**, "
@@ -187,11 +194,11 @@ msgstr ""
 "prend, pour chaque employé sélectionné, **toutes ses prestations du mois**, "
 "cochées ou non."
 
-#: ../../content/belgique/export-sdworx.md:57
+#: ../../content/belgique/export-sdworx.md:60
 msgid "The file"
 msgstr "Le fichier"
 
-#: ../../content/belgique/export-sdworx.md:59
+#: ../../content/belgique/export-sdworx.md:62
 msgid ""
 "For each employee, each calendar day of the month covered by their contract:"
 " one line per SD Worx code with its hours, or a line of zeros on a day "
@@ -201,15 +208,15 @@ msgstr ""
 ": une ligne par code SD Worx avec ses heures, ou une ligne de zéros un jour "
 "sans aucune prestation."
 
-#: ../../content/belgique/export-sdworx.md:62
+#: ../../content/belgique/export-sdworx.md:65
 msgid "Hours in hundredths, truncated: `0750` is 7.50 h."
 msgstr "Heures en centièmes, tronquées : `0750` vaut 7,50 h."
 
-#: ../../content/belgique/export-sdworx.md:63
+#: ../../content/belgique/export-sdworx.md:66
 msgid "Work entries cancelled or archived are left out."
 msgstr "Les prestations annulées ou archivées sont laissées de côté."
 
-#: ../../content/belgique/export-sdworx.md:64
+#: ../../content/belgique/export-sdworx.md:67
 msgid ""
 "One file per company identifier; a branch without identifier takes that of "
 "its parent company."
@@ -217,46 +224,46 @@ msgstr ""
 "Un fichier par identifiant de société ; une succursale sans identifiant "
 "prend celui de sa société mère."
 
-#: ../../content/belgique/export-sdworx.md:67
+#: ../../content/belgique/export-sdworx.md:70
 msgid "When the export is refused"
 msgstr "Quand l'export est refusé"
 
-#: ../../content/belgique/export-sdworx.md:69
+#: ../../content/belgique/export-sdworx.md:72
 msgid "One message lists everything to fix:"
 msgstr "Un message liste tout ce qu'il faut corriger :"
 
-#: ../../content/belgique/export-sdworx.md:71
+#: ../../content/belgique/export-sdworx.md:74
 msgid "a selection over several months;"
 msgstr "une sélection sur plusieurs mois ;"
 
-#: ../../content/belgique/export-sdworx.md:72
+#: ../../content/belgique/export-sdworx.md:75
 msgid "a work entry in conflict or without type;"
 msgstr "une prestation en conflit ou sans type ;"
 
-#: ../../content/belgique/export-sdworx.md:73
+#: ../../content/belgique/export-sdworx.md:76
 msgid "several company identifiers in the selection;"
 msgstr "plusieurs identifiants de société dans la sélection ;"
 
-#: ../../content/belgique/export-sdworx.md:74
+#: ../../content/belgique/export-sdworx.md:77
 msgid ""
 "a company, an employee or a work entry type without identifier or code;"
 msgstr ""
 "une société, un employé ou un type de prestation sans identifiant ou sans "
 "code ;"
 
-#: ../../content/belgique/export-sdworx.md:75
+#: ../../content/belgique/export-sdworx.md:78
 msgid "the same SD Worx identifier on two employees of the same company."
 msgstr "le même identifiant SD Worx sur deux employés de la même société."
 
-#: ../../content/belgique/export-sdworx.md:77
+#: ../../content/belgique/export-sdworx.md:80
 msgid "Going further"
 msgstr "Pour aller plus loin"
 
-#: ../../content/belgique/export-sdworx.md:79
+#: ../../content/belgique/export-sdworx.md:82
 msgid "[Premium hours](../planning/heures-a-supplement.md)"
 msgstr "[Heures à supplément](../planning/heures-a-supplement.md)"
 
-#: ../../content/belgique/export-sdworx.md:80
+#: ../../content/belgique/export-sdworx.md:83
 msgid ""
 "[Work entries from attendances or shifts](../planning/prestations-"
 "presences.md)"

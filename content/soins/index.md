@@ -28,6 +28,7 @@ registres
 activites-de-groupe
 hospitalisation
 prescriptions
+medecins-coordinateur-externe
 configuration-soins
 /belgique/soins
 /belgique/katz
@@ -38,7 +39,7 @@ Which apps cover care in WideCare?
 : Two apps. **Nursing Care** holds the clinical work: the dashboard, the resident's record, observations, assessments, care plans, meetings, registers, medicines and reports. **Care Tasks** is the worklist of the shift: today's care, the care assigned to you and the care still to assign.
 
 Who can open the care apps?
-: Care staff only. A user without a care role does not see the Nursing Care and Care Tasks tiles, and the Care tab of a resident is hidden from them.
+: Care staff only. A user without a care role does not see the Nursing Care and Care Tasks tiles, and the Care tab of a resident is hidden from them. An external physician opens Nursing Care for their own patients, not Care Tasks: see [Coordinating and external physicians](medecins-coordinateur-externe.md).
 
 Where do I start my shift?
 : On the **Dashboard** of the Nursing Care app. It shows what needs a hand now, today's agenda and the residents to keep an eye on, for the whole house or for one sector.
@@ -55,8 +56,7 @@ The care side of WideCare is split into two apps that share the same data:
 Both apps are reserved for care staff. On the go, the same work is done from
 the [WideCare app](../soins-mobile/index.md).
 
-![Care dashboard: overview counters, clinical registers and quick buttons to schedule care, add a note or record vital signs](../assets/screenshots/soins/01-tableau-de-bord.png)
-<!-- screenshot to update: the dashboard is now the care board (Today / Follow-up / Record tiles, "New" button, sector picker, "To do now", "Keep an eye on", "Today's agenda"); the old counters and the removed registers (Braden, pain, MNA, mobility, cognition) must go -->
+![The care board: the sectors and the residents to keep an eye on at the left, the New button, today's care moment by moment, and the Medicines and Care Plans cards with what is waiting](../assets/screenshots/soins/index-tableau-de-bord-soins.webp)
 
 ## The Nursing Care menus
 

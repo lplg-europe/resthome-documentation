@@ -143,28 +143,35 @@ msgstr "4 letters of cijfers."
 #: ../../content/belgique/export-sdworx.md:36
 msgid ""
 "The usual Belgian work entry types come with their SD Worx code (attendance "
-"`7010`, paid time off `T010`, sick time off `T900`…), and so do the premium "
-"hours (Saturday `7011`, night `7012`, Sunday `7014`, public holiday `7015`)."
-" Check them with your social secretariat: **Employees → Work Entries → Work "
-"Entry Types** shows the **SD Worx Code** column. A type the house creates "
-"gets its code by hand."
+"`7010`, paid time off `T010`, sick time off `T900`…), and so do most premium"
+" hours (Saturday `7011`, night `7012`, Sunday `7014`, public holiday `7015`,"
+" Sunday or public holiday at night `7016`, evening `7030`). The morning "
+"premium hours come without a code: type it on their work entry type, or an "
+"export that holds morning hours is refused. Check the codes with your social"
+" secretariat: **Employees → Work Entries → Work Entry Types**, a menu that "
+"comes with the work entries from attendances, shows the **SD Worx Code** "
+"column. A type the house creates gets its code by hand."
 msgstr ""
 "De gebruikelijke Belgische werkboekingstypes komen met hun SD Worx-code "
 "(aanwezigheid `7010`, betaald verlof `T010`, ziekte `T900`…), net als de "
-"toeslaguren (zaterdag `7011`, nacht `7012`, zondag `7014`, feestdag `7015`)."
-" Controleer ze met uw sociaal secretariaat: **Werknemers → Werkboekingen → "
-"Werkboekingstypes** toont de kolom **SD Worx-code**. Een type dat het huis "
-"aanmaakt, krijgt zijn code met de hand."
+"meeste toeslaguren (zaterdag `7011`, nacht `7012`, zondag `7014`, feestdag "
+"`7015`, zondag of feestdag 's nachts `7016`, avond `7030`). De toeslaguren "
+"van de ochtend komen zonder code: vul die in op hun werkboekingstype, anders"
+" wordt een export met ochtenduren geweigerd. Controleer de codes met uw "
+"sociaal secretariaat: **Werknemers → Werkboekingen → Werkboekingstypes**, "
+"een menu dat met de werkboekingen op basis van aanwezigheden komt, toont de "
+"kolom **SD Worx-code**. Een type dat het huis aanmaakt, krijgt zijn code met"
+" de hand."
 
-#: ../../content/belgique/export-sdworx.md:43
+#: ../../content/belgique/export-sdworx.md:46
 msgid "2. Export the month"
 msgstr "2\\. De maand exporteren"
 
-#: ../../content/belgique/export-sdworx.md:45
+#: ../../content/belgique/export-sdworx.md:48
 msgid "Open **Employees → Work Entries** (the list of work entries)."
 msgstr "Open **Werknemers → Werkboekingen** (de lijst van werkboekingen)."
 
-#: ../../content/belgique/export-sdworx.md:46
+#: ../../content/belgique/export-sdworx.md:49
 msgid ""
 "Filter on the month and select the work entries — those of the employees to "
 "send. An archived employee is hidden by the **Active** filter: remove it to "
@@ -174,11 +181,11 @@ msgstr ""
 " u wilt verzenden. Een gearchiveerde werknemer wordt verborgen door de "
 "filter **Actief**: verwijder die om hem op te nemen."
 
-#: ../../content/belgique/export-sdworx.md:49
+#: ../../content/belgique/export-sdworx.md:52
 msgid "Click **Actions → Export to SD Worx**."
 msgstr "Klik op **Acties → Exporteren naar SD Worx**."
 
-#: ../../content/belgique/export-sdworx.md:51
+#: ../../content/belgique/export-sdworx.md:54
 msgid ""
 "The browser downloads `SD.<last day of the month><time>.txt`. The file "
 "takes, for each employee selected, **all their work entries of the month**, "
@@ -188,11 +195,11 @@ msgstr ""
 "neemt, voor elke geselecteerde werknemer, **al zijn werkboekingen van de "
 "maand**, aangevinkt of niet."
 
-#: ../../content/belgique/export-sdworx.md:57
+#: ../../content/belgique/export-sdworx.md:60
 msgid "The file"
 msgstr "Het bestand"
 
-#: ../../content/belgique/export-sdworx.md:59
+#: ../../content/belgique/export-sdworx.md:62
 msgid ""
 "For each employee, each calendar day of the month covered by their contract:"
 " one line per SD Worx code with its hours, or a line of zeros on a day "
@@ -202,15 +209,15 @@ msgstr ""
 "gedekt wordt: één regel per SD Worx-code met de uren, of een regel met "
 "nullen op een dag zonder enige werkboeking."
 
-#: ../../content/belgique/export-sdworx.md:62
+#: ../../content/belgique/export-sdworx.md:65
 msgid "Hours in hundredths, truncated: `0750` is 7.50 h."
 msgstr "Uren in honderdsten, afgekapt: `0750` is 7,50 u."
 
-#: ../../content/belgique/export-sdworx.md:63
+#: ../../content/belgique/export-sdworx.md:66
 msgid "Work entries cancelled or archived are left out."
 msgstr "Geannuleerde of gearchiveerde werkboekingen worden weggelaten."
 
-#: ../../content/belgique/export-sdworx.md:64
+#: ../../content/belgique/export-sdworx.md:67
 msgid ""
 "One file per company identifier; a branch without identifier takes that of "
 "its parent company."
@@ -218,44 +225,44 @@ msgstr ""
 "Eén bestand per bedrijfs-ID; een vestiging zonder ID neemt dat van het "
 "moederbedrijf."
 
-#: ../../content/belgique/export-sdworx.md:67
+#: ../../content/belgique/export-sdworx.md:70
 msgid "When the export is refused"
 msgstr "Als de export geweigerd wordt"
 
-#: ../../content/belgique/export-sdworx.md:69
+#: ../../content/belgique/export-sdworx.md:72
 msgid "One message lists everything to fix:"
 msgstr "Een bericht somt alles op wat verbeterd moet worden:"
 
-#: ../../content/belgique/export-sdworx.md:71
+#: ../../content/belgique/export-sdworx.md:74
 msgid "a selection over several months;"
 msgstr "een selectie over meerdere maanden;"
 
-#: ../../content/belgique/export-sdworx.md:72
+#: ../../content/belgique/export-sdworx.md:75
 msgid "a work entry in conflict or without type;"
 msgstr "een werkboeking in conflict of zonder type;"
 
-#: ../../content/belgique/export-sdworx.md:73
+#: ../../content/belgique/export-sdworx.md:76
 msgid "several company identifiers in the selection;"
 msgstr "meerdere bedrijfs-ID's in de selectie;"
 
-#: ../../content/belgique/export-sdworx.md:74
+#: ../../content/belgique/export-sdworx.md:77
 msgid ""
 "a company, an employee or a work entry type without identifier or code;"
 msgstr "een bedrijf, een werknemer of een werkboekingstype zonder ID of code;"
 
-#: ../../content/belgique/export-sdworx.md:75
+#: ../../content/belgique/export-sdworx.md:78
 msgid "the same SD Worx identifier on two employees of the same company."
 msgstr "dezelfde SD Worx-ID bij twee werknemers van hetzelfde bedrijf."
 
-#: ../../content/belgique/export-sdworx.md:77
+#: ../../content/belgique/export-sdworx.md:80
 msgid "Going further"
 msgstr "Meer weten"
 
-#: ../../content/belgique/export-sdworx.md:79
+#: ../../content/belgique/export-sdworx.md:82
 msgid "[Premium hours](../planning/heures-a-supplement.md)"
 msgstr "[Toeslaguren](../planning/heures-a-supplement.md)"
 
-#: ../../content/belgique/export-sdworx.md:80
+#: ../../content/belgique/export-sdworx.md:83
 msgid ""
 "[Work entries from attendances or shifts](../planning/prestations-"
 "presences.md)"

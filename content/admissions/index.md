@@ -41,9 +41,7 @@ relative's first phone call to the day the resident moves in. Each request is a
 **card** that you move forward on a kanban board; when the file is ready, one
 action turns the candidate into a **resident**, with their room and their stay.
 
-![Admissions pipeline in kanban view, one column per stage from First Contact to Admitted](../assets/screenshots/residents/01-pipeline-admissions.webp)
-
-<!-- screenshot to update: the cards now show the person (photo, age, sex, dependency category, room type planned) and no amount -->
+![Admissions pipeline in kanban view: one column per stage, and on each card the person with their age, sex, dependency category and stay type, the room type planned and what is still missing](../assets/screenshots/residents/admissions-pipeline-cartes.webp)
 
 ## The stages
 
@@ -60,23 +58,26 @@ action turns the candidate into a **resident**, with their room and their stay.
 Drag a card from one column to the next, at the actual pace of the case, or
 click the stage at the top of the request. Visits are booked from the request
 itself: the meetings button (**No Meeting** while none is booked) opens the
-shared calendar, and the meeting carries the request's name.
+shared calendar, and the meeting carries the request's name. It invites the
+person to admit and the contact person, with those of the request's previous
+meeting; an attendee without an e-mail address carries a warning.
 
 ## Creating a request
 
 1. In the pipeline, click **New** above the **First Contact** column.
-2. Fill in the quick card:
+2. The whole request opens. Fill in:
    - **Future resident** — the name of the person to admit; the request is
      named after them;
    - **Contact Person** — who is calling: a relative, a social worker… Pick a
      known contact, or type a new name: it is created as a family contact of
      the person to admit;
-   - **Relationship** — what the caller is to the person to admit;
-   - **Contact Email** and **Contact Phone** — the caller's own details.
-3. Click **Add** to file the card, or **Edit** to open the whole request.
+   - **Contact Person Email** and **Contact Person Phone** — the caller's own
+     details, shown once the contact person is chosen.
+3. Save the request: its card appears on the board.
 
 The caller then appears in the **Contact Persons** of the future resident's
-record, with their relationship, and stays there after the admission.
+record and stays there after the admission. Their **Relationship** is entered
+on their contact card.
 
 ## Reading a card
 

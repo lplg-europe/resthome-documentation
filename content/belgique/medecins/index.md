@@ -89,4 +89,5 @@ Elsewhere:
 - [Global medical file (DMG)](dmg.md)
 - [The INAMI nomenclature](nomenclature.md)
 - [eFact per act](efact-a-l-acte.md)
+- Depending on the modules installed: [Electronic prescriptions (Recip-e)](../ehealth/recip-e.md), [Chapter IV agreements](../ehealth/chapitre-iv.md) and [Therapeutic link](../ehealth/lien-therapeutique.md).
 - [General practice](../../medecins/index.md) — the practice in every country.

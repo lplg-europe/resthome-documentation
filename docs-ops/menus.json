@@ -69,6 +69,14 @@
   ],
   "parents": []
  },
+ "ai_base.menu_ai_base_skill": {
+  "names": [
+   "Skills"
+  ],
+  "parents": [
+   "ai_base.menu_ai_base_agents"
+  ]
+ },
  "ai_base.menu_ai_base_usage": {
   "names": [
    "Usage"
@@ -1311,6 +1319,14 @@
    "healthcare_planning.menu_planning_app"
   ]
  },
+ "healthcare_planning.menu_planning_swaps": {
+  "names": [
+   "Exchange requests"
+  ],
+  "parents": [
+   "healthcare_planning.menu_planning_app"
+  ]
+ },
  "healthcare_planning.menu_planning_time_ranges": {
   "names": [
    "Time ranges"
@@ -1389,6 +1405,22 @@
    "healthcare_sign.menu_sign_root"
   ]
  },
+ "healthcare_sync.menu_sync_compare_now": {
+  "names": [
+   "Compare Now"
+  ],
+  "parents": [
+   "healthcare_sync.menu_sync_monitoring"
+  ]
+ },
+ "healthcare_sync.menu_sync_comparison": {
+  "names": [
+   "Database Comparison"
+  ],
+  "parents": [
+   "healthcare_sync.menu_sync_monitoring"
+  ]
+ },
  "healthcare_sync.menu_sync_config": {
   "names": [
    "Configuration"
@@ -1427,14 +1459,6 @@
   ],
   "parents": [
    "healthcare_sync.menu_sync_events"
-  ]
- },
- "healthcare_sync.menu_sync_log": {
-  "names": [
-   "Sync Log"
-  ],
-  "parents": [
-   "healthcare_sync.menu_sync_monitoring"
   ]
  },
  "healthcare_sync.menu_sync_monitoring": {
@@ -1569,10 +1593,10 @@
  },
  "l10n_health_be_chapter4.menu_chapter4_import": {
   "names": [
-   "Import SAM Chapter IV"
+   "Chapter IV from SAM"
   ],
   "parents": [
-   "l10n_health_be_chapter4.menu_chapter4_root"
+   "l10n_health_be_connector.menu_ehealth_be_config_general"
   ]
  },
  "l10n_health_be_chapter4.menu_chapter4_paragraph": {
@@ -2258,6 +2282,14 @@
    "WideCare License"
   ],
   "parents": []
+ },
+ "resthome_billing_medication.menu_sync_log": {
+  "names": [
+   "Sync Log"
+  ],
+  "parents": [
+   "healthcare_sync.menu_sync_monitoring"
+  ]
  },
  "resthome_day_care.menu_day_care_approval": {
   "names": [

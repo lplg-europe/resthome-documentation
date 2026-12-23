@@ -169,7 +169,7 @@ def check_modules(rel, meta):
     mods = meta["modules"] or []
     unknown = [m for m in mods if m not in MODULES]
     for m in unknown:
-        errors.append(f"{rel}: module inconnu `{m}` (absent de docs-ops/modules.json)")
+        errors.append(f"{rel}: module inconnu `{m}` (absent de docs-ops/modules.json : relancer docs-ops/sync-modules.py)")
     mods = [m for m in mods if m in MODULES]
     for m in mods:
         documented.setdefault(m, []).append(rel)

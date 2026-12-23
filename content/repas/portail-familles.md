@@ -14,7 +14,7 @@ What can families see on the portal?
 : The day's menu and, for their resident, each meal of the day: where it was eaten, whether it was served or refused, and how much was eaten. They also see a 30-day history, the resident's diets and allergies. Nothing else of the record.
 
 Who decides which relative sees the meals?
-: With the Family portal application, the access given to the relative: only an access with **Meals** ticked opens these pages. See [Accesses](../portail-famille/acces.md).
+: The access given to the relative in the Family portal application: only an access with **Meals** ticked opens these pages. Without that application, they show nothing. See [Accesses](../portail-famille/acces.md).
 
 Can families receive the meals by e-mail?
 : Yes, when **Family Meal Notifications** is on in the settings and **Notify Family of Meals** is ticked on the resident: a weekly summary, and an alert the same evening when a meal was eaten at 25% or less, or refused.
@@ -34,10 +34,10 @@ same menus and the same meal round as the team uses.
 
 ## Family portal
 
-A relative signed in to the portal finds a **Meals** entry (**View Meals**). Once
-the Family portal application is installed, the meal pages follow the
-**accesses**: only a relative whose access has **Meals** ticked sees them, and a
-**Meals** tile appears on the resident's family page. See [Family
+The meal pages of the portal need the **Family portal** application: without it,
+they show nothing. With it, a relative whose access has **Meals** ticked finds a
+**Meals** entry (**View Meals**) on the portal, and a **Meals** tile on the
+resident's family page. Being a family contact is not enough. See [Family
 portal](../portail-famille/index.md).
 
 The relative finds:

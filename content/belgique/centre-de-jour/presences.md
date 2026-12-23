@@ -47,8 +47,7 @@ opens from the **Today's attendance** tile of the care board.
 4. To type the hours by hand or record a day cut short, click the card's
    **⋯** button (3): it opens the **Add a day of attendance** dialog.
 
-![Today's attendance: a user expected and not arrived yet, a user who left at 10:00 with the reason Less than 6 hours, and a user present since 08:52](../../assets/screenshots/centre-de-jour/19-presences-du-jour.png)
-<!-- screenshot to update: the header now carries the expected / present / left counters, the Calendar button and the search field -->
+![Today's attendance: the counters and the Calendar button at the top, then one card per user: one not arrived yet, one present since 08:52, one who left at 10:00 with the reason Less than 6 hours](../../assets/screenshots/centre-de-jour/presences-du-jour-compteurs-recherche.webp)
 
 At the top of the screen:
 
@@ -87,11 +86,15 @@ arrivals.
 ### On the phone
 
 The WideCare app carries the same screen: an **Attendance** card on the shift
-screen counts the users **expected, not ticked in**, and opens
-**Today's attendance**. The users are grouped under **To tick in**, **Here**,
-**Gone home** and **Not expected today**.
+screen counts the users **expected, not ticked in**, and opens **Today's
+attendance**. The users are grouped under **To tick in**, **Here**, **Gone
+home**, **Absent today** and **Not expected today**; **Everyone** at the top
+also shows those not expected.
 
 - Swipe a line to the right: **Arrived**, then **Leaving**.
+- Once the register has closed, swipe a user who never came to the left: **Did
+  not come today** records the absence. Press and hold the line to **Take back
+  the absence**.
 - **Undo** in the confirmation takes the tap back.
 - A tap needs the network: the hour of an arrival is the register's clock at
   the tap. Without a connection, the app says so — tap again once the network

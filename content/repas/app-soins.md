@@ -143,6 +143,7 @@ the last drink and, in amber, **Below target these last days**.
 From the resident's sheet, **Drink** opens their drinks of the day, newest
 first:
 
+- **tap** a line, marked **…**, to see **Edit** and **Delete**;
 - **swipe left** on a line to **Delete** it;
 - **press and hold** to **Edit** it: amount, kind of drink, the hour (**Drunk
   at**, with − and + by 5 minutes) and a word, then **Save**.

@@ -34,6 +34,10 @@ handed to the **team** that does it, with a **due date**, and keeps its
 
 Menu: **Nursing Home → Accommodation → Tasks**.
 
+The **Accommodation** menu is shown to administrative staff, managers,
+cleaning staff and maintenance staff. Nurses and care assistants do not see it:
+they read a resident's room on their record, and their tasks in the field app.
+
 :::{admonition} Staff tasks are not care tasks
 :class: note
 
@@ -52,6 +56,7 @@ Most tasks are created **on their own**:
 | A resident leaves a room for another one | **Put the room back in order — departure of …**, on the room left |
 | A stay ends and frees its room (departure, death, transfer elsewhere) | **Clean the room — end of stay of …**, on the room freed, due on the end date |
 | A new stay opens | The **move-in steps** — see [The move-in procedure](procedure-emmenagement.md) |
+| A resident leaves a room, with [condition reports](etat-des-lieux.md) installed | **Exit condition report (état des lieux)**, on the room left |
 
 A waiting-list room and a shared day place get no room task: nobody moves in
 or out of them.
@@ -65,7 +70,7 @@ or from the WideCare field app.
 | Field | Purpose |
 |---|---|
 | **Task** | What has to be done. |
-| **Category** | **Housekeeping**, **Technical**, **Administrative**, **Move-in**, **Reception**, **Kitchen** or **Other**. |
+| **Category** | **Housekeeping**, **Technical**, **Administrative**, **Move-in**, **Reception**, **Kitchen** or **Other**; also **Laundry** when [laundry tasks](../facturation/supplements.md) are on. |
 | **Due date** | The day it must be done. |
 | **Team** | The team in charge — filled in from the category (**Housekeeping** → Housekeeping and laundry, **Technical** → Technical services, **Administrative** and **Move-in** → Management and administration, **Kitchen** → Kitchen), and editable. |
 | **Assigned to** | A named person, optional. |

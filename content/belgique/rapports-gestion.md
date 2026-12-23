@@ -1,5 +1,5 @@
 ---
-modules: [resthome_reporting]
+modules: [resthome_reporting, resthome_family_portal_reporting]
 sectors: [mr]
 ---
 
@@ -154,6 +154,10 @@ bed could take, see [Occupancy MR / CS / MRS](occupation-mr-mrs.md).
 On a resident's record, the **Documents** tab carries a **Residence
 certificate** tile while a stay is in progress. It prints a certificate, signed
 by the house, stating that the resident lives there and since when.
+
+A relative whose access opens the **Documents** prints the same certificate
+from the family portal — see
+[What the relative sees](../portail-famille/cote-famille.md).
 
 ## The management dashboards
 

@@ -37,6 +37,10 @@ remain, which free up soon, and at what rate. From a room, you can also
 
 You'll find it in **Nursing Home → Accommodation → Rooms**.
 
+The **Accommodation** menu is shown to administrative staff, managers,
+cleaning staff and maintenance staff. Nurses and care assistants do not see it:
+they read a resident's room on their record, and their tasks in the field app.
+
 ## The occupancy board
 
 On opening, the rooms are shown as a **kanban**, grouped by **status**:
@@ -188,22 +192,17 @@ back to the room record.
 
 <!-- screenshot to add: the Assign Resident wizard, with the Resident, Admission Date, Daily Rate and Invoice To fields -->
 
-### When the resident is already housed: the transfer
+### When the resident is already housed
 
-If the chosen resident **already occupies a room**, the wizard shows a
-**Transfer** warning naming their current room, and the button becomes
-**Transfer Resident**. On confirmation, WideCare **ends** the old stay (reason:
-internal transfer) and **opens** a new stay in the chosen room.
-
-:::{admonition} Assign ≠ Change Room
-:class: note
-
-Assigning an **already-housed** resident from the room performs a simple
-**transfer**. For a room change that **splits the accommodation billing** at
-the right date, can be **scheduled** ahead and keeps the care allowance paid by
-the health insurer **continuous**, use **Change Room** on the **stay** — see
+If the chosen resident **already occupies a room** of the same sector, the
+window shows their current room and asks for the **Change date**, and the button
+becomes **Change Room**. It is a room change, as from the stay: the price
+follows the room, and a date to come is only scheduled — see
 [Room change and transfer](changement-chambre.md).
-:::
+
+For a room of another sector, the button is **Transfer Resident**: the resident
+changes sector. Where the country regulates sectors, the **Internal Transfer**
+window opens; elsewhere, the old stay ends and a new one opens.
 
 ## Generating the rooms of a new home
 

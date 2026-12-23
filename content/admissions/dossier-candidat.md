@@ -30,9 +30,7 @@ The request is where the candidate's file is built, without leaving the
 pipeline. Everything typed here is kept on the future resident's record: it is
 the same person, before and after the admission.
 
-![Resident Admission tab of a request, with the Personal information and health insurer blocks](../assets/screenshots/residents/02-lead-admission-resident.webp)
-
-<!-- screenshot to update: the Establishment field now heads Personal information, with See the details and the Room type below the desired stay type -->
+![Resident Admission tab of a request: under Personal information, the Establishment, the Desired stay type with the free places and See the details, and the Room Type](../assets/screenshots/residents/admissions-demande-informations.webp)
 
 ## The top of the request
 
@@ -41,9 +39,10 @@ the same person, before and after the admission.
   the resident card.
 - **Resident candidate** — ticked by default; see [Admissions](index.md).
 - The title — the request is named after the person to admit.
-- **Contact Person** — the relative or social worker who called, with their
-  **Relationship**; their e-mail and phone are theirs, not the candidate's.
-- **Resident Email** and **Resident Phone** — the candidate's own details.
+- **Contact Person** — the relative or social worker who called.
+- **Contact Person Email** and **Contact Person Phone** — the caller's own
+  details, not the candidate's. The candidate's own phone and e-mail are on
+  their record.
 - **Followed by** — the person of the admissions desk in charge of the request.
 
 The **Open resident record** button opens the future resident's record at any

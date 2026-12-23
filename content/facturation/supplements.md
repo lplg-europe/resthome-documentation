@@ -71,6 +71,21 @@ Recurring supplements start once the resident has a stay. A resident with no
 stay gets no line here, and the section says so.
 :::
 
+## Linen change tasks
+
+With **Laundry tasks** on (**Settings → Billing → Optional features**), a
+laundry supplement also plans the linen changes.
+
+- On the supplement, tick **Laundry service**.
+- On the resident's recurring line, choose the **Linen change**: every day,
+  twice a week, every week, every two weeks or every month. **First linen
+  change** sets the day it starts.
+
+WideCare creates one **Laundry** task per room on the day a change is due, for
+the **Laundry team**, or the housekeeping team when none is chosen. A resident
+who does not sleep in the house that night is skipped. A change left undone is
+replaced by the next one. Switching the setting off cancels the open tasks.
+
 ## One-time supplements: the monthly envelope
 
 One-time supplements go on the resident's **envelope** of the month. The
@@ -94,6 +109,11 @@ Adding, editing or removing a supplement updates the resident's billing of the
 month on its own, as long as automatic billing refresh is turned on in the
 [billing settings](../configuration/reglages-facturation.md).
 :::
+
+With **Date the supplements added** on (**Settings → Sales → Quotations &
+Orders**, off by default), each quantity added to an envelope leaves its date
+in the line's description, which the invoice repeats. Services recorded in the
+field app and recharged vendor bills are not dated.
 
 ## Envelopes for every resident
 

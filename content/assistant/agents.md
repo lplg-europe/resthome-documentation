@@ -56,6 +56,9 @@ data with your rights — no language model — and shows a card with one line p
 finding and its button. The card is kept in the conversation without the names;
 **Run again** reads the data anew.
 
+You are offered only the checks of screens that are in your menus. Ask for
+another one and the assistant says it is not in your menus.
+
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
 

@@ -100,6 +100,7 @@ that links here.
 - With the other caregivers: [The eHealthBox](ehealth/ehealthbox.md),
   [Health Directory and CoBRHA](ehealth/annuaire-sante.md) and
   [eHealth consent](ehealth/consentement.md).
+- For prescribers and caregivers: [Therapeutic link](ehealth/lien-therapeutique.md), [Electronic prescriptions (Recip-e)](ehealth/recip-e.md) and [Chapter IV agreements](ehealth/chapitre-iv.md).
 
 ## The institutional allowance
 
@@ -151,8 +152,8 @@ that links here.
 - [Belgian settings](reglages.md) — the approvals and their sectors, the
   Cc accreditation, INAMI rates and pseudo-codes, health insurers and CPAS.
 - [eHealth and eFact settings](reglages-ehealth.md) — the platform, the
-  approval's certificate, the automations, eAgreement Light, the Walloon
-  Account C, the CIN licence and the invoicing header.
+  approval's certificate and federated entity, the automations, eAgreement
+  Light, the Walloon Account C, the invoicing header.
 
 ## The same software elsewhere
 

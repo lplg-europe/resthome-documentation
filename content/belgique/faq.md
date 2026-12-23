@@ -109,11 +109,11 @@ to the mutuality.
 
 As long as no **validated** Katz exists, the resident has **no category** and
 **no allowance**: when the period is generated, their accommodation is billed
-but their row shows **No Katz**, and the period's thread names them. The billing
-dashboard counts them under **Katz to assess**. Validate the Katz, regenerate
-the period, and send it through an eAgreement Light request to declare the
-right category to the mutuality.
-→ [The Katz assessment](katz.md)
+but their row shows **No Katz**, and the period's thread names them. The
+billing dashboard counts them under **Katz to assess**. Validate the Katz (the
+months still open update on their own when **Automatic billing refresh** is
+on), and send it through an eAgreement Light request to declare the right
+category to the mutuality. → [The Katz assessment](katz.md)
 
 ### How do I record a Katz worsening?
 

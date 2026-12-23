@@ -1,6 +1,6 @@
 ---
 howto_auto: true
-modules: [serviced_living_billing]
+modules: [serviced_living_billing, serviced_living_inspection]
 sectors: [rs]
 ---
 
@@ -115,6 +115,11 @@ and **Withdrawal until** appear.
 
 On the day the occupants arrive, click **Move in**. The contract becomes
 **Running**: from now on the unit is occupied and billed.
+
+With condition reports installed, the task for the unit's
+[entry condition report](../residents/etat-des-lieux.md) is created with the
+occupants' stay, at the latest when you click **Move in**: one per contract, and
+none for an owner-occupier.
 
 :::{admonition} The unit is chosen until the move-in
 :class: note

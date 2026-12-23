@@ -26,8 +26,7 @@ Why must I enter the weight?
 The **Vital signs** button of the resident's sheet opens the form of measures.
 A care that asks for a weighing opens it too.
 
-![The Vital signs form on the phone: one field per measure with its unit, the usual range and the last value below](../assets/screenshots/soins-mobile/phone-10-signes-vitaux.png)
-<!-- screenshot to update: the Vital signs form with the new look -->
+![The Vital signs form on the phone: one field per measure with its unit, and below it the usual range and the last value with its date](../assets/screenshots/soins-mobile/signes-vitaux-formulaire.webp)
 
 ## Measures
 
@@ -67,6 +66,9 @@ The short forms used on the floor are understood: **13** is read as 130 mmHg,
 
 A reading out of range is saved with a warning, and appears in the bell of the
 colleagues who must read it.
+
+When a care of the plan says which medicine a reading calls for, the screen
+proposes it after **Save**: **Give** or **Do not give**.
 
 The measures are recorded as a vital signs observation on the resident. They
 feed the same history and the same curves as in the back office. See

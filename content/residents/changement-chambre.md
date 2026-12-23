@@ -97,6 +97,10 @@ takes room 12 when its occupant leaves at the end of the month.
 Nothing is billed or credited today. WideCare:
 
 - shows the **Planned Room** and the **Planned Room Change** date on the stay;
+- reserves the new room — and the bed — from that date: the room shows
+  **Reserved For** and, for example, "205 · reserved from 15/01/2027", and
+  nobody else can be given it: an admission or another planned change is
+  refused, naming the resident and the date;
 - shows the current room as freeing up on the eve of the change, so the
   [waiting list](../admissions/liste-attente.md) can count on it;
 - applies the move **on its own** on the day itself, with whatever it bills or
@@ -105,6 +109,10 @@ Nothing is billed or credited today. WideCare:
 To withdraw a scheduled change, click **Cancel the planned room change** under
 the planned date on the stay. The resident stays where they are, and the room
 stops being announced as freeing up.
+
+Two residents can swap rooms this way, or more in a ring: plan each change for
+the same day. The moves are then applied together, all or none. Cancelling one
+of them cancels the whole swap, with a note in the history of the other stays.
 
 :::{note}
 Only the room can be scheduled ahead. A change of the terms of the stay — the
@@ -130,10 +138,11 @@ move tasks are removed. A confirmation asks before anything is undone.
 ## Transfer between sectors
 
 When the home is licensed for several sectors, moving from one to another is an
-**internal transfer**. The **stay type** can no longer be edited once the stay is
-confirmed: the change goes through the **Internal Transfer** action, which the
-country pack provides where the country regulates sectors. On the resident's
-record, **Change stay type** next to the stay type opens the active stay.
+**internal transfer**. Until the stay has started, the **stay type** is simply
+corrected on the stay. Once the stay is **Active**, the change goes through the
+**Internal Transfer** action, which the country pack provides where the country
+regulates sectors. On the resident's record, **Change stay type** next to the
+stay type opens the active stay.
 
 1. On the stay, use the **Internal Transfer** action.
 2. Enter the **date/time** of the transfer and the **new type of care**.
@@ -170,8 +179,10 @@ assessment](../belgique/katz.md).
 ## Assigning from the room
 
 The **Assign Resident** button of a free room also moves an already-housed
-resident (**Transfer Resident**): it ends the old stay and opens a new one, with
-no billing notice and no scheduling. Prefer **Change Room** on the stay — see
+resident. Within the same sector it is a room change: enter the **Change date**
+and click **Change Room**; the price follows the room, and a date to come is
+only scheduled. For another sector, **Transfer Resident** leads to the transfer
+between sectors described above — see
 [Rooms and occupancy](chambres.md).
 
 ## Learn more

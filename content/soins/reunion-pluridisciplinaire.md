@@ -62,9 +62,21 @@ A blue note at the top of the meeting always says the next step.
    - **Add residents** picks them by unit;
    - **Load pending residents** adds those waiting (see the FAQ).
 3. Each resident gets a card: age, sex, dependency, room, sector, when they
-   were last discussed, and a badge **Discuss first**, **To discuss** or
-   **Recently discussed**. The **×** takes a resident off the agenda.
+   were last discussed, and at most one badge: **Critical** (a restraint in
+   force), **Discuss first** (a critical observation since then) or **To
+   discuss** (never discussed, or not within the review rhythm of their care
+   plan). The **×** takes a resident off the agenda.
 4. The **Agenda** tab holds the points to discuss besides the residents.
+
+**Add to Calendar** opens a calendar event already filled in from the meeting:
+save it to send the invitations. The button then reads **In the Calendar**.
+Until the meeting starts, moving one moves the other.
+
+Two more tabs show when they have something to list:
+
+- **Restraints** — the restraints in force or awaiting confirmation of the
+  residents on the agenda, each one in force with **Evaluate**;
+- **Waiting list** — the admission requests waiting for a place.
 
 A resident without a care plan shows **Create the care plan**; a draft plan,
 **Activate the care plan**.
@@ -90,6 +102,11 @@ MMSE**, **New Tinetti**, **Weigh**, **Register a fall**, **Fall risk (Morse)**,
 **Open a wound register**, **Open a continence register**, **New restraint**,
 **Lift the restraint**, **New objective**…
 
+A line marked **Due soon**, **Attention**, **Overdue** or **Never done**, and not
+critical, can be set aside with **Snooze**: it reads **Snoozed**, at the next
+meetings too, until something new happens to it or a critical observation is
+written. **Wake up** brings it back.
+
 :::{admonition} A request becomes a task to plan
 :class: tip
 
@@ -98,6 +115,10 @@ becomes a **care task** for the resident, described as asked by the meeting.
 The checklist line then shows who asked for it and when, and the minutes note
 it as requested. The care staff fill it in from the task. See
 [Care tasks](taches-de-soins.md).
+
+A restraint and an isolation are the exception: they are decided there and
+then. **New restraint**, **Evaluate**, **Lift the restraint** and **Lift the
+isolation** act at once.
 :::
 
 ### Decide and record
@@ -112,6 +133,8 @@ it as requested. The care staff fill it in from the task. See
 The resident's card on the meeting then shows **Plan review due**, **Plan
 adjusted**, **To do** or **Carried over**. The **Re-evaluated** smart button
 counts the residents done.
+
+On a re-evaluation, the **Tasks** button lists the care tasks asked from it.
 
 ## 3. Close and print
 

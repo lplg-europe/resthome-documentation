@@ -84,15 +84,15 @@ Toujours par le venv du dépôt (`.venv/`) ; `make` seul liste les cibles.
 - La section « Structure » du `README.md` décrit encore l'ancien arbre MkDocs (`docs/`,
   `mkdocs.yml`) : il est retiré, se fier à `CONTRIBUTING.md`.
 - `make ai-index` (site construit avant) régénère `_publish/doc-index/*.json` et les recopie
-  dans `../widecare-odoo/widecare/addons/ai/data/doc-index/` (`gen_doc_index.py --copy-to`).
+  dans `../widecare-odoo/widecare/addons/ai_base/data/doc-index/` (`gen_doc_index.py --copy-to`).
   Rien ne le lance tout seul : sans lui l'assistant WideCare AI répond avec une documentation
   périmée (82 pages sur 197 du 17/09 au 15/12/2026). À relancer après chaque publication, puis
-  `-u ai` sur la base. L'index porte les `modules` de chaque page : l'assistant ne propose pas
+  `-u ai_base` sur la base. L'index porte les `modules` de chaque page : l'assistant ne propose pas
   la page d'un module que la base n'a pas, d'où l'importance d'un front-matter juste.
 
 ## Dépôts voisins
 
-- `widecare-odoo` : le code documenté (modules, libellés, l'assistant `ai`).
+- `widecare-odoo` : le code documenté (modules, libellés, l’assistant `ai_base`).
 - `widecare-industry` : packs de secteur (maison de repos, centre de jour, résidence-services,
   médecin généraliste).
 - `widecare-docs` : documentation interne de WideCare ; son `docs-ops/` contient la source du

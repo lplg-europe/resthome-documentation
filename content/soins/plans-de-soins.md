@@ -57,8 +57,7 @@ cannot be activated for someone who no longer has a stay in the house: the
 end of the stay closes the plan.
 :::
 
-![Care plans list: reference, resident, start date, next review, dependency category and care coordinator](../assets/screenshots/soins/06-plans-de-soins.png)
-<!-- screenshot to update: the list now also shows the sector -->
+![Care plans list: the resident, the sector, the next review with a label when it is near or overdue, the dependency, the care coordinator and the status](../assets/screenshots/soins/plans-de-soins-liste.webp)
 
 ## The plan's life cycle
 
@@ -84,8 +83,7 @@ The buttons follow the state:
 Under **Actions**: **Cancel the plan** (refused on a plan already closed) and
 **Save as template**.
 
-![Care plan form with its header buttons, the resident and the Objectives tab](../assets/screenshots/soins/plan-de-soins-objectifs.png)
-<!-- screenshot to update: header is now Activate / Review the plan / Confirm without change / Apply a template; the title names the resident; smart buttons Care Calendar, Observations, Treatment History; tabs are Care Lines, Objectives, Pathologies, Treatments, Nutrition, Notes, About the Plan -->
+![Care plan form: the buttons Review the plan, Confirm without change and Apply a template, the smart buttons, and the tabs from Care Lines to About the Plan](../assets/screenshots/soins/plans-de-soins-fiche.webp)
 
 ## The plan form
 

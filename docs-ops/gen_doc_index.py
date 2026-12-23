@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère l'index documentaire que l'assistant WideCare AI (module `ai`) interroge.
+"""Génère l'index documentaire que l'assistant WideCare AI (module `ai_base`) interroge.
 
 Un enregistrement par SECTION (titre de niveau 2), pas par page : c'est l'unité
 qui a un sens tout seul, et c'est aussi la seule qui donne une URL citable —

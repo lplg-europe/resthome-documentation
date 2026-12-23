@@ -26,7 +26,8 @@ Which invoices does a relative see?
 Everything the team publishes for a family goes through the resident's **family
 space**. Open it with the **Family Portal** button of the resident's record, the
 **Open the family space** link under **Contact Persons**, or from **Nursing
-Home → Family Portal → Family Spaces**.
+Home → Family Portal → Family Spaces**. The button and the link are shown to
+administrative staff, managers and directors.
 
 The space shows the number of **Active Accesses** and **Documents**, then two
 tabs, **Accesses** and **Shared Documents**, and the discussion thread.
@@ -77,7 +78,8 @@ The category decides who sees the document:
 :::{admonition} Shared documents are chosen, one by one
 :class: tip
 
-The family sees only what someone placed here. The resident's full document
+Apart from the documents a relative [prints themselves](cote-famille.md), the
+family sees only what someone placed here. The resident's full document
 folder — scans, signed agreements, letters — stays with the team: see
 [Resident documents](../documents/index.md).
 :::

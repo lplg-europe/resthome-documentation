@@ -13,6 +13,7 @@ The document folder of every nursing home resident: the Documents tab of the rec
 :hidden:
 
 centralisation
+signature
 :::
 
 :::{rh-faq}

@@ -1,5 +1,5 @@
 ---
-modules: [resthome_family_portal, resthome_family_portal_medical, resthome_family_portal_meal]
+modules: [resthome_family_portal, resthome_family_portal_medical, resthome_family_portal_meal, resthome_family_portal_geriatric]
 sectors: [mr]
 ---
 
@@ -54,9 +54,21 @@ A side panel — above the notebook on a phone — carries what the access opens
   objectives, the **next review** and the **last weight**. It is a summary,
   never the nursing notes.
 - **Documents** — the documents handed over, with their date and the note for
-  the family, to be downloaded.
+  the family, to be downloaded. Above them, the documents the relative prints
+  themselves, always up to date:
+  - **Medication Sheet** — with **Health**;
+  - **Liaison Pack** — with **Health**: treatments, allergies and directives,
+    for the hospital.
 - **Invoices** — the number of invoices, and a link to their list.
 - **Meals** — a link to the meals of the last 30 days.
+
+:::{admonition} In Belgium
+:class: rh-country rh-country-be
+
+With **Documents**, the relative also prints the **Residence certificate**,
+while the stay is in progress — see
+[Management reports](../belgique/rapports-gestion.md).
+:::
 
 When a scope is not open, the page says so instead of staying empty: the
 notebook announces that it is not open on this access, the health panel that

@@ -50,6 +50,7 @@ the stay**; for a room change made on the same stay, on the day of the move.
 | **Admission** | 5 steps | Prepare the arrival room |
 | **Room change** | 5 steps | Prepare the new room **and** put the old one back in order |
 | **Internal transfer** | 5 steps | Prepare the new room **and** put the old one back in order |
+| **Transfer or new terms in the same room** | The agreement only | None |
 | **Readmission** | 5 steps | Prepare the room (the old one was cleaned at the previous departure) |
 | **Day stay** | The agreement only | None — a day place is shared, nobody moves in |
 
@@ -61,6 +62,16 @@ Saving the stay again never stacks a second copy of a task already created. A
 genuine later move — a new room, a new date — opens its own checklist.
 :::
 
+## When a resident leaves a room
+
+The steps of the room left that are still open — inventory, medication locker,
+laundry, room preparation — are cancelled on their own: the new room has its
+own. When a stay ends, the agreement still to sign is cancelled too. Undoing the
+move or the end of stay brings these tasks back, except those the team had
+cancelled.
+
+The steps about a room also show behind the **Tasks** button of that room.
+
 ## The move-in steps
 
 All five tasks carry the category **Move-in** and name the resident:
@@ -68,7 +79,7 @@ All five tasks carry the category **Move-in** and name the resident:
 | Task | Team | What it is for |
 |---|---|---|
 | **Sign the agreement with the resident's representative** | Management and administration | Have the accommodation agreement signed. |
-| **Entry / exit condition report (état des lieux)** | Management and administration | Draw up the joint condition report of the room — see [The condition report](etat-des-lieux.md). |
+| **Entry / exit condition report (état des lieux)** | Management and administration | Draw up the joint condition report of the room — see [The condition report](etat-des-lieux.md). With condition reports installed, the task is **Entry condition report (état des lieux)** and opens the report to fill in. |
 | **Update the resident's private inventory** | Management and administration | List the furniture brought in — see [The resident's private furniture](mobilier.md). |
 | **Update the medication locker** | Nursing care | Move or re-label the resident's medication locker. |
 | **Update the laundry service** | Housekeeping and laundry | Update the resident's laundry for the new room. |

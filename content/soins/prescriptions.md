@@ -23,7 +23,7 @@ What happens when a prescription expires?
 : Nothing stops by itself. The prescription shows an **Expired** ribbon, the head nurse is asked to renew it, and **Ask for a Renewal** sends the physician the lines to renew.
 
 Who can confirm a prescription?
-: Nurses and physicians. A care assistant sees the treatments on the round, not the prescriptions to read.
+: Nurses and physicians. What an external physician confirms then waits for a nurse. A care assistant sees the treatments on the round, not the prescriptions to read.
 :::
 
 A **prescription** is the physician's document. WideCare receives it, lets a
@@ -129,6 +129,10 @@ line becomes a **treatment** of the resident, on the round from its start
 date, and the prescription moves to **In Force**. The **Treatments** smart
 button and tab show the treatments it started.
 
+When an **External Physician** confirms it, the treatments are **To Accept**:
+a nurse or the head nurse accepts or refuses each one before it is given. See
+[Treatments](../medicaments/traitements.md).
+
 A line that renews a treatment ended less than a month ago (same resident, same
 medicine) keeps what the team had set on it: the intake, *not together with*,
 the pharmacy's sachets and the box.
@@ -137,13 +141,33 @@ Each confirmed prescription read off its PDF teaches WideCare the medicines
 and the letterheads it recognised. See [The medicine
 catalogue](../medicaments/catalogue.md).
 
+## A physician's note
+
+On the Care dashboard, **New Physician's Note** — for nurses and physicians —
+opens a prescription that holds more than medicines:
+
+- **Lines** — the medicines;
+- **Prescribed Care** — each care with its **Frequency**, its moments and
+  days, **Until** and **Instructions**;
+- **Physician's Note** — what the physician saw and what the team must watch.
+
+On **Confirm**, the medicines become treatments, the cares go on the
+resident's care plan (opened or put in force if needed) and the note becomes a
+**Doctor Visit** observation. A prescription with a care or a note can be
+confirmed with no medicine. A care whose end date is already past is refused.
+
+Until you confirm, the team receives nothing. Your own drafts stay under
+**Notes to Confirm**, next to the button.
+
 ## The life of a prescription
 
 The states are **Draft**, **In Force**, **Closed** and **Discarded**.
 
 - **Cancel** discards a draft (a prescription received twice, a wrong file);
   **Reset to Draft** brings it back.
-- **Close** ends a prescription in force: the treatments it started stop today.
+- **Close** ends a prescription in force: the treatments it started stop
+  today, except one whose renewal still waits for a nurse, which goes on
+  until it is accepted. Treatments never accepted are cancelled.
 - **Expiry Date** — past this day, the **Expired** ribbon shows, the date turns
   red in the list and the head nurse is asked to renew it. Nothing stops by
   itself.
