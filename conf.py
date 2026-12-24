@@ -187,6 +187,7 @@ rh_nav_app_icons = {
     "interventions/index": "mono:wrench",
     "planning/index": "planning.png",
     "qualite/index": "mono:quality",
+    "assistant/index": "widecare-ai.png",
 }
 
 # -- Multi-version (modèle docs-as-code) ----------------------------------------------

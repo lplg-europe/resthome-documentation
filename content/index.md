@@ -240,7 +240,7 @@ The complaints register, the residents' council and the observation of preserved
 :link: assistant/index
 :link-type: doc
 
-Ask the documentation a question without leaving WideCare.
+Ask a question, dictate a record, drop a document to file, or run a check in your data.
 :::
 
 :::{grid-item-card} Configuration
@@ -290,6 +290,7 @@ documents/index
 interventions/index
 planning/index
 qualite/index
+assistant/index
 :::
 
 :::{toctree}
@@ -349,6 +350,5 @@ configuration/index
 
 faq
 glossaire
-assistant/index
 support
 :::

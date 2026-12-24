@@ -34,6 +34,8 @@ the file dropped when there was no question.
 When there is none yet, the panel says **No conversation yet. Your questions will
 be listed here.**
 
+![The Conversations panel: the list by date, a new conversation, the export and the deletion](../assets/screenshots/assistant/conversations-01-panneau.webp)
+
 ## Rename or delete
 
 - **Rename**, next to the conversation: type its new name.

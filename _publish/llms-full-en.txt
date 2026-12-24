@@ -205,7 +205,7 @@ The complaints register, the residents’ council and the observation of preserv
 
 WideCare AI assistant
 
-Ask the documentation a question without leaving WideCare.
+Ask a question, dictate a record, drop a document to file, or run a check in your data.
 
 [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
 
@@ -267,7 +267,7 @@ icon, top left). They are listed in the order of a resident’s journey:
 | **Sign** | Documents signed online or on the spot. See [Electronic signature](https://widecare.eu/documentation/2026/en/documents/signature/). |
 | **Serviced Living** | Serviced residences: units, contracts, calls and requests. See [Serviced residences](https://widecare.eu/documentation/2026/en/residences-services/). |
 | **WideCare** | The field app of the staff, on a phone or a tablet. See [WideCare app](https://widecare.eu/documentation/2026/en/soins-mobile/). |
-| **WideCare AI** | Questions to the documentation without leaving WideCare. See [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/). |
+| **WideCare AI** | Questions, dictated records, documents to file and checks in your data. See [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/). |
 
 Odoo’s general apps — **Discuss**, **Calendar**, **Documents**, **Contacts** —
 come after them. Depending on your role (administrative, caregiver, kitchen,
@@ -23391,6 +23391,672 @@ comes back. Closing the observation, with its synthesis, is done at the desk.
 
 ---
 
+Source: https://widecare.eu/documentation/2026/en/assistant/
+
+# WideCare AI assistant
+
+**WideCare AI** is the assistant of WideCare. It is in the **back office**, in the
+top bar of every screen, and in the **WideCare app** on the phone. It does five
+things:
+
+- it **answers** “how do I do this?” from the published WideCare documentation,
+  with the pages it comes from;
+- it **answers about your data** — a count, a chart, a resident’s last days:
+  see [Questions about your data](https://widecare.eu/documentation/2026/en/assistant/donnees/);
+- it **prepares a record** from what you say or type — an admission request,
+  for instance — that you check and create yourself:
+  see [Actions and dictation](https://widecare.eu/documentation/2026/en/assistant/actions/);
+- it **reads a document you drop** in the window and files it where it belongs:
+  see [Documents dropped in the assistant](https://widecare.eu/documentation/2026/en/assistant/documents/);
+- it **checks your data** and explains what it finds, with the button that
+  fixes it: see [Agents and checks](https://widecare.eu/documentation/2026/en/assistant/agents/).
+
+On the phone, carers ask what is left to do and tell by voice what they did: see
+[WideCare AI on the phone](https://widecare.eu/documentation/2026/en/assistant/app-terrain/).
+
+## Ask a question
+
+The house’s staff and the administrators have the assistant. An external
+physician does not. Anyone else, an outside provider for instance, gets it when
+an administrator gives their user the right **WideCare AI: ask the
+documentation**. The assistant offers the checks and opens the screens of your
+own menus only.
+
+1. Click the assistant’s icon in the top bar. The window opens with **How can I
+   help?**, questions **About this screen** and a few examples.
+2. Type your question in plain words — the name of the screen or of the step
+   works best.
+3. Press **Enter** or click **Send**.
+
+![The assistant's window when it opens: questions about the screen, what it can do for you, the checks and the field](https://widecare.eu/documentation/2026/en/_images/index-01-fenetre.webp)
+
+The window then shows the answer and, folded under it, its **Sources**: the
+pages of the documentation it comes from, each with its link. When the
+documentation does not answer, the assistant says so and lists the nearest
+pages under **See also**: try other words.
+
+**Copy** puts the answer and its sources on the clipboard. The copied text ends
+with **Written by WideCare AI (artificial intelligence): check it before
+acting.**
+
+Under the answer, **Open…** takes you to the screen it speaks of, when it is in
+your menus.
+
+![A question, its answer in steps, the button that opens the screen and the sources unfolded](https://widecare.eu/documentation/2026/en/_images/index-02-reponse.webp)
+
+Not sure what to ask? Type « what can you do? »: the assistant lists what it can
+do here, for you.
+
+Short replies — “thanks”, “ok”, “who are you?” — get an answer of their own,
+without searching the documentation or counting towards the daily limit.
+
+## Length of the answers and model
+
+The button **Model, length of the answers, usage** at the top of the window
+sets:
+
+- the **length** of the answers: **Concise** (the essentials, in a few lines),
+  **Standard** (the steps, complete — the default) or **In depth** (more
+  passages read, every detail);
+- the **Model** that writes the answers, among those the administrator offers;
+  the house’s model always reads the records and the documents;
+- the **Usage today**: the calls of the day against the daily limit, yours and
+  the house’s, over 7 days, and the average time of a call.
+
+![The panel under the field: the length of the answers and the usage of the day](https://widecare.eu/documentation/2026/en/_images/index-03-longueur.webp)
+
+**Minimise**, a click outside the window or **Esc** turns it into a bubble at the
+bottom right, with the chat bubbles: the conversation is kept, and a dot shows
+when an answer arrives. **Expand** makes the window larger.
+
+## Configure the assistant
+
+System administrators open **AI → Configuration** (or the **Settings** app,
+section **WideCare AI**):
+
+- **Answer engine** — **Documentation search only** (the default: no key, no
+  network), a **Local server (Ollama)** — recommended for health data — or a
+  hosted engine (**Mistral**, in the European Union; **Groq** or **OpenRouter**,
+  in the United States). An engine outside the house’s network asks the
+  administrator to confirm that it does not train on the data and that a data
+  processing agreement is signed.
+- **Key** — for a hosted engine, paste the provider’s key and save, then test
+  it. It is never shown again; delete it to go back to search only.
+- **Model** — the engine’s model; for a local server, **List the models
+  installed** shows the ones it has. Several models can be offered in the
+  window.
+- **Consumption** — how much a paid engine may cost: **None** (no paid engine is
+  called), **Saving** (the default: a cheaper model, shorter exchanges) or
+  **Full** (the best model). Choosing a level writes the number of answers a
+  day — 50 for **Saving**, 200 for **Full** — which you can change.
+- **Written answers per day** — the limit for the whole database; once it is
+  spent, the assistant answers from the documentation.
+- **Search by meaning** (local server only; on by default) — a question also
+  finds its page in other words or another language. **Index now** prepares
+  it.
+- **Documentation index** — the documentation loaded; reload it after an update
+  of the application.
+
+![The settings of WideCare AI: the answer engine, the consumption and the number of answers a day](https://widecare.eu/documentation/2026/en/_images/index-04-reglages.webp)
+
+### Where the assistant works
+
+![The block Where the assistant works: one switch for each possibility, in the window and in the field app](https://widecare.eu/documentation/2026/en/_images/index-05-ou-travaille.webp)
+
+In the same settings, the block **Where the assistant works** opens more to the
+assistant. The first four need a local server or Mistral, and are off by
+default:
+
+- **The engine reads the database** — in the window, the assistant answers
+  about what you may see, residents and rooms for instance, with your rights
+  and names replaced by codes. It prepares cards that you confirm, such as new
+  rooms or a change of room, and opens screens. An administrator can also ask
+  about a setting: it changes only after **Yes, change it**. See
+  [Questions about your data](https://widecare.eu/documentation/2026/en/assistant/donnees/).
+- **Figures and charts** (with the setting above) — ask for a count or a list:
+  the chart is drawn under the answer, with a button that opens the same
+  figures on screen.
+- **Skills** (with the first setting) — the house’s own instructions, written
+  in **AI → Agents → Skills**. The assistant reads them before it answers on
+  their subject, and says so under the answer.
+- **Resident file summary** (with the first setting) — an **AI summary** button
+  on the resident’s record sums up the last 7 days: observations, doses not
+  given and cares not done. It reports and never advises.
+
+The same block holds **In the field app**: see
+[WideCare AI on the phone](https://widecare.eu/documentation/2026/en/assistant/app-terrain/).
+
+**AI → Documentation** lists the sections the assistant searches, by language,
+page and heading, with the link to each page. The assistant only proposes the
+pages of the applications installed in your database.
+
+Privacy
+
+Names and identification numbers are removed from a question before it leaves
+for a language model. Records, dictations and documents are only read by the
+house’s local server or by an engine in the European Union. See
+[Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/).
+
+## Learn more
+
+- [Conversations](https://widecare.eu/documentation/2026/en/assistant/conversations/)
+- [Questions about your data](https://widecare.eu/documentation/2026/en/assistant/donnees/)
+- [Actions and dictation](https://widecare.eu/documentation/2026/en/assistant/actions/)
+- [Documents dropped in the assistant](https://widecare.eu/documentation/2026/en/assistant/documents/)
+- [Agents and checks](https://widecare.eu/documentation/2026/en/assistant/agents/)
+- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
+- [WideCare AI on the phone](https://widecare.eu/documentation/2026/en/assistant/app-terrain/)
+- [Getting started](https://widecare.eu/documentation/2026/en/premiers-pas/)
+
+
+---
+
+Source: https://widecare.eu/documentation/2026/en/assistant/conversations/
+
+# Conversations
+
+Every question you ask WideCare AI is kept in a **conversation**, so you can
+come back to it. A conversation takes the name of its first real question, or of
+the file dropped when there was no question.
+
+## Find a conversation
+
+1. Click **Conversations** at the top of the assistant’s window.
+2. The panel lists your conversations by **Today**, **Yesterday**, **Previous 7
+   days**, **Previous 30 days** and **Older**.
+3. Click one to open it, or **New conversation** to start another.
+
+When there is none yet, the panel says **No conversation yet. Your questions will
+be listed here.**
+
+![The Conversations panel: the list by date, a new conversation, the export and the deletion](https://widecare.eu/documentation/2026/en/_images/conversations-01-panneau.webp)
+
+## Rename or delete
+
+- **Rename**, next to the conversation: type its new name.
+- **Delete**, next to it, then confirm **Delete this conversation?**
+- **Delete all** — at the bottom of the panel, then confirm **Delete all your
+  conversations?**
+
+## Export
+
+**Export**, at the bottom of the panel, downloads all your conversations as one
+file: the questions, the answers with their sources and the mention of the model
+that wrote them, and the records prepared from the window with their fields and
+what was created.
+
+## How long they are kept
+
+Only you can see your conversations. Each message is deleted **30 days** after it
+was written; this period cannot be extended. A system administrator answers a
+person’s request about their conversations from
+[Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/).
+
+## Learn more
+
+- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
+- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
+
+
+---
+
+Source: https://widecare.eu/documentation/2026/en/assistant/donnees/
+
+# Questions about your data
+
+WideCare AI also answers about **your** residents, rooms and figures. An
+administrator switches this on in
+[Where the assistant works](https://widecare.eu/documentation/2026/en/assistant/).
+
+## Ask for a figure, a list or a chart
+
+Type the question as you would ask a colleague:
+
+- « How many falls this month, by wing? »
+- « Which residents have their birthday in December? »
+- « What is the average age of the residents? »
+- « Show me the occupancy rate since September. »
+
+The answer comes with its **chart** when there is something to compare, and a
+button that opens the same figures or the same list on screen, ready to filter
+or export.
+
+![The answer to « how many observations by type this month? »: a bar chart under the text and the button that opens the figures](https://widecare.eu/documentation/2026/en/_images/donnees-01-graphique.webp)
+
+The assistant knows the screen in front of you. On a resident’s record, « how
+many falls did she have this year? » is about that resident. Go on with « and
+last month? »: it keeps the thread of the conversation.
+
+## Sum up a resident’s last days
+
+1. Open the resident’s record.
+2. Click **AI summary**.
+
+The assistant sums up the last 7 days: observations, doses not given and cares
+not done, by theme and with their dates. For another period, type it: « sum up
+the last 14 days of Mrs Bianchi ».
+
+![The summary of a resident's last seven days in the assistant's window, by theme and with the dates](https://widecare.eu/documentation/2026/en/_images/donnees-02-resume.webp)
+
+## Give the assistant the house’s instructions
+
+A **skill** is a page of instructions the house writes on one subject: the
+visiting hours, how a complaint is handled, who to call at night.
+
+1. Open **AI → Agents → Skills** and click **New**.
+2. Give it a name, and say **When to use it** in one sentence: the assistant
+   reads that sentence to choose.
+3. Write the **Instructions**.
+4. In **Offered to**, choose groups to limit it to them; empty, it is for everyone.
+
+The assistant reads the skill before it answers on that subject, and says under
+the answer that it followed the house’s instructions.
+
+![A skill on the visits of the families: when to use it, its instructions and who it is offered to](https://widecare.eu/documentation/2026/en/_images/donnees-03-competence.webp)
+
+## Read or change a setting
+
+An administrator can ask how WideCare is set up — « how many questions a day are
+allowed? » — and ask for a change: « set it to 300 ». A card shows the current
+value, the new one and, when there is one, the warning of the settings screen.
+**Yes, change it** applies it; **No** leaves it as it is. Typing « yes » or
+« no » does the same.
+
+![The card that proposes to change a setting: the current value, the new one, Yes, change it and No](https://widecare.eu/documentation/2026/en/_images/donnees-04-reglage.webp)
+
+Passwords, keys and other secrets are never read out nor changed here.
+
+In Belgium
+
+The assistant also answers about the house’s approvals and eHealth certificates
+— « until when is our certificate valid? » — and about the amounts claimed from
+the insurers, month by month.
+
+## Learn more
+
+- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
+- [Actions and dictation](https://widecare.eu/documentation/2026/en/assistant/actions/)
+- [Agents and checks](https://widecare.eu/documentation/2026/en/assistant/agents/)
+- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
+
+
+---
+
+Source: https://widecare.eu/documentation/2026/en/assistant/actions/
+
+# Actions and dictation
+
+Besides questions, WideCare AI takes requests: « add a new admission request,
+Mr Roger Dubois, coming from the hospital, his daughter’s phone is… ». It
+recognises a request, prepares the record and shows it on a **card** that you
+check.
+
+## 1. Say or type the request
+
+1. Open the assistant from the top bar.
+2. Type the request, or click the microphone and say it: **Listening… click
+   the microphone to stop.** The text appears in the field.
+3. Send it.
+
+A question (« how do I… ») always goes to the documentation; a request
+(« add… », « can you… ») prepares a card. When a request gives no detail yet —
+« can you create an admission request? » — the assistant answers **Yes.** and
+your next sentence fills the card.
+
+## 2. Check the card
+
+The card shows the fields it filled, from what was said only: a field nobody
+mentioned stays empty. **Other fields** shows the rest. Under the card, a line
+says who read the sentence — the house’s engine, or simple rules — and asks you
+to check before creating.
+
+- Correct or complete any field on the card.
+- Click **Create** (or **Ctrl + Enter**): the record is created with your
+  rights, and the card shows **Created:** with a link to it.
+- **Discard** drops the card.
+
+![The card of a new admission request filled in from one sentence, with Create and Discard](https://widecare.eu/documentation/2026/en/_images/actions-01-demande.webp)
+
+## What you can ask for
+
+- **New admission request** — the person, where they come from, who to call.
+- **New rooms** — « add rooms 500 to 505, second floor, double ».
+- **Rename rooms** — « rename room 12 to 112 ».
+- **Change room** — « move Mrs Colin to room 204 on Monday »: the room change
+  opens filled in.
+- **A document to file** — see [Documents dropped in the
+  assistant](https://widecare.eu/documentation/2026/en/assistant/documents/).
+
+Only what your rights and your applications allow is offered. The rooms can
+also be asked for in your own words when **The engine reads the database** is on:
+see [Questions about your data](https://widecare.eu/documentation/2026/en/assistant/donnees/).
+
+## Open a screen or a file
+
+Type or say « open… » with the name of a screen or a person:
+
+- « open the planning » opens that screen from your menus;
+- « open the file of Mrs Dupont » opens the resident’s record, or the open
+  admission request of a future resident.
+
+When several screens or files match, the assistant lists them (**Several files
+match. Which one?**); when none bears the exact name, it proposes the closest
+ones. Nothing opens that your rights do not allow.
+
+## Dictation
+
+Dictation uses the microphone of your computer or tablet. The browser asks
+once to allow it for WideCare. Depending on the settings, the speech is
+transcribed on your computer or by the house’s engine; it is never sent outside
+the house’s network or the European Union.
+
+## Learn more
+
+- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
+- [Questions about your data](https://widecare.eu/documentation/2026/en/assistant/donnees/)
+- [Documents dropped in the assistant](https://widecare.eu/documentation/2026/en/assistant/documents/)
+- [Admit a resident](https://widecare.eu/documentation/2026/en/admissions/admettre/)
+
+
+---
+
+Source: https://widecare.eu/documentation/2026/en/assistant/documents/
+
+# Documents dropped in the assistant
+
+WideCare AI reads the documents you **drop** in its window — a PDF or a picture
+of a scanned letter — and files them where they belong. The document is
+attached once, never copied, and a document you drop again is recognised.
+
+## 1. Drop the document
+
+1. Open the assistant from the top bar.
+2. Click **Add a document (PDF or picture)** — the paper clip — or drag the
+   file onto the window.
+3. Say what to do with it, or just send: **the document says what it is**.
+
+The assistant shows **Reading the document…**, then a card with what it read.
+
+## 2. Check the card and file
+
+The card says what the document is, who it concerns and what it read on it.
+Check each value against the document, correct what needs to be, then click the
+card’s button. Nothing is filed before that click.
+
+| Document | What the assistant does |
+| --- | --- |
+| Any document about a resident | **Attach a document to a resident**: the resident named in your sentence, the record open on the screen, or the name read on the document. It warns you when the document names someone else. Button **Attach**, then **Attached to:** with the resident. |
+| A hospital discharge letter | **Return from hospital**: finds the resident’s open hospitalisation and writes the return at the house’s time; the letter is pinned to the absence, which opens. Closing the absence stays with you. |
+
+![The card of a hospital discharge letter: the letter, the hospitalisation it closes, the day and the time read on it](https://widecare.eu/documentation/2026/en/_images/documents-01-retour-hopital.webp)
+
+In Belgium
+
+Two more documents are recognised:
+
+- **a paper decision of the insurer** (grant or refusal of an agreement): the
+  decision, the category, the period, the agreement number, CT1/CT2, the date
+  of the letter and the NISS are read; the letter is pinned to the eAgreement
+  Light request that awaits it, and **Paper decision received** opens filled
+  in. See [eAgreement Light](https://widecare.eu/documentation/2026/en/belgique/ehealth/eagreement-suivi/).
+- **a Katz scale**: the scores are read; the scale goes to the open admission
+  request of the person, to the resident, or to a new admission request, and
+  the Katz evaluation is prepared as a draft — never validated.
+
+![The card of a Katz scale: the scores read on the paper, in the same grid](https://widecare.eu/documentation/2026/en/_images/documents-02-katz.webp)
+
+## When nothing matches
+
+When no request awaits the document, the card offers to attach it to the
+resident instead. A document with neither text nor picture says so on the card.
+
+## Learn more
+
+- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
+- [Actions and dictation](https://widecare.eu/documentation/2026/en/assistant/actions/)
+- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
+
+
+---
+
+Source: https://widecare.eu/documentation/2026/en/assistant/agents/
+
+# Agents and checks
+
+An **agent** is a set of checks that WideCare AI runs through your data — the
+billing periods not invoiced, the admission requests left without follow-up, the
+agreements nobody answered. It lists what it finds, leaves a to-do for the
+right person, and offers the button that fixes each finding.
+
+## The agents
+
+**AI → Agents → Agents** lists the agents of the database. WideCare comes with
+agents for billing, admissions and agreements, **delivered inactive**: an
+administrator activates the ones the house wants.
+
+On an agent:
+
+- when it runs — **On demand**, **Every day** or **Every week**, with its
+  **Next run**;
+- **Runs as** — the user whose rights it reads with — and **To-dos for** — who
+  receives the to-dos it leaves;
+- the **Tools** tab — the checks it runs, each with a short explanation.
+
+![An agent: when it runs, whose rights it reads with, who receives its to-dos and its checks](https://widecare.eu/documentation/2026/en/_images/agents-01-agent.webp)
+
+**Run now** runs it at once. **Runs** opens its past runs; **AI → Agents →
+Runs** lists them all, each with its findings.
+
+## Fix a finding
+
+Each finding names the record and what is wrong. **Open** opens the record;
+**Fix**, when the check knows the remedy, does it with your rights — opens the
+request to send, the line to correct, the absence to record.
+
+## Checks in the assistant’s window
+
+Some checks are also offered in the window, on the screens they concern, under
+**Check in your data**. Ask the question or click it: the assistant reads your
+data with your rights — no language model — and shows a card with one line per
+finding and its button. The card is kept in the conversation without the names;
+**Run again** reads the data anew.
+
+![A check in the assistant's window: one line per finding, with its button](https://widecare.eu/documentation/2026/en/_images/agents-02-verification.webp)
+
+You are offered only the checks of screens that are in your menus. Ask for
+another one and the assistant says it is not in your menus.
+
+In Belgium
+
+On the eFact screens, two checks explain the insurers’ rejections and what they
+would reject before the send: see
+[Rejections explained by the assistant](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-assistant/).
+
+## Learn more
+
+- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
+- [Questions about your data](https://widecare.eu/documentation/2026/en/assistant/donnees/)
+- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
+
+
+---
+
+Source: https://widecare.eu/documentation/2026/en/assistant/app-terrain/
+
+# WideCare AI on the phone
+
+The [WideCare app](https://widecare.eu/documentation/2026/en/soins-mobile/) carries WideCare AI on every
+screen: a question asked in the corridor, or a round told by voice.
+
+## Open it
+
+- **The flower** in the top bar of each screen, or the **WideCare AI** tile,
+  opens the conversation.
+- **Hold the +** of the bottom bar: a small card opens over the screen you are
+  on and listens at once.
+
+![WideCare AI on the phone: the flower in the top bar, the suggested questions, the field and its microphone](https://widecare.eu/documentation/2026/en/_images/app-01-accueil.webp)
+
+## Ask about the day
+
+Type your question, or tap the microphone and say it. The assistant answers
+from the app’s own lists, with your rights:
+
+| Ask about | For instance |
+| --- | --- |
+| Your tasks | « What is left for me to do? » « What is late? » |
+| The medicines | « Which medicines are still to give at noon? » |
+| Drinks and meals | « Who has not drunk enough today? » « Who still has to be served? » |
+| Stools and urine | « Who has had no stool for three days? » |
+| A resident | « How is Mrs Bianchi doing? »: warnings, diet, cares and doses of the day, last notes |
+| The house | « Who is in hospital? » « Which rooms are to be prepared? » |
+| How to do something | « How do I record a fall? », answered from the documentation with its sources |
+
+**Tap a line** to open it: the resident’s drinks, the care to do. When you come
+back, the lines are read again. Those already dealt with say **No longer in the
+list**.
+
+![The answer to « who has not drunk enough today? »: one line per resident, that a tap opens](https://widecare.eu/documentation/2026/en/_images/app-02-reponse.webp)
+
+A first name is enough, even misheard: when several residents match, the
+assistant asks which one.
+
+## Tell what you did
+
+Say it as you would to a colleague: « Anna Bianchi drank a 200 ml glass, then
+she fell in her room, her left hip hurts, blood pressure 13 over 8 ». The
+assistant prepares **one card per resident, one line per fact**:
+
+| Told | What the line prepares |
+| --- | --- |
+| A dose | given, refused or not given with the reason, given earlier, or « as needed » within its limits |
+| A care | done, refused, postponed, replaced by another one, or not planned |
+| An observation | its type, the text and the places on the body |
+| A fall | where, how serious, what was done, the witnesses |
+| Vital signs | blood pressure, temperature, pulse, saturation, weight, blood sugar |
+| Drinks, meals, stools and urine | the amount, the share eaten, the type |
+
+![A card prepared from a dictated sentence: a drink, a fall and a blood pressure, with the question left to answer and the button to record](https://widecare.eu/documentation/2026/en/_images/app-03-fiche.webp)
+
+1. Read the lines. Untick what should not be recorded.
+2. Answer what is asked on a line, such as how serious the fall was. The
+   assistant asks what you did not say; it does not guess it.
+3. **Check or correct** opens a line to change its text, its type or the places
+   on the body.
+4. Tap **Record the ticked lines**, or say « OK »: all the open cards are
+   recorded with your name.
+
+**Nothing is written** before that. Forgot something? Say more: a new card
+replaces the previous one. When two medicines or two cares could be the one you
+mean, the line lets you choose.
+
+## Without leaving the screen
+
+**Hold the +**, speak, then tap to finish. The small card knows the screen
+under it: on a resident’s sheet, « she drank a glass » is about that resident.
+Close it and you are back where you were, with the list up to date.
+
+![The + in the middle of the bottom bar, to hold](https://widecare.eu/documentation/2026/en/_images/app-04-tenir-le-plus.webp)
+
+![The small card opened over the screen: it listens and writes what you say](https://widecare.eu/documentation/2026/en/_images/app-05-il-ecoute.webp)
+
+## Answer a care by voice
+
+On a care, tap **Say what happened**: « done, a little out of breath »,
+« she refused, too tired », « again this afternoon ». The answer sheet opens
+filled in — done with a comment, not done with its reason, another care,
+postponed. You check it and save it yourself.
+
+![The sheet of a care, with the button Say what happened above the usual answers](https://widecare.eu/documentation/2026/en/_images/app-06-soin-a-la-voix.webp)
+
+## Find an earlier question
+
+**My conversations**, at the top, lists the questions of the last 30 days; only
+you see them. Their cards can be read again, not recorded again. **New
+question** starts afresh.
+
+## Switch it on
+
+An administrator opens **AI → Configuration**, block **Where the assistant
+works**, and ticks:
+
+- **In the field app** — WideCare AI in the app: questions on how to do
+  something, and simple questions about the day;
+- **The engine reads the day’s data** — questions in your own words and the
+  cards of what you tell. It needs a local server or Mistral.
+
+The same people have the assistant as in the back office: see
+[WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/).
+
+## Learn more
+
+- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
+- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
+- [WideCare app](https://widecare.eu/documentation/2026/en/soins-mobile/)
+
+
+---
+
+Source: https://widecare.eu/documentation/2026/en/assistant/confidentialite/
+
+# Privacy of the assistant
+
+WideCare AI works with no language model at all: it then searches the
+documentation only. When an administrator connects one, WideCare decides what
+may leave the database, and writes down every call.
+
+## What leaves, and where
+
+| What | Where it may go |
+| --- | --- |
+| A question about the documentation | The chosen engine, with names, national numbers, phone numbers and e-mail addresses removed |
+| A dictation, a sentence that prepares a record | The house’s local server or an engine in the European Union only |
+| A dropped document | The same; a picture is never sent elsewhere, and the text of a PDF has its names and numbers removed before it leaves |
+| The checks and the agents | Nothing: they read the database with written rules |
+| A question when the engine reads the database or the day’s data | The question and what the engine reads to answer it, with the person’s rights, residents and staff as codes: the house’s local server or an engine in the European Union only |
+
+An engine outside the house’s network needs the administrator’s confirmation in
+the settings; it lapses when the engine or its address changes. A call that
+does not meet these rules is **Refused by WideCare** and logged.
+
+## The privacy log
+
+**AI → Privacy → Privacy log** lists every call to a language model: the date,
+the user, the engine and model, the **Purpose** (**Written answer**, **Action draft**, **Transcription**,
+**Key test**…), its outcome (**Sent**, **Refused by WideCare**, **Error**…) and the
+volume sent —
+never the text. Filters: **Sent**, **Refused by WideCare**, **Outside your
+network**, **Last 30 days**; group by **Day**, **Model**, **Engine**,
+**Purpose** or **User**.
+
+![The privacy log: the purpose, the engine, the outcome and the volume of each call, never its text](https://widecare.eu/documentation/2026/en/_images/confidentialite-01-journal.webp)
+
+**AI → Usage** shows the same calls as a chart and a pivot table.
+
+## A request from a person
+
+A user may ask for a copy of their conversations or for their deletion.
+
+1. Open **AI → Privacy → Request from a person**.
+2. Fill in **Conversations of** (the user) and, if needed, **Name or text** to
+   look for.
+3. Click **Export** to download their conversations as a file, or **Erase** to
+   delete them now.
+
+![The window that answers a person's request: whose conversations, a name or a text to look for, Export and Erase](https://widecare.eu/documentation/2026/en/_images/confidentialite-02-demande.webp)
+
+Each request is written in the privacy log. Every user can also export or
+delete their own conversations from the window: see
+[Conversations](https://widecare.eu/documentation/2026/en/assistant/conversations/).
+
+## Learn more
+
+- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
+- [Conversations](https://widecare.eu/documentation/2026/en/assistant/conversations/)
+
+
+---
+
 Source: https://widecare.eu/documentation/2026/en/belgique/
 
 # Belgium
@@ -25752,460 +26418,6 @@ See: [Residences and units](https://widecare.eu/documentation/2026/en/residences
 
 - [FAQ — Frequently asked questions](https://widecare.eu/documentation/2026/en/faq/)
 - [Billing overview](https://widecare.eu/documentation/2026/en/facturation/)
-
-
----
-
-Source: https://widecare.eu/documentation/2026/en/assistant/
-
-# WideCare AI assistant
-
-**WideCare AI** is the assistant of WideCare. It opens from the top bar and does
-four things:
-
-- it **answers** “how do I do this?” from the published WideCare documentation,
-  with the pages it comes from;
-- it **prepares a record** from what you say or type — an admission request,
-  for instance — that you check and create yourself:
-  see [Actions and dictation](https://widecare.eu/documentation/2026/en/assistant/actions/);
-- it **reads a document you drop** in the window and files it where it belongs:
-  see [Documents dropped in the assistant](https://widecare.eu/documentation/2026/en/assistant/documents/);
-- it **checks your data** and explains what it finds, with the button that
-  fixes it: see [Agents and checks](https://widecare.eu/documentation/2026/en/assistant/agents/).
-
-## Ask a question
-
-The house’s staff and the administrators have the assistant. An external
-physician does not. Anyone else, an outside provider for instance, gets it when
-an administrator gives their user the right **WideCare AI: ask the
-documentation**. The assistant offers the checks and opens the screens of your
-own menus only.
-
-1. Click the assistant’s icon in the top bar. The window opens with **How can I
-   help?** and a few examples.
-2. Type your question in plain words — the name of the screen or of the step
-   works best.
-3. Press **Enter** or click **Send**.
-
-The window then shows the answer and, folded under it, its **Sources**: the
-pages of the documentation it comes from, each with its link. When the
-documentation does not answer, the assistant says so and lists the nearest
-pages under **See also**: try other words.
-
-**Copy** puts the answer and its sources on the clipboard. The copied text ends
-with **Written by WideCare AI (artificial intelligence): check it before
-acting.**
-
-Short replies — “thanks”, “ok”, “who are you?” — get an answer of their own,
-without searching the documentation or counting towards the daily limit.
-
-## Length of the answers and model
-
-The button **Model, length of the answers, usage** at the top of the window
-sets:
-
-- the **length** of the answers: **Concise** (the essentials, in a few lines),
-  **Standard** (the steps, complete — the default) or **In depth** (more
-  passages read, every detail);
-- the **Model** that writes the answers, among those the administrator offers;
-  the house’s model always reads the records and the documents;
-- the **Usage today**: the calls of the day against the daily limit, yours and
-  the house’s, over 7 days, and the average time of a call.
-
-**Minimise**, a click outside the window or **Esc** turns it into a bubble at the
-bottom right, with the chat bubbles: the conversation is kept, and a dot shows
-when an answer arrives. **Expand** makes the window larger.
-
-## Configure the assistant
-
-System administrators open **AI → Configuration** (or the **Settings** app,
-section **WideCare AI**):
-
-- **Answer engine** — **Documentation search only** (the default: no key, no
-  network), a **Local server (Ollama)** — recommended for health data — or a
-  hosted engine (**Mistral**, in the European Union; **Groq** or **OpenRouter**,
-  in the United States). An engine outside the house’s network asks the
-  administrator to confirm that it does not train on the data and that a data
-  processing agreement is signed.
-- **Key** — for a hosted engine, paste the provider’s key and save, then test
-  it. It is never shown again; delete it to go back to search only.
-- **Model** — the engine’s model; for a local server, **List the models
-  installed** shows the ones it has. Several models can be offered in the
-  window.
-- **Consumption** — how much a paid engine may cost: **None** (no paid engine is
-  called), **Saving** (the default: a cheaper model, shorter exchanges) or
-  **Full** (the best model). Choosing a level writes the number of answers a
-  day — 50 for **Saving**, 200 for **Full** — which you can change.
-- **Written answers per day** — the limit for the whole database; once it is
-  spent, the assistant answers from the documentation.
-- **Search by meaning** (local server only; on by default) — a question also
-  finds its page in other words or another language. **Index now** prepares
-  it.
-- **Documentation index** — the documentation loaded; reload it after an update
-  of the application.
-
-### Where the assistant works
-
-In the same settings, the block **Where the assistant works** opens more to the
-assistant. The first four need a local server or Mistral, and are off by
-default:
-
-- **The engine reads the database** — in the window, the assistant answers
-  about what you may see, residents and rooms for instance, with your rights
-  and names replaced by codes. It prepares cards that you confirm, such as new
-  rooms or a change of room, and opens screens. An administrator can also ask
-  about a setting: it changes only after **Yes, change it**.
-- **Figures and charts** (with the setting above) — ask for a count or a list:
-  the chart is drawn under the answer, with a button that opens the same
-  figures on screen.
-- **Skills** (with the first setting) — the house’s own instructions, written
-  in **AI → Agents → Skills**. The assistant reads them before it answers on
-  their subject, and says so under the answer.
-- **Resident file summary** (with the first setting) — an **AI summary** button
-  on the resident’s record sums up the last 7 days: observations, doses not
-  given and cares not done. It reports and never advises.
-
-The same block holds **In the field app**: see
-[WideCare AI on the phone](https://widecare.eu/documentation/2026/en/assistant/app-terrain/).
-
-**AI → Documentation** lists the sections the assistant searches, by language,
-page and heading, with the link to each page. The assistant only proposes the
-pages of the applications installed in your database.
-
-Privacy
-
-Names and identification numbers are removed from a question before it leaves
-for a language model. Records, dictations and documents are only read by the
-house’s local server or by an engine in the European Union. See
-[Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/).
-
-## Learn more
-
-- [Conversations](https://widecare.eu/documentation/2026/en/assistant/conversations/)
-- [Actions and dictation](https://widecare.eu/documentation/2026/en/assistant/actions/)
-- [Documents dropped in the assistant](https://widecare.eu/documentation/2026/en/assistant/documents/)
-- [Agents and checks](https://widecare.eu/documentation/2026/en/assistant/agents/)
-- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
-- [WideCare AI on the phone](https://widecare.eu/documentation/2026/en/assistant/app-terrain/)
-- [Getting started](https://widecare.eu/documentation/2026/en/premiers-pas/)
-
-
----
-
-Source: https://widecare.eu/documentation/2026/en/assistant/conversations/
-
-# Conversations
-
-Every question you ask WideCare AI is kept in a **conversation**, so you can
-come back to it. A conversation takes the name of its first real question, or of
-the file dropped when there was no question.
-
-## Find a conversation
-
-1. Click **Conversations** at the top of the assistant’s window.
-2. The panel lists your conversations by **Today**, **Yesterday**, **Previous 7
-   days**, **Previous 30 days** and **Older**.
-3. Click one to open it, or **New conversation** to start another.
-
-When there is none yet, the panel says **No conversation yet. Your questions will
-be listed here.**
-
-## Rename or delete
-
-- **Rename**, next to the conversation: type its new name.
-- **Delete**, next to it, then confirm **Delete this conversation?**
-- **Delete all** — at the bottom of the panel, then confirm **Delete all your
-  conversations?**
-
-## Export
-
-**Export**, at the bottom of the panel, downloads all your conversations as one
-file: the questions, the answers with their sources and the mention of the model
-that wrote them, and the records prepared from the window with their fields and
-what was created.
-
-## How long they are kept
-
-Only you can see your conversations. Each message is deleted **30 days** after it
-was written; this period cannot be extended. A system administrator answers a
-person’s request about their conversations from
-[Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/).
-
-## Learn more
-
-- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
-- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
-
-
----
-
-Source: https://widecare.eu/documentation/2026/en/assistant/actions/
-
-# Actions and dictation
-
-Besides questions, WideCare AI takes requests: « add a new admission request,
-Mr Roger Dubois, coming from the hospital, his daughter’s phone is… ». It
-recognises a request, prepares the record and shows it on a **card** that you
-check.
-
-## 1. Say or type the request
-
-1. Open the assistant from the top bar.
-2. Type the request, or click the microphone and say it: **Listening… click
-   the microphone to stop.** The text appears in the field.
-3. Send it.
-
-A question (« how do I… ») always goes to the documentation; a request
-(« add… », « can you… ») prepares a card. When a request gives no detail yet —
-« can you create an admission request? » — the assistant answers **Yes.** and
-your next sentence fills the card.
-
-## 2. Check the card
-
-The card shows the fields it filled, from what was said only: a field nobody
-mentioned stays empty. **Other fields** shows the rest. Under the card, a line
-says who read the sentence — the house’s engine, or simple rules — and asks you
-to check before creating.
-
-- Correct or complete any field on the card.
-- Click **Create** (or **Ctrl + Enter**): the record is created with your
-  rights, and the card shows **Created:** with a link to it.
-- **Discard** drops the card.
-
-## Open a screen or a file
-
-Type or say « open… » with the name of a screen or a person:
-
-- « open the planning » opens that screen from your menus;
-- « open the file of Mrs Dupont » opens the resident’s record, or the open
-  admission request of a future resident.
-
-When several screens or files match, the assistant lists them (**Several files
-match. Which one?**); when none bears the exact name, it proposes the closest
-ones. Nothing opens that your rights do not allow.
-
-## Dictation
-
-Dictation uses the microphone of your computer or tablet. The browser asks
-once to allow it for WideCare. Depending on the settings, the speech is
-transcribed on your computer or by the house’s engine; it is never sent outside
-the house’s network or the European Union.
-
-## Learn more
-
-- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
-- [Documents dropped in the assistant](https://widecare.eu/documentation/2026/en/assistant/documents/)
-- [Admit a resident](https://widecare.eu/documentation/2026/en/admissions/admettre/)
-
-
----
-
-Source: https://widecare.eu/documentation/2026/en/assistant/documents/
-
-# Documents dropped in the assistant
-
-WideCare AI reads the documents you **drop** in its window — a PDF or a picture
-of a scanned letter — and files them where they belong. The document is
-attached once, never copied, and a document you drop again is recognised.
-
-## 1. Drop the document
-
-1. Open the assistant from the top bar.
-2. Click **Add a document (PDF or picture)** — the paper clip — or drag the
-   file onto the window.
-3. Say what to do with it, or just send: **the document says what it is**.
-
-The assistant shows **Reading the document…**, then a card with what it read.
-
-## 2. Check the card and file
-
-The card says what the document is, who it concerns and what it read on it.
-Check each value against the document, correct what needs to be, then click the
-card’s button. Nothing is filed before that click.
-
-| Document | What the assistant does |
-| --- | --- |
-| Any document about a resident | **Attach a document to a resident**: the resident named in your sentence, the record open on the screen, or the name read on the document. It warns you when the document names someone else. Button **Attach**, then **Attached to:** with the resident. |
-| A hospital discharge letter | **Return from hospital**: finds the resident’s open hospitalisation and writes the return at the house’s time; the letter is pinned to the absence, which opens. Closing the absence stays with you. |
-
-In Belgium
-
-Two more documents are recognised:
-
-- **a paper decision of the insurer** (grant or refusal of an agreement): the
-  decision, the category, the period, the agreement number, CT1/CT2, the date
-  of the letter and the NISS are read; the letter is pinned to the eAgreement
-  Light request that awaits it, and **Paper decision received** opens filled
-  in. See [eAgreement Light](https://widecare.eu/documentation/2026/en/belgique/ehealth/eagreement-suivi/).
-- **a Katz scale**: the scores are read; the scale goes to the open admission
-  request of the person, to the resident, or to a new admission request, and
-  the Katz evaluation is prepared as a draft — never validated.
-
-## When nothing matches
-
-When no request awaits the document, the card offers to attach it to the
-resident instead. A document with neither text nor picture says so on the card.
-
-## Learn more
-
-- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
-- [Actions and dictation](https://widecare.eu/documentation/2026/en/assistant/actions/)
-- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
-
-
----
-
-Source: https://widecare.eu/documentation/2026/en/assistant/agents/
-
-# Agents and checks
-
-An **agent** is a set of checks that WideCare AI runs through your data — the
-billing periods not invoiced, the admission requests left without follow-up, the
-agreements nobody answered. It lists what it finds, leaves a to-do for the
-right person, and offers the button that fixes each finding.
-
-## The agents
-
-**AI → Agents → Agents** lists the agents of the database. WideCare comes with
-agents for billing, admissions and agreements, **delivered inactive**: an
-administrator activates the ones the house wants.
-
-On an agent:
-
-- when it runs — **On demand**, **Every day** or **Every week**, with its
-  **Next run**;
-- **Runs as** — the user whose rights it reads with — and **To-dos for** — who
-  receives the to-dos it leaves;
-- the **Tools** tab — the checks it runs, each with a short explanation.
-
-**Run now** runs it at once. **Runs** opens its past runs; **AI → Agents →
-Runs** lists them all, each with its findings.
-
-## Fix a finding
-
-Each finding names the record and what is wrong. **Open** opens the record;
-**Fix**, when the check knows the remedy, does it with your rights — opens the
-request to send, the line to correct, the absence to record.
-
-## Checks in the assistant’s window
-
-Some checks are also offered in the window, on the screens they concern, under
-**Check in your data**. Ask the question or click it: the assistant reads your
-data with your rights — no language model — and shows a card with one line per
-finding and its button. The card is kept in the conversation without the names;
-**Run again** reads the data anew.
-
-You are offered only the checks of screens that are in your menus. Ask for
-another one and the assistant says it is not in your menus.
-
-In Belgium
-
-On the eFact screens, two checks explain the insurers’ rejections and what they
-would reject before the send: see
-[Rejections explained by the assistant](https://widecare.eu/documentation/2026/en/belgique/ehealth/efact-assistant/).
-
-## Learn more
-
-- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
-- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
-
-
----
-
-Source: https://widecare.eu/documentation/2026/en/assistant/confidentialite/
-
-# Privacy of the assistant
-
-WideCare AI works with no language model at all: it then searches the
-documentation only. When an administrator connects one, WideCare decides what
-may leave the database, and writes down every call.
-
-## What leaves, and where
-
-| What | Where it may go |
-| --- | --- |
-| A question about the documentation | The chosen engine, with names, national numbers, phone numbers and e-mail addresses removed |
-| A dictation, a sentence that prepares a record | The house’s local server or an engine in the European Union only |
-| A dropped document | The same; a picture is never sent elsewhere, and the text of a PDF has its names and numbers removed before it leaves |
-| The checks and the agents | Nothing: they read the database with written rules |
-| A question when the engine reads the database or the day’s data | The question and what the engine reads to answer it, with the person’s rights, residents and staff as codes: the house’s local server or an engine in the European Union only |
-
-An engine outside the house’s network needs the administrator’s confirmation in
-the settings; it lapses when the engine or its address changes. A call that
-does not meet these rules is **Refused by WideCare** and logged.
-
-## The privacy log
-
-**AI → Privacy → Privacy log** lists every call to a language model: the date,
-the user, the engine and model, the **Purpose** (**Written answer**, **Action draft**, **Transcription**,
-**Key test**…), its outcome (**Sent**, **Refused by WideCare**, **Error**…) and the
-volume sent —
-never the text. Filters: **Sent**, **Refused by WideCare**, **Outside your
-network**, **Last 30 days**; group by **Day**, **Model**, **Engine**,
-**Purpose** or **User**.
-
-**AI → Usage** shows the same calls as a chart and a pivot table.
-
-## A request from a person
-
-A user may ask for a copy of their conversations or for their deletion.
-
-1. Open **AI → Privacy → Request from a person**.
-2. Fill in **Conversations of** (the user) and, if needed, **Name or text** to
-   look for.
-3. Click **Export** to download their conversations as a file, or **Erase** to
-   delete them now.
-
-Each request is written in the privacy log. Every user can also export or
-delete their own conversations from the window: see
-[Conversations](https://widecare.eu/documentation/2026/en/assistant/conversations/).
-
-## Learn more
-
-- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
-- [Conversations](https://widecare.eu/documentation/2026/en/assistant/conversations/)
-
-
----
-
-Source: https://widecare.eu/documentation/2026/en/assistant/app-terrain/
-
-# WideCare AI on the phone
-
-The [WideCare app](https://widecare.eu/documentation/2026/en/soins-mobile/) can carry WideCare AI, for a question asked in the corridor.
-
-## Switch it on
-
-An administrator opens **AI → Configuration**, block **Where the assistant works**, and ticks **In the field app** (off by default). The **WideCare AI** tile then appears in the app, and its button in the top bar of each screen. The same people have the assistant as in the back office: see [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/).
-
-## Ask a question
-
-- Type your question, or tap the microphone and say it.
-- A question on how to do something is answered from the documentation, with its sources.
-- A question about the day — what is left for you to do, who has not drunk, how a resident is doing — is answered from the app’s own lists, with your rights. Tap a line to open it.
-- **My conversations** takes you back to an earlier one; **New question** starts again.
-- Hold the **+** in the bottom bar: a small card opens over the screen you are on, ready for your question.
-
-## Tell what you did
-
-This needs a second setting, **The engine reads the day’s data**, off by default and offered with a local server or Mistral. Then say what happened, for instance that a resident drank a glass of water and had a fall in her room. The assistant prepares one card per resident, with a line for each fact: doses, cares, observations, vital signs, drinks, stools and urine, meals.
-
-- **Nothing is written** until you tap **Record the ticked lines**, or answer « OK ».
-- What is missing — where a fall happened and how serious it was, the pain level, the amount drunk — is asked on the line. The assistant does not guess it.
-- **Check or correct** opens a line to change it.
-- Say more, and a new card replaces the previous one.
-
-Without that setting, what you tell is not recorded: the assistant says so, and you note it on the resident’s record.
-
-## Answer a care task by voice
-
-On a care task, **Say what happened** fills the answer sheet from what you say. You check it and save it yourself. This needs a local server or an engine in the European Union.
-
-## Learn more
-
-- [WideCare AI assistant](https://widecare.eu/documentation/2026/en/assistant/)
-- [Privacy of the assistant](https://widecare.eu/documentation/2026/en/assistant/confidentialite/)
-- [WideCare app](https://widecare.eu/documentation/2026/en/soins-mobile/)
 
 
 ---

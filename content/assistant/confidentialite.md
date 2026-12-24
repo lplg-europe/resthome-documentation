@@ -48,6 +48,8 @@ never the text. Filters: **Sent**, **Refused by WideCare**, **Outside your
 network**, **Last 30 days**; group by **Day**, **Model**, **Engine**,
 **Purpose** or **User**.
 
+![The privacy log: the purpose, the engine, the outcome and the volume of each call, never its text](../assets/screenshots/assistant/confidentialite-01-journal.webp)
+
 **AI → Usage** shows the same calls as a chart and a pivot table.
 
 ## A request from a person
@@ -59,6 +61,8 @@ A user may ask for a copy of their conversations or for their deletion.
    look for.
 3. Click **Export** to download their conversations as a file, or **Erase** to
    delete them now.
+
+![The window that answers a person's request: whose conversations, a name or a text to look for, Export and Erase](../assets/screenshots/assistant/confidentialite-02-demande.webp)
 
 Each request is written in the privacy log. Every user can also export or
 delete their own conversations from the window: see

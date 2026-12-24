@@ -50,7 +50,21 @@ to check before creating.
   rights, and the card shows **Created:** with a link to it.
 - **Discard** drops the card.
 
-<!-- screenshot to add: a New admission request card filled from a dictation, with Create and Discard -->
+![The card of a new admission request filled in from one sentence, with Create and Discard](../assets/screenshots/assistant/actions-01-demande.webp)
+
+## What you can ask for
+
+- **New admission request** — the person, where they come from, who to call.
+- **New rooms** — « add rooms 500 to 505, second floor, double ».
+- **Rename rooms** — « rename room 12 to 112 ».
+- **Change room** — « move Mrs Colin to room 204 on Monday »: the room change
+  opens filled in.
+- **A document to file** — see [Documents dropped in the
+  assistant](documents.md).
+
+Only what your rights and your applications allow is offered. The rooms can
+also be asked for in your own words when **The engine reads the database** is on:
+see [Questions about your data](donnees.md).
 
 ## Open a screen or a file
 
@@ -74,5 +88,6 @@ the house's network or the European Union.
 ## Learn more
 
 - [WideCare AI assistant](index.md)
+- [Questions about your data](donnees.md)
 - [Documents dropped in the assistant](documents.md)
 - [Admit a resident](../admissions/admettre.md)

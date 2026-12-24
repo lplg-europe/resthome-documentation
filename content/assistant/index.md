@@ -26,11 +26,14 @@ What happens when the daily limit of written answers is reached?
 : The assistant falls back to the documentation search, which always answers.
 :::
 
-**WideCare AI** is the assistant of WideCare. It opens from the top bar and does
-four things:
+**WideCare AI** is the assistant of WideCare. It is in the **back office**, in the
+top bar of every screen, and in the **WideCare app** on the phone. It does five
+things:
 
 - it **answers** "how do I do this?" from the published WideCare documentation,
   with the pages it comes from;
+- it **answers about your data** — a count, a chart, a resident's last days:
+  see [Questions about your data](donnees.md);
 - it **prepares a record** from what you say or type — an admission request,
   for instance — that you check and create yourself:
   see [Actions and dictation](actions.md);
@@ -39,16 +42,19 @@ four things:
 - it **checks your data** and explains what it finds, with the button that
   fixes it: see [Agents and checks](agents.md).
 
+On the phone, carers ask what is left to do and tell by voice what they did: see
+[WideCare AI on the phone](app-terrain.md).
+
 :::{toctree}
 :hidden:
 
 conversations
+donnees
 actions
 documents
 agents
-confidentialite
-
 app-terrain
+confidentialite
 :::
 
 ## Ask a question
@@ -60,10 +66,12 @@ documentation**. The assistant offers the checks and opens the screens of your
 own menus only.
 
 1. Click the assistant's icon in the top bar. The window opens with **How can I
-   help?** and a few examples.
+   help?**, questions **About this screen** and a few examples.
 2. Type your question in plain words — the name of the screen or of the step
    works best.
 3. Press **Enter** or click **Send**.
+
+![The assistant's window when it opens: questions about the screen, what it can do for you, the checks and the field](../assets/screenshots/assistant/index-01-fenetre.webp)
 
 The window then shows the answer and, folded under it, its **Sources**: the
 pages of the documentation it comes from, each with its link. When the
@@ -74,7 +82,13 @@ pages under **See also**: try other words.
 with **Written by WideCare AI (artificial intelligence): check it before
 acting.**
 
-<!-- screenshot to add: WideCare AI window with a question, the answer, its Sources and the Written by AI label -->
+Under the answer, **Open…** takes you to the screen it speaks of, when it is in
+your menus.
+
+![A question, its answer in steps, the button that opens the screen and the sources unfolded](../assets/screenshots/assistant/index-02-reponse.webp)
+
+Not sure what to ask? Type « what can you do? »: the assistant lists what it can
+do here, for you.
 
 Short replies — "thanks", "ok", "who are you?" — get an answer of their own,
 without searching the documentation or counting towards the daily limit.
@@ -91,6 +105,8 @@ sets:
   the house's model always reads the records and the documents;
 - the **Usage today**: the calls of the day against the daily limit, yours and
   the house's, over 7 days, and the average time of a call.
+
+![The panel under the field: the length of the answers and the usage of the day](../assets/screenshots/assistant/index-03-longueur.webp)
 
 **Minimise**, a click outside the window or **Esc** turns it into a bubble at the
 bottom right, with the chat bubbles: the conversation is kept, and a dot shows
@@ -124,7 +140,11 @@ section **WideCare AI**):
 - **Documentation index** — the documentation loaded; reload it after an update
   of the application.
 
+![The settings of WideCare AI: the answer engine, the consumption and the number of answers a day](../assets/screenshots/assistant/index-04-reglages.webp)
+
 ### Where the assistant works
+
+![The block Where the assistant works: one switch for each possibility, in the window and in the field app](../assets/screenshots/assistant/index-05-ou-travaille.webp)
 
 In the same settings, the block **Where the assistant works** opens more to the
 assistant. The first four need a local server or Mistral, and are off by
@@ -134,7 +154,8 @@ default:
   about what you may see, residents and rooms for instance, with your rights
   and names replaced by codes. It prepares cards that you confirm, such as new
   rooms or a change of room, and opens screens. An administrator can also ask
-  about a setting: it changes only after **Yes, change it**.
+  about a setting: it changes only after **Yes, change it**. See
+  [Questions about your data](donnees.md).
 - **Figures and charts** (with the setting above) — ask for a count or a list:
   the chart is drawn under the answer, with a button that opens the same
   figures on screen.
@@ -164,6 +185,7 @@ house's local server or by an engine in the European Union. See
 ## Learn more
 
 - [Conversations](conversations.md)
+- [Questions about your data](donnees.md)
 - [Actions and dictation](actions.md)
 - [Documents dropped in the assistant](documents.md)
 - [Agents and checks](agents.md)

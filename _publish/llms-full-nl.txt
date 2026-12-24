@@ -192,7 +192,7 @@ Het klachtenregister, de bewonersraad en de observatie van de behouden capacitei
 
 AI-assistent van WideCare
 
-Stel de documentatie een vraag zonder WideCare te verlaten.
+Stel een vraag, dicteer een fiche, zet een document neer om te klasseren of start een controle in uw gegevens.
 
 [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
 
@@ -246,7 +246,7 @@ WideCare is opgebouwd uit apps, bereikbaar via het **hoofdmenu** (het dambordpic
 | **Ondertekenen** | Documenten die online of ter plaatse ondertekend worden. Zie [De elektronische handtekening](https://widecare.eu/documentation/2026/nl/documents/signature/). |
 | **Assistentiewoningen** | Assistentiewoningen: wooneenheden, contracten, oproepen en aanvragen. Zie [Assistentiewoningen](https://widecare.eu/documentation/2026/nl/residences-services/). |
 | **WideCare** | De veldapp van het personeel, op een telefoon of een tablet. Zie [WideCare-app](https://widecare.eu/documentation/2026/nl/soins-mobile/). |
-| **WideCare AI** | Vragen aan de documentatie zonder WideCare te verlaten. Zie [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/). |
+| **WideCare AI** | Vragen, gedicteerde fiches, documenten om te klasseren en controles in uw gegevens. Zie [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/). |
 
 De algemene apps van Odoo — **Chat**, **Agenda**, **Documenten**, **Contacten** — komen daarna. Afhankelijk van uw rol (administratief, zorgverlener, keuken, technisch…) ziet u alleen de apps die u aanbelangen. U kunt uw eigen raster herschikken: de volgorde hierboven is slechts de standaardvolgorde.
 
@@ -16464,6 +16464,490 @@ Wat aan het bed genoteerd wordt, werkt zonder verbinding en wordt verstuurd zodr
 
 ---
 
+Bron: https://widecare.eu/documentation/2026/nl/assistant/
+
+# AI-assistent van WideCare
+
+**WideCare AI** is de assistent van WideCare. Hij zit in de **backoffice**, in de bovenste balk van elk scherm, en in de **WideCare-app** op de telefoon. Hij doet vijf dingen:
+
+- hij **beantwoordt** « hoe doe ik dit? » op basis van de gepubliceerde WideCare-documentatie, met de pagina’s waar het antwoord vandaan komt;
+- hij **antwoordt over uw gegevens** — een aantal, een grafiek, de laatste dagen van een bewoner: zie [Vragen over uw gegevens](https://widecare.eu/documentation/2026/nl/assistant/donnees/);
+- hij **bereidt een fiche voor** op basis van wat u zegt of typt — een opnameaanvraag, bijvoorbeeld — die u zelf controleert en aanmaakt: zie [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/);
+- hij **leest een document dat u neerzet** in het venster en klasseert het waar het thuishoort: zie [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/);
+- hij **controleert uw gegevens** en legt uit wat hij vindt, met de knop die het verbetert: zie [Agents en controles](https://widecare.eu/documentation/2026/nl/assistant/agents/).
+
+Op de telefoon vragen de zorgverleners wat er nog te doen is en zeggen ze hardop wat ze gedaan hebben: zie [WideCare AI op de telefoon](https://widecare.eu/documentation/2026/nl/assistant/app-terrain/).
+
+## Een vraag stellen
+
+Het personeel van het huis en de beheerders hebben de assistent. Een externe arts niet. Iemand anders, bijvoorbeeld een externe dienstverlener, krijgt hem wanneer een beheerder aan zijn gebruiker het recht **WideCare AI: de documentatie bevragen** geeft. De assistent biedt alleen de controles aan en opent alleen de schermen van uw eigen menu’s.
+
+1. Klik op het pictogram van de assistent in de bovenste balk. Het venster opent met **Hoe kan ik helpen?**, vragen **Over dit scherm** en enkele voorbeelden.
+2. Typ uw vraag in gewone woorden — de naam van het scherm of van de stap werkt het best.
+3. Druk op **Enter** of klik op **Verzenden**.
+
+![Het venster van de assistent bij het openen: de vragen over het scherm, wat hij voor u kan doen, de controles en het veld](https://widecare.eu/documentation/2026/nl/_images/index-01-fenetre.nl.webp)
+
+Het venster toont dan het antwoord en, eronder ingeklapt, de **Bronnen**: de pagina’s van de documentatie waar het vandaan komt, elk met zijn link. Als de documentatie geen antwoord geeft, zegt de assistent dat en somt hij de dichtstbijzijnde pagina’s op onder **Zie ook**: probeer andere woorden.
+
+**Kopiëren** zet het antwoord en de bronnen op het klembord. De gekopieerde tekst eindigt met **Geschreven door WideCare AI (artificiële intelligentie): controleer het voor u handelt.**
+
+Onder het antwoord brengt **Openen…** u naar het scherm waarover het gaat, als het in uw menu’s staat.
+
+![Een vraag, het antwoord in stappen, de knop die het scherm opent en de opengeklapte bronnen](https://widecare.eu/documentation/2026/nl/_images/index-02-reponse.nl.webp)
+
+Weet u niet wat te vragen? Typ « wat kun je doen? »: de assistent toont wat hij hier voor u kan doen.
+
+Korte zinnetjes — « bedankt », « ok », « wie ben jij? » — krijgen een eigen antwoord, zonder in de documentatie te zoeken of mee te tellen voor de daglimiet.
+
+## Lengte van de antwoorden en model
+
+De knop **Model, lengte van de antwoorden, verbruik** bovenaan het venster stelt in:
+
+- de **lengte** van de antwoorden: **Beknopt** (het essentiële, in een paar regels), **Standaard** (de stappen, volledig — standaard) of **Uitgebreid** (meer passages gelezen, elk detail);
+- het **Model** dat de antwoorden schrijft, uit die welke de beheerder aanbiedt; het model van het huis leest altijd de fiches en de documenten;
+- het **Verbruik vandaag**: de oproepen van de dag tegenover de daglimiet, die van u en die van het huis, over 7 dagen, en de gemiddelde duur van een oproep.
+
+![Het paneel van het vraagveld: de lengte van de antwoorden en het verbruik van vandaag](https://widecare.eu/documentation/2026/nl/_images/index-03-longueur.nl.webp)
+
+**Vouwen**, een klik buiten het venster of **Esc** maakt er een bel van rechtsonder, bij de chatbellen: het gesprek blijft bewaard, en een stip toont wanneer er een antwoord binnenkomt. **Vergroten** maakt het venster groter.
+
+## De assistent configureren
+
+Systeembeheerders openen **AI → Configuratie** (of de app **Instellingen**, sectie **WideCare AI**):
+
+- **Antwoordmotor** — **Alleen zoeken in de documentatie** (standaard: geen sleutel, geen netwerk), een **Lokale server (Ollama)** — aanbevolen voor gezondheidsgegevens — of een gehoste engine (**Mistral**, in de Europese Unie; **Groq** of **OpenRouter**, in de Verenigde Staten). Een engine buiten het netwerk van het huis vraagt de beheerder te bevestigen dat hij niet op de gegevens traint en dat een verwerkersovereenkomst ondertekend is.
+- **Sleutel** — voor een gehoste engine: plak de sleutel van de leverancier, sla op en test hem. Hij wordt nooit meer getoond; verwijder hem om terug te gaan naar alleen zoeken.
+- **Model** — het model van de engine; voor een lokale server toont **De geïnstalleerde modellen tonen** welke hij heeft. Er kunnen meerdere modellen in het venster aangeboden worden.
+- **Verbruik** — wat een betalende engine mag kosten: **Geen** (er wordt geen betalende engine aangeroepen), **Zuinig** (standaard: een goedkoper model, kortere uitwisselingen) of **Volledig** (het beste model). Een niveau kiezen vult het aantal antwoorden per dag in — 50 voor **Zuinig**, 200 voor **Volledig** — dat u kunt wijzigen.
+- **Geschreven antwoorden per dag** — de limiet voor de hele database; is die opgebruikt, dan antwoordt de assistent vanuit de documentatie.
+- **Zoeken op betekenis** (alleen lokale server; standaard aan) — een vraag vindt haar pagina ook in andere woorden of een andere taal. **Nu indexeren** maakt het klaar.
+- **Documentatie-index** — de geladen documentatie; laad ze opnieuw na een update van de toepassing.
+
+![De instellingen van WideCare AI: de antwoordengine, het verbruik en het aantal antwoorden per dag](https://widecare.eu/documentation/2026/nl/_images/index-04-reglages.nl.webp)
+
+### Waar de assistent werkt
+
+![Het blok Waar de assistent werkt: één schakelaar per mogelijkheid, in het venster en in de veldapp](https://widecare.eu/documentation/2026/nl/_images/index-05-ou-travaille.nl.webp)
+
+In dezelfde instellingen geeft het blok **Waar de assistent werkt** de assistent meer mogelijkheden. De eerste vier vragen een lokale server of Mistral en staan standaard uit:
+
+- **De engine leest de database** — in het venster antwoordt de assistent over wat u mag zien, bijvoorbeeld bewoners en kamers, met uw rechten en met namen vervangen door codes. Hij maakt kaarten die u bevestigt, zoals nieuwe kamers of een kamerwissel, en opent schermen. Een beheerder kan ook naar een instelling vragen: ze wijzigt pas na **Ja, wijzigen**. Zie [Vragen over uw gegevens](https://widecare.eu/documentation/2026/nl/assistant/donnees/).
+- **Cijfers en grafieken** (met de instelling hierboven) — vraag een telling of een lijst: de grafiek wordt onder het antwoord getekend, met een knop die dezelfde cijfers op het scherm opent.
+- **Vaardigheden** (met de eerste instelling) — de eigen richtlijnen van het huis, geschreven in **AI → Agents → Vaardigheden**. De assistent leest ze voor hij over hun onderwerp antwoordt, en zegt dat onder het antwoord.
+- **Samenvatting van het dossier van de bewoner** (met de eerste instelling) — een knop **AI-samenvatting** op de fiche van de bewoner vat de laatste 7 dagen samen: observaties, niet-gegeven dosissen en niet-uitgevoerde zorgen. Hij rapporteert en geeft nooit advies.
+
+Hetzelfde blok bevat **In de veldapp**: zie [WideCare AI op de smartphone](https://widecare.eu/documentation/2026/nl/assistant/app-terrain/).
+
+**AI → Documentatie** somt de secties op waarin de assistent zoekt, per taal, pagina en titel, met de link naar elke pagina. De assistent stelt alleen de pagina’s voor van de toepassingen die in uw databank geïnstalleerd zijn.
+
+Privacy
+
+Namen en identificatienummers worden uit een vraag verwijderd voordat ze naar een taalmodel vertrekt. Fiches, dictees en documenten worden alleen gelezen door de lokale server van het huis of door een engine in de Europese Unie. Zie [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/).
+
+## Verder
+
+- [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/)
+- [Vragen over uw gegevens](https://widecare.eu/documentation/2026/nl/assistant/donnees/)
+- [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/)
+- [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/)
+- [Agents en controles](https://widecare.eu/documentation/2026/nl/assistant/agents/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+- [WideCare AI op de smartphone](https://widecare.eu/documentation/2026/nl/assistant/app-terrain/)
+- [Aan de slag](https://widecare.eu/documentation/2026/nl/premiers-pas/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/conversations/
+
+# Gesprekken
+
+Elke vraag aan WideCare AI wordt in een **gesprek** bewaard, zodat u erop kunt terugkomen. Een gesprek krijgt de naam van zijn eerste echte vraag, of van het neergezette bestand als er geen vraag was.
+
+## Een gesprek terugvinden
+
+1. Klik op **Gesprekken** bovenaan het venster van de assistent.
+2. Het paneel somt uw gesprekken op per **Vandaag**, **Gisteren**, **Afgelopen 7 dagen**, **Afgelopen 30 dagen** en **Ouder**.
+3. Klik op een gesprek om het te openen, of op **Nieuw gesprek** om er een ander te beginnen.
+
+Als er nog geen is, zegt het paneel **Nog geen gesprekken. Uw vragen verschijnen hier.**
+
+![Het paneel Gesprekken: de lijst per datum, een nieuw gesprek, de export en het verwijderen](https://widecare.eu/documentation/2026/nl/_images/conversations-01-panneau.nl.webp)
+
+## Hernoemen of verwijderen
+
+- **Naam wijzigen**, naast het gesprek: typ de nieuwe naam.
+- **Verwijderen**, ernaast, en bevestig dan **Dit gesprek verwijderen?**
+- **Alles verwijderen** — onderaan het paneel, en bevestig dan **Al uw gesprekken verwijderen?**
+
+## Exporteren
+
+**Exporteren**, onderaan het paneel, downloadt al uw gesprekken als één bestand: de vragen, de antwoorden met hun bronnen en de vermelding van het model dat ze schreef, en de fiches die vanuit het venster werden voorbereid met hun velden en wat er aangemaakt werd.
+
+## Hoelang ze bewaard worden
+
+Alleen u ziet uw gesprekken. Elk bericht wordt **30 dagen** na het schrijven verwijderd; deze termijn kan niet verlengd worden. Een systeembeheerder beantwoordt het verzoek van een persoon over zijn gesprekken vanuit [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/).
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/donnees/
+
+# Vragen over uw gegevens
+
+WideCare AI antwoordt ook over **uw** bewoners, kamers en cijfers. Een beheerder zet dit aan in [Waar de assistent werkt](https://widecare.eu/documentation/2026/nl/assistant/).
+
+## Een cijfer, een lijst of een grafiek vragen
+
+Typ de vraag zoals aan een collega:
+
+- « Hoeveel valpartijen deze maand, per vleugel? »
+- « Welke bewoners zijn jarig in december? »
+- « Wat is de gemiddelde leeftijd van de bewoners? »
+- « Toon me de bezettingsgraad sinds september. »
+
+Het antwoord komt met een **grafiek** wanneer er iets te vergelijken valt, en een knop die dezelfde cijfers of dezelfde lijst op het scherm opent, klaar om te filteren of te exporteren.
+
+![Het antwoord op « hoeveel observaties per type deze maand? »: een staafdiagram onder de tekst en de knop die de cijfers opent](https://widecare.eu/documentation/2026/nl/_images/donnees-01-graphique.nl.webp)
+
+De assistent kent het scherm voor u. Op de fiche van een bewoner gaat « hoe vaak is ze dit jaar gevallen? » over die bewoner. Ga verder met « en vorige maand? »: hij houdt de draad van het gesprek vast.
+
+## De laatste dagen van een bewoner samenvatten
+
+1. Open de fiche van de bewoner.
+2. Klik op **AI-samenvatting**.
+
+De assistent vat de laatste 7 dagen samen: observaties, niet gegeven dosissen en niet gedane zorg, per thema en met de data. Voor een andere periode typt u die: « vat de laatste 14 dagen van mevrouw Bianchi samen ».
+
+![De samenvatting van de laatste zeven dagen van een bewoner in het venster van de assistent, per thema en met de data](https://widecare.eu/documentation/2026/nl/_images/donnees-02-resume.nl.webp)
+
+## De assistent de instructies van het huis geven
+
+Een **vaardigheid** is een pagina met instructies die het huis over één onderwerp schrijft: de bezoekuren, de opvolging van een klacht, wie u ’s nachts belt.
+
+1. Open **AI → Agents → Vaardigheden** en klik op **Nieuw**.
+2. Geef ze een naam, en zeg in één zin **Wanneer gebruiken**: de assistent leest die zin om te kiezen.
+3. Schrijf de **Instructies**.
+4. Kies bij **Aangeboden aan** groepen om ze tot hen te beperken; leeg is ze voor iedereen.
+
+De assistent leest de vaardigheid voor hij over dat onderwerp antwoordt, en zegt onder het antwoord dat hij de instructies van het huis volgde.
+
+![Een vaardigheid over het bezoek van de families: wanneer ze te gebruiken, de instructies en aan wie ze aangeboden wordt](https://widecare.eu/documentation/2026/nl/_images/donnees-03-competence.nl.webp)
+
+## Een instelling lezen of wijzigen
+
+Een beheerder kan vragen hoe WideCare ingesteld is — « hoeveel vragen per dag zijn toegelaten? » — en een wijziging vragen: « zet het op 300 ». Een kaart toont de huidige waarde, de nieuwe en, als die er is, de waarschuwing van het instellingenscherm. **Ja, wijzigen** past ze toe; **Nee** laat alles zoals het is. « ja » of « nee » typen doet hetzelfde.
+
+![De kaart die voorstelt een instelling te wijzigen: de huidige waarde, de nieuwe, Ja, wijzigen en Nee](https://widecare.eu/documentation/2026/nl/_images/donnees-04-reglage.nl.webp)
+
+Wachtwoorden, sleutels en andere geheimen worden hier nooit voorgelezen of gewijzigd.
+
+In België
+
+De assistent antwoordt ook over de erkenningen en de eHealth-certificaten van het huis — « tot wanneer is ons certificaat geldig? » — en over de bedragen die aan de ziekenfondsen gevraagd worden, maand per maand.
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/)
+- [Agents en controles](https://widecare.eu/documentation/2026/nl/assistant/agents/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/actions/
+
+# Acties en dictee
+
+Naast vragen aanvaardt WideCare AI ook verzoeken: « voeg een opnameaanvraag toe, de heer Roger Dubois, komt uit het ziekenhuis, het telefoonnummer van zijn dochter is… ». Het herkent een verzoek, bereidt de fiche voor en toont ze op een **kaart** die u controleert.
+
+## 1. Het verzoek zeggen of typen
+
+1. Open de assistent vanuit de bovenbalk.
+2. Typ het verzoek, of klik op de microfoon en zeg het: **Ik luister… klik op de microfoon om te stoppen.** De tekst verschijnt in het veld.
+3. Verzend het.
+
+Een vraag (« hoe doe ik… ») gaat altijd naar de documentatie; een verzoek (« voeg toe… », « kun je… ») bereidt een kaart voor. Als een verzoek nog geen enkel detail geeft — « kun je een opnameaanvraag aanmaken? » — antwoordt de assistent **Ja.** en vult uw volgende zin de kaart.
+
+## 2. De kaart controleren
+
+De kaart toont de velden die het heeft ingevuld, alleen op basis van wat gezegd is: een veld waarover niemand iets zei, blijft leeg. **Andere velden** toont de rest. Onder de kaart zegt een regel wie de zin gelezen heeft — de engine van het huis, of eenvoudige regels — en vraagt u te controleren voordat u aanmaakt.
+
+- Verbeter of vul eender welk veld op de kaart aan.
+- Klik op **Aanmaken** (of **Ctrl + Enter**): de fiche wordt aangemaakt met uw rechten, en de kaart toont **Aangemaakt:** met een link ernaar.
+- **Verwerpen** laat de kaart vallen.
+
+![De kaart van een nieuwe opnameaanvraag, ingevuld op basis van één zin, met Aanmaken en Verwerpen](https://widecare.eu/documentation/2026/nl/_images/actions-01-demande.nl.webp)
+
+## Wat u kunt vragen
+
+- **Nieuwe opnameaanvraag** — de persoon, waar die vandaan komt, wie u kunt bellen.
+- **Nieuwe kamers** — « voeg de kamers 500 tot 505 toe, tweede verdieping, tweepersoons ».
+- **Kamers hernoemen** — « hernoem kamer 12 naar 112 ».
+- **Van kamer veranderen** — « verhuis mevrouw Colin maandag naar kamer 204 »: de kamerwissel opent al ingevuld.
+- **Een document om te klasseren** — zie [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/).
+
+Alleen wat uw rechten en uw applicaties toelaten, wordt aangeboden. De kamers vraagt u ook in uw eigen woorden wanneer **De engine leest de database** aan staat: zie [Vragen over uw gegevens](https://widecare.eu/documentation/2026/nl/assistant/donnees/).
+
+## Een scherm of een dossier openen
+
+Typ of zeg « open… » gevolgd door de naam van een scherm of een persoon:
+
+- « open de planning » opent dat scherm vanuit uw menu’s;
+- « open het dossier van mevrouw Dupont » opent de fiche van de bewoner, of de lopende opnameaanvraag van een toekomstige bewoner.
+
+Als meerdere schermen of dossiers overeenkomen, somt de assistent ze op (**Meerdere dossiers komen overeen. Welk?**); als geen enkel de exacte naam draagt, stelt hij de dichtstbijzijnde voor. Er gaat niets open wat uw rechten niet toelaten.
+
+## Dictee
+
+De dictee gebruikt de microfoon van uw computer of tablet. De browser vraagt één keer om die voor WideCare toe te staan. Afhankelijk van de instellingen wordt de spraak op uw computer of door de engine van het huis uitgeschreven; ze wordt nooit buiten het netwerk van het huis of buiten de Europese Unie verzonden.
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Vragen over uw gegevens](https://widecare.eu/documentation/2026/nl/assistant/donnees/)
+- [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/)
+- [Een bewoner opnemen](https://widecare.eu/documentation/2026/nl/admissions/admettre/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/documents/
+
+# Documenten neergezet in de assistent
+
+WideCare AI leest de documenten die u in zijn venster **neerzet** — een pdf of de afbeelding van een gescande brief — en klasseert ze waar ze thuishoren. Het document wordt één keer toegevoegd, nooit gekopieerd, en een opnieuw neergezet document wordt herkend.
+
+## 1. Het document neerzetten
+
+1. Open de assistent vanuit de bovenbalk.
+2. Klik op **Document toevoegen (pdf of afbeelding)** — de paperclip — of sleep het bestand naar het venster.
+3. Zeg wat ermee moet gebeuren, of verzend gewoon: **het document zegt wat het is**.
+
+De assistent toont **Ik lees het document…**, en dan een kaart met wat het gelezen heeft.
+
+## 2. De kaart controleren en klasseren
+
+De kaart zegt wat het document is, over wie het gaat en wat erop gelezen werd. Controleer elke waarde op het document, verbeter wat moet, en klik op de knop van de kaart. Er wordt niets geklasseerd vóór die klik.
+
+| Stuk | Wat de assistent doet |
+| --- | --- |
+| Elk document over een bewoner | **Een document bij een bewoner voegen**: de bewoner die in uw zin genoemd wordt, de fiche die op het scherm openstaat, of de naam die op het document gelezen wordt. Het waarschuwt u als het document iemand anders noemt. Knop **Toevoegen**, dan **Toegevoegd aan:** met de bewoner. |
+| Een ontslagbrief van het ziekenhuis | **Terugkeer uit het ziekenhuis**: vindt de lopende ziekenhuisopname van de bewoner en noteert de terugkeer op het uur van het huis; de brief wordt aan de afwezigheid vastgemaakt, die opengaat. De afwezigheid afsluiten blijft uw taak. |
+
+![De kaart van een ontslagbrief: de brief, de ziekenhuisopname waarover het gaat, de dag en het uur die erop staan](https://widecare.eu/documentation/2026/nl/_images/documents-01-retour-hopital.nl.webp)
+
+In België
+
+Nog twee documenten worden herkend:
+
+- **een papieren beslissing van het ziekenfonds** (toekenning of weigering van een akkoord): de beslissing, de categorie, de periode, het akkoordnummer, CT1/CT2, de datum van de brief en het INSZ worden gelezen; de brief wordt vastgemaakt aan de eAgreement Light-aanvraag die erop wacht, en **Papieren beslissing ontvangen** gaat ingevuld open. Zie [eAgreement Light](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement-suivi/).
+- **een Katz-schaal**: de scores worden gelezen; de schaal gaat naar de lopende opnameaanvraag van de persoon, naar de bewoner, of naar een nieuwe opnameaanvraag, en de Katz-evaluatie wordt als concept voorbereid — nooit gevalideerd.
+
+![De kaart van een Katz-schaal: de scores van het papier, in hetzelfde rooster](https://widecare.eu/documentation/2026/nl/_images/documents-02-katz.nl.webp)
+
+## Als niets overeenkomt
+
+Als geen enkele aanvraag op het document wacht, stelt de kaart voor het in plaats daarvan bij de bewoner te voegen. Een document zonder tekst of afbeelding zegt dat op de kaart.
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/agents/
+
+# Agents en controles
+
+Een **agent** is een reeks controles die WideCare AI op uw gegevens uitvoert — de factuurperiodes die niet gefactureerd zijn, de opnameaanvragen zonder opvolging, de akkoorden waarop niemand antwoordde. Hij somt op wat hij vindt, laat een taak achter voor de juiste persoon en biedt de knop aan die elke vaststelling verbetert.
+
+## De agents
+
+**AI → Agents → Agents** somt de agents van de databank op. WideCare wordt geleverd met agents voor de facturatie, de opnames en de akkoorden, **uitgeschakeld geleverd**: een beheerder activeert die welke het huis wil.
+
+Op een agent:
+
+- wanneer hij draait — **Op verzoek**, **Elke dag** of **Elke week**, met zijn **Volgende uitvoering**;
+- **Draait als** — de gebruiker met wiens rechten hij leest — en **Taken voor** — wie de taken krijgt die hij achterlaat;
+- het tabblad **Hulpmiddelen** — de controles die hij uitvoert, elk met een korte uitleg.
+
+![Een agent: wanneer hij draait, met wiens rechten hij leest, wie zijn taken krijgt en zijn controles](https://widecare.eu/documentation/2026/nl/_images/agents-01-agent.nl.webp)
+
+**Nu uitvoeren** voert hem meteen uit. **Uitvoeringen** opent zijn vorige uitvoeringen; **AI → Agents → Uitvoeringen** somt ze allemaal op, elk met zijn vaststellingen.
+
+## Een vaststelling verbeteren
+
+Elke vaststelling noemt de fiche en wat er mis is. **Openen** opent de fiche; **Verbeteren**, als de controle de oplossing kent, voert die uit met uw rechten — opent de aanvraag om te verzenden, de regel om te verbeteren, de afwezigheid om te noteren.
+
+## Controles in het venster van de assistent
+
+Sommige controles worden ook in het venster aangeboden, op de schermen waarop ze betrekking hebben, onder **Controleren in uw gegevens**. Stel de vraag of klik erop: de assistent leest uw gegevens met uw rechten — zonder taalmodel — en toont een kaart met één regel per vaststelling en haar knop. De kaart blijft in het gesprek bewaard zonder de namen; **Opnieuw uitvoeren** leest de gegevens opnieuw.
+
+![Een controle in het venster van de assistent: één regel per vaststelling, met haar knop](https://widecare.eu/documentation/2026/nl/_images/agents-02-verification.nl.webp)
+
+U krijgt alleen de controles aangeboden van schermen die in uw menu’s staan. Vraag een andere, en de assistent zegt dat ze niet in uw menu’s staat.
+
+In België
+
+Op de eFact-schermen verklaren twee controles de weigeringen van de ziekenfondsen en wat ze vóór de verzending zouden weigeren: zie [Weigeringen uitgelegd door de assistent](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-assistant/).
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Vragen over uw gegevens](https://widecare.eu/documentation/2026/nl/assistant/donnees/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/app-terrain/
+
+# WideCare AI op de smartphone
+
+De [WideCare-app](https://widecare.eu/documentation/2026/nl/soins-mobile/) heeft WideCare AI op elk scherm: een vraag in de gang, of een ronde die u hardop vertelt.
+
+## Openen
+
+- **De bloem** in de bovenste balk van elk scherm, of de tegel **WideCare AI**, opent het gesprek.
+- **De + ingedrukt houden**, in de onderste balk: een kleine kaart opent boven het scherm waar u bent en luistert meteen.
+
+![WideCare AI op de telefoon: de bloem in de bovenste balk, de voorgestelde vragen, het veld en de microfoon](https://widecare.eu/documentation/2026/nl/_images/app-01-accueil.nl.webp)
+
+## Een vraag stellen over de dag
+
+Typ uw vraag, of tik op de microfoon en zeg ze. De assistent antwoordt uit de lijsten van de app, met uw rechten:
+
+| Waarover | Bijvoorbeeld |
+| --- | --- |
+| Uw taken | « Wat moet ik nog doen? » « Wat is te laat? » |
+| De geneesmiddelen | « Welke geneesmiddelen moeten deze middag nog gegeven worden? » |
+| Drank en maaltijden | « Wie heeft vandaag niet genoeg gedronken? » « Wie moet nog bediend worden? » |
+| Stoelgang en urine | « Wie heeft al drie dagen geen stoelgang gehad? » |
+| Een bewoner | « Hoe gaat het met mevrouw Bianchi? »: waarschuwingen, dieet, zorg en dosissen van de dag, laatste notities |
+| Het huis | « Wie ligt in het ziekenhuis? » « Welke kamers moeten klaargemaakt worden? » |
+| Hoe iets moet | « Hoe registreer ik een val? », met het antwoord uit de documentatie en de bronnen |
+
+**Tik op een regel** om ze te openen: de drank van de bewoner, de zorg die te doen is. Wanneer u terugkomt, worden de regels opnieuw gelezen. Wat al in orde is, krijgt **Niet meer in de lijst**.
+
+![Het antwoord op « wie heeft vandaag niet genoeg gedronken? »: één regel per bewoner, die een tik opent](https://widecare.eu/documentation/2026/nl/_images/app-02-reponse.nl.webp)
+
+Een voornaam volstaat, zelfs verkeerd verstaan: wanneer meerdere bewoners passen, vraagt de assistent wie u bedoelt.
+
+## Vertellen wat u gedaan hebt
+
+Zeg het zoals aan een collega: « Anna Bianchi heeft een glas van 200 ml gedronken, daarna is ze gevallen in haar kamer, ze heeft pijn aan de linkerheup, bloeddruk 13/8 ». De assistent maakt **één kaart per bewoner, één regel per feit**:
+
+| Wat u zegt | Wat de regel voorbereidt |
+| --- | --- |
+| Een dosis | gegeven, geweigerd of niet gegeven met de reden, vroeger gegeven, of « indien nodig » binnen de grenzen |
+| Een zorg | gedaan, geweigerd, uitgesteld, vervangen door een andere, of niet gepland |
+| Een observatie | het type, de tekst en de plaatsen op het lichaam |
+| Een val | waar, hoe ernstig, wat er gedaan werd, de getuigen |
+| De vitale parameters | bloeddruk, temperatuur, pols, saturatie, gewicht, bloedsuiker |
+| Drank, maaltijden, stoelgang en urine | de hoeveelheid, het deel dat gegeten is, het type |
+
+![Een kaart op basis van een gedicteerde zin: een drankje, een val en een bloeddruk, met de vraag die nog te beantwoorden is en de knop om te registreren](https://widecare.eu/documentation/2026/nl/_images/app-03-fiche.nl.webp)
+
+1. Lees de regels. Vink uit wat niet geregistreerd mag worden.
+2. Beantwoord wat op een regel gevraagd wordt, zoals de ernst van de val. De assistent vraagt wat u niet gezegd hebt; hij raadt het niet.
+3. **Nakijken of verbeteren** opent een regel om de tekst, het type of de plaatsen op het lichaam te wijzigen.
+4. Tik op **Aangevinkte regels registreren**, of zeg « OK »: alle open kaarten worden op uw naam geregistreerd.
+
+**Er wordt niets geschreven** vóór dat moment. Iets vergeten? Praat verder: een nieuwe kaart vervangt de vorige. Wanneer u twee geneesmiddelen of twee zorgen kunt bedoelen, laat de regel u kiezen.
+
+## Zonder het scherm te verlaten
+
+**Hou de + ingedrukt**, spreek, en tik om te eindigen. De kleine kaart kent het scherm eronder: op de fiche van een bewoner gaat « ze heeft een glas gedronken » over die bewoner. Sluit ze en u bent terug waar u was, met de lijst bijgewerkt.
+
+![De + in het midden van de onderste balk, om ingedrukt te houden](https://widecare.eu/documentation/2026/nl/_images/app-04-tenir-le-plus.nl.webp)
+
+![De kleine kaart boven het scherm: ze luistert en schrijft op wat u zegt](https://widecare.eu/documentation/2026/nl/_images/app-05-il-ecoute.nl.webp)
+
+## Een zorg met uw stem beantwoorden
+
+Tik bij een zorg op **Zeg wat er gebeurde**: « gedaan, een beetje kortademig », « ze weigerde, te moe », « deze namiddag opnieuw ». Het antwoordformulier opent ingevuld — gedaan met een opmerking, niet gedaan met de reden, een andere zorg, uitgesteld. U controleert het en bewaart het zelf.
+
+![De fiche van een zorg, met de knop Zeg wat er gebeurde boven de gewone antwoorden](https://widecare.eu/documentation/2026/nl/_images/app-06-soin-a-la-voix.nl.webp)
+
+## Een vroegere vraag terugvinden
+
+**Mijn gesprekken**, bovenaan, toont de vragen van de laatste 30 dagen; alleen u ziet ze. Hun kaarten zijn te herlezen, niet opnieuw te registreren. **Nieuwe vraag** begint opnieuw.
+
+## Aanzetten
+
+Een beheerder opent **AI → Configuratie**, blok **Waar de assistent werkt**, en vinkt aan:
+
+- **In de veldapp** — WideCare AI in de app: vragen over hoe iets moet, en eenvoudige vragen over de dag;
+- **De engine leest de gegevens van de dag** — vragen in uw eigen woorden en de kaarten van wat u vertelt. Hiervoor is een lokale server of Mistral nodig.
+
+Dezelfde personen hebben de assistent als in de backoffice: zie [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/).
+
+## Verder
+
+- [De assistent WideCare AI](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
+- [WideCare-app](https://widecare.eu/documentation/2026/nl/soins-mobile/)
+
+
+---
+
+Bron: https://widecare.eu/documentation/2026/nl/assistant/confidentialite/
+
+# Privacy van de assistent
+
+WideCare AI werkt zonder enig taalmodel: het zoekt dan alleen in de documentatie. Als een beheerder er een koppelt, beslist WideCare wat de databank mag verlaten, en noteert elke oproep.
+
+## Wat vertrekt, en waarheen
+
+| Wat | Waar het naartoe mag |
+| --- | --- |
+| Een vraag over de documentatie | De gekozen engine, zonder namen, rijksregisternummers, telefoonnummers en e-mailadressen |
+| Een dictee, een zin die een fiche voorbereidt | Alleen de lokale server van het huis of een engine in de Europese Unie |
+| Een neergezet document | Hetzelfde; een afbeelding wordt nooit elders heen gestuurd, en de tekst van een pdf verliest zijn namen en nummers voor hij vertrekt |
+| De controles en de agents | Niets: ze lezen de databank met geschreven regels |
+| Een vraag wanneer de engine de database of de gegevens van de dag leest | De vraag en wat de engine leest om ze te beantwoorden, met de rechten van de persoon, bewoners en personeel als codes: alleen de lokale server van het huis of een engine in de Europese Unie |
+
+Een engine buiten het netwerk van het huis vraagt de bevestiging van de beheerder in de instellingen; die vervalt als de engine of het adres ervan verandert. Een oproep die deze regels niet volgt, wordt **Geweigerd door WideCare** en genoteerd.
+
+## Het logboek van verzendingen
+
+**AI → Privacy → Logboek van verzendingen** somt elke oproep naar een taalmodel op: de datum, de gebruiker, de engine en het model, het **Doel** (**Geschreven antwoord**, **Concept van een actie**, **Transcriptie**, **Test van de sleutel**…), de uitkomst (**Verzonden**, **Geweigerd door WideCare**, **Fout**…) en het verzonden volume — nooit de tekst. Filters: **Verzonden**, **Geweigerd door WideCare**, **Buiten uw netwerk**, **Laatste 30 dagen**; groeperen op **Dag**, **Model**, **Engine**, **Doel** of **Gebruiker**.
+
+![Het logboek van verzendingen: het doel, de engine, het resultaat en het volume van elke oproep, nooit de tekst](https://widecare.eu/documentation/2026/nl/_images/confidentialite-01-journal.nl.webp)
+
+**AI → Verbruik** toont dezelfde oproepen als grafiek en draaitabel.
+
+## Het verzoek van een persoon
+
+Een gebruiker kan een kopie van zijn gesprekken of de verwijdering ervan vragen.
+
+1. Open **AI → Privacy → Verzoek van een persoon**.
+2. Vul **Gesprekken van** (de gebruiker) in en, indien nodig, de **Naam of tekst** om te zoeken.
+3. Klik op **Exporteren** om zijn gesprekken als bestand te downloaden, of op **Wissen** om ze meteen te verwijderen.
+
+![Het venster dat antwoordt op het verzoek van een persoon: wiens gesprekken, een naam of tekst om te zoeken, Exporteren en Wissen](https://widecare.eu/documentation/2026/nl/_images/confidentialite-02-demande.nl.webp)
+
+Elk verzoek wordt in het logboek van verzendingen genoteerd. Elke gebruiker kan ook zijn eigen gesprekken exporteren of verwijderen vanuit het venster: zie [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/).
+
+## Verder
+
+- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
+- [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/)
+
+
+---
+
 Bron: https://widecare.eu/documentation/2026/nl/belgique/
 
 # België
@@ -18011,330 +18495,6 @@ Een appartement van een groep van assistentiewoningen, verhuurd met één contra
 
 - [FAQ — Veelgestelde vragen](https://widecare.eu/documentation/2026/nl/faq/)
 - [Facturatie-overzicht](https://widecare.eu/documentation/2026/nl/facturation/)
-
-
----
-
-Bron: https://widecare.eu/documentation/2026/nl/assistant/
-
-# AI-assistent van WideCare
-
-**WideCare AI** is de assistent van WideCare. Hij opent vanuit de bovenbalk en doet vier dingen:
-
-- hij **beantwoordt** « hoe doe ik dit? » op basis van de gepubliceerde WideCare-documentatie, met de pagina’s waar het antwoord vandaan komt;
-- hij **bereidt een fiche voor** op basis van wat u zegt of typt — een opnameaanvraag, bijvoorbeeld — die u zelf controleert en aanmaakt: zie [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/);
-- hij **leest een document dat u neerzet** in het venster en klasseert het waar het thuishoort: zie [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/);
-- hij **controleert uw gegevens** en legt uit wat hij vindt, met de knop die het verbetert: zie [Agents en controles](https://widecare.eu/documentation/2026/nl/assistant/agents/).
-
-## Een vraag stellen
-
-Het personeel van het huis en de beheerders hebben de assistent. Een externe arts niet. Iemand anders, bijvoorbeeld een externe dienstverlener, krijgt hem wanneer een beheerder aan zijn gebruiker het recht **WideCare AI: de documentatie bevragen** geeft. De assistent biedt alleen de controles aan en opent alleen de schermen van uw eigen menu’s.
-
-1. Klik op het pictogram van de assistent in de bovenbalk. Het venster opent met **Hoe kan ik helpen?** en enkele voorbeelden.
-2. Typ uw vraag in gewone woorden — de naam van het scherm of van de stap werkt het best.
-3. Druk op **Enter** of klik op **Verzenden**.
-
-Het venster toont dan het antwoord en, eronder ingeklapt, de **Bronnen**: de pagina’s van de documentatie waar het vandaan komt, elk met zijn link. Als de documentatie geen antwoord geeft, zegt de assistent dat en somt hij de dichtstbijzijnde pagina’s op onder **Zie ook**: probeer andere woorden.
-
-**Kopiëren** zet het antwoord en de bronnen op het klembord. De gekopieerde tekst eindigt met **Geschreven door WideCare AI (artificiële intelligentie): controleer het voor u handelt.**
-
-Korte zinnetjes — « bedankt », « ok », « wie ben jij? » — krijgen een eigen antwoord, zonder in de documentatie te zoeken of mee te tellen voor de daglimiet.
-
-## Lengte van de antwoorden en model
-
-De knop **Model, lengte van de antwoorden, verbruik** bovenaan het venster stelt in:
-
-- de **lengte** van de antwoorden: **Beknopt** (het essentiële, in een paar regels), **Standaard** (de stappen, volledig — standaard) of **Uitgebreid** (meer passages gelezen, elk detail);
-- het **Model** dat de antwoorden schrijft, uit die welke de beheerder aanbiedt; het model van het huis leest altijd de fiches en de documenten;
-- het **Verbruik vandaag**: de oproepen van de dag tegenover de daglimiet, die van u en die van het huis, over 7 dagen, en de gemiddelde duur van een oproep.
-
-**Vouwen**, een klik buiten het venster of **Esc** maakt er een bel van rechtsonder, bij de chatbellen: het gesprek blijft bewaard, en een stip toont wanneer er een antwoord binnenkomt. **Vergroten** maakt het venster groter.
-
-## De assistent configureren
-
-Systeembeheerders openen **AI → Configuratie** (of de app **Instellingen**, sectie **WideCare AI**):
-
-- **Antwoordmotor** — **Alleen zoeken in de documentatie** (standaard: geen sleutel, geen netwerk), een **Lokale server (Ollama)** — aanbevolen voor gezondheidsgegevens — of een gehoste engine (**Mistral**, in de Europese Unie; **Groq** of **OpenRouter**, in de Verenigde Staten). Een engine buiten het netwerk van het huis vraagt de beheerder te bevestigen dat hij niet op de gegevens traint en dat een verwerkersovereenkomst ondertekend is.
-- **Sleutel** — voor een gehoste engine: plak de sleutel van de leverancier, sla op en test hem. Hij wordt nooit meer getoond; verwijder hem om terug te gaan naar alleen zoeken.
-- **Model** — het model van de engine; voor een lokale server toont **De geïnstalleerde modellen tonen** welke hij heeft. Er kunnen meerdere modellen in het venster aangeboden worden.
-- **Verbruik** — wat een betalende engine mag kosten: **Geen** (er wordt geen betalende engine aangeroepen), **Zuinig** (standaard: een goedkoper model, kortere uitwisselingen) of **Volledig** (het beste model). Een niveau kiezen vult het aantal antwoorden per dag in — 50 voor **Zuinig**, 200 voor **Volledig** — dat u kunt wijzigen.
-- **Geschreven antwoorden per dag** — de limiet voor de hele database; is die opgebruikt, dan antwoordt de assistent vanuit de documentatie.
-- **Zoeken op betekenis** (alleen lokale server; standaard aan) — een vraag vindt haar pagina ook in andere woorden of een andere taal. **Nu indexeren** maakt het klaar.
-- **Documentatie-index** — de geladen documentatie; laad ze opnieuw na een update van de toepassing.
-
-### Waar de assistent werkt
-
-In dezelfde instellingen geeft het blok **Waar de assistent werkt** de assistent meer mogelijkheden. De eerste vier vragen een lokale server of Mistral en staan standaard uit:
-
-- **De engine leest de database** — in het venster antwoordt de assistent over wat u mag zien, bijvoorbeeld bewoners en kamers, met uw rechten en met namen vervangen door codes. Hij maakt kaarten klaar die u bevestigt, zoals nieuwe kamers of een kamerwissel, en opent schermen. Een beheerder kan ook naar een instelling vragen: die verandert pas na **Ja, wijzigen**.
-- **Cijfers en grafieken** (met de instelling hierboven) — vraag een telling of een lijst: de grafiek wordt onder het antwoord getekend, met een knop die dezelfde cijfers op het scherm opent.
-- **Vaardigheden** (met de eerste instelling) — de eigen richtlijnen van het huis, geschreven in **AI → Agents → Vaardigheden**. De assistent leest ze voor hij over hun onderwerp antwoordt, en zegt dat onder het antwoord.
-- **Samenvatting van het dossier van de bewoner** (met de eerste instelling) — een knop **AI-samenvatting** op de fiche van de bewoner vat de laatste 7 dagen samen: observaties, niet-gegeven dosissen en niet-uitgevoerde zorgen. Hij rapporteert en geeft nooit advies.
-
-Hetzelfde blok bevat **In de veldapp**: zie [WideCare AI op de smartphone](https://widecare.eu/documentation/2026/nl/assistant/app-terrain/).
-
-**AI → Documentatie** somt de secties op waarin de assistent zoekt, per taal, pagina en titel, met de link naar elke pagina. De assistent stelt alleen de pagina’s voor van de toepassingen die in uw databank geïnstalleerd zijn.
-
-Privacy
-
-Namen en identificatienummers worden uit een vraag verwijderd voordat ze naar een taalmodel vertrekt. Fiches, dictees en documenten worden alleen gelezen door de lokale server van het huis of door een engine in de Europese Unie. Zie [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/).
-
-## Verder
-
-- [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/)
-- [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/)
-- [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/)
-- [Agents en controles](https://widecare.eu/documentation/2026/nl/assistant/agents/)
-- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
-- [WideCare AI op de smartphone](https://widecare.eu/documentation/2026/nl/assistant/app-terrain/)
-- [Aan de slag](https://widecare.eu/documentation/2026/nl/premiers-pas/)
-
-
----
-
-Bron: https://widecare.eu/documentation/2026/nl/assistant/conversations/
-
-# Gesprekken
-
-Elke vraag aan WideCare AI wordt in een **gesprek** bewaard, zodat u erop kunt terugkomen. Een gesprek krijgt de naam van zijn eerste echte vraag, of van het neergezette bestand als er geen vraag was.
-
-## Een gesprek terugvinden
-
-1. Klik op **Gesprekken** bovenaan het venster van de assistent.
-2. Het paneel somt uw gesprekken op per **Vandaag**, **Gisteren**, **Afgelopen 7 dagen**, **Afgelopen 30 dagen** en **Ouder**.
-3. Klik op een gesprek om het te openen, of op **Nieuw gesprek** om er een ander te beginnen.
-
-Als er nog geen is, zegt het paneel **Nog geen gesprekken. Uw vragen verschijnen hier.**
-
-## Hernoemen of verwijderen
-
-- **Naam wijzigen**, naast het gesprek: typ de nieuwe naam.
-- **Verwijderen**, ernaast, en bevestig dan **Dit gesprek verwijderen?**
-- **Alles verwijderen** — onderaan het paneel, en bevestig dan **Al uw gesprekken verwijderen?**
-
-## Exporteren
-
-**Exporteren**, onderaan het paneel, downloadt al uw gesprekken als één bestand: de vragen, de antwoorden met hun bronnen en de vermelding van het model dat ze schreef, en de fiches die vanuit het venster werden voorbereid met hun velden en wat er aangemaakt werd.
-
-## Hoelang ze bewaard worden
-
-Alleen u ziet uw gesprekken. Elk bericht wordt **30 dagen** na het schrijven verwijderd; deze termijn kan niet verlengd worden. Een systeembeheerder beantwoordt het verzoek van een persoon over zijn gesprekken vanuit [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/).
-
-## Verder
-
-- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
-- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
-
-
----
-
-Bron: https://widecare.eu/documentation/2026/nl/assistant/actions/
-
-# Acties en dictee
-
-Naast vragen aanvaardt WideCare AI ook verzoeken: « voeg een opnameaanvraag toe, de heer Roger Dubois, komt uit het ziekenhuis, het telefoonnummer van zijn dochter is… ». Het herkent een verzoek, bereidt de fiche voor en toont ze op een **kaart** die u controleert.
-
-## 1. Het verzoek zeggen of typen
-
-1. Open de assistent vanuit de bovenbalk.
-2. Typ het verzoek, of klik op de microfoon en zeg het: **Ik luister… klik op de microfoon om te stoppen.** De tekst verschijnt in het veld.
-3. Verzend het.
-
-Een vraag (« hoe doe ik… ») gaat altijd naar de documentatie; een verzoek (« voeg toe… », « kun je… ») bereidt een kaart voor. Als een verzoek nog geen enkel detail geeft — « kun je een opnameaanvraag aanmaken? » — antwoordt de assistent **Ja.** en vult uw volgende zin de kaart.
-
-## 2. De kaart controleren
-
-De kaart toont de velden die het heeft ingevuld, alleen op basis van wat gezegd is: een veld waarover niemand iets zei, blijft leeg. **Andere velden** toont de rest. Onder de kaart zegt een regel wie de zin gelezen heeft — de engine van het huis, of eenvoudige regels — en vraagt u te controleren voordat u aanmaakt.
-
-- Verbeter of vul eender welk veld op de kaart aan.
-- Klik op **Aanmaken** (of **Ctrl + Enter**): de fiche wordt aangemaakt met uw rechten, en de kaart toont **Aangemaakt:** met een link ernaar.
-- **Verwerpen** laat de kaart vallen.
-
-## Een scherm of een dossier openen
-
-Typ of zeg « open… » gevolgd door de naam van een scherm of een persoon:
-
-- « open de planning » opent dat scherm vanuit uw menu’s;
-- « open het dossier van mevrouw Dupont » opent de fiche van de bewoner, of de lopende opnameaanvraag van een toekomstige bewoner.
-
-Als meerdere schermen of dossiers overeenkomen, somt de assistent ze op (**Meerdere dossiers komen overeen. Welk?**); als geen enkel de exacte naam draagt, stelt hij de dichtstbijzijnde voor. Er gaat niets open wat uw rechten niet toelaten.
-
-## Dictee
-
-De dictee gebruikt de microfoon van uw computer of tablet. De browser vraagt één keer om die voor WideCare toe te staan. Afhankelijk van de instellingen wordt de spraak op uw computer of door de engine van het huis uitgeschreven; ze wordt nooit buiten het netwerk van het huis of buiten de Europese Unie verzonden.
-
-## Verder
-
-- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
-- [Documenten neergezet in de assistent](https://widecare.eu/documentation/2026/nl/assistant/documents/)
-- [Een bewoner opnemen](https://widecare.eu/documentation/2026/nl/admissions/admettre/)
-
-
----
-
-Bron: https://widecare.eu/documentation/2026/nl/assistant/documents/
-
-# Documenten neergezet in de assistent
-
-WideCare AI leest de documenten die u in zijn venster **neerzet** — een pdf of de afbeelding van een gescande brief — en klasseert ze waar ze thuishoren. Het document wordt één keer toegevoegd, nooit gekopieerd, en een opnieuw neergezet document wordt herkend.
-
-## 1. Het document neerzetten
-
-1. Open de assistent vanuit de bovenbalk.
-2. Klik op **Document toevoegen (pdf of afbeelding)** — de paperclip — of sleep het bestand naar het venster.
-3. Zeg wat ermee moet gebeuren, of verzend gewoon: **het document zegt wat het is**.
-
-De assistent toont **Ik lees het document…**, en dan een kaart met wat het gelezen heeft.
-
-## 2. De kaart controleren en klasseren
-
-De kaart zegt wat het document is, over wie het gaat en wat erop gelezen werd. Controleer elke waarde op het document, verbeter wat moet, en klik op de knop van de kaart. Er wordt niets geklasseerd vóór die klik.
-
-| Stuk | Wat de assistent doet |
-| --- | --- |
-| Elk document over een bewoner | **Een document bij een bewoner voegen**: de bewoner die in uw zin genoemd wordt, de fiche die op het scherm openstaat, of de naam die op het document gelezen wordt. Het waarschuwt u als het document iemand anders noemt. Knop **Toevoegen**, dan **Toegevoegd aan:** met de bewoner. |
-| Een ontslagbrief van het ziekenhuis | **Terugkeer uit het ziekenhuis**: vindt de lopende ziekenhuisopname van de bewoner en noteert de terugkeer op het uur van het huis; de brief wordt aan de afwezigheid vastgemaakt, die opengaat. De afwezigheid afsluiten blijft uw taak. |
-
-In België
-
-Nog twee documenten worden herkend:
-
-- **een papieren beslissing van het ziekenfonds** (toekenning of weigering van een akkoord): de beslissing, de categorie, de periode, het akkoordnummer, CT1/CT2, de datum van de brief en het INSZ worden gelezen; de brief wordt vastgemaakt aan de eAgreement Light-aanvraag die erop wacht, en **Papieren beslissing ontvangen** gaat ingevuld open. Zie [eAgreement Light](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement-suivi/).
-- **een Katz-schaal**: de scores worden gelezen; de schaal gaat naar de lopende opnameaanvraag van de persoon, naar de bewoner, of naar een nieuwe opnameaanvraag, en de Katz-evaluatie wordt als concept voorbereid — nooit gevalideerd.
-
-## Als niets overeenkomt
-
-Als geen enkele aanvraag op het document wacht, stelt de kaart voor het in plaats daarvan bij de bewoner te voegen. Een document zonder tekst of afbeelding zegt dat op de kaart.
-
-## Verder
-
-- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
-- [Acties en dictee](https://widecare.eu/documentation/2026/nl/assistant/actions/)
-- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
-
-
----
-
-Bron: https://widecare.eu/documentation/2026/nl/assistant/agents/
-
-# Agents en controles
-
-Een **agent** is een reeks controles die WideCare AI op uw gegevens uitvoert — de factuurperiodes die niet gefactureerd zijn, de opnameaanvragen zonder opvolging, de akkoorden waarop niemand antwoordde. Hij somt op wat hij vindt, laat een taak achter voor de juiste persoon en biedt de knop aan die elke vaststelling verbetert.
-
-## De agents
-
-**AI → Agents → Agents** somt de agents van de databank op. WideCare wordt geleverd met agents voor de facturatie, de opnames en de akkoorden, **uitgeschakeld geleverd**: een beheerder activeert die welke het huis wil.
-
-Op een agent:
-
-- wanneer hij draait — **Op verzoek**, **Elke dag** of **Elke week**, met zijn **Volgende uitvoering**;
-- **Draait als** — de gebruiker met wiens rechten hij leest — en **Taken voor** — wie de taken krijgt die hij achterlaat;
-- het tabblad **Hulpmiddelen** — de controles die hij uitvoert, elk met een korte uitleg.
-
-**Nu uitvoeren** voert hem meteen uit. **Uitvoeringen** opent zijn vorige uitvoeringen; **AI → Agents → Uitvoeringen** somt ze allemaal op, elk met zijn vaststellingen.
-
-## Een vaststelling verbeteren
-
-Elke vaststelling noemt de fiche en wat er mis is. **Openen** opent de fiche; **Verbeteren**, als de controle de oplossing kent, voert die uit met uw rechten — opent de aanvraag om te verzenden, de regel om te verbeteren, de afwezigheid om te noteren.
-
-## Controles in het venster van de assistent
-
-Sommige controles worden ook in het venster aangeboden, op de schermen waarop ze betrekking hebben, onder **Controleren in uw gegevens**. Stel de vraag of klik erop: de assistent leest uw gegevens met uw rechten — zonder taalmodel — en toont een kaart met één regel per vaststelling en haar knop. De kaart blijft in het gesprek bewaard zonder de namen; **Opnieuw uitvoeren** leest de gegevens opnieuw.
-
-U krijgt alleen de controles aangeboden van schermen die in uw menu’s staan. Vraag een andere, en de assistent zegt dat ze niet in uw menu’s staat.
-
-In België
-
-Op de eFact-schermen verklaren twee controles de weigeringen van de ziekenfondsen en wat ze vóór de verzending zouden weigeren: zie [Weigeringen uitgelegd door de assistent](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-assistant/).
-
-## Verder
-
-- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
-- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
-
-
----
-
-Bron: https://widecare.eu/documentation/2026/nl/assistant/confidentialite/
-
-# Privacy van de assistent
-
-WideCare AI werkt zonder enig taalmodel: het zoekt dan alleen in de documentatie. Als een beheerder er een koppelt, beslist WideCare wat de databank mag verlaten, en noteert elke oproep.
-
-## Wat vertrekt, en waarheen
-
-| Wat | Waar het naartoe mag |
-| --- | --- |
-| Een vraag over de documentatie | De gekozen engine, zonder namen, rijksregisternummers, telefoonnummers en e-mailadressen |
-| Een dictee, een zin die een fiche voorbereidt | Alleen de lokale server van het huis of een engine in de Europese Unie |
-| Een neergezet document | Hetzelfde; een afbeelding wordt nooit elders heen gestuurd, en de tekst van een pdf verliest zijn namen en nummers voor hij vertrekt |
-| De controles en de agents | Niets: ze lezen de databank met geschreven regels |
-| Een vraag wanneer de engine de database of de gegevens van de dag leest | De vraag en wat de engine leest om ze te beantwoorden, met de rechten van de persoon, bewoners en personeel als codes: alleen de lokale server van het huis of een engine in de Europese Unie |
-
-Een engine buiten het netwerk van het huis vraagt de bevestiging van de beheerder in de instellingen; die vervalt als de engine of het adres ervan verandert. Een oproep die deze regels niet volgt, wordt **Geweigerd door WideCare** en genoteerd.
-
-## Het logboek van verzendingen
-
-**AI → Privacy → Logboek van verzendingen** somt elke oproep naar een taalmodel op: de datum, de gebruiker, de engine en het model, het **Doel** (**Geschreven antwoord**, **Concept van een actie**, **Transcriptie**, **Test van de sleutel**…), de uitkomst (**Verzonden**, **Geweigerd door WideCare**, **Fout**…) en het verzonden volume — nooit de tekst. Filters: **Verzonden**, **Geweigerd door WideCare**, **Buiten uw netwerk**, **Laatste 30 dagen**; groeperen op **Dag**, **Model**, **Engine**, **Doel** of **Gebruiker**.
-
-**AI → Verbruik** toont dezelfde oproepen als grafiek en draaitabel.
-
-## Het verzoek van een persoon
-
-Een gebruiker kan een kopie van zijn gesprekken of de verwijdering ervan vragen.
-
-1. Open **AI → Privacy → Verzoek van een persoon**.
-2. Vul **Gesprekken van** (de gebruiker) in en, indien nodig, de **Naam of tekst** om te zoeken.
-3. Klik op **Exporteren** om zijn gesprekken als bestand te downloaden, of op **Wissen** om ze meteen te verwijderen.
-
-Elk verzoek wordt in het logboek van verzendingen genoteerd. Elke gebruiker kan ook zijn eigen gesprekken exporteren of verwijderen vanuit het venster: zie [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/).
-
-## Verder
-
-- [AI-assistent van WideCare](https://widecare.eu/documentation/2026/nl/assistant/)
-- [Gesprekken](https://widecare.eu/documentation/2026/nl/assistant/conversations/)
-
-
----
-
-Bron: https://widecare.eu/documentation/2026/nl/assistant/app-terrain/
-
-# WideCare AI op de smartphone
-
-De [WideCare-app](https://widecare.eu/documentation/2026/nl/soins-mobile/) kan WideCare AI meenemen, voor een vraag in de gang.
-
-## Aanzetten
-
-Een beheerder opent **AI → Configuratie**, blok **Waar de assistent werkt**, en vinkt **In de veldapp** aan (standaard uit). De tegel **WideCare AI** verschijnt dan in de app, en de knop ervan in de bovenbalk van elk scherm. Dezelfde personen hebben de assistent als in de kantooromgeving: zie [De assistent WideCare AI](https://widecare.eu/documentation/2026/nl/assistant/).
-
-## Een vraag stellen
-
-- Typ uw vraag, of tik op de microfoon en spreek ze in.
-- Een vraag over hoe u iets doet, wordt beantwoord uit de documentatie, met de bronnen.
-- Een vraag over de dag — wat u nog moet doen, wie niet gedronken heeft, hoe het met een bewoner gaat — wordt beantwoord uit de lijsten van de app, met uw rechten. Tik op een regel om ze te openen.
-- **Mijn gesprekken** brengt u terug naar een eerder gesprek; **Nieuwe vraag** begint opnieuw.
-- Houd de **+** in de onderste balk ingedrukt: er opent een kleine kaart boven het scherm waarop u bent, klaar voor uw vraag.
-
-## Vertellen wat u gedaan hebt
-
-Hiervoor is een tweede instelling nodig, **De engine leest de gegevens van de dag**, standaard uit en aangeboden met een lokale server of Mistral. Vertel dan wat er gebeurd is, bijvoorbeeld dat een bewoonster een glas water gedronken heeft en in haar kamer gevallen is. De assistent maakt één kaart per bewoner klaar, met een regel per feit: dosissen, zorgen, observaties, vitale parameters, drankjes, stoelgang en urine, maaltijden.
-
-- **Er wordt niets geschreven** tot u op **Aangevinkte regels registreren** tikt, of « OK » antwoordt.
-- Wat ontbreekt — waar een val gebeurde en hoe ernstig, het pijnniveau, de gedronken hoeveelheid — wordt op de regel gevraagd. De assistent raadt het niet.
-- **Nakijken of verbeteren** opent een regel om ze te wijzigen.
-- Vertel meer, en een nieuwe kaart vervangt de vorige.
-
-Zonder die instelling wordt wat u vertelt niet geregistreerd: de assistent zegt het, en u noteert het op de fiche van de bewoner.
-
-## Een zorgtaak met de stem beantwoorden
-
-Bij een zorgtaak vult **Zeg wat er gebeurde** het antwoordblad in op basis van wat u zegt. U kijkt het na en slaat het zelf op. Hiervoor is een lokale server of een engine in de Europese Unie nodig.
-
-## Verder
-
-- [De assistent WideCare AI](https://widecare.eu/documentation/2026/nl/assistant/)
-- [Privacy van de assistent](https://widecare.eu/documentation/2026/nl/assistant/confidentialite/)
-- [WideCare-app](https://widecare.eu/documentation/2026/nl/soins-mobile/)
 
 
 ---

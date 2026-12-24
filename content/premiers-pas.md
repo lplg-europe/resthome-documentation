@@ -66,7 +66,7 @@ icon, top left). They are listed in the order of a resident's journey:
 | **Sign** | Documents signed online or on the spot. See [Electronic signature](documents/signature.md). |
 | **Serviced Living** | Serviced residences: units, contracts, calls and requests. See [Serviced residences](residences-services/index.md). |
 | **WideCare** | The field app of the staff, on a phone or a tablet. See [WideCare app](soins-mobile/index.md). |
-| **WideCare AI** | Questions to the documentation without leaving WideCare. See [WideCare AI assistant](assistant/index.md). |
+| **WideCare AI** | Questions, dictated records, documents to file and checks in your data. See [WideCare AI assistant](assistant/index.md). |
 
 Odoo's general apps — **Discuss**, **Calendar**, **Documents**, **Contacts** —
 come after them. Depending on your role (administrative, caregiver, kitchen,

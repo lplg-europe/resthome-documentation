@@ -39,6 +39,8 @@ On an agent:
   receives the to-dos it leaves;
 - the **Tools** tab — the checks it runs, each with a short explanation.
 
+![An agent: when it runs, whose rights it reads with, who receives its to-dos and its checks](../assets/screenshots/assistant/agents-01-agent.webp)
+
 **Run now** runs it at once. **Runs** opens its past runs; **AI → Agents →
 Runs** lists them all, each with its findings.
 
@@ -56,6 +58,8 @@ data with your rights — no language model — and shows a card with one line p
 finding and its button. The card is kept in the conversation without the names;
 **Run again** reads the data anew.
 
+![A check in the assistant's window: one line per finding, with its button](../assets/screenshots/assistant/agents-02-verification.webp)
+
 You are offered only the checks of screens that are in your menus. Ask for
 another one and the assistant says it is not in your menus.
 
@@ -70,4 +74,5 @@ would reject before the send: see
 ## Learn more
 
 - [WideCare AI assistant](index.md)
+- [Questions about your data](donnees.md)
 - [Privacy of the assistant](confidentialite.md)

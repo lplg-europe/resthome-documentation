@@ -45,7 +45,7 @@ card's button. Nothing is filed before that click.
 | Any document about a resident | **Attach a document to a resident**: the resident named in your sentence, the record open on the screen, or the name read on the document. It warns you when the document names someone else. Button **Attach**, then **Attached to:** with the resident. |
 | A hospital discharge letter | **Return from hospital**: finds the resident's open hospitalisation and writes the return at the house's time; the letter is pinned to the absence, which opens. Closing the absence stays with you. |
 
-<!-- screenshot to add: a card after dropping a discharge letter, with the resident, the hospitalisation and the Write the return button -->
+![The card of a hospital discharge letter: the letter, the hospitalisation it closes, the day and the time read on it](../assets/screenshots/assistant/documents-01-retour-hopital.webp)
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
@@ -60,6 +60,8 @@ Two more documents are recognised:
 - **a Katz scale**: the scores are read; the scale goes to the open admission
   request of the person, to the resident, or to a new admission request, and
   the Katz evaluation is prepared as a draft — never validated.
+
+![The card of a Katz scale: the scores read on the paper, in the same grid](../assets/screenshots/assistant/documents-02-katz.webp)
 :::
 
 ## When nothing matches
