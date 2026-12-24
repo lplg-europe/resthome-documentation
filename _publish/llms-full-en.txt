@@ -30,7 +30,7 @@ Choose your sector with the **sector selector** at the top of the page. The
 side bar and the cards below then show only the pages of that sector, and the
 choice is remembered for your next visit.
 
-[Nursing homesNursing and care homes, short stay](https://widecare.eu/documentation/2026/en/)[Day care centresPeople who come by day](https://widecare.eu/documentation/2026/en/)[Serviced residencesHousing units, contracts and services](https://widecare.eu/documentation/2026/en/)[General practitionersThe practice, patients and consultations](https://widecare.eu/documentation/2026/en/)
+[Nursing homesNursing and care homes, short stay](https://widecare.eu/documentation/2026/en/)[Day care centresPeople who come by day](https://widecare.eu/documentation/2026/en/)[Serviced residencesHousing units, contracts and services](https://widecare.eu/documentation/2026/en/)[General practitionersThe practice, patients and consultations](https://widecare.eu/documentation/2026/en/)[TutorialsLearn WideCare step by step, one course per topic (in French)](https://widecare.eu/slides?utm_source=documentation&utm_medium=card&utm_campaign=documentation&utm_content=en)
 
 Nursing homes
 
@@ -3313,7 +3313,7 @@ The list opens on the rates with **No end date**; the **Day care (CSJ)**
 filter keeps the four rows of the centre, and **Currently valid** shows the
 rates in force today.
 
-![The INAMI rates filtered on CSJ: the four categories D, F, Fd and Fp, each with its pseudo-code, at the same amount from 1 February 2025](https://widecare.eu/documentation/2026/en/_images/03-tarifs-csj.png)
+![The INAMI rates filtered on CSJ: the four categories D, F, Fd and Fp, each with its pseudo-code, at the same amount from 1 February 2025](https://widecare.eu/documentation/2026/en/_images/03-tarifs-csj.webp)
 
 Warning
 
@@ -3322,11 +3322,9 @@ the month’s generation says which users were left without one, and why.
 
 ## 5. Set the centre’s day price
 
-What the user pays is the centre’s **day price**: the **Daily Rate** of the
-day place’s room type, under **Healthcare → Configuration → Rooms → Room
-Types** (5).
+What the user pays is the centre’s **day price**: the **Daily Rate** (2) of the day place’s room type (1), under **Healthcare → Configuration → Rooms → Room Types**.
 
-![The room type of the day place: Day Place ticked, and under Pricing the daily rate of 21.50 EUR](https://widecare.eu/documentation/2026/en/_images/04-prix-de-journee.png)
+![The list of room types: Day Place ticked on the day place, and its daily rate of 21.50 EUR](https://widecare.eu/documentation/2026/en/_images/04-prix-de-journee.webp)
 
 - Every day attended is billed at that price, on **one line a month** with
   the days attended as its quantity.
@@ -3396,7 +3394,7 @@ hours. Both are written on the stay.
 Admit the user from the pipeline or from their file, with **CSJ** as
 **Stay Type** (1):
 
-- the **Room** picker (2) offers the **day places** only;
+- the **Room** picker (4) offers the **day places** only;
 - the stay shows no nightly rate, no short-stay option and no invoice type:
   there is no bed, and a day care month is billed after the days happened.
 
@@ -3406,15 +3404,15 @@ users under **Day care centre → Day care users**.
 
 ## The days the user is expected
 
-On the stay, **Expected on** (3) holds the days agreed with the family:
+On the stay, **Expected on** (2) holds the days agreed with the family:
 **Mon** to **Sun**. They drive everything that plans work for the user — the
 screen at the door, care tasks, medication, the missed-care count.
 
-![A CSJ stay: the stay type, the day room with its 15 day places, and the days expected ticked on Monday, Wednesday and Friday](https://widecare.eu/documentation/2026/en/_images/05-sejour-csj.png)
+![A CSJ stay: the stay type, the day room with its 15 day places, and the days expected ticked on Monday, Wednesday and Friday](https://widecare.eu/documentation/2026/en/_images/05-sejour-csj.webp)
 
 - Nothing ticked: the user is expected on **every day the centre opens**.
 - A day recorded in the register always counts, even outside the agreed days.
-- **Usual hours** says when the user usually arrives and leaves. Left blank,
+- **Usual hours** (3) says when the user usually arrives and leaves. Left blank,
   the centre’s hours apply. They place the care and the medication of the day
   until the register says when the user actually came.
 - When the admission day is a day the centre is closed, or not one of the
@@ -3715,7 +3713,7 @@ The tile’s badge on the care board counts the users expected today who have
 not arrived yet. It goes back to zero at 13:00, when the register closes to
 arrivals.
 
-![The Today's attendance tile on the care board, with a badge counting one user still expected](https://widecare.eu/documentation/2026/en/_images/20-tuile-presences.png)
+![The Today's attendance tile on the care board, with a badge counting three users still expected](https://widecare.eu/documentation/2026/en/_images/20-tuile-presences.webp)
 
 ### On the phone
 
@@ -3745,7 +3743,7 @@ departure, the hours and whether the forfait is due. The **Attendance** smart
 button of a stay, and **Attendance days** on a user’s file, open the same list
 for one person.
 
-![The register of the month: two days in red that earn no forfait, each with its reason, a day cut short by a hospitalisation, and a line in orange recorded after the closure](https://widecare.eu/documentation/2026/en/_images/09-historique.png)
+![The register of the month: the days in red that earn no forfait, each with its reason, a day cut short by a hospitalisation, and a line in orange recorded after the closure](https://widecare.eu/documentation/2026/en/_images/09-historique.webp)
 
 - A day that earns no forfait shows in red, with its reason under
   **Why Not Due**; a day recorded after the closure shows in orange.
@@ -3815,9 +3813,9 @@ day — the right tool to catch up a fortnight for one person.
    **Day Cut Short** (3).
 4. Read the verdict before saving (4): the forfait is due, or the reason it
    is not.
-5. Click **Save**, or **Save and next day** to move on to the following day.
+5. Click **Save**, or **Save and next day** (5) to move on to the following day.
 
-![The Add a day of attendance dialog: the date, the arrival at 08:00 and the departure at 18:00, the Day Cut Short field, and the green banner saying the forfait is due](https://widecare.eu/documentation/2026/en/_images/08-jour-de-presence.png)
+![The Add a day of attendance dialog: the date, the arrival at 09:00 and the departure at 16:30, the Day Cut Short field, and the green banner saying the forfait is due](https://widecare.eu/documentation/2026/en/_images/08-jour-de-presence.webp)
 
 - A day already in the register is loaded, never doubled: saving updates it.
 - On a day the centre is closed, a banner says so, with the reason: an
@@ -4051,7 +4049,7 @@ month again for that user, as a change of absence does. On the period, the
 **Stay Days** and **Presence Days** of a day care user are their days in the
 register: 17, not 31.
 
-![The billing lines of a user who comes every opening day: five forfait lines, one per week, then the day price, the day room line, on 21 days attended](https://widecare.eu/documentation/2026/en/_images/10-lignes-du-mois.png)
+![The billing lines of a user who comes every opening day: five forfait lines, one per week, then the day price, the day room line, on 21 days attended](https://widecare.eu/documentation/2026/en/_images/10-lignes-du-mois.webp)
 
 The lines are read on the period, under its **Billing Lines** tab, or on the
 stay’s tab of the same name. Each forfait line carries the CSJ category, its
@@ -4079,7 +4077,7 @@ chatter: **nothing recorded in the attendance register** for them, with the
 **last day recorded** of each user concerned. A recent date says the register
 was not kept up; « never » says the user never came.
 
-![The note on the period: nothing recorded in the attendance register for this month, so nothing is owed, with the user's name and the last day recorded](https://widecare.eu/documentation/2026/en/_images/11-registre-vide.png)
+![The note on the period: nothing recorded in the attendance register for this month, so nothing is owed, with the user's name and the last day recorded](https://widecare.eu/documentation/2026/en/_images/11-registre-vide.webp)
 
 Fill in the register — see [Recording attendance](https://widecare.eu/documentation/2026/en/belgique/centre-de-jour/presences/) — then
 **Refresh** the period.
@@ -4144,7 +4142,7 @@ Create a check for the **Billing Year**. The reference period fills itself:
 
 ## 2. Collect the billed days
 
-Click **Collect the billed days** (2): the four quarters, **Q1 Days** to
+Click **Collect the billed days** (1): the four quarters, **Q1 Days** to
 **Q4 Days**, are filled with the CSJ forfait days claimed from the health
 insurers over the reference period — what was claimed, not what was lived.
 A centre whose reference period predates WideCare types its four quarters in.
@@ -4154,7 +4152,7 @@ opens some 250 days a year, not 365.
 
 ## 3. Enter the staff
 
-Click **Add the staff rows** (3), then enter, per qualification and per
+Click **Add the staff rows** (2), then enter, per qualification and per
 quarter, the FTE of the centre’s own staff:
 
 - **Nurse A1** and **Nurse A2**;
@@ -4221,7 +4219,7 @@ row carries the **Norm**, **After Compensation** and **Norm Held** of all the
 nurses, A1 and A2 together; the **Nurse A1** row shows 0 in these columns, and
 its 0 % never counts in the verdict.
 
-![A staffing norm check: the verdict banner, a norm held at 91.8 % by the therapists, the four quarters of billed days, and the staff rows with their FTE, norm and norm held](https://widecare.eu/documentation/2026/en/_images/12-norme-personnel.png)
+![A staffing norm check: the verdict banner, a norm held at 91.8 % by the therapists, the four quarters of billed days, and the staff rows with their FTE, norm and norm held](https://widecare.eu/documentation/2026/en/_images/12-norme-personnel.webp)
 
 In the list of checks, a year whose norm is held shows in green, a reduced
 forfait in orange and a withdrawn forfait in red.
@@ -4234,7 +4232,7 @@ norm and result after compensation of each qualification.
 
 ## 5. Apply the verdict to the billing
 
-Click **Apply to billing** and confirm: every CSJ forfait of the billing year
+Click **Apply to billing** (3) and confirm: every CSJ forfait of the billing year
 is then claimed at the reduced amount. Until then, the blue banner says so:
 the invoices still carry the full tariff.
 
@@ -4296,9 +4294,9 @@ the one for their CSJ category first. WideCare ships three:
 Each describes a day that starts on arrival and ends when the user goes home.
 See [Care plans](https://widecare.eu/documentation/2026/en/soins/plans-de-soins/).
 
-![Apply a template from the plan of a Fd day care user: the list offers the CSJ Fd template](https://widecare.eu/documentation/2026/en/_images/17-appliquer-plan-type.png)
+![Apply a template from the plan of a Fd day care user: the list offers the CSJ Fd template first](https://widecare.eu/documentation/2026/en/_images/17-appliquer-plan-type.webp)
 
-![The care plan templates: six Katz templates written for people who stay the night, three CSJ templates written for people who come by day](https://widecare.eu/documentation/2026/en/_images/13-plans-types.png)
+![The care plan templates: six Katz templates written for people who stay the night, three CSJ templates written for people who come by day](https://widecare.eu/documentation/2026/en/_images/13-plans-types.webp)
 
 The plan of a day care user is reviewed **once a year**. When a user moves
 from the day care centre to a bed, or the other way round, the next review
@@ -4314,7 +4312,7 @@ Care tasks are planned only on the days the user is **expected**:
 
 A day the centre is closed, or a day of a declared absence, plans nothing.
 
-![The week of a user who comes on Tuesday and Thursday, in the care calendar: the morning, noon and afternoon cares on those two days, nothing on the five others](https://widecare.eu/documentation/2026/en/_images/14-taches-jours-attendus.png)
+![The week of a user who comes on Tuesday and Thursday, in the care calendar: the morning, noon and afternoon cares on those two days, nothing on the five others](https://widecare.eu/documentation/2026/en/_images/14-taches-jours-attendus.webp)
 
 ## Medication and meals within the day
 
@@ -4340,7 +4338,7 @@ user is there.
 - A user who comes back from an absence is ticked in as usual: the absence
   closes, and the care and treatments resume.
 
-![The cares of a user expected on Tuesday and not marked present by 13:00: all nine cancelled, none missed](https://widecare.eu/documentation/2026/en/_images/18-soins-annules.png)
+![The cares of a user expected on Tuesday and not marked present by 13:00: all cancelled, none missed](https://widecare.eu/documentation/2026/en/_images/18-soins-annules.webp)
 
 ## On the phone
 
@@ -26309,7 +26307,7 @@ Each care sector has its own pages, built on a shared base: the person’s file,
 the medical record, medication and the WideCare app work the same way
 everywhere. Choose your sector:
 
-[Nursing homesNursing and care homes, short stay](https://widecare.eu/documentation/2026/en/)[Day care centresPeople who come by day](https://widecare.eu/documentation/2026/en/)[Serviced residencesHousing units, contracts and services](https://widecare.eu/documentation/2026/en/)[General practitionersThe practice, patients and consultations](https://widecare.eu/documentation/2026/en/)
+[Nursing homesNursing and care homes, short stay](https://widecare.eu/documentation/2026/en/)[Day care centresPeople who come by day](https://widecare.eu/documentation/2026/en/)[Serviced residencesHousing units, contracts and services](https://widecare.eu/documentation/2026/en/)[General practitionersThe practice, patients and consultations](https://widecare.eu/documentation/2026/en/)[TutorialsLearn WideCare step by step, one course per topic (in French)](https://widecare.eu/slides?utm_source=documentation&utm_medium=card&utm_campaign=documentation&utm_content=en)
 
 ## How the documentation is organised
 

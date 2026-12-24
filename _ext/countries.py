@@ -173,10 +173,19 @@ def _sector_template(app, pagename, lang, here):
             + f'<script id="rh-sector-map" type="application/json">{smap}</script>')
 
 
+# The tutorials (courses of widecare.eu, in French only): name, description.
+TUTORIALS = {
+    "fr": ("Tutoriels", "Apprendre WideCare pas à pas, un cours par sujet"),
+    "nl": ("Tutorials", "WideCare stap voor stap leren, één cursus per onderwerp (in het Frans)"),
+    "en": ("Tutorials", "Learn WideCare step by step, one course per topic (in French)"),
+}
+
+
 class RhSuites(SphinxDirective):
     """`:::{rh-suites}` — les cartes des secteurs WideCare, depuis conf.py
     (rh_sectors). Libellés pris dans la config, par langue : rien à traduire.
-    Une carte vivante ouvre l'accueil, filtré pour son secteur."""
+    Une carte vivante ouvre l'accueil, filtré pour son secteur. Dessous, une
+    carte en largeur mène aux tutoriels de widecare.eu."""
 
     def run(self):
         lang = self.config.language or "en"
@@ -199,6 +208,17 @@ class RhSuites(SphinxDirective):
                              f'data-pick-sector="{s["code"]}">{head}{foot}</a>')
             else:
                 cards.append(f'<div class="rh-suite-card">{head}{foot}</div>')
+        name, desc = TUTORIALS.get(lang, TUTORIALS["en"])
+        cards.append(
+            '<a class="rh-suite-card rh-tuto-card" href="https://widecare.eu/slides?utm_source=documentation'
+            f'&amp;utm_medium=card&amp;utm_campaign=documentation&amp;utm_content={lang}"'
+            f'{"" if lang == "fr" else " hreflang=" + chr(34) + "fr" + chr(34)}>'
+            '<svg class="rh-tuto-card__icon" viewBox="0 0 24 24" aria-hidden="true">'
+            '<path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82Z"/></svg>'
+            f'<span class="rh-tuto-card__text"><span class="rh-suite-card__name">{name}</span>'
+            f'<span class="rh-suite-card__label">{desc}</span></span>'
+            '<svg class="rh-tuto-card__arrow" viewBox="0 0 24 24" aria-hidden="true">'
+            '<path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>')
         return [nodes.raw("", '<div class="rh-suite-cards">' + "".join(cards) + "</div>",
                           format="html")]
 

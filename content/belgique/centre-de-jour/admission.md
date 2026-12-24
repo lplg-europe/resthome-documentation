@@ -56,7 +56,7 @@ hours. Both are written on the stay.
 Admit the user from the pipeline or from their file, with **CSJ** as
 **Stay Type** (1):
 
-- the **Room** picker (2) offers the **day places** only;
+- the **Room** picker (4) offers the **day places** only;
 - the stay shows no nightly rate, no short-stay option and no invoice type:
   there is no bed, and a day care month is billed after the days happened.
 
@@ -66,15 +66,15 @@ users under **Day care centre → Day care users**.
 
 ## The days the user is expected
 
-On the stay, **Expected on** (3) holds the days agreed with the family:
+On the stay, **Expected on** (2) holds the days agreed with the family:
 **Mon** to **Sun**. They drive everything that plans work for the user — the
 screen at the door, care tasks, medication, the missed-care count.
 
-![A CSJ stay: the stay type, the day room with its 15 day places, and the days expected ticked on Monday, Wednesday and Friday](../../assets/screenshots/centre-de-jour/05-sejour-csj.png)
+![A CSJ stay: the stay type, the day room with its 15 day places, and the days expected ticked on Monday, Wednesday and Friday](../../assets/screenshots/centre-de-jour/05-sejour-csj.webp)
 
 - Nothing ticked: the user is expected on **every day the centre opens**.
 - A day recorded in the register always counts, even outside the agreed days.
-- **Usual hours** says when the user usually arrives and leaves. Left blank,
+- **Usual hours** (3) says when the user usually arrives and leaves. Left blank,
   the centre's hours apply. They place the care and the medication of the day
   until the register says when the user actually came.
 - When the admission day is a day the centre is closed, or not one of the

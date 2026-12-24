@@ -26,7 +26,7 @@ Bron: https://widecare.eu/documentation/2026/nl/
 
 Kies uw sector met de **sectorkeuze** bovenaan de pagina. De zijbalk en de kaarten hieronder tonen dan alleen de pagina’s van die sector, en de keuze wordt onthouden voor uw volgende bezoek.
 
-[WoonzorgcentraWoonzorgcentra, rust- en verzorgingstehuizen, kortverblijf](https://widecare.eu/documentation/2026/nl/)[DagverzorgingscentraGebruikers die overdag komen](https://widecare.eu/documentation/2026/nl/)[AssistentiewoningenWooneenheden, contracten en diensten](https://widecare.eu/documentation/2026/nl/)[HuisartsenDe praktijk, patiënten en raadplegingen](https://widecare.eu/documentation/2026/nl/)
+[WoonzorgcentraWoonzorgcentra, rust- en verzorgingstehuizen, kortverblijf](https://widecare.eu/documentation/2026/nl/)[DagverzorgingscentraGebruikers die overdag komen](https://widecare.eu/documentation/2026/nl/)[AssistentiewoningenWooneenheden, contracten en diensten](https://widecare.eu/documentation/2026/nl/)[HuisartsenDe praktijk, patiënten en raadplegingen](https://widecare.eu/documentation/2026/nl/)[TutorialsWideCare stap voor stap leren, één cursus per onderwerp (in het Frans)](https://widecare.eu/slides?utm_source=documentation&utm_medium=card&utm_campaign=documentation&utm_content=nl)
 
 Woonzorgcentra
 
@@ -2433,7 +2433,7 @@ Het ziekenfonds betaalt een **dagforfait** per CSJ-categorie. Onder **Facturatie
 
 Voer het geldende bedrag in vanaf zijn begindatum (4). Het bedrag is **hetzelfde voor elke categorie**: de categorie geeft het profiel van de gebruiker door aan het ziekenfonds. De lijst opent op de tarieven **Zonder einddatum**; de filter **Dagverzorging (CDV)** houdt de vier regels van het centrum over, en **Momenteel geldig** toont de tarieven die vandaag gelden.
 
-![De RIZIV-tarieven gefilterd op CSJ: de vier categorieën D, F, Fd en Fp, elk met hun pseudocode, aan hetzelfde bedrag sinds 1 februari 2025](https://widecare.eu/documentation/2026/nl/_images/03-tarifs-csj.png)
+![De RIZIV-tarieven gefilterd op CSJ: de vier categorieën D, F, Fd en Fp, elk met hun pseudocode, aan hetzelfde bedrag sinds 1 februari 2025](https://widecare.eu/documentation/2026/nl/_images/03-tarifs-csj.nl.webp)
 
 Waarschuwing
 
@@ -2441,9 +2441,9 @@ Een tarief dat op 0,00 EUR blijft, factureert geen forfait. WideCare verstuurt n
 
 ## 5. De dagprijs van het centrum instellen
 
-Wat de gebruiker betaalt, is de **dagprijs** van het centrum: het **Dagtarief** van het kamertype van de dagplaats, onder **Zorg → Configuratie → Kamers → Kamertypes** (5).
+Wat de gebruiker betaalt, is de **dagprijs** van het centrum: het **Dagtarief** (2) van het kamertype van de dagplaats (1), onder **Zorg → Configuratie → Kamers → Kamertypes**.
 
-![Het kamertype van de dagplaats: Dagplaats aangevinkt, en onder Prijzen het dagtarief van 21,50 EUR](https://widecare.eu/documentation/2026/nl/_images/04-prix-de-journee.png)
+![De lijst van de kamertypes: Dagplaats aangevinkt bij de dagplaats, en het dagtarief van 21,50 €](https://widecare.eu/documentation/2026/nl/_images/04-prix-de-journee.nl.webp)
 
 - Elke aanwezigheidsdag wordt aan die prijs gefactureerd, op **één regel per maand** met de aanwezigheidsdagen als hoeveelheid.
 - Bij de opname wordt niets ingeschreven: de prijs volgt de plaats.
@@ -2492,20 +2492,20 @@ Wanneer de kandidaat wordt opgenomen met **CSJ** als sector, vraagt het opnameve
 
 Neem de gebruiker op vanuit de pijplijn of vanuit zijn fiche, met **CSJ** als **Verblijfstype** (1):
 
-- de keuze van de **Kamer** (2) biedt alleen de **dagplaatsen** aan;
+- de keuze van de **Kamer** (4) biedt alleen de **dagplaatsen** aan;
 - het verblijf toont geen nachtprijs, geen kortverblijfoptie en geen factuurtype: er is geen bed, en een maand dagverzorging wordt achteraf gefactureerd.
 
 Vanuit een dagzaal opent **Bewoner toewijzen** meteen een CSJ-verblijf. De verblijven in de dagverzorging staan onder **Dagverzorgingscentrum → Verblijven**, en de gebruikers onder **Dagverzorgingscentrum → Bewoners**.
 
 ## De dagen waarop de gebruiker verwacht wordt
 
-Op het verblijf bevat **Verwacht op** (3) de dagen die met de familie zijn afgesproken: van **Ma** tot **Zo**. Ze sturen alles wat werk plant voor de gebruiker — het scherm aan de ingang, de zorgtaken, de medicatie, de telling van de gemiste zorg.
+Op het verblijf bevat **Verwacht op** (2) de dagen die met de familie zijn afgesproken: van **Ma** tot **Zo**. Ze sturen alles wat werk plant voor de gebruiker — het scherm aan de ingang, de zorgtaken, de medicatie, de telling van de gemiste zorg.
 
-![Een CSJ-verblijf: het verblijfstype, de dagzaal met haar 15 dagplaatsen, en de verwachte dagen aangevinkt op maandag, woensdag en vrijdag](https://widecare.eu/documentation/2026/nl/_images/05-sejour-csj.png)
+![Een CSJ-verblijf: het verblijfstype, de dagzaal met haar 15 dagplaatsen, en de verwachte dagen aangevinkt op maandag, woensdag en vrijdag](https://widecare.eu/documentation/2026/nl/_images/05-sejour-csj.nl.webp)
 
 - Niets aangevinkt: de gebruiker wordt verwacht op **elke dag dat het centrum open is**.
 - Een dag die in het register staat, telt altijd mee, ook buiten de afgesproken dagen.
-- **Gewone uren** zegt wanneer de gebruiker gewoonlijk aankomt en vertrekt. Leeg gelaten gelden de uren van het centrum. Ze plaatsen de zorg en de medicatie van de dag zolang het register niet zegt wanneer de gebruiker echt gekomen is.
+- **Gewone uren** (3) zegt wanneer de gebruiker gewoonlijk aankomt en vertrekt. Leeg gelaten gelden de uren van het centrum. Ze plaatsen de zorg en de medicatie van de dag zolang het register niet zegt wanneer de gebruiker echt gekomen is.
 - Wanneer de opnamedag een sluitingsdag van het centrum is, of geen van de afgesproken dagen, meldt een banner op het verblijf het: in de dagverzorging is de opname de eerste aanwezigheidsdag.
 
 ## Vervoer door het centrum
@@ -2697,7 +2697,7 @@ Een banner zegt wat het register nu toelaat: open voor aankomsten tot 13 uur, of
 
 De badge van de tegel op het zorgdashboard telt de gebruikers die vandaag verwacht worden en nog niet zijn aangekomen. Hij valt terug naar nul om 13 uur, wanneer het register sluit voor aankomsten.
 
-![De tegel Aanwezigheden van vandaag op het zorgdashboard, met een badge die één nog verwachte gebruiker telt](https://widecare.eu/documentation/2026/nl/_images/20-tuile-presences.png)
+![De tegel Aanwezigheden van vandaag op het zorgdashboard, met een badge die drie nog verwachte gebruikers telt](https://widecare.eu/documentation/2026/nl/_images/20-tuile-presences.nl.webp)
 
 ### Op de telefoon
 
@@ -2715,7 +2715,7 @@ De WideCare-app bevat hetzelfde scherm: een kaart **Aanwezigheden** op het diens
 
 **Dagverzorgingscentrum → Register → Aanwezigheidsregister CSJ** toont de geregistreerde dagen van de lopende maand: één regel per gebruiker en per dag, met de aankomst, het vertrek, de uren en of het forfait verschuldigd is. De slimme knop **Aanwezigheden** van een verblijf, en **Aanwezigheidsdagen** op de fiche van een gebruiker, openen dezelfde lijst voor één persoon.
 
-![Het register van de maand: twee dagen in het rood zonder recht op het forfait, elk met zijn reden, een dag ingekort door een ziekenhuisopname, en een regel in het oranje ingevoerd na de afsluiting](https://widecare.eu/documentation/2026/nl/_images/09-historique.png)
+![Het register van de maand: in het rood de dagen zonder recht op het forfait, elk met zijn reden, een dag ingekort door een ziekenhuisopname, en een regel in het oranje ingevoerd na de afsluiting](https://widecare.eu/documentation/2026/nl/_images/09-historique.nl.webp)
 
 - Een dag zonder recht op het forfait staat in het rood, met de reden onder **Reden**; een dag ingevoerd na de afsluiting staat in het oranje.
 - De filters **Vandaag**, **Deze maand**, **Ingekorte dag**, **Forfait niet verschuldigd**, **Ingevoerd na de afsluiting**, **Centrum die dag gesloten**, **Boven de plaatsen** en **Vandaag vervoerd** verfijnen de lijst; ze groepeert per bewoner, per datum, per ingekorte dag of per vervoerder.
@@ -2757,9 +2757,9 @@ Op de fiche van de gebruiker opent **Een aanwezigheidsdag toevoegen** een venste
 2. Controleer **Aankomst** en **Vertrek** (2): ze vertrekken van de uren van het centrum.
 3. Als een ziekenhuisopname of een overlijden de dag onderbrak, kies dat onder **Ingekorte dag** (3).
 4. Lees het oordeel voor het opslaan (4): het forfait is verschuldigd, of de reden waarom niet.
-5. Klik op **Opslaan**, of op **Opslaan en volgende dag** om naar de volgende dag te gaan.
+5. Klik op **Opslaan**, of op **Opslaan en volgende dag** (5) om naar de volgende dag te gaan.
 
-![Het venster Een aanwezigheidsdag toevoegen: de datum, de aankomst om 08:00 en het vertrek om 18:00, het veld Ingekorte dag, en de groene banner die zegt dat het forfait verschuldigd is](https://widecare.eu/documentation/2026/nl/_images/08-jour-de-presence.png)
+![Het venster Een aanwezigheidsdag toevoegen: de datum, de aankomst om 09:00 en het vertrek om 16:30, het veld Ingekorte dag, en de groene banner die zegt dat het forfait verschuldigd is](https://widecare.eu/documentation/2026/nl/_images/08-jour-de-presence.nl.webp)
 
 - Een dag die al in het register staat, wordt geladen, nooit verdubbeld: opslaan werkt hem bij.
 - Op een sluitingsdag van het centrum meldt een banner het, met de reden: een uitzonderlijke opening registreert u zelf, een verkeerd ingetikte datum niet.
@@ -2918,7 +2918,7 @@ En wat ze nooit factureert:
 
 Een dag die na het genereren van de maand wordt geregistreerd, gecorrigeerd of verwijderd, factureert de maand opnieuw voor die gebruiker, zoals een gewijzigde afwezigheid. Op de periode zijn de **Verblijfsdagen** en de **Aanwezigheidsdagen** van een gebruiker van de dagverzorging zijn dagen in het register: 17, niet 31.
 
-![De factuurregels van een gebruikster die elke openingsdag komt: vijf forfaitregels, één per week, en dan de dagprijs, de regel van de dagzaal, op 21 aanwezigheidsdagen](https://widecare.eu/documentation/2026/nl/_images/10-lignes-du-mois.png)
+![De factuurregels van een gebruikster die elke openingsdag komt: vijf forfaitregels, één per week, en dan de dagprijs, de regel van de dagzaal, op 21 aanwezigheidsdagen](https://widecare.eu/documentation/2026/nl/_images/10-lignes-du-mois.nl.webp)
 
 De regels staan op de periode, onder het tabblad **Facturatieregels**, of op het gelijknamige tabblad van het verblijf. Elke forfaitregel bevat de CSJ-categorie, haar pseudocode en het ziekenfonds als betaler; de regel van de dagprijs vermeldt de dagzaal.
 
@@ -2936,7 +2936,7 @@ WideCare verstuurt nooit een forfait van 0,00 EUR.
 
 Wanneer de maand van een gebruiker niets factureert, zegt het vernieuwen van de periode waarom in de chatter: **er is niets geregistreerd in het aanwezigheidsregister** voor hem, met de **laatst geregistreerde dag** van elke betrokken gebruiker. Een recente datum zegt dat het register niet werd bijgehouden; ‘nooit’ zegt dat de gebruiker nooit kwam.
 
-![De nota op de periode: er is niets geregistreerd in het aanwezigheidsregister voor deze maand, dus is er niets verschuldigd, met de naam van de gebruiker en de laatst geregistreerde dag](https://widecare.eu/documentation/2026/nl/_images/11-registre-vide.png)
+![De nota op de periode: er is niets geregistreerd in het aanwezigheidsregister voor deze maand, dus is er niets verschuldigd, met de naam van de gebruiker en de laatst geregistreerde dag](https://widecare.eu/documentation/2026/nl/_images/11-registre-vide.nl.webp)
 
 Vul het register aan — zie [Aanwezigheden registreren](https://widecare.eu/documentation/2026/nl/belgique/centre-de-jour/presences/) — en klik dan op **Vernieuwen** op de periode.
 
@@ -2979,13 +2979,13 @@ Maak een controle aan voor het **Facturatiejaar**. De referentieperiode vult zic
 
 ## 2. De gefactureerde dagen ophalen
 
-Klik op **Gefactureerde dagen ophalen** (2): de vier kwartalen, **Dagen K1** tot **Dagen K4**, worden gevuld met de CSJ-forfaitdagen die over de referentieperiode bij de ziekenfondsen werden aangevraagd — wat werd aangevraagd, niet wat werd beleefd. Een centrum waarvan de referentieperiode van vóór WideCare dateert, voert zijn vier kwartalen met de hand in.
+Klik op **Gefactureerde dagen ophalen** (1): de vier kwartalen, **Dagen K1** tot **Dagen K4**, worden gevuld met de CSJ-forfaitdagen die over de referentieperiode bij de ziekenfondsen werden aangevraagd — wat werd aangevraagd, niet wat werd beleefd. Een centrum waarvan de referentieperiode van vóór WideCare dateert, voert zijn vier kwartalen met de hand in.
 
 Het **Gemiddeld aantal patiënten** is het aantal gefactureerde dagen gedeeld door **250** — een dagverzorgingscentrum is zo’n 250 dagen per jaar open, geen 365.
 
 ## 3. Het personeel invoeren
 
-Klik op **Personeelsregels toevoegen** (3) en voer dan, per kwalificatie en per kwartaal, de VTE van het eigen personeel van het centrum in:
+Klik op **Personeelsregels toevoegen** (2) en voer dan, per kwalificatie en per kwartaal, de VTE van het eigen personeel van het centrum in:
 
 - **Verpleegkundige A1** en **Verpleegkundige A2**;
 - **Zorgkundige**;
@@ -3035,7 +3035,7 @@ De **Laagst gehaalde norm**, na compensatie, bepaalt het **Oordeel** (4):
 
 **Forfait** toont het dagforfait van het jaar, **Betaalbaar forfait** wat er na de **Vermindering van het forfait** van overblijft. In de personeelstabel toont elke rij onder **Norm gehaald** het deel van haar norm dat ze na compensatie haalt: een rij onder 100 % staat in het oranje, onder 75 % in het rood, en de rij met het laagste deel bepaalt het oordeel. De twee rijen voor verpleegkundigen delen één norm: de rij **Verpleegkundige A2** draagt de kolommen **Norm**, **Na compensatie** en **Norm gehaald** van alle verpleegkundigen, A1 en A2 samen; de rij **Verpleegkundige A1** toont 0 in die kolommen, en haar 0 % telt nooit mee in het oordeel.
 
-![Een controle van de personeelsnorm: de banner met het oordeel, een norm die de therapeuten voor 91,8 % halen, de vier kwartalen gefactureerde dagen, en de personeelsregels met hun VTE, de norm en de gehaalde norm](https://widecare.eu/documentation/2026/nl/_images/12-norme-personnel.png)
+![Een controle van de personeelsnorm: de banner met het oordeel, een norm die de therapeuten voor 91,8 % halen, de vier kwartalen gefactureerde dagen, en de personeelsregels met hun VTE, de norm en de gehaalde norm](https://widecare.eu/documentation/2026/nl/_images/12-norme-personnel.nl.webp)
 
 In de lijst van de controles staat een jaar waarvan de norm gehaald is in het groen, een verminderd forfait in het oranje en een ingetrokken forfait in het rood.
 
@@ -3045,7 +3045,7 @@ In de lijst van de controles staat een jaar waarvan de norm gehaald is in het gr
 
 ## 5. Het oordeel toepassen op de facturatie
 
-Klik op **Toepassen op de facturatie** en bevestig: elk CSJ-forfait van het facturatiejaar wordt dan aan het verlaagde bedrag aangerekend. Tot dan zegt de blauwe banner het: de facturen dragen nog het volle tarief.
+Klik op **Toepassen op de facturatie** (3) en bevestig: elk CSJ-forfait van het facturatiejaar wordt dan aan het verlaagde bedrag aangerekend. Tot dan zegt de blauwe banner het: de facturen dragen nog het volle tarief.
 
 - De actie wordt geweigerd zolang de VTE leeg zijn.
 - Een jaar wordt gefactureerd onder **één** oordeel: een tweede controle kan niet op hetzelfde jaar worden toegepast.
@@ -3087,9 +3087,9 @@ Het veld **Geschreven voor** van een modelplan zegt voor wie het bedoeld is: **E
 
 Elk beschrijft een dag die begint bij de aankomst en eindigt wanneer de gebruiker naar huis gaat. Zie [Zorgplannen](https://widecare.eu/documentation/2026/nl/soins/plans-de-soins/).
 
-![Een sjabloon toepassen vanuit het plan van een Fd-gebruiker van het dagverzorgingscentrum: de lijst biedt het sjabloon CSJ Fd aan](https://widecare.eu/documentation/2026/nl/_images/17-appliquer-plan-type.png)
+![Een sjabloon toepassen vanuit het plan van een Fd-gebruiker van het dagverzorgingscentrum: de lijst biedt eerst het sjabloon CSJ Fd aan](https://widecare.eu/documentation/2026/nl/_images/17-appliquer-plan-type.nl.webp)
 
-![De zorgplansjablonen: zes Katz-sjablonen geschreven voor mensen die blijven overnachten, drie CSJ-sjablonen voor wie overdag komt](https://widecare.eu/documentation/2026/nl/_images/13-plans-types.png)
+![De zorgplansjablonen: zes Katz-sjablonen geschreven voor mensen die blijven overnachten, drie CSJ-sjablonen voor wie overdag komt](https://widecare.eu/documentation/2026/nl/_images/13-plans-types.nl.webp)
 
 Het plan van een gebruiker van de dagverzorging wordt **eenmaal per jaar** herzien. Wanneer een gebruiker van het dagverzorgingscentrum naar een bed gaat, of omgekeerd, volgt de volgende herziening het ritme van de nieuwe sector.
 
@@ -3103,7 +3103,7 @@ Zorgtaken worden alleen gepland op de dagen dat de gebruiker **verwacht** wordt:
 
 Een sluitingsdag van het centrum, of een dag van een aangegeven afwezigheid, plant niets.
 
-![De week van een gebruiker die op dinsdag en donderdag komt, in de zorgkalender: de zorg van de ochtend, de middag en de namiddag op die twee dagen, niets op de vijf andere](https://widecare.eu/documentation/2026/nl/_images/14-taches-jours-attendus.png)
+![De week van een gebruiker die op dinsdag en donderdag komt, in de zorgkalender: de zorg van de ochtend, de middag en de namiddag op die twee dagen, niets op de vijf andere](https://widecare.eu/documentation/2026/nl/_images/14-taches-jours-attendus.nl.webp)
 
 ## Medicatie en maaltijden tijdens de dag
 
@@ -3118,7 +3118,7 @@ De maaltijden volgen dezelfde regel: een maaltijd wordt alleen in het centrum ge
 - Een **ziekenhuisopname** onderbreekt de zorg zoals voor elke bewoner. Geregistreerd vanuit het register als ingekorte dag, schort ze de voorschriften op en annuleert ze de zorg van de dag op dezelfde manier. Zie [Afwezigheden en ziekenhuisopname](https://widecare.eu/documentation/2026/nl/belgique/centre-de-jour/absences/).
 - Een gebruiker die terugkomt van een afwezigheid, wordt zoals gewoonlijk aangemeld: de afwezigheid sluit, en de zorg en de behandelingen worden hervat.
 
-![De zorgtaken van een gebruiker die op dinsdag verwacht werd en om 13 uur niet op aanwezig stond: alle negen geannuleerd, geen enkele gemist](https://widecare.eu/documentation/2026/nl/_images/18-soins-annules.png)
+![De zorgtaken van een gebruiker die op dinsdag verwacht werd en om 13 uur niet op aanwezig stond: allemaal geannuleerd, geen enkele gemist](https://widecare.eu/documentation/2026/nl/_images/18-soins-annules.nl.webp)
 
 ## Op de telefoon
 
@@ -18409,7 +18409,7 @@ Bron: https://widecare.eu/documentation/2026/nl/widecare/
 
 **WideCare** is de familie zorgsoftware van LPLG op Odoo. Elke zorgsector heeft zijn eigen pagina’s, op een gemeenschappelijke basis: het dossier van de persoon, het medisch dossier, de geneesmiddelen en de WideCare-app werken overal op dezelfde manier. Kies uw sector:
 
-[WoonzorgcentraWoonzorgcentra, rust- en verzorgingstehuizen, kortverblijf](https://widecare.eu/documentation/2026/nl/)[DagverzorgingscentraGebruikers die overdag komen](https://widecare.eu/documentation/2026/nl/)[AssistentiewoningenWooneenheden, contracten en diensten](https://widecare.eu/documentation/2026/nl/)[HuisartsenDe praktijk, patiënten en raadplegingen](https://widecare.eu/documentation/2026/nl/)
+[WoonzorgcentraWoonzorgcentra, rust- en verzorgingstehuizen, kortverblijf](https://widecare.eu/documentation/2026/nl/)[DagverzorgingscentraGebruikers die overdag komen](https://widecare.eu/documentation/2026/nl/)[AssistentiewoningenWooneenheden, contracten en diensten](https://widecare.eu/documentation/2026/nl/)[HuisartsenDe praktijk, patiënten en raadplegingen](https://widecare.eu/documentation/2026/nl/)[TutorialsWideCare stap voor stap leren, één cursus per onderwerp (in het Frans)](https://widecare.eu/slides?utm_source=documentation&utm_medium=card&utm_campaign=documentation&utm_content=nl)
 
 ## Hoe de documentatie is opgebouwd
 

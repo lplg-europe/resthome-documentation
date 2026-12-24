@@ -26,7 +26,7 @@ Source : https://widecare.eu/documentation/2026/
 
 Choisissez votre secteur avec le **sélecteur de secteur** en haut de la page. La barre latérale et les cartes ci-dessous ne montrent alors que les pages de ce secteur, et le choix est retenu pour votre prochaine visite.
 
-[Maisons de reposMR, MRS et court séjour](https://widecare.eu/documentation/2026/)[Centres de soins de jourLes usagers qui viennent en journée](https://widecare.eu/documentation/2026/)[Résidences-servicesLogements, contrats et services](https://widecare.eu/documentation/2026/)[Médecins généralistesLe cabinet, les patients et les consultations](https://widecare.eu/documentation/2026/)
+[Maisons de reposMR, MRS et court séjour](https://widecare.eu/documentation/2026/)[Centres de soins de jourLes usagers qui viennent en journée](https://widecare.eu/documentation/2026/)[Résidences-servicesLogements, contrats et services](https://widecare.eu/documentation/2026/)[Médecins généralistesLe cabinet, les patients et les consultations](https://widecare.eu/documentation/2026/)[TutorielsApprendre WideCare pas à pas, un cours par sujet](https://widecare.eu/slides?utm_source=documentation&utm_medium=card&utm_campaign=documentation&utm_content=fr)
 
 Maisons de repos
 
@@ -2433,7 +2433,7 @@ La mutuelle paie un **forfait journalier** par catégorie CSJ. Sous **Facturatio
 
 Encodez le montant en vigueur à partir de sa date de début (4). Le montant est le **même pour toutes les catégories** : la catégorie déclare le profil de l’usager à la mutuelle. La liste s’ouvre sur les tarifs **Sans date de fin** ; le filtre **Centre de soins de jour (CSJ)** garde les quatre lignes du centre, et **Actuellement valides** montre les tarifs en vigueur aujourd’hui.
 
-![Les tarifs INAMI filtrés sur CSJ : les quatre catégories D, F, Fd et Fp, chacune avec son pseudo-code, au même montant depuis le 1er février 2025](https://widecare.eu/documentation/2026/_images/03-tarifs-csj.png)
+![Les tarifs INAMI filtrés sur CSJ : les quatre catégories D, F, Fd et Fp, chacune avec son pseudo-code, au même montant depuis le 1er février 2025](https://widecare.eu/documentation/2026/_images/03-tarifs-csj.fr.webp)
 
 Avertissement
 
@@ -2441,9 +2441,9 @@ Un tarif laissé à 0,00 EUR ne facture aucun forfait. WideCare n’envoie jamai
 
 ## 5. Fixer le prix de journée du centre
 
-Ce que paie l’usager, c’est le **prix de journée** du centre : le **Tarif journalier** du type de chambre de la place de jour, sous **Santé → Configuration → Chambres → Types de chambres** (5).
+Ce que paie l’usager, c’est le **prix de journée** du centre : le **Tarif journalier** (2) du type de chambre de la place de jour (1), sous **Santé → Configuration → Chambres → Types de chambres**.
 
-![Le type de chambre de la place de jour : Place de jour coché, et sous Tarification le tarif journalier de 21,50 EUR](https://widecare.eu/documentation/2026/_images/04-prix-de-journee.png)
+![La liste des types de chambres : Place de jour cochée sur la place de jour, et son tarif journalier de 21,50 €](https://widecare.eu/documentation/2026/_images/04-prix-de-journee.fr.webp)
 
 - Chaque jour de présence est facturé à ce prix, sur **une ligne par mois** avec les jours de présence en quantité.
 - Rien n’est souscrit à l’admission : le prix suit la place.
@@ -2492,20 +2492,20 @@ Quand le candidat est admis avec **CSJ** comme secteur, la fenêtre d’admissio
 
 Admettez l’usager depuis le pipeline ou depuis sa fiche, avec **CSJ** comme **Type de séjour** (1) :
 
-- le choix de la **Chambre** (2) ne propose que les **places de jour** ;
+- le choix de la **Chambre** (4) ne propose que les **places de jour** ;
 - le séjour n’affiche ni prix par nuit, ni option de court séjour, ni type de facture : il n’y a pas de lit, et un mois de centre de jour se facture après coup.
 
 Depuis une salle de jour, **Affecter un habitant** ouvre directement un séjour CSJ. Les séjours du centre de jour sont listés sous **Centre de soins de jour → Séjours**, et les usagers sous **Centre de soins de jour → Habitants**.
 
 ## Les jours où l’usager est attendu
 
-Sur le séjour, **Attendu les** (3) porte les jours convenus avec la famille : de **Lun** à **Dim**. Ils pilotent tout ce qui planifie du travail pour l’usager — l’écran à l’entrée, les tâches de soins, la médication, le compte des soins manqués.
+Sur le séjour, **Attendu les** (2) porte les jours convenus avec la famille : de **Lun** à **Dim**. Ils pilotent tout ce qui planifie du travail pour l’usager — l’écran à l’entrée, les tâches de soins, la médication, le compte des soins manqués.
 
-![Un séjour CSJ : le type de séjour, la salle de jour et ses 15 places de jour, et les jours attendus cochés le lundi, le mercredi et le vendredi](https://widecare.eu/documentation/2026/_images/05-sejour-csj.png)
+![Un séjour CSJ : le type de séjour, la salle de jour et ses 15 places de jour, et les jours attendus cochés le lundi, le mercredi et le vendredi](https://widecare.eu/documentation/2026/_images/05-sejour-csj.fr.webp)
 
 - Rien de coché : l’usager est attendu **chaque jour d’ouverture du centre**.
 - Un jour inscrit au registre compte toujours, même en dehors des jours convenus.
-- **Heures habituelles** dit quand l’usager arrive et repart d’habitude. Laissées vides, ce sont les heures du centre. Elles placent les soins et les médicaments du jour tant que le registre ne dit pas quand l’usager est réellement venu.
+- **Heures habituelles** (3) dit quand l’usager arrive et repart d’habitude. Laissées vides, ce sont les heures du centre. Elles placent les soins et les médicaments du jour tant que le registre ne dit pas quand l’usager est réellement venu.
 - Quand le jour d’admission est un jour de fermeture du centre, ou n’est pas l’un des jours convenus, une bannière sur le séjour le signale : en centre de jour, l’admission est le premier jour de présence.
 
 ## Transport par le centre
@@ -2697,7 +2697,7 @@ Une bannière dit ce que le registre permet maintenant : ouvert aux arrivées ju
 
 Le badge de la tuile sur le tableau de bord des soins compte les usagers attendus aujourd’hui qui ne sont pas encore arrivés. Il retombe à zéro à 13 h, quand le registre se ferme aux arrivées.
 
-![La tuile Présences du jour du tableau de bord des soins, avec un badge qui compte un usager encore attendu](https://widecare.eu/documentation/2026/_images/20-tuile-presences.png)
+![La tuile Présences du jour du tableau de bord des soins, avec un badge qui compte trois usagers encore attendus](https://widecare.eu/documentation/2026/_images/20-tuile-presences.fr.webp)
 
 ### Sur le téléphone
 
@@ -2715,7 +2715,7 @@ L’app WideCare porte le même écran : une carte **Présences** sur l’écran
 
 **Centre de soins de jour → Registre → Registre de présence CSJ** liste les jours inscrits, sur le mois en cours : une ligne par usager et par jour, avec l’arrivée, le départ, les heures et si le forfait est dû. Le bouton intelligent **Présences** d’un séjour, et **Journées de présence** sur la fiche d’un usager, ouvrent la même liste pour une personne.
 
-![Le registre du mois : deux jours en rouge qui ne donnent pas droit au forfait, chacun avec son motif, un jour écourté par une hospitalisation, et une ligne en orange saisie après la clôture](https://widecare.eu/documentation/2026/_images/09-historique.png)
+![Le registre du mois : en rouge, les jours qui ne donnent pas droit au forfait, chacun avec son motif, un jour écourté par une hospitalisation, et une ligne en orange saisie après la clôture](https://widecare.eu/documentation/2026/_images/09-historique.fr.webp)
 
 - Un jour qui ne donne pas droit au forfait s’affiche en rouge, avec son motif sous **Motif** ; un jour saisi après la clôture s’affiche en orange.
 - Les filtres **Aujourd’hui**, **Ce mois-ci**, **Journée écourtée**, **Forfait non dû**, **Saisi après la clôture**, **Centre fermé ce jour-là**, **Au-delà des places** et **Transportés aujourd’hui** affinent la liste ; elle se regroupe par habitant, par date, par journée écourtée ou par transporteur.
@@ -2757,9 +2757,9 @@ Sur la fiche de l’usager, **Ajouter un jour de présence** ouvre une fenêtre 
 2. Vérifiez **Arrivée** et **Départ** (2) : ils partent des heures du centre.
 3. Si une hospitalisation ou un décès a interrompu la journée, choisissez-le sous **Journée écourtée** (3).
 4. Lisez le verdict avant d’enregistrer (4) : le forfait est dû, ou le motif pour lequel il ne l’est pas.
-5. Cliquez sur **Enregistrer**, ou sur **Enregistrer et jour suivant** pour passer au jour suivant.
+5. Cliquez sur **Enregistrer**, ou sur **Enregistrer et jour suivant** (5) pour passer au jour suivant.
 
-![La fenêtre Ajouter un jour de présence : la date, l'arrivée à 08:00 et le départ à 18:00, le champ Journée écourtée, et la bannière verte disant que le forfait est dû](https://widecare.eu/documentation/2026/_images/08-jour-de-presence.png)
+![La fenêtre Ajouter un jour de présence : la date, l'arrivée à 09:00 et le départ à 16:30, le champ Journée écourtée, et la bannière verte disant que le forfait est dû](https://widecare.eu/documentation/2026/_images/08-jour-de-presence.fr.webp)
 
 - Un jour déjà au registre est chargé, jamais doublé : enregistrer le met à jour.
 - Un jour de fermeture du centre, une bannière le signale, avec le motif : une ouverture exceptionnelle est à inscrire par vos soins, une date mal encodée non.
@@ -2918,7 +2918,7 @@ Et ce qu’il ne facture jamais :
 
 Un jour inscrit, corrigé ou supprimé après la génération du mois refacture le mois pour cet usager, comme le fait un changement d’absence. Sur la période, les **Jours de séjour** et les **Jours de présence** d’un usager du centre de jour sont ses jours au registre : 17, pas 31.
 
-![Les lignes de facturation d'une usagère qui vient chaque jour d'ouverture : cinq lignes de forfait, une par semaine, puis le prix de journée, la ligne de la salle de jour, sur 21 jours de présence](https://widecare.eu/documentation/2026/_images/10-lignes-du-mois.png)
+![Les lignes de facturation d'une usagère qui vient chaque jour d'ouverture : cinq lignes de forfait, une par semaine, puis le prix de journée, la ligne de la salle de jour, sur 21 jours de présence](https://widecare.eu/documentation/2026/_images/10-lignes-du-mois.fr.webp)
 
 Les lignes se lisent sur la période, sous son onglet **Lignes de facturation**, ou sur l’onglet du même nom du séjour. Chaque ligne de forfait porte la catégorie CSJ, son pseudo-code et la mutuelle comme payeur ; la ligne du prix de journée nomme la salle de jour.
 
@@ -2936,7 +2936,7 @@ WideCare n’envoie jamais un forfait à 0,00 EUR.
 
 Quand le mois d’un usager ne facture rien, actualiser la période dit pourquoi dans son chatter : **rien n’est enregistré au registre de présence** pour lui, avec le **dernier jour pointé** de chaque usager concerné. Une date récente dit que le registre n’a pas été tenu ; « jamais » dit que l’usager n’est jamais venu.
 
-![La note sur la période : rien n'est enregistré au registre de présence pour ce mois, donc rien n'est dû, avec le nom de l'usager et le dernier jour pointé](https://widecare.eu/documentation/2026/_images/11-registre-vide.png)
+![La note sur la période : rien n'est enregistré au registre de présence pour ce mois, donc rien n'est dû, avec le nom de l'usager et le dernier jour pointé](https://widecare.eu/documentation/2026/_images/11-registre-vide.fr.webp)
 
 Complétez le registre — voir [Enregistrer les présences](https://widecare.eu/documentation/2026/belgique/centre-de-jour/presences/) — puis cliquez sur **Actualiser** sur la période.
 
@@ -2979,13 +2979,13 @@ Créez un contrôle pour l’**Année de facturation**. La période de référen
 
 ## 2. Reprendre les journées facturées
 
-Cliquez sur **Reprendre les journées facturées** (2) : les quatre trimestres, **Jours T1** à **Jours T4**, se remplissent avec les journées de forfait CSJ réclamées aux mutuelles sur la période de référence — ce qui a été réclamé, pas ce qui a été vécu. Un centre dont la période de référence précède WideCare encode ses quatre trimestres à la main.
+Cliquez sur **Reprendre les journées facturées** (1) : les quatre trimestres, **Jours T1** à **Jours T4**, se remplissent avec les journées de forfait CSJ réclamées aux mutuelles sur la période de référence — ce qui a été réclamé, pas ce qui a été vécu. Un centre dont la période de référence précède WideCare encode ses quatre trimestres à la main.
 
 Le **Nombre moyen de patients** est le nombre de journées facturées divisé par **250** — un centre de jour ouvre quelque 250 jours par an, pas 365.
 
 ## 3. Encoder le personnel
 
-Cliquez sur **Ajouter les lignes de personnel** (3), puis encodez, par qualification et par trimestre, les ETP du personnel propre du centre :
+Cliquez sur **Ajouter les lignes de personnel** (2), puis encodez, par qualification et par trimestre, les ETP du personnel propre du centre :
 
 - **Infirmier A1** et **Infirmier A2** ;
 - **Aide-soignant** ;
@@ -3035,7 +3035,7 @@ La **Norme la moins respectée**, après compensation, décide du **Verdict** (4
 
 **Forfait** affiche le forfait journalier de l’année, **Forfait payable** ce qu’il en reste après la **Réduction du forfait**. Dans le tableau du personnel, chaque ligne indique sous **Norme respectée** la part de sa norme qu’elle atteint après compensation : une ligne sous 100 % s’affiche en orange, sous 75 % en rouge, et la ligne dont la part est la plus basse décide du verdict. Les deux lignes d’infirmiers partagent une seule norme : la ligne **Infirmier A2** porte les colonnes **Norme**, **Après compensation** et **Norme respectée** de tous les infirmiers, A1 et A2 ensemble ; la ligne **Infirmier A1** affiche 0 dans ces colonnes, et son 0 % ne compte jamais dans le verdict.
 
-![Un contrôle de la norme de personnel : la bannière du verdict, une norme respectée à 91,8 % par les thérapeutes, les quatre trimestres de journées facturées, et les lignes de personnel avec leurs ETP, la norme et la norme respectée](https://widecare.eu/documentation/2026/_images/12-norme-personnel.png)
+![Un contrôle de la norme de personnel : la bannière du verdict, une norme respectée à 91,8 % par les thérapeutes, les quatre trimestres de journées facturées, et les lignes de personnel avec leurs ETP, la norme et la norme respectée](https://widecare.eu/documentation/2026/_images/12-norme-personnel.fr.webp)
 
 Dans la liste des contrôles, une année dont la norme est respectée s’affiche en vert, un forfait réduit en orange et un forfait retiré en rouge.
 
@@ -3045,7 +3045,7 @@ Dans la liste des contrôles, une année dont la norme est respectée s’affich
 
 ## 5. Appliquer le verdict à la facturation
 
-Cliquez sur **Appliquer à la facturation** et confirmez : chaque forfait CSJ de l’année de facturation est alors réclamé au montant réduit. D’ici là, la bannière bleue le dit : les factures portent toujours le tarif plein.
+Cliquez sur **Appliquer à la facturation** (3) et confirmez : chaque forfait CSJ de l’année de facturation est alors réclamé au montant réduit. D’ici là, la bannière bleue le dit : les factures portent toujours le tarif plein.
 
 - L’action est refusée tant que les ETP sont vides.
 - Une année se facture sous **un seul** verdict : un second contrôle ne peut pas être appliqué à la même année.
@@ -3087,9 +3087,9 @@ Le champ **Écrit pour** d’un plan type dit à qui il est destiné : **Tout s�
 
 Chacun décrit une journée qui commence à l’arrivée et se termine quand l’usager rentre chez lui. Voir [Plans de soins](https://widecare.eu/documentation/2026/soins/plans-de-soins/).
 
-![Appliquer un plan type depuis le plan d'un usager Fd du centre de jour : la liste propose le plan type CSJ Fd](https://widecare.eu/documentation/2026/_images/17-appliquer-plan-type.png)
+![Appliquer un plan type depuis le plan d'un usager Fd du centre de jour : la liste propose d'abord le plan type CSJ Fd](https://widecare.eu/documentation/2026/_images/17-appliquer-plan-type.fr.webp)
 
-![Les plans de soins types : six plans Katz écrits pour les personnes qui passent la nuit, trois plans CSJ écrits pour celles qui viennent la journée](https://widecare.eu/documentation/2026/_images/13-plans-types.png)
+![Les plans de soins types : six plans Katz écrits pour les personnes qui passent la nuit, trois plans CSJ écrits pour celles qui viennent la journée](https://widecare.eu/documentation/2026/_images/13-plans-types.fr.webp)
 
 Le plan d’un usager du centre de jour est revu **une fois par an**. Quand un usager passe du centre de jour à un lit, ou l’inverse, la révision suivante suit le rythme du nouveau secteur.
 
@@ -3103,7 +3103,7 @@ Les tâches de soins ne sont planifiées que les jours où l’usager est **atte
 
 Un jour de fermeture du centre, ou un jour d’absence déclarée, ne planifie rien.
 
-![La semaine d'un usager qui vient le mardi et le jeudi, dans le calendrier des soins : les soins du matin, de midi et de l'après-midi ces deux jours-là, rien les cinq autres](https://widecare.eu/documentation/2026/_images/14-taches-jours-attendus.png)
+![La semaine d'un usager qui vient le mardi et le jeudi, dans le calendrier des soins : les soins du matin, de midi et de l'après-midi ces deux jours-là, rien les cinq autres](https://widecare.eu/documentation/2026/_images/14-taches-jours-attendus.fr.webp)
 
 ## Médication et repas dans la journée
 
@@ -3118,7 +3118,7 @@ Les repas suivent la même règle : un repas n’est servi au centre que pendant
 - Une **hospitalisation** suspend les soins comme pour tout habitant. Inscrite depuis le registre comme journée écourtée, elle suspend les prescriptions et annule les soins du jour de la même façon. Voir [Absences et hospitalisation](https://widecare.eu/documentation/2026/belgique/centre-de-jour/absences/).
 - Un usager qui revient d’une absence est pointé comme d’habitude : l’absence se clôture, et les soins et les traitements reprennent.
 
-![Les soins d'un usager attendu le mardi et non pointé présent à 13 h : les neuf sont annulés, aucun n'est manqué](https://widecare.eu/documentation/2026/_images/18-soins-annules.png)
+![Les soins d'un usager attendu le mardi et non pointé présent à 13 h : tous sont annulés, aucun n'est manqué](https://widecare.eu/documentation/2026/_images/18-soins-annules.fr.webp)
 
 ## Sur le téléphone
 
@@ -18409,7 +18409,7 @@ Source : https://widecare.eu/documentation/2026/widecare/
 
 **WideCare** est la famille de logiciels de soins éditée par LPLG sur Odoo. Chaque secteur de soins a ses propres pages, bâties sur un socle commun : le dossier de la personne, le dossier médical, les médicaments et l’app WideCare fonctionnent partout de la même façon. Choisissez votre secteur :
 
-[Maisons de reposMR, MRS et court séjour](https://widecare.eu/documentation/2026/)[Centres de soins de jourLes usagers qui viennent en journée](https://widecare.eu/documentation/2026/)[Résidences-servicesLogements, contrats et services](https://widecare.eu/documentation/2026/)[Médecins généralistesLe cabinet, les patients et les consultations](https://widecare.eu/documentation/2026/)
+[Maisons de reposMR, MRS et court séjour](https://widecare.eu/documentation/2026/)[Centres de soins de jourLes usagers qui viennent en journée](https://widecare.eu/documentation/2026/)[Résidences-servicesLogements, contrats et services](https://widecare.eu/documentation/2026/)[Médecins généralistesLe cabinet, les patients et les consultations](https://widecare.eu/documentation/2026/)[TutorielsApprendre WideCare pas à pas, un cours par sujet](https://widecare.eu/slides?utm_source=documentation&utm_medium=card&utm_campaign=documentation&utm_content=fr)
 
 ## Comment la documentation est organisée
 

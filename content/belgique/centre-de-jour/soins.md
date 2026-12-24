@@ -56,9 +56,9 @@ the one for their CSJ category first. WideCare ships three:
 Each describes a day that starts on arrival and ends when the user goes home.
 See [Care plans](../../soins/plans-de-soins.md).
 
-![Apply a template from the plan of a Fd day care user: the list offers the CSJ Fd template](../../assets/screenshots/centre-de-jour/17-appliquer-plan-type.png)
+![Apply a template from the plan of a Fd day care user: the list offers the CSJ Fd template first](../../assets/screenshots/centre-de-jour/17-appliquer-plan-type.webp)
 
-![The care plan templates: six Katz templates written for people who stay the night, three CSJ templates written for people who come by day](../../assets/screenshots/centre-de-jour/13-plans-types.png)
+![The care plan templates: six Katz templates written for people who stay the night, three CSJ templates written for people who come by day](../../assets/screenshots/centre-de-jour/13-plans-types.webp)
 
 The plan of a day care user is reviewed **once a year**. When a user moves
 from the day care centre to a bed, or the other way round, the next review
@@ -74,7 +74,7 @@ Care tasks are planned only on the days the user is **expected**:
 
 A day the centre is closed, or a day of a declared absence, plans nothing.
 
-![The week of a user who comes on Tuesday and Thursday, in the care calendar: the morning, noon and afternoon cares on those two days, nothing on the five others](../../assets/screenshots/centre-de-jour/14-taches-jours-attendus.png)
+![The week of a user who comes on Tuesday and Thursday, in the care calendar: the morning, noon and afternoon cares on those two days, nothing on the five others](../../assets/screenshots/centre-de-jour/14-taches-jours-attendus.webp)
 
 ## Medication and meals within the day
 
@@ -100,7 +100,7 @@ user is there.
 - A user who comes back from an absence is ticked in as usual: the absence
   closes, and the care and treatments resume.
 
-![The cares of a user expected on Tuesday and not marked present by 13:00: all nine cancelled, none missed](../../assets/screenshots/centre-de-jour/18-soins-annules.png)
+![The cares of a user expected on Tuesday and not marked present by 13:00: all cancelled, none missed](../../assets/screenshots/centre-de-jour/18-soins-annules.webp)
 
 ## On the phone
 

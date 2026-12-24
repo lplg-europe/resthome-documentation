@@ -81,7 +81,7 @@ The tile's badge on the care board counts the users expected today who have
 not arrived yet. It goes back to zero at 13:00, when the register closes to
 arrivals.
 
-![The Today's attendance tile on the care board, with a badge counting one user still expected](../../assets/screenshots/centre-de-jour/20-tuile-presences.png)
+![The Today's attendance tile on the care board, with a badge counting three users still expected](../../assets/screenshots/centre-de-jour/20-tuile-presences.webp)
 
 ### On the phone
 
@@ -111,7 +111,7 @@ departure, the hours and whether the forfait is due. The **Attendance** smart
 button of a stay, and **Attendance days** on a user's file, open the same list
 for one person.
 
-![The register of the month: two days in red that earn no forfait, each with its reason, a day cut short by a hospitalisation, and a line in orange recorded after the closure](../../assets/screenshots/centre-de-jour/09-historique.png)
+![The register of the month: the days in red that earn no forfait, each with its reason, a day cut short by a hospitalisation, and a line in orange recorded after the closure](../../assets/screenshots/centre-de-jour/09-historique.webp)
 
 - A day that earns no forfait shows in red, with its reason under
   **Why Not Due**; a day recorded after the closure shows in orange.
@@ -181,9 +181,9 @@ day — the right tool to catch up a fortnight for one person.
    **Day Cut Short** (3).
 4. Read the verdict before saving (4): the forfait is due, or the reason it
    is not.
-5. Click **Save**, or **Save and next day** to move on to the following day.
+5. Click **Save**, or **Save and next day** (5) to move on to the following day.
 
-![The Add a day of attendance dialog: the date, the arrival at 08:00 and the departure at 18:00, the Day Cut Short field, and the green banner saying the forfait is due](../../assets/screenshots/centre-de-jour/08-jour-de-presence.png)
+![The Add a day of attendance dialog: the date, the arrival at 09:00 and the departure at 16:30, the Day Cut Short field, and the green banner saying the forfait is due](../../assets/screenshots/centre-de-jour/08-jour-de-presence.webp)
 
 - A day already in the register is loaded, never doubled: saving updates it.
 - On a day the centre is closed, a banner says so, with the reason: an

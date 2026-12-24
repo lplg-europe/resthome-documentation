@@ -43,7 +43,7 @@ Create a check for the **Billing Year**. The reference period fills itself:
 
 ## 2. Collect the billed days
 
-Click **Collect the billed days** (2): the four quarters, **Q1 Days** to
+Click **Collect the billed days** (1): the four quarters, **Q1 Days** to
 **Q4 Days**, are filled with the CSJ forfait days claimed from the health
 insurers over the reference period — what was claimed, not what was lived.
 A centre whose reference period predates WideCare types its four quarters in.
@@ -53,7 +53,7 @@ opens some 250 days a year, not 365.
 
 ## 3. Enter the staff
 
-Click **Add the staff rows** (3), then enter, per qualification and per
+Click **Add the staff rows** (2), then enter, per qualification and per
 quarter, the FTE of the centre's own staff:
 
 - **Nurse A1** and **Nurse A2**;
@@ -120,7 +120,7 @@ row carries the **Norm**, **After Compensation** and **Norm Held** of all the
 nurses, A1 and A2 together; the **Nurse A1** row shows 0 in these columns, and
 its 0 % never counts in the verdict.
 
-![A staffing norm check: the verdict banner, a norm held at 91.8 % by the therapists, the four quarters of billed days, and the staff rows with their FTE, norm and norm held](../../assets/screenshots/centre-de-jour/12-norme-personnel.png)
+![A staffing norm check: the verdict banner, a norm held at 91.8 % by the therapists, the four quarters of billed days, and the staff rows with their FTE, norm and norm held](../../assets/screenshots/centre-de-jour/12-norme-personnel.webp)
 
 In the list of checks, a year whose norm is held shows in green, a reduced
 forfait in orange and a withdrawn forfait in red.
@@ -133,7 +133,7 @@ norm and result after compensation of each qualification.
 
 ## 5. Apply the verdict to the billing
 
-Click **Apply to billing** and confirm: every CSJ forfait of the billing year
+Click **Apply to billing** (3) and confirm: every CSJ forfait of the billing year
 is then claimed at the reduced amount. Until then, the blue banner says so:
 the invoices still carry the full tariff.
 

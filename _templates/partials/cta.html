@@ -1,4 +1,4 @@
-{#- "Try / Book a meeting / Newsletter" band at the top of every page's
+{#- "Tutorials / Try / Book a meeting / Newsletter" band at the top of every page's
     footer, in the page's language. Links to widecare.eu carry UTM tags
     (utm_content = the doc's language) to tell which site visits come from the
     documentation. The site is in French only: NL and EN links say so with
@@ -8,13 +8,13 @@
 {%- set _utm = "utm_source=documentation&amp;utm_medium=footer&amp;utm_campaign=documentation&amp;utm_content=" ~ (language or "fr") %}
 {%- if language == "nl" %}
   {%- set _label = "Links naar de WideCare-website (in het Frans)" %}
-  {%- set _links = [("signup", "Gratis proberen"), ("rendez-vous", "Afspraak maken"), ("newsletter", "La lettre WideCare ontvangen")] %}
+  {%- set _links = [("slides", "Tutorials"), ("signup", "Gratis proberen"), ("rendez-vous", "Afspraak maken"), ("newsletter", "La lettre WideCare ontvangen")] %}
 {%- elif language == "en" %}
   {%- set _label = "Links to the WideCare website (in French)" %}
-  {%- set _links = [("signup", "Try it for free"), ("rendez-vous", "Book a meeting"), ("newsletter", "Get La lettre WideCare")] %}
+  {%- set _links = [("slides", "Tutorials"), ("signup", "Try it for free"), ("rendez-vous", "Book a meeting"), ("newsletter", "Get La lettre WideCare")] %}
 {%- else %}
   {%- set _label = "Liens vers le site WideCare" %}
-  {%- set _links = [("signup", "Essayer gratuitement"), ("rendez-vous", "Prendre rendez-vous"), ("newsletter", "Recevoir la lettre WideCare")] %}
+  {%- set _links = [("slides", "Tutoriels"), ("signup", "Essayer gratuitement"), ("rendez-vous", "Prendre rendez-vous"), ("newsletter", "Recevoir la lettre WideCare")] %}
 {%- endif %}
 <nav class="lplg-cta" aria-label="{{ _label }}">
   {%- for _path, _text in _links %}

@@ -84,7 +84,7 @@ month again for that user, as a change of absence does. On the period, the
 **Stay Days** and **Presence Days** of a day care user are their days in the
 register: 17, not 31.
 
-![The billing lines of a user who comes every opening day: five forfait lines, one per week, then the day price, the day room line, on 21 days attended](../../assets/screenshots/centre-de-jour/10-lignes-du-mois.png)
+![The billing lines of a user who comes every opening day: five forfait lines, one per week, then the day price, the day room line, on 21 days attended](../../assets/screenshots/centre-de-jour/10-lignes-du-mois.webp)
 
 The lines are read on the period, under its **Billing Lines** tab, or on the
 stay's tab of the same name. Each forfait line carries the CSJ category, its
@@ -112,7 +112,7 @@ chatter: **nothing recorded in the attendance register** for them, with the
 **last day recorded** of each user concerned. A recent date says the register
 was not kept up; « never » says the user never came.
 
-![The note on the period: nothing recorded in the attendance register for this month, so nothing is owed, with the user's name and the last day recorded](../../assets/screenshots/centre-de-jour/11-registre-vide.png)
+![The note on the period: nothing recorded in the attendance register for this month, so nothing is owed, with the user's name and the last day recorded](../../assets/screenshots/centre-de-jour/11-registre-vide.webp)
 
 Fill in the register — see [Recording attendance](presences.md) — then
 **Refresh** the period.

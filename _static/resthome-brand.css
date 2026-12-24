@@ -816,7 +816,7 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 @media (max-width: 40em) { .rh-suite-cards { grid-template-columns: 1fr; } }
 .md-typeset a.rh-suite-card.is-live { position: relative; overflow: hidden; justify-content: flex-end;
   min-height: 12rem; padding: 1.1rem 1.2rem; border: 2px solid transparent; border-radius: 20px; color: #fff;
-  background: var(--wc-navy) center / cover no-repeat; box-shadow: none;
+  background: var(--wc-navy) center / cover no-repeat border-box; box-shadow: none;
   transition: border-color 0.15s ease; }
 .md-typeset a.rh-suite-card.is-live::before { content: ""; position: absolute; inset: 0;
   background: rgba(11, 31, 77, 0.42); }
@@ -828,6 +828,16 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 .md-typeset a.rh-suite-card[data-pick-sector="csj"] { background-image: url("sectors/csj.webp"); }
 .md-typeset a.rh-suite-card[data-pick-sector="rs"] { background-image: url("sectors/rs.webp"); }
 .md-typeset a.rh-suite-card[data-pick-sector="gp"] { background-image: url("sectors/gp.webp"); }
+/* Tutoriels de widecare.eu : une carte sur toute la largeur, sous les secteurs. */
+.md-typeset a.rh-tuto-card { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 0.9rem;
+  min-height: 0; padding: 1rem 1.2rem; border-radius: 20px; transition: border-color 0.15s ease; }
+.md-typeset a.rh-tuto-card:hover { border-color: var(--wc-bleu); color: inherit; }
+.rh-tuto-card__icon { flex: none; width: 2.4rem; height: 2.4rem; padding: 0.5rem; border-radius: 12px;
+  background: var(--wc-bleu); fill: #fff; }
+.rh-tuto-card__text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.rh-tuto-card .rh-suite-card__name { font-size: 1.1rem; line-height: 1.3; }
+.rh-tuto-card__arrow { flex: none; width: 1.1rem; height: 1.1rem; fill: currentColor; }
+
 /* Portail (pas de menus de suite ni de pays) : le logo repousse lui-même le
    reste de l'en-tête à droite. */
 .md-header__inner:not(:has(.rh-switch)) .md-logo { margin-right: auto; }

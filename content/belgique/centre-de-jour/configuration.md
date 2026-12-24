@@ -145,7 +145,7 @@ The list opens on the rates with **No end date**; the **Day care (CSJ)**
 filter keeps the four rows of the centre, and **Currently valid** shows the
 rates in force today.
 
-![The INAMI rates filtered on CSJ: the four categories D, F, Fd and Fp, each with its pseudo-code, at the same amount from 1 February 2025](../../assets/screenshots/centre-de-jour/03-tarifs-csj.png)
+![The INAMI rates filtered on CSJ: the four categories D, F, Fd and Fp, each with its pseudo-code, at the same amount from 1 February 2025](../../assets/screenshots/centre-de-jour/03-tarifs-csj.webp)
 
 :::{warning}
 A rate left at 0.00 EUR bills no forfait. WideCare never sends a claim at zero:
@@ -154,11 +154,9 @@ the month's generation says which users were left without one, and why.
 
 ## 5. Set the centre's day price
 
-What the user pays is the centre's **day price**: the **Daily Rate** of the
-day place's room type, under **Healthcare → Configuration → Rooms → Room
-Types** (5).
+What the user pays is the centre's **day price**: the **Daily Rate** (2) of the day place's room type (1), under **Healthcare → Configuration → Rooms → Room Types**.
 
-![The room type of the day place: Day Place ticked, and under Pricing the daily rate of 21.50 EUR](../../assets/screenshots/centre-de-jour/04-prix-de-journee.png)
+![The list of room types: Day Place ticked on the day place, and its daily rate of 21.50 EUR](../../assets/screenshots/centre-de-jour/04-prix-de-journee.webp)
 
 - Every day attended is billed at that price, on **one line a month** with
   the days attended as its quantity.
