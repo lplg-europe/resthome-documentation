@@ -69,8 +69,8 @@ Documentation Resthome
   make check       Controle les conventions de contenu
   make gettext     Re-extrait les POT et met a jour locale/{{fr,nl}}
   make pdf         Manuel PDF francais  (make pdf-nl pour le neerlandais)
-  make publish     check + build + pdf - a passer avant de committer
-  make clean       Supprime ./site et ./_build (les PDF versionnes sont gardes)
+  make publish     check + pdf + build - le meme travail que la publication
+  make clean       Supprime ./site et ./_build (les PDF sont gardes)
 
   Variables : PORT={port}  LIVE_PORT={live}
 """
@@ -154,10 +154,8 @@ def cmd_live(args):
 def cmd_clean(args):
     """Ne supprime QUE des produits jetables et ignorés par git.
 
-    Le manuel PDF de `_publish/` est VERSIONNÉ (c'est un livrable, pas du
-    cache) : un `make clean` qui l'effacerait ferait apparaître une
-    suppression dans `git status` — surprise désagréable et perte du fichier
-    tant qu'on n'a pas relancé `make pdf`. Il reste donc en place.
+    Les manuels PDF de `_publish/` sont ignorés par git eux aussi, mais
+    prennent plusieurs minutes à refaire : ils restent en place.
     """
     removed = []
     for rel in ("site", "_build"):
@@ -167,8 +165,8 @@ def cmd_clean(args):
             removed.append(rel)
     sys.stdout.write("supprime : %s\n" % (", ".join(removed) or "(rien)"))
     sys.stdout.write(
-        "Les PDF de _publish/ sont versionnes et donc conserves "
-        "(make pdf pour les regenerer).\n")
+        "Les PDF de _publish/ sont conserves "
+        "(make pdf et make pdf-nl pour les regenerer).\n")
     return 0
 
 

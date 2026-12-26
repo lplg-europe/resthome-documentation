@@ -8,7 +8,8 @@
     automatiques retournaient en guillemet ouvrant ;
   - la page 404 du site, à la racine publiée (GitHub Pages ne lit que
     celle-là) : dans la langue de l'adresse demandée, sans rien charger d'autre ;
-  - la feuille de style du thème, présente même quand aucune page n'a changé.
+  - la feuille de style du thème, présente même quand aucune page n'a changé ;
+  - le manuel PDF de la langue (adresse et poids), pour le pied de page.
 """
 import json
 import re
@@ -142,9 +143,25 @@ def always_read_one(app, env, added, changed, removed):
     return [app.config.root_doc] if app.builder.format == "html" else []
 
 
+def manual_pdf(app, pagename, templatename, context, doctree):
+    """`rh_manual` : le manuel de _publish/ (build_pdf.py) dans la langue de la
+    page. Absent s'il n'existe pas : le pied de page n'a alors pas de bouton."""
+    lang = app.config.language or "en"
+    pdf = Path(app.confdir) / "_publish" / f"manuel-widecare-{lang}.pdf"
+    if not pdf.exists():
+        return
+    # Le manuel est à la racine publiée, au-dessus de /<version>/[<langue>/].
+    up = "../" if lang == "fr" else "../../"
+    context["rh_manual"] = {
+        "url": context.get("content_root", "./") + up + pdf.name,
+        "mb": round(pdf.stat().st_size / 1e6),
+    }
+
+
 def setup(app):
     app.connect("config-inited", palette_names)
     app.connect("env-get-outdated", always_read_one)
     app.add_transform(Typographie)
+    app.connect("html-page-context", manual_pdf)
     app.connect("build-finished", not_found_page)
     return {"version": "1.0", "parallel_read_safe": True, "parallel_write_safe": True}

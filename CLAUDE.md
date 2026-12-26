@@ -50,7 +50,8 @@ Toujours par le venv du dépôt (`.venv/`) ; `make` seul liste les cibles.
 - `make serve` : build puis aperçu sur http://localhost:8010/ (seul moyen de voir FR/NL).
 - `make live` : rechargement à chaud sur :8011, **source anglaise seulement**.
 - `.claude/launch.json` : `docs` (8010, site déjà construit) et `docs-live` (8011).
-- `make pdf` / `make pdf-nl` (`build_pdf.py`) ; `make clean` ne touche pas aux PDF de `_publish/`.
+- `make pdf` / `make pdf-nl` (`build_pdf.py`, outils : `requirements-pdf.txt`) : aperçu local du
+  manuel. Les PDF ne sont pas dans git, la publication les refait ; `make clean` n'y touche pas.
 - Sous Windows, `make` lance cmd.exe : aucune recette ne doit utiliser d'outil POSIX ; la
   logique va dans `docs-ops/mk.py`.
 
@@ -72,8 +73,8 @@ Toujours par le venv du dépôt (`.venv/`) ; `make` seul liste les cibles.
 
 ## Déploiement
 
-- Branche unique `main`. Push sur `main` → `.github/workflows/build.yml` : check, build, GitHub
-  Pages (`docs.lplg.eu`), puis IndexNow (`docs-ops/submit-indexnow.py`). Les PR vers `main`
+- Branche unique `main`. Push sur `main` → `.github/workflows/build.yml` : manuels PDF FR et NL
+  (bouton du pied de page, `_ext/habillage.py`), check, build, GitHub Pages (`docs.lplg.eu`), puis IndexNow (`docs-ops/submit-indexnow.py`). Les PR vers `main`
   passent le check et le build, sans déploiement.
 - `widecare.eu/documentation/` est servi par le Traefik de node-1 depuis `docs.lplg.eu` ; les
   anciennes adresses `www.lplg.eu/resthome/documentation/…` renvoient en 301 (Worker Cloudflare

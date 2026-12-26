@@ -62,8 +62,9 @@ pdf:
 pdf-nl:
 	$(PY) build_pdf.py nl
 
-publish: check build pdf
+# Le PDF d'abord : le pied de page du site affiche son poids.
+publish: check pdf pdf-nl build
 
-# Ne touche pas aux PDF de _publish/ : ils sont versionnés (cf. mk.py).
+# Ne touche pas aux PDF de _publish/ : ils sont longs à refaire (cf. mk.py).
 clean:
 	$(MK) clean

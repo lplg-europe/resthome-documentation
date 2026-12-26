@@ -1,7 +1,11 @@
 name: Deploy documentation
 
 # Construit la doc et la publie sur GitHub Pages à chaque push sur `main`.
-# Les Pull Requests ne font que builder (contrôle), sans déployer.
+# Le manuel PDF (FR et NL) est refait à chaque publication : il dit toujours la
+# même chose que le site. S'il échoue, rien n'est publié et l'ancien site reste.
+# Les Pull Requests ne font que builder (contrôle), sans manuel ni déploiement.
+#
+# Tout refaire sans rien pousser : Actions → Deploy documentation → Run workflow.
 #
 # Prérequis (fait une fois) : Settings → Pages → Source = « GitHub Actions ».
 
@@ -10,6 +14,7 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 # Autorisations nécessaires au déploiement Pages.
 permissions:
@@ -23,7 +28,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  pdf:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        lang: [fr, nl]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements.txt -r requirements-pdf.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python build_pdf.py ${{ matrix.lang }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: manuel-${{ matrix.lang }}
+          path: _publish/manuel-widecare-${{ matrix.lang }}.pdf
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
   build:
+    needs: pdf
+    # Dans une Pull Request, le manuel est sauté : on construit quand même.
+    if: ${{ !cancelled() && (needs.pdf.result == 'success' || needs.pdf.result == 'skipped') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -37,6 +70,13 @@ jobs:
       # Conventions, termes pays, et placement des pages face au graphe des
       # modules (docs-ops/modules.json) : une page mal rangée ne se publie pas.
       - run: python check_docs.py --coverage
+      # Avant le build : le pied de page affiche le manuel et son poids.
+      - if: needs.pdf.result == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          pattern: manuel-*
+          path: _publish/
+          merge-multiple: true
       - run: python build_docs.py       # 3 langues (fr racine, /nl, /en) + statiques + sitemap
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -44,7 +84,7 @@ jobs:
 
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -55,7 +95,9 @@ jobs:
       # Tell Bing & co (IndexNow) which pages this push changed, once they are live.
       # Never fails the deployment: the pages are already published.
       - uses: actions/checkout@v4
+        if: github.event_name == 'push'
         with:
           fetch-depth: 0
-      - run: python3 docs-ops/submit-indexnow.py --since "${{ github.event.before }}"
+      - if: github.event_name == 'push'
+        run: python3 docs-ops/submit-indexnow.py --since "${{ github.event.before }}"
         continue-on-error: true

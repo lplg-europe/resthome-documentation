@@ -504,9 +504,13 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   /* Rien n'est coupé entre deux pages : carte, encadré, ligne de tableau, image. */
   .md-typeset :is(.sd-col, .sd-card, .rh-suite-card, .admonition, tr, figure, img, .rh-mermaid-diagram) { break-inside: avoid; }
   .md-typeset img { max-height: 22cm; object-fit: contain; }
-  /* Un schéma large tient dans la page : il ne peut pas défiler. */
+  /* Décalé de 2 px : sinon le trait du haut d'un encadré qui ouvre une feuille
+     s'imprime au bas de la précédente. */
+  .md-typeset .admonition { position: relative; top: 2px; }
+  /* Un schéma large se réduit à la page, il ne peut pas défiler ; un schéma
+     vertical garde sa taille (max-width posé par mermaid) et tient sur une page. */
   .rh-mermaid-diagram { overflow: visible; }
-  .rh-mermaid-diagram svg { min-width: 0 !important; max-width: 100% !important; }
+  .rh-mermaid-diagram svg { min-width: 0 !important; max-height: 22cm; }
 }
 
 /* Sélecteur de langue FR|NL|EN (injecté dans l'en-tête par layout.html). */

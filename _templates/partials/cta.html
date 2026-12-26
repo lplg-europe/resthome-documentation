@@ -4,7 +4,9 @@
     documentation. The site is in French only: NL and EN links say so with
     hreflang. Labels match the site's own ("Prendre rendez-vous",
     "La lettre WideCare"). Style: .lplg-cta in _static/resthome-brand.css
-    (Documentation section of the WideCare Design System). -#}
+    (Documentation section of the WideCare Design System).
+    Last button: the PDF manual in the page's language, when there is one
+    (rh_manual, set by _ext/habillage.py). -#}
 {%- set _utm = "utm_source=documentation&amp;utm_medium=footer&amp;utm_campaign=documentation&amp;utm_content=" ~ (language or "fr") %}
 {%- if language == "nl" %}
   {%- set _label = "Links naar de WideCare-website (in het Frans)" %}
@@ -20,4 +22,7 @@
   {%- for _path, _text in _links %}
   <a class="lplg-cta__link" href="https://widecare.eu/{{ _path }}?{{ _utm }}"{% if language in ("nl", "en") %} hreflang="fr"{% endif %}>{{ _text }}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
   {%- endfor %}
+  {%- if rh_manual %}
+  <a class="lplg-cta__link" href="{{ rh_manual.url }}" download>{{ {"fr": "Manuel PDF", "nl": "Pdf-handleiding"}.get(language, "PDF manual") }} ({{ rh_manual.mb }}&#160;{{ "Mo" if language == "fr" else "MB" }})<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg></a>
+  {%- endif %}
 </nav>
