@@ -130,6 +130,44 @@
       }
     }
     document.documentElement.classList.remove("rh-nav-pending");
+    pager();
+  }
+
+  /* Previous / next, at the foot of the page: the theme links the neighbours
+     of the whole site, so a nursing home was sent to a day care page. They
+     follow the side bar as the reader sees it, sector and country applied. */
+  function pager() {
+    var foot = document.querySelector(".md-footer__inner");
+    if (!foot) { return; }
+    var root = rootUrl();
+    var here = docOf({ getAttribute: function () { return location.pathname; } }, root);
+    var country = document.documentElement.getAttribute("data-rh-country");
+    var links = document.querySelectorAll(".md-sidebar--primary a.md-nav__link[href]");
+    var pages = [], at = -1, seen = {};
+    for (var i = 0; i < links.length; i++) {
+      var href = links[i].getAttribute("href");
+      if (href.charAt(0) === "#" && href.length > 1) { continue; }   // its own contents
+      var doc = href === "#" ? here : docOf(links[i], root);
+      if (!doc || seen[doc] || links[i].closest(".rh-sector-off")) { continue; }
+      var owner = links[i].closest(".rh-navc");
+      if (owner && !owner.classList.contains("rh-navc-" + country)) { continue; }
+      seen[doc] = true;
+      if (doc === here) { at = pages.length; }
+      pages.push({ url: links[i].href, name: links[i].textContent.trim().replace(/\s+/g, " ") });
+    }
+    if (at < 0 && here !== "index") { return; }          // not in the side bar
+    set(foot.querySelector(".md-footer__link--prev"), pages[at - 1]);
+    set(foot.querySelector(".md-footer__link--next"), pages[at + 1]);
+
+    function set(link, page) {
+      if (!link) { return; }
+      link.classList.toggle("rh-hidden", !page);
+      if (!page) { return; }
+      var way = link.querySelector(".md-footer__direction").textContent.trim();
+      link.href = page.url;
+      link.setAttribute("aria-label", way + " : " + page.name);
+      link.querySelector(".md-ellipsis").textContent = page.name;
+    }
   }
 
   var CARET = "<svg class='rh-caret' viewBox='0 0 24 24' aria-hidden='true'>" +
@@ -214,7 +252,12 @@
         var cur = sector.menu.querySelector('.rh-country[data-sector="' + code + '"]');
         if (cur) {
           var name = cur.getAttribute("data-name");
-          sector.btn.innerHTML = (name ? "<span class='rh-suite'>" + name + "</span>" : "") +
+          var icon = cur.querySelector(".rh-secticon");
+          // On a phone the button shows the icon alone: its name says the rest.
+          sector.btn.title = cur.getAttribute("data-label");
+          sector.btn.setAttribute("aria-label",
+            (st.getAttribute("data-menu") || "") + " : " + cur.getAttribute("data-label"));
+          sector.btn.innerHTML = (icon ? icon.outerHTML : "") + (name ? "<span class='rh-suite'>" + name + "</span>" : "") +
             "<span class='rh-suite-label'>" + cur.getAttribute("data-label") + "</span>" + CARET;
         }
         var all = sector.items();
@@ -244,6 +287,8 @@
         root.setAttribute("data-rh-country", code);
         var cur = country.menu.querySelector('.rh-country[data-country="' + code + '"]');
         if (!cur) { return; }
+        country.btn.setAttribute("aria-label",
+          (ct.getAttribute("data-menu") || "") + " : " + cur.getAttribute("data-name"));
         country.btn.innerHTML = cur.querySelector(".rh-flag").outerHTML +
           "<span class='rh-switch__name'>" + cur.getAttribute("data-name") + "</span>" + CARET;
         var all = country.items();
@@ -251,6 +296,7 @@
           all[i].classList.toggle("is-current", all[i] === cur);
           all[i].setAttribute("aria-current", all[i] === cur ? "true" : "false");
         }
+        pager();
       };
       show(root.getAttribute("data-rh-country") || ct.getAttribute("data-default"));
       parent.insertBefore(country.box, anchor);
@@ -295,27 +341,37 @@
     } catch (e) { /* no config: the count keeps the theme's text */ }
     var busy = false;
     var asked = 0;
+    var total = 0;
+    var said = null;                     // the count as we last wrote it
     function apply() {
       if (busy) { return; }
       busy = true;
       var sector = document.documentElement.getAttribute("data-rh-sector") || "mr";
       var items = box.querySelectorAll(".md-search-result__item");
-      var shown = 0;
+      var hidden = 0;
       for (var i = 0; i < items.length; i++) {
         var a = items[i].querySelector("a.md-search-result__link");
         var doc = a && docOf(a, root);
         var off = !!doc && (!concerns(doc, sector) || otherCountry(doc));
         items[i].classList.toggle("rh-sector-off", off);
-        if (!off) { shown++; }
+        if (off) { hidden++; }
       }
-      // "55 documents found" → the number left once filtered.
+      // "55 documents found" → less those left out. Counted down from the
+      // theme's own total: counting the entries drawn made the number climb
+      // for seconds, batch after batch.
       var meta = box.querySelector(".md-search-result__meta");
       if (meta && items.length) {
+        if (meta.textContent !== said) {
+          var found = /\d[\d\s.,]*/.exec(meta.textContent);
+          total = found ? parseInt(found[0].replace(/\D/g, ""), 10) : items.length;
+        }
+        var shown = Math.max(total, items.length) - hidden;
         // The theme's own wording, so "1 document" stays singular.
         var next = shown === 0 ? words["search.result.none"]
           : shown === 1 ? words["search.result.one"]
           : (words["search.result.other"] || "").replace("#", String(shown));
         if (next && next !== meta.textContent) { meta.textContent = next; }
+        said = meta.textContent;
       }
       /* The theme renders results ten at a time, when the list is scrolled to
          its end. With entries left out, the count would miss the batches not

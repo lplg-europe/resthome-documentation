@@ -83,6 +83,9 @@ WideCare computes the deadline from the admission date and shows a status:
 | **Send quickly (D-3)** | Three days or fewer remain. |
 | **Deadline exceeded** | The window has closed. |
 
+From three days before the end of the window, a to-do reminds you to send the
+request.
+
 :::{admonition} The send is never blocked
 :class: note
 
@@ -188,6 +191,15 @@ The insurer may grant a category **lower** than the one you requested. What is
 recorded here is what is billed — not what you asked for. If the gap is not
 justified, contest it with the insurer rather than correcting it by hand.
 :::
+
+## Correct, take back or cancel
+
+| Button | When | What it does |
+|---|---|---|
+| **Correct & resend** | The request was refused or rejected. | Prepares the corrected request: see [Refusals and rejects](eagreement-refus.md). |
+| **Revert decision** | A decision was typed in by mistake. | Clears the decision only; the request stays sent and waits for the insurer again. |
+| **Cancel** | On a draft, or a request refused or rejected. | Takes the request out of the active lists; the insurer's answer stays on it. **Reset to Draft** reopens a cancelled request. |
+| **Validate manually** | An agreement was granted outside WideCare, for example when the home starts. | Records the agreement without sending anything. Reserved to the users given that right. |
 
 ## The electronic decision (eAgreement Light v2)
 

@@ -20,7 +20,7 @@ What is the difference between confirming and starting a stay?
 : Confirming holds the room. Starting the stay records that the resident is actually there, with the admission date and time: the stay becomes **Active** and billing runs.
 
 What does WideCare do automatically when a stay starts?
-: It adds the resident to the open billing periods, creates the first accommodation invoice for residents billed in advance and opens the month's supplements envelope.
+: It adds the resident to the open billing periods, opens the month's supplements envelope and, for a resident billed in advance, creates the first accommodation invoice when confirming the stay has not already done it.
 
 How do I readmit a former resident?
 : On their record, **Stay Agreement** tab, click **Readmit**: a new stay opens, pre-filled from the last one. From an admission request, **Link to that resident** does the same.
@@ -177,7 +177,8 @@ An admission request opens the stay for you. For a resident created by hand:
 2. **Start Stay** — on the day the resident arrives, fill in the admission date
    and time and click: the stay becomes **Active**.
 
-From **Confirmed** on, the resident, the room and the stay type are read-only:
+From **Confirmed** on, the resident and the room are read-only — the stay type
+can still be corrected until the stay starts:
 the room changes through **Change Room**, never by editing the field.
 
 :::{admonition} What starting the stay triggers automatically
@@ -187,7 +188,7 @@ When the stay starts, WideCare:
 
 - adds the resident to the open **billing periods**;
 - for a resident billed in advance, creates the **first accommodation invoice**
-  for the admission month;
+  for the admission month, if confirming the stay has not already done it;
 - opens the month's **supplements envelope**.
 :::
 

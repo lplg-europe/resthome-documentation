@@ -133,7 +133,7 @@ WideCare then:
   refused, or inside the **resend** when the whole file was refused.
 
 There is no separate remainder sending to generate: the next ordinary sending
-carries the correction, and its [pre-send checks](efact.md) apply as usual.
+carries the correction, and its [pre-send checks](efact-controles.md) apply as usual.
 
 :::{admonition} Correct the cause first, the amount second
 :class: important
@@ -148,5 +148,6 @@ refused too.
 
 - [Rejections and how to fix them](efact-rejets.md) — reading a settlement, reject codes.
 - [Settlements and payments](efact-paiements.md) — what the insurer actually paid.
-- [Electronic invoicing (eFact)](efact.md) — the full cycle and the waiting list.
+- [Services on hold (eFact waiting list)](efact-attente.md) — what leaves with the next envoi.
+- [Electronic invoicing (eFact)](efact.md) — the full cycle.
 - [Departure and death](../../facturation/depart-deces.md) — the most common cause of an over-billed allowance.

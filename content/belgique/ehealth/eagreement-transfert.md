@@ -45,9 +45,9 @@ generates the pair of documents.
 
 | Field | What to do |
 |---|---|
-| **Destination type** | MR, MRS or day care. Defaults to the opposite of the current sector. |
-| **New room** | Defaults to the current room — the same room simply gets reclassified. Change it only if the resident physically moves. |
-| **Transfer date** | Ends the current stay and starts the new one, on the same day. |
+| **Destination type** | The sectors of the home's approvals, short stay included. Defaults to the opposite of the current sector; from a short stay, to the long stay of the same sector. |
+| **New room** | Defaults to the current room — the same room simply gets reclassified. Change it only if the resident physically moves. In a shared room, the free bed is proposed. |
+| **Transfer date** | Ends the current stay and starts the new one, on the same day. It cannot be in the future: record the transfer on the day it happens. |
 | **Transfer time** | The moment of the handover. It appears on the end-of-stay annexe (*"at … hours"*). |
 | **With Katz category change** | Tick this when the transfer comes with a new assessment, then pick or create it. |
 
@@ -72,6 +72,8 @@ billed twice.
 Ending a stay and opening one normally each trigger their own eAgreement
 request. During a transfer, WideCare suppresses those automatic requests — you
 get exactly the two transfer documents, in the right order, and nothing else.
+A **short stay** that goes on as a long one in the same sector is the exception:
+one request only, a new admission, with the Annexe 7 and its Katz (Annexe 10).
 :::
 
 ## What the assistant refuses
@@ -83,11 +85,12 @@ leave the resident with no stay at all. It tells you what you probably meant:
 
 - another sector → pick it in the assistant;
 - another room, same sector → use **Change Room**;
-- the **short-stay** flag → tick it directly on the stay, it is a modality, not
-  a transfer.
+- a **short stay** that goes on as a long one → pick the sector without **Short
+  stay** as **Destination type**: this is a new admission, accepted in the same
+  room.
 
 **MRS below category B.** MRS requires a Katz category of **B or higher**. If the
-resident's latest validated assessment is **O** or **A**, the assistant stops
+resident's latest validated assessment is **O** or **A**, or if there is none, the assistant stops
 before touching anything and asks you either to record a new assessment (tick
 *With Katz category change*) or to set the destination to MR.
 

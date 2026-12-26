@@ -53,7 +53,7 @@ Each figure opens the matching list.
 
 Two cards always stand under the figures:
 
-- **Medicines** — the doses still to give, the treatments to accept, the notes
+- **Medicines** — the doses still to give, the treatments to accept, the prescriptions
   to read, the missed doses, the boxes to order… The card opens the
   [Medicines workstation](../medicaments/index.md).
 - **Care Plans** — the reviews overdue or coming, the drafts and the plans
@@ -95,7 +95,8 @@ the tiles back in their original order.
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
 
-**Follow-up** also holds **Katz Evaluations**: see
+**Follow-up** also holds **Katz Evaluations**, and **New** offers **Katz
+evaluation**: see
 [The Katz assessment](../belgique/katz.md).
 :::
 

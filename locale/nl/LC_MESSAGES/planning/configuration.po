@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 21:33+0100\n"
+"POT-Creation-Date: 2026-12-26 16:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: nl <LL@li.org>\n"
@@ -31,8 +31,8 @@ msgid ""
 "preferences."
 msgstr ""
 "Stel de personeelsplanning in: de te plannen rollen en periodes, de "
-"instellingen van de automatische planning, de roostersjablonen en de uren "
-"en voorkeuren van elk personeelslid."
+"instellingen van de automatische planning, de roostersjablonen en de uren en"
+" voorkeuren van elk personeelslid."
 
 #: ../../content/planning/configuration.md:13
 msgid "Where are the planning settings?"
@@ -41,12 +41,15 @@ msgstr "Waar staan de instellingen van de planning?"
 #: ../../content/planning/configuration.md:14
 msgid ""
 "In Planning → Configuration → Settings, or in the Settings app under "
-"Planning. They are set per establishment and are reserved for planning "
-"administrators."
+"Planning. They are set per establishment, by a planning administrator who "
+"also administers the database (Odoo's Access Rights). The roles, periods and"
+" schedule templates only need the planning administrator level."
 msgstr ""
-"In Planning → Configuratie → Instellingen, of in de app Instellingen onder"
-" Planning. Ze gelden per instelling en zijn voorbehouden aan de beheerders"
-" van de planning."
+"In Planning → Configuratie → Instellingen, of in de app Instellingen onder "
+"Planning. Ze worden per instelling ingesteld, door een beheerder van de "
+"planning die ook de database beheert (Toegangsrechten van Odoo). De rollen, "
+"de periodes en de roostersjablonen vragen alleen het niveau beheerder van de"
+" planning."
 
 #: ../../content/planning/configuration.md:16
 msgid "Where do the roles of the planning come from?"
@@ -54,13 +57,13 @@ msgstr "Waar komen de rollen van de planning vandaan?"
 
 #: ../../content/planning/configuration.md:17
 msgid ""
-"They are the staff roles of the Employees app. In Planning → Configuration"
-" → Roles, click Add a role and pick one from the list; a role is never "
-"typed in Planning."
+"They are the staff roles of the Employees app. In Planning → Configuration →"
+" Roles, click Add a role and pick one from the list; a role is never typed "
+"in Planning."
 msgstr ""
 "Het zijn de personeelsrollen van de app Werknemers. Klik in Planning → "
-"Configuratie → Rollen op Rol toevoegen en kies er een uit de lijst; een "
-"rol wordt nooit in Planning getypt."
+"Configuratie → Rollen op Rol toevoegen en kies er een uit de lijst; een rol "
+"wordt nooit in Planning getypt."
 
 #: ../../content/planning/configuration.md:19
 msgid "What is a critical period?"
@@ -69,13 +72,13 @@ msgstr "Wat is een kritieke periode?"
 #: ../../content/planning/configuration.md:20
 msgid ""
 "A time of day the establishment watches closely, such as rising, lunch or "
-"bedtime. It is set in the Critical periods tab of a time range and reads "
-"the staff each role needs from the grid of that time range."
+"bedtime. It is set in the Critical periods tab of a time range and reads the"
+" staff each role needs from the grid of that time range."
 msgstr ""
 "Een moment van de dag dat de instelling nauwlettend opvolgt, zoals het "
-"opstaan, het middagmaal of het slapengaan. Ze wordt ingesteld in het "
-"tabblad Kritieke periodes van een tijdvak en leest het personeel dat elke "
-"rol nodig heeft uit het raster van dat tijdvak."
+"opstaan, het middagmaal of het slapengaan. Ze wordt ingesteld in het tabblad"
+" Kritieke periodes van een tijdvak en leest het personeel dat elke rol nodig"
+" heeft uit het raster van dat tijdvak."
 
 #: ../../content/planning/configuration.md:22
 msgid "What is a period?"
@@ -84,13 +87,13 @@ msgstr "Wat is een periode?"
 #: ../../content/planning/configuration.md:23
 #, python-format
 msgid ""
-"A kind of shift, such as Morning, Afternoon or Night, with its hours and "
-"its colour on the schedule. A shift lying for more than 80 % in a period "
-"takes it by itself; the planner can pick another one."
+"A kind of shift, such as Morning, Afternoon or Night, with its hours and its"
+" colour on the schedule. A shift lying for more than 80 % in a period takes "
+"it by itself; the planner can pick another one."
 msgstr ""
 "Een soort dienst, zoals Ochtend, Namiddag of Nacht, met haar uren en haar "
-"kleur in het rooster. Een dienst die voor meer dan 80 % in een periode "
-"ligt, krijgt die vanzelf; de planner kan een andere kiezen."
+"kleur in het rooster. Een dienst die voor meer dan 80 % in een periode ligt,"
+" krijgt die vanzelf; de planner kan een andere kiezen."
 
 #: ../../content/planning/configuration.md:25
 msgid "What is the difference between a hard and a soft preference?"
@@ -103,8 +106,8 @@ msgid ""
 "mornings\")."
 msgstr ""
 "De automatische planning schendt nooit een harde voorkeur (\"nooit op "
-"woensdag\"). Een zachte voorkeur weegt alleen mee in de keuze (\"liefst 's"
-" ochtends\")."
+"woensdag\"). Een zachte voorkeur weegt alleen mee in de keuze (\"liefst 's "
+"ochtends\")."
 
 #: ../../content/planning/configuration.md:28
 msgid "Why does a part-time staff record show a warning?"
@@ -113,9 +116,8 @@ msgstr ""
 
 #: ../../content/planning/configuration.md:29
 msgid ""
-"Because the person is planned beyond the hours of their contract, this "
-"week or this month. The warning suggests a contract amendment may be "
-"needed."
+"Because the person is planned beyond the hours of their contract, this week "
+"or this month. The warning suggests a contract amendment may be needed."
 msgstr ""
 "Omdat de persoon boven de uren van zijn contract gepland is, deze week of "
 "deze maand. De waarschuwing geeft aan dat een bijvoegsel bij het contract "
@@ -124,17 +126,17 @@ msgstr ""
 #: ../../content/planning/configuration.md:32
 msgid ""
 "The planning is configured once by a **planning administrator**, then "
-"adjusted at the margins: a new role to plan, a period, a different typical"
-" week. The staff needed hour by hour and the critical periods are kept by "
-"the planning managers in the time ranges: see [Time ranges and critical "
+"adjusted at the margins: a new role to plan, a period, a different typical "
+"week. The staff needed hour by hour and the critical periods are kept by the"
+" planning managers in the time ranges: see [Time ranges and critical "
 "periods](plages-horaires.md)."
 msgstr ""
 "De planning wordt één keer geconfigureerd door een **beheerder van de "
-"planning** en daarna in de marge bijgestuurd: een nieuwe te plannen rol, "
-"een periode, een andere typeweek. Het benodigde personeel uur per uur en "
-"de kritieke periodes worden door de verantwoordelijken van de planning "
-"bijgehouden in de tijdvakken: zie [Tijdvakken en kritieke "
-"periodes](plages-horaires.md)."
+"planning** en daarna in de marge bijgestuurd: een nieuwe te plannen rol, een"
+" periode, een andere typeweek. Het benodigde personeel uur per uur en de "
+"kritieke periodes worden door de verantwoordelijken van de planning "
+"bijgehouden in de tijdvakken: zie [Tijdvakken en kritieke periodes](plages-"
+"horaires.md)."
 
 #: ../../content/planning/configuration.md:37
 msgid "Settings"
@@ -145,9 +147,8 @@ msgid ""
 "Open **Planning → Configuration → Settings** (or the **Settings** app, "
 "section **Planning**). The settings apply to the current establishment."
 msgstr ""
-"Open **Planning → Configuratie → Instellingen** (of de app "
-"**Instellingen**, sectie **Planning**). De instellingen gelden voor de "
-"huidige instelling."
+"Open **Planning → Configuratie → Instellingen** (of de app **Instellingen**,"
+" sectie **Planning**). De instellingen gelden voor de huidige instelling."
 
 #: ../../content/planning/configuration.md:12
 msgid "Setting"
@@ -172,13 +173,12 @@ msgstr "**Het personeel ruilt zijn diensten**"
 #: ../../content/planning/configuration.md:12
 msgid ""
 "A staff member asks a colleague of the same role to exchange a published "
-"shift; the colleague accepts, then a manager validates. See [Shifts for "
-"the staff](postes-du-personnel.md)."
+"shift; the colleague accepts, then a manager validates. See [Shifts for the "
+"staff](postes-du-personnel.md)."
 msgstr ""
-"Een personeelslid vraagt een collega met dezelfde rol om een gepubliceerde"
-" dienst te ruilen; de collega aanvaardt, daarna keurt een "
-"verantwoordelijke goed. Zie [Diensten voor het personeel](postes-du-"
-"personnel.md)."
+"Een personeelslid vraagt een collega met dezelfde rol om een gepubliceerde "
+"dienst te ruilen; de collega aanvaardt, daarna keurt een verantwoordelijke "
+"goed. Zie [Diensten voor het personeel](postes-du-personnel.md)."
 
 #: ../../content/planning/configuration.md:12
 msgid "**Staff take open shifts**"
@@ -186,8 +186,8 @@ msgstr "**Personeel neemt open diensten op**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
-"When ticked, the staff take a published shift without anyone, if they hold"
-" its role. On by default."
+"When ticked, the staff take a published shift without anyone, if they hold "
+"its role. On by default."
 msgstr ""
 "Aangevinkt neemt het personeel een gepubliceerde dienst zonder iemand op, "
 "als het de rol ervan heeft. Standaard ingeschakeld."
@@ -220,8 +220,8 @@ msgstr "**Maximaal aantal werkuren per dag**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
-"9:00 by default; 11:00 when the company's social agreements provide them; "
-"0: no limit."
+"9:00 by default; 11:00 when the company's social agreements provide them; 0:"
+" no limit."
 msgstr ""
 "Standaard 9:00; 11:00 wanneer de sociale akkoorden van het bedrijf erin "
 "voorzien; 0: geen grens."
@@ -233,12 +233,12 @@ msgstr "**Werkuren per week ten hoogste**"
 #: ../../content/planning/configuration.md:12
 msgid ""
 "The most hours a person works in one week, whatever their contract, whose "
-"hours are then held over the period of the hours balance. 50:00 by "
-"default; 0: the week of the contract."
+"hours are then held over the period of the hours balance. 50:00 by default; "
+"0: the week of the contract."
 msgstr ""
 "Het hoogste aantal uren dat een persoon in één week werkt, ongeacht zijn "
-"contract, waarvan de uren dan over de periode van het urensaldo "
-"aangehouden worden. Standaard 50:00; 0: de week van het contract."
+"contract, waarvan de uren dan over de periode van het urensaldo aangehouden "
+"worden. Standaard 50:00; 0: de week van het contract."
 
 #: ../../content/planning/configuration.md:12
 msgid "**Weekly rest**"
@@ -260,8 +260,8 @@ msgid ""
 "The period over which the hours performed are set against the contract: "
 "**Month**, **Quarter** (default) or **Year**."
 msgstr ""
-"De periode waarover de gepresteerde uren met het contract vergeleken "
-"worden: **Maand**, **Kwartaal** (standaard) of **Jaar**."
+"De periode waarover de gepresteerde uren met het contract vergeleken worden:"
+" **Maand**, **Kwartaal** (standaard) of **Jaar**."
 
 #: ../../content/planning/configuration.md:12
 msgid "**Weekly flexibility**"
@@ -269,13 +269,13 @@ msgstr "**Wekelijkse flexibiliteit**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
-"Shown only with **Hours of work per week at most** at 0: how far a full-"
-"time contract may be planned above its week (5:00 by default). A part-time"
-" contract gets none."
+"Shown only with **Hours of work per week at most** at 0: how far a full-time"
+" contract may be planned above its week (5:00 by default). A part-time "
+"contract gets none."
 msgstr ""
 "Alleen zichtbaar met **Werkuren per week ten hoogste** op 0: hoeveel een "
-"voltijds contract boven zijn week gepland mag worden (standaard 5:00). Een"
-" deeltijds contract krijgt er geen."
+"voltijds contract boven zijn week gepland mag worden (standaard 5:00). Een "
+"deeltijds contract krijgt er geen."
 
 #: ../../content/planning/configuration.md:12
 msgid "**Late alerts**"
@@ -283,17 +283,17 @@ msgstr "**Laattijdigheidsmeldingen**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
-"With the Attendances app: tells the manager when a planned staff member "
-"has not clocked in some minutes after the start of their shift (**Not "
-"clocked in**), or is still clocked in some minutes after its end (**Still "
-"clocked in**); 15 minutes by default. See [Hours, balance and "
-"coverage](heures-et-couverture.md)."
+"With the Attendances app: tells the manager when a planned staff member has "
+"not clocked in some minutes after the start of their shift (**Not clocked "
+"in**), or is still clocked in some minutes after its end (**Still clocked "
+"in**); 15 minutes by default. See [Hours, balance and coverage](heures-et-"
+"couverture.md)."
 msgstr ""
-"Met de app Aanwezigheden: verwittigt de leidinggevende wanneer een gepland"
-" personeelslid enkele minuten na het begin van zijn dienst niet ingeklokt "
+"Met de app Aanwezigheden: verwittigt de leidinggevende wanneer een gepland "
+"personeelslid enkele minuten na het begin van zijn dienst niet ingeklokt "
 "heeft (**Niet ingeklokt**), of enkele minuten na het einde ervan nog "
-"ingeklokt is (**Nog ingeklokt**); standaard 15 minuten. Zie [Uren, saldo "
-"en dekking](heures-et-couverture.md)."
+"ingeklokt is (**Nog ingeklokt**); standaard 15 minuten. Zie [Uren, saldo en "
+"dekking](heures-et-couverture.md)."
 
 #: ../../content/planning/configuration.md:12
 msgid "**Shift on a public holiday**"
@@ -301,36 +301,35 @@ msgstr "**Dienst op een feestdag**"
 
 #: ../../content/planning/configuration.md:12
 msgid ""
-"With work entries (HR officers): the work entry type of the hours worked "
-"on a public holiday, **Public holiday worked** by default, for the staff "
-"whose work entries come from their shifts. See [Work entries from "
-"attendances or shifts](prestations-presences.md)."
+"With work entries (HR officers): the work entry type of the hours worked on "
+"a public holiday, **Public holiday worked** by default, for the staff whose "
+"work entries come from their shifts. See [Work entries from attendances or "
+"shifts](prestations-presences.md)."
 msgstr ""
 "Met de werkboekingen (HR-medewerkers): het type werkboeking van de uren "
-"gewerkt op een feestdag, standaard **Gewerkte feestdag**, voor het "
-"personeel van wie de werkboekingen uit zijn diensten komen. Zie "
-"[Werkboekingen op basis van aanwezigheden of diensten](prestations-"
-"presences.md)."
+"gewerkt op een feestdag, standaard **Gewerkte feestdag**, voor het personeel"
+" van wie de werkboekingen uit zijn diensten komen. Zie [Werkboekingen op "
+"basis van aanwezigheden of diensten](prestations-presences.md)."
 
 #: ../../content/planning/configuration.md:57
 msgid ""
-"The automatic planning, the time ranges, the schedule templates and "
-"**Take** keep these rules of the schedule. A shift that breaks the rest, "
-"the days in a row, the hours of a day or the contract hours of the period "
-"is also marked **To check**."
+"The automatic planning, the time ranges, the schedule templates and **Take**"
+" keep these rules of the schedule. A shift that breaks the rest, the days in"
+" a row, the hours of a day or the contract hours of the period is also "
+"marked **To check**."
 msgstr ""
-"De automatische planning, de tijdvakken, de roostersjablonen en "
-"**Opnemen** houden zich aan deze regels van het rooster. Een dienst die de"
-" rust, de dagen na elkaar, de uren van een dag of de contracturen van de "
-"periode schendt, wordt ook gemarkeerd als **Te controleren**."
+"De automatische planning, de tijdvakken, de roostersjablonen en **Opnemen** "
+"houden zich aan deze regels van het rooster. Een dienst die de rust, de "
+"dagen na elkaar, de uren van een dag of de contracturen van de periode "
+"schendt, wordt ook gemarkeerd als **Te controleren**."
 
 #: ../../content/planning/configuration.md:62
 msgid ""
 "The **Configuration** block of the same page links to the **Roles**, "
 "**Periods**, **Time ranges** and **Schedule templates**."
 msgstr ""
-"Het blok **Configuratie** van dezelfde pagina leidt naar de **Rollen**, de"
-" **Periodes**, de **Tijdvakken** en de **Roostersjablonen**."
+"Het blok **Configuratie** van dezelfde pagina leidt naar de **Rollen**, de "
+"**Periodes**, de **Tijdvakken** en de **Roostersjablonen**."
 
 #: ../../content/planning/configuration.md:65
 msgid "Roles to plan"
@@ -338,13 +337,13 @@ msgstr "Te plannen rollen"
 
 #: ../../content/planning/configuration.md:67
 msgid ""
-"A shift is always planned for a **role** (nurse, care assistant…). The "
-"roles are the **staff roles** of the Employees app; Planning only says "
-"which of them it plans."
+"A shift is always planned for a **role** (nurse, care assistant…). The roles"
+" are the **staff roles** of the Employees app; Planning only says which of "
+"them it plans."
 msgstr ""
 "Een dienst wordt altijd voor een **rol** gepland (verpleegkundige, "
-"zorgkundige…). De rollen zijn de **personeelsrollen** van de app "
-"Werknemers; Planning zegt alleen welke ervan het plant."
+"zorgkundige…). De rollen zijn de **personeelsrollen** van de app Werknemers;"
+" Planning zegt alleen welke ervan het plant."
 
 #: ../../content/planning/configuration.md:71
 msgid "Open **Planning → Configuration → Roles**."
@@ -352,8 +351,8 @@ msgstr "Open **Planning → Configuratie → Rollen**."
 
 #: ../../content/planning/configuration.md:72
 msgid ""
-"Click **Add a role**, pick the role from the list, then choose its "
-"**Team** and its **Colour**."
+"Click **Add a role**, pick the role from the list, then choose its **Team** "
+"and its **Colour**."
 msgstr ""
 "Klik op **Rol toevoegen**, kies de rol uit de lijst en kies daarna zijn "
 "**Team** en zijn **Kleur**."
@@ -365,14 +364,14 @@ msgstr "Klik op **Toevoegen**."
 #: ../../content/planning/configuration.md:76
 msgid ""
 "In the list, drag the rows to set the order of the roles in the schedule, "
-"and change the team or colour in place. To stop planning a role, select it"
-" and click **Remove from the planning**: the role stays a staff role, the "
+"and change the team or colour in place. To stop planning a role, select it "
+"and click **Remove from the planning**: the role stays a staff role, the "
 "schedule no longer shows it."
 msgstr ""
 "Sleep in de lijst de rijen om de volgorde van de rollen in het rooster te "
-"bepalen, en wijzig het team of de kleur ter plaatse. Om een rol niet "
-"langer te plannen, selecteert u hem en klikt u op **Uit de planning "
-"halen**: de rol blijft een personeelsrol, het rooster toont hem niet meer."
+"bepalen, en wijzig het team of de kleur ter plaatse. Om een rol niet langer "
+"te plannen, selecteert u hem en klikt u op **Uit de planning halen**: de rol"
+" blijft een personeelsrol, het rooster toont hem niet meer."
 
 #: ../../content/planning/configuration.md:81
 msgid ""
@@ -384,11 +383,11 @@ msgstr ""
 
 #: ../../content/planning/configuration.md:83
 msgid ""
-"**Colour** — the colour of the role's shifts in the schedule, when they "
-"have no period."
+"**Colour** — the colour of the role's shifts in the schedule, when they have"
+" no period."
 msgstr ""
-"**Kleur** — de kleur van de diensten van de rol in het rooster, wanneer ze"
-" geen periode hebben."
+"**Kleur** — de kleur van de diensten van de rol in het rooster, wanneer ze "
+"geen periode hebben."
 
 #: ../../content/planning/configuration.md:86
 msgid ""
@@ -400,12 +399,12 @@ msgstr ""
 
 #: ../../content/planning/configuration.md:89
 msgid ""
-"![The roles of the schedule: the Add a role button, then one line per role"
-" with its team, its colour and the staff who may hold "
+"![The roles of the schedule: the Add a role button, then one line per role "
+"with its team, its colour and the staff who may hold "
 "it](../assets/screenshots/planning/configuration-roles.webp)"
 msgstr ""
-"![De rollen van de planning: de knop Rol toevoegen, daarna een regel per "
-"rol met het team, de kleur en het personeel dat ze kan "
+"![De rollen van de planning: de knop Rol toevoegen, daarna een regel per rol"
+" met het team, de kleur en het personeel dat ze kan "
 "opnemen](../assets/screenshots/planning/configuration-roles.webp)"
 
 #: ../../content/planning/configuration.md:89
@@ -413,8 +412,8 @@ msgid ""
 "The roles of the schedule: the Add a role button, then one line per role "
 "with its team, its colour and the staff who may hold it"
 msgstr ""
-"De rollen van de planning: de knop Rol toevoegen, daarna een regel per rol"
-" met het team, de kleur en het personeel dat ze kan opnemen"
+"De rollen van de planning: de knop Rol toevoegen, daarna een regel per rol "
+"met het team, de kleur en het personeel dat ze kan opnemen"
 
 #: ../../content/planning/configuration.md:91
 msgid "Periods"
@@ -430,17 +429,17 @@ msgid ""
 msgstr ""
 "Een **periode** is een soort dienst, met haar uren en haar kleur in het "
 "rooster. Open **Planning → Configuratie → Periodes**. Er staan er vier "
-"klaar: **Ochtend** (07:00–15:00), **Dagdienst** (08:00–17:00), "
-"**Namiddag** (14:00–22:00) en **Nacht** (21:00–07:00). Hernoem ze, wijzig "
-"hun kleur of hun volgorde, archiveer ze, of voeg uw eigen periodes toe:"
+"klaar: **Ochtend** (07:00–15:00), **Dagdienst** (08:00–17:00), **Namiddag** "
+"(14:00–22:00) en **Nacht** (21:00–07:00). Hernoem ze, wijzig hun kleur of "
+"hun volgorde, archiveer ze, of voeg uw eigen periodes toe:"
 
 #: ../../content/planning/configuration.md:99
 msgid ""
-"**Hours** — the start and end time; an end before the start means the "
-"period ends the next day;"
+"**Hours** — the start and end time; an end before the start means the period"
+" ends the next day;"
 msgstr ""
-"**Uren** — het begin- en einduur; een einde vóór het begin betekent dat de"
-" periode de volgende dag eindigt;"
+"**Uren** — het begin- en einduur; een einde vóór het begin betekent dat de "
+"periode de volgende dag eindigt;"
 
 #: ../../content/planning/configuration.md:101
 msgid "**Colour** — the colour of its shifts on the schedule;"
@@ -453,14 +452,14 @@ msgstr "**Instelling** — leeg, alle instellingen."
 #: ../../content/planning/configuration.md:104
 #, python-format
 msgid ""
-"A shift lying for more than 80 % in a period takes it by itself, and so "
-"does a template line. On the shift form, the planner can pick another "
+"A shift lying for more than 80 % in a period takes it by itself, and so does"
+" a template line. On the shift form, the planner can pick another "
 "**Period**: it then stays when the shift is moved."
 msgstr ""
-"Een dienst die voor meer dan 80 % in een periode ligt, krijgt die vanzelf,"
-" net als een regel van een sjabloon. Op het formulier van de dienst kan de"
-" planner een andere **Periode** kiezen: die blijft dan behouden wanneer de"
-" dienst verplaatst wordt."
+"Een dienst die voor meer dan 80 % in een periode ligt, krijgt die vanzelf, "
+"net als een regel van een sjabloon. Op het formulier van de dienst kan de "
+"planner een andere **Periode** kiezen: die blijft dan behouden wanneer de "
+"dienst verplaatst wordt."
 
 #: ../../content/planning/configuration.md:108
 msgid ""
@@ -474,8 +473,8 @@ msgstr ""
 
 #: ../../content/planning/configuration.md:108
 msgid ""
-"The periods Morning, Daytime, Afternoon and Night, with their start and "
-"end time, their colour, and the handle that changes their order"
+"The periods Morning, Daytime, Afternoon and Night, with their start and end "
+"time, their colour, and the handle that changes their order"
 msgstr ""
 "De periodes Ochtend, Dagdienst, Namiddag en Nacht, met hun begin- en "
 "einduur, hun kleur, en de greep om hun volgorde te wijzigen"
@@ -487,25 +486,24 @@ msgstr "Pauzes"
 #: ../../content/planning/configuration.md:112
 msgid ""
 "A **break** is taken out of the hours of a shift: the planned hours, the "
-"hours balance and the work entries leave it out, unless it is work time. "
-"The breaks are set per salary structure type, in **Employees → "
-"Configuration → Salary Structure Types** (HR managers), tab **Breaks**. "
-"Each line gives the **Roles** (empty: every role), the shifts it applies "
-"to by their length (**Shift from**, **Shift up to**), the **Break** and, "
-"when it is paid, **Work time**. A shift longer than every line takes the "
-"break of the longest. The **Public holidays** button of the structure "
-"shows those of its working schedule."
+"hours balance and the work entries leave it out, unless it is work time. The"
+" breaks are set per salary structure type, in **Employees → Configuration → "
+"Salary Structure Types** (HR managers), tab **Breaks**. Each line gives the "
+"**Roles** (empty: every role), the shifts it applies to by their length "
+"(**Shift from**, **Shift up to**), the **Break** and, when it is paid, "
+"**Work time**. A shift longer than every line takes the break of the "
+"longest. The **Public holidays** button of the structure shows those of its "
+"working schedule."
 msgstr ""
 "Een **pauze** wordt van de uren van een dienst afgetrokken: de geplande "
 "uren, het urensaldo en de werkboekingen tellen ze niet mee, tenzij ze "
 "arbeidstijd is. De pauzes worden per type loonstructuur ingesteld, in "
-"**Werknemers → Configuratie → Types loonstructuur** (HR-"
-"verantwoordelijken), tabblad **Pauzes**. Elke regel geeft de **Rollen** "
-"(leeg: alle rollen), de diensten waarvoor ze geldt volgens hun duur "
-"(**Dienst vanaf**, **Dienst tot**), de **Pauze** en, wanneer ze betaald "
-"is, **Arbeidstijd**. Een dienst die langer is dan alle regels, krijgt de "
-"pauze van de langste. De knop **Feestdagen** van de structuur toont die "
-"van haar werktijden."
+"**Werknemers → Configuratie → Types loonstructuur** (HR-verantwoordelijken),"
+" tabblad **Pauzes**. Elke regel geeft de **Rollen** (leeg: alle rollen), de "
+"diensten waarvoor ze geldt volgens hun duur (**Dienst vanaf**, **Dienst "
+"tot**), de **Pauze** en, wanneer ze betaald is, **Arbeidstijd**. Een dienst "
+"die langer is dan alle regels, krijgt de pauze van de langste. De knop "
+"**Feestdagen** van de structuur toont die van haar werktijden."
 
 #: ../../content/planning/configuration.md:121
 msgid "In Belgium"
@@ -513,16 +511,16 @@ msgstr "In België"
 
 #: ../../content/planning/configuration.md:124
 msgid ""
-"The Belgian pack sets a **Legal minimum** of 15 minutes of unpaid break on"
-" a shift of more than 6 hours: on the structure of joint committee 330, "
-"and on those of joint committee 200 that had no break line. A line of your"
-" own takes its place when its unpaid break is at least as long."
+"The Belgian pack sets a **Legal minimum** of 15 minutes of unpaid break on a"
+" shift of more than 6 hours: on the structure of joint committee 330, and on"
+" those of joint committee 200 that had no break line. A line of your own "
+"takes its place when its unpaid break is at least as long."
 msgstr ""
 "Het Belgische pakket legt een **Wettelijk minimum** van 15 minuten "
 "onbetaalde pauze vast voor een dienst van meer dan 6 uur: op de structuur "
 "van paritair comité 330, en op die van paritair comité 200 die nog geen "
-"pauzeregel hadden. Een eigen regel komt in de plaats wanneer zijn "
-"onbetaalde pauze minstens even lang is."
+"pauzeregel hadden. Een eigen regel komt in de plaats wanneer zijn onbetaalde"
+" pauze minstens even lang is."
 
 #: ../../content/planning/configuration.md:130
 msgid "Staff records"
@@ -532,8 +530,7 @@ msgstr "Personeelsfiches"
 msgid ""
 "The schedule plans **staff members** (employees). On each staff record:"
 msgstr ""
-"Het rooster plant **personeelsleden** (werknemers). Op elke "
-"personeelsfiche:"
+"Het rooster plant **personeelsleden** (werknemers). Op elke personeelsfiche:"
 
 #: ../../content/planning/configuration.md:134
 msgid "**Work** tab — the person's **Role**. It is planned as it is."
@@ -543,19 +540,19 @@ msgstr ""
 
 #: ../../content/planning/configuration.md:135
 msgid ""
-"**Payroll/Planning** tab, **Schedule** (HR managers) — beside the contract"
-" overview, the **Working Hours** of the contract, with its **Min. working "
-"time/day** and **Max. working time/day**: the shortest and longest working"
-" day the automatic planning gives the person. The overview shows the "
-"**Hourly Wage** in place of the monthly one (except with the Payroll app):"
-" from it, the planning administrators get the **Salary cost** of the "
-"shifts, a measure of the pivot and graph views of **Planning → Schedule**."
+"**Payroll/Planning** tab, **Schedule** (HR managers) — beside the contract "
+"overview, the **Working Hours** of the contract, with its **Min. working "
+"time/day** and **Max. working time/day**: the shortest and longest working "
+"day the automatic planning gives the person. The overview shows the **Hourly"
+" Wage** in place of the monthly one (except with the Payroll app): from it, "
+"the planning administrators get the **Salary cost** of the shifts, a measure"
+" of the pivot and graph views of **Planning → Schedule**."
 msgstr ""
-"Tabblad **Loon/Planning**, **Werkrooster** (HR-verantwoordelijken) — naast"
-" het contractoverzicht, de **Werkuren** van het contract, met zijn **Min. "
+"Tabblad **Loon/Planning**, **Werkrooster** (HR-verantwoordelijken) — naast "
+"het contractoverzicht, de **Werkuren** van het contract, met zijn **Min. "
 "arbeidstijd/dag** en **Max. arbeidstijd/dag**: de kortste en de langste "
-"werkdag die de automatische planning de persoon geeft. Het overzicht toont"
-" het **Uurloon** in plaats van het maandloon (behalve met de app "
+"werkdag die de automatische planning de persoon geeft. Het overzicht toont "
+"het **Uurloon** in plaats van het maandloon (behalve met de app "
 "Loonadministratie): daaruit krijgen de beheerders van de planning de "
 "**Loonkost** van de diensten, een meetwaarde in de draaitabel- en "
 "grafiekweergave van **Planning → Rooster**."
@@ -563,15 +560,14 @@ msgstr ""
 #: ../../content/planning/configuration.md:142
 msgid ""
 "**Payroll/Planning** tab, **Roles** — **Other planning roles**: the roles "
-"the person can also stand in for, besides their own. Planning managers "
-"also find **Schedule link**, which gives the link of the person's personal"
-" page to pass on, and **Renew the link**, after which the old one opens "
-"nothing."
+"the person can also stand in for, besides their own. Planning managers also "
+"find **Schedule link**, which gives the link of the person's personal page "
+"to pass on, and **Renew the link**, after which the old one opens nothing."
 msgstr ""
 "Tabblad **Loon/Planning**, **Rollen** — **Andere planningsrollen**: de "
 "rollen die de persoon naast zijn eigen rol ook kan vervangen. "
-"Verantwoordelijken van de planning vinden daar ook **Planningslink**, die "
-"de link van de persoonlijke pagina geeft om door te geven, en **De link "
+"Verantwoordelijken van de planning vinden daar ook **Planningslink**, die de"
+" link van de persoonlijke pagina geeft om door te geven, en **De link "
 "vernieuwen**, waarna de oude niets meer opent."
 
 #: ../../content/planning/configuration.md:146
@@ -581,93 +577,94 @@ msgid ""
 "read-only figures follow it: **Planned**, **Due** (the hours the working "
 "schedule of the contract asks for) and, with the Attendances app, "
 "**Performed** (the hours attended). Then come the **Contract hours per "
-"week**, **Part time** and the **Hours balance** with the date it is "
-"counted from."
+"week**, **Part time** and the **Hours balance** with the date it is counted "
+"from."
 msgstr ""
 "Tabblad **Loon/Planning**, **Uren** — kies **Uren over**: **Week**, "
-"**Maand** of **Kwartaal** (uw keuze blijft bewaard voor de volgende "
-"fiches). De alleen-lezen cijfers volgen die keuze: **Gepland**, "
-"**Verschuldigd** (de uren die de werktijden van het contract vragen) en, "
-"met de app Aanwezigheden, **Gepresteerd** (de aanwezige uren). Daarna "
-"komen de **Contracturen per week**, **Deeltijds** en het **Urensaldo** met"
-" de datum vanaf wanneer het geteld wordt."
+"**Maand** of **Kwartaal** (uw keuze blijft bewaard voor de volgende fiches)."
+" De alleen-lezen cijfers volgen die keuze: **Gepland**, **Verschuldigd** (de"
+" uren die de werktijden van het contract vragen) en, met de app "
+"Aanwezigheden, **Gepresteerd** (de aanwezige uren). Daarna komen de "
+"**Contracturen per week**, **Deeltijds** en het **Urensaldo** met de datum "
+"vanaf wanneer het geteld wordt."
 
 #: ../../content/planning/configuration.md:152
 msgid ""
-"**Payroll/Planning** tab, **Scheduling preferences** — **Preferred "
-"Shift**, **Personal weekly maximum** (the most hours this person may be "
-"planned in one week; 00:00 = no limit of their own, the rules of the "
-"schedule apply), **Can Work Night Shifts** (a night: a shift with three "
-"hours, or half of its hours, between 22:00 and 06:00), **Can Work "
-"Weekends**, **Can Work Split Shifts** (see below), then the person's "
-"preferences."
+"**Payroll/Planning** tab, **Scheduling preferences** — **Preferred Shift**, "
+"**Personal weekly maximum** (the most hours this person may be planned in "
+"one week; 00:00 = no limit of their own, the rules of the schedule apply), "
+"**Can Work Night Shifts** (a night: a shift with three hours, or half of its"
+" hours, between 22:00 and 06:00), **Can Work Weekends** (unticked: neither "
+"weekends nor public holidays), **Can Work Split Shifts** (see below), then "
+"the person's preferences."
 msgstr ""
 "Tabblad **Loon/Planning**, **Planningsvoorkeuren** — **Voorkeur dienst**, "
-"**Persoonlijk weekmaximum** (het hoogste aantal uren dat deze persoon in "
-"één week gepland mag worden; 00:00 = geen eigen grens, de regels van het "
-"rooster gelden), **Kan nachtdiensten doen** (een nacht: een dienst waarvan"
-" drie uur, of de helft van de uren, tussen 22:00 en 06:00 valt), **Kan "
-"weekenddienst werken**, **Kan onderbroken diensten doen** (zie hieronder),"
-" daarna de voorkeuren van de persoon."
+"**Persoonlijk weekmaximum** (het hoogste aantal uren dat deze persoon in één"
+" week gepland mag worden; 00:00 = geen eigen grens, de regels van het "
+"rooster gelden), **Kan nachtdiensten doen** (een nacht: een dienst waarvan "
+"drie uur, of de helft van de uren, tussen 22:00 en 06:00 valt), **Kan "
+"weekenddienst werken** (uitgevinkt: geen weekends en geen feestdagen), **Kan"
+" onderbroken diensten doen** (zie hieronder), daarna de voorkeuren van de "
+"persoon."
 
-#: ../../content/planning/configuration.md:158
+#: ../../content/planning/configuration.md:159
 msgid ""
-"**Nursing Home** tab, **Sectors** — the **Assigned Sectors**: the "
-"automatic planning prefers a person in the sector they are assigned to."
+"**Nursing Home** tab, **Sectors** — the **Assigned Sectors**: the automatic "
+"planning prefers a person in the sector they are assigned to."
 msgstr ""
 "Tabblad **Rusthuis**, **Sectoren** — de **Toegewezen sectoren**: de "
-"automatische planning geeft de voorkeur aan een persoon in de sector "
-"waaraan hij is toegewezen."
+"automatische planning geeft de voorkeur aan een persoon in de sector waaraan"
+" hij is toegewezen."
 
-#: ../../content/planning/configuration.md:161
+#: ../../content/planning/configuration.md:162
 msgid ""
 "A **Shifts** button at the top of the record opens the person's shifts."
 msgstr ""
 "Een knop **Diensten** bovenaan de fiche opent de diensten van de persoon."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "Contract amendment warning"
 msgstr "Waarschuwing voor een contractbijvoegsel"
 
-#: ../../content/planning/configuration.md:166
+#: ../../content/planning/configuration.md:167
 msgid ""
-"When a **part-time** contract is planned beyond its hours this week or "
-"this month, a yellow banner appears at the top of the staff record: an "
-"amendment to the contract may be needed. A full-time contract never gets "
-"the banner: its extra hours are held over the period of the hours balance."
+"When a **part-time** contract is planned beyond its hours this week or this "
+"month, a yellow banner appears at the top of the staff record: an amendment "
+"to the contract may be needed. A full-time contract never gets the banner: "
+"its extra hours are held over the period of the hours balance."
 msgstr ""
-"Wanneer een **deeltijds** contract deze week of deze maand boven zijn uren"
-" gepland is, verschijnt er een gele balk bovenaan de personeelsfiche: een "
-"bijvoegsel bij het contract kan nodig zijn. Een voltijds contract krijgt "
-"die balk nooit: zijn extra uren worden overgedragen over de periode van "
-"het urensaldo."
+"Wanneer een **deeltijds** contract deze week of deze maand boven zijn uren "
+"gepland is, verschijnt er een gele balk bovenaan de personeelsfiche: een "
+"bijvoegsel bij het contract kan nodig zijn. Een voltijds contract krijgt die"
+" balk nooit: zijn extra uren worden overgedragen over de periode van het "
+"urensaldo."
 
-#: ../../content/planning/configuration.md:172
+#: ../../content/planning/configuration.md:173
 msgid ""
-"![The Payroll/Planning tab of a staff record: the working hours beside the"
-" contract, the other roles, the scheduling preferences, and a day marked "
+"![The Payroll/Planning tab of a staff record: the working hours beside the "
+"contract, the other roles, the scheduling preferences, and a day marked "
 "unavailable](../assets/screenshots/planning/configuration-employe.webp)"
 msgstr ""
 "![Het tabblad Loon/Planning van een personeelsfiche: het uurrooster naast "
-"het contract, de andere rollen, de planningsvoorkeuren, en een dag die als"
-" onbeschikbaar is "
-"gemarkeerd](../assets/screenshots/planning/configuration-employe.webp)"
+"het contract, de andere rollen, de planningsvoorkeuren, en een dag die als "
+"onbeschikbaar is gemarkeerd](../assets/screenshots/planning/configuration-"
+"employe.webp)"
 
-#: ../../content/planning/configuration.md:172
+#: ../../content/planning/configuration.md:173
 msgid ""
 "The Payroll/Planning tab of a staff record: the working hours beside the "
 "contract, the other roles, the scheduling preferences, and a day marked "
 "unavailable"
 msgstr ""
-"Het tabblad Loon/Planning van een personeelsfiche: het uurrooster naast "
-"het contract, de andere rollen, de planningsvoorkeuren, en een dag die als"
-" onbeschikbaar is gemarkeerd"
+"Het tabblad Loon/Planning van een personeelsfiche: het uurrooster naast het "
+"contract, de andere rollen, de planningsvoorkeuren, en een dag die als "
+"onbeschikbaar is gemarkeerd"
 
-#: ../../content/planning/configuration.md:174
+#: ../../content/planning/configuration.md:175
 msgid "Scheduling preferences"
 msgstr "Planningsvoorkeuren"
 
-#: ../../content/planning/configuration.md:176
+#: ../../content/planning/configuration.md:177
 msgid ""
 "Preferences are entered on the staff record (**Payroll/Planning** tab) or "
 "for everyone in **Planning → Staff preferences**, grouped by staff member."
@@ -676,47 +673,47 @@ msgstr ""
 "**Loon/Planning**) of voor iedereen in **Planning → Voorkeuren van het "
 "personeel**, gegroepeerd per personeelslid."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "Field"
 msgstr "Veld"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "Meaning"
 msgstr "Betekenis"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**Strength**"
 msgstr "**Sterkte**"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid ""
-"**Hard**: the automatic planning never breaks it. **Soft**: it only weighs"
-" on the choice."
+"**Hard**: the automatic planning never breaks it. **Soft**: it only weighs "
+"on the choice."
 msgstr ""
 "**Hard**: de automatische planning schendt ze nooit. **Zacht**: ze weegt "
 "alleen mee in de keuze."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**Availability**"
 msgstr "**Beschikbaarheid**"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**Unavailable** or **Available**."
 msgstr "**Niet beschikbaar** of **Beschikbaar**."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**Day**"
 msgstr "**Dag**"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "The day of the week; empty = every day."
 msgstr "De dag van de week; leeg = elke dag."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**Weeks**"
 msgstr "**Weken**"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid ""
 "**Even weeks** or **Odd weeks**, by the week number of the year; empty = "
 "every week."
@@ -724,78 +721,78 @@ msgstr ""
 "**Even weken** of **Oneven weken**, volgens het weeknummer van het jaar; "
 "leeg = elke week."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**From** / **To**"
 msgstr "**Van** / **Tot**"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "The hours concerned."
 msgstr "De betrokken uren."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**Sector**"
 msgstr "**Sector**"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "Only shifts of this sector; empty = any sector."
 msgstr "Alleen diensten van deze sector; leeg = om het even welke sector."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**Valid from** / **Valid until**"
 msgstr "**Geldig vanaf** / **Geldig tot**"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "Limits the preference to a period."
 msgstr "Beperkt de voorkeur tot een periode."
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "**Note**"
 msgstr "**Notitie**"
 
-#: ../../content/planning/configuration.md:163
+#: ../../content/planning/configuration.md:164
 msgid "A free comment."
 msgstr "Een vrije opmerking."
 
-#: ../../content/planning/configuration.md:190
+#: ../../content/planning/configuration.md:191
 msgid ""
-"A hard **Available** preference restricts that day to the shifts that "
-"start within its hours. A hard unavailability shows in red in the list, an"
-" availability in green."
+"A hard **Available** preference restricts that day to the shifts that start "
+"within its hours. A hard unavailability shows in red in the list, an "
+"availability in green."
 msgstr ""
 "Een harde voorkeur **Beschikbaar** beperkt die dag tot de diensten die "
 "binnen haar uren beginnen. Een harde onbeschikbaarheid verschijnt in het "
 "rood in de lijst, een beschikbaarheid in het groen."
 
-#: ../../content/planning/configuration.md:194
+#: ../../content/planning/configuration.md:195
 msgid ""
-"With **Staff enter their preferences** ticked in **Employees → "
-"Configuration → Settings**, each staff member enters their own in "
-"**Planning → My preferences**. Such a preference is **To approve** and "
-"counts for nothing until their manager, a planner or an HR officer clicks "
-"**Approve**; the manager gets a To Do. Changing it asks for approval "
-"again, changing only its note does not. A staff member cannot change or "
-"remove a preference someone else set for them, apart from its note."
+"With **Staff enter their preferences** ticked in **Employees → Configuration"
+" → Settings**, each staff member enters their own in **Planning → My "
+"preferences**. Such a preference is **To approve** and counts for nothing "
+"until their manager, a planner or an HR officer clicks **Approve**; the "
+"manager gets a To Do. Changing it asks for approval again, changing only its"
+" note does not. A staff member cannot change or remove a preference someone "
+"else set for them, apart from its note."
 msgstr ""
 "Met **Personeel voert zijn voorkeuren in** aangevinkt in **Werknemers → "
-"Configuratie → Instellingen** voert elk personeelslid zijn eigen "
-"voorkeuren in via **Planning → Mijn voorkeuren**. Zo’n voorkeur is **Goed "
-"te keuren** en telt niet mee tot zijn leidinggevende, een planner of een "
-"HR-medewerker op **Goedkeuren** klikt; de leidinggevende krijgt een "
-"activiteit. Een wijziging vraagt opnieuw goedkeuring, alleen de notitie "
-"wijzigen niet. Een personeelslid kan een voorkeur die iemand anders voor "
-"hem vastgelegd heeft niet wijzigen of verwijderen, behalve de notitie."
+"Configuratie → Instellingen** voert elk personeelslid zijn eigen voorkeuren "
+"in via **Planning → Mijn voorkeuren**. Zo’n voorkeur is **Goed te keuren** "
+"en telt niet mee tot zijn leidinggevende, een planner of een HR-medewerker "
+"op **Goedkeuren** klikt; de leidinggevende krijgt een activiteit. Een "
+"wijziging vraagt opnieuw goedkeuring, alleen de notitie wijzigen niet. Een "
+"personeelslid kan een voorkeur die iemand anders voor hem vastgelegd heeft "
+"niet wijzigen of verwijderen, behalve de notitie."
 
-#: ../../content/planning/configuration.md:202
+#: ../../content/planning/configuration.md:203
 msgid "Split shifts"
 msgstr "Onderbroken diensten"
 
-#: ../../content/planning/configuration.md:204
+#: ../../content/planning/configuration.md:205
 msgid ""
 "A **split shift** is two shifts the same working day with a break between "
 "them — 07:00 to 11:00, then 16:00 to 20:00. Nobody gets one unless their "
 "record allows it: tick **Can Work Split Shifts** on the staff record "
-"(**Payroll/Planning** tab, **Scheduling preferences**). The box is "
-"unticked by default."
+"(**Payroll/Planning** tab, **Scheduling preferences**). The box is unticked "
+"by default."
 msgstr ""
 "Een **onderbroken dienst** zijn twee diensten op dezelfde werkdag met een "
 "pauze ertussen — van 7:00 tot 11:00, en dan van 16:00 tot 20:00. Niemand "
@@ -804,145 +801,142 @@ msgstr ""
 "**Loon/Planning**, **Planningsvoorkeuren**). Het vakje is standaard niet "
 "aangevinkt."
 
-#: ../../content/planning/configuration.md:209
+#: ../../content/planning/configuration.md:210
 msgid ""
 "The automatic planning gives a split shift only to a person whose box is "
 "ticked; for the others, it leaves the shift open and says why: **does not "
 "work split shifts**."
 msgstr ""
-"De automatische planning geeft een onderbroken dienst alleen aan iemand "
-"van wie het vakje aangevinkt is; voor de anderen laat ze de dienst open en"
-" zegt waarom: **werkt geen onderbroken diensten**."
+"De automatische planning geeft een onderbroken dienst alleen aan iemand van "
+"wie het vakje aangevinkt is; voor de anderen laat ze de dienst open en zegt "
+"waarom: **werkt geen onderbroken diensten**."
 
-#: ../../content/planning/configuration.md:212
+#: ../../content/planning/configuration.md:213
 msgid ""
-"Two pieces of one shift cut by a leave — two hours at the doctor — are not"
-" a split shift. Neither are two shifts that follow each other without a "
-"break, nor a night."
+"Two pieces of one shift cut by a leave — two hours at the doctor — are not a"
+" split shift. Neither are two shifts that follow each other without a break,"
+" nor a night."
 msgstr ""
-"Twee stukken van één dienst, onderbroken door een verlof — twee uur bij de"
-" dokter — zijn geen onderbroken dienst. Twee diensten die elkaar zonder "
-"pauze opvolgen ook niet, en een nacht evenmin."
+"Twee stukken van één dienst, onderbroken door een verlof — twee uur bij de "
+"dokter — zijn geen onderbroken dienst. Twee diensten die elkaar zonder pauze"
+" opvolgen ook niet, en een nacht evenmin."
 
-#: ../../content/planning/configuration.md:215
+#: ../../content/planning/configuration.md:216
 msgid ""
-"The box shows on the person's card in the schedule chart: **Can work split"
-" shifts:** yes or no."
+"The box shows on the person's card in the schedule chart: **Can work split "
+"shifts:** yes or no."
 msgstr ""
 "Het vakje staat op de kaart van de persoon in de planningsgrafiek: **Kan "
 "onderbroken diensten doen:** ja of nee."
 
-#: ../../content/planning/configuration.md:218
+#: ../../content/planning/configuration.md:219
 msgid "Critical periods"
 msgstr "Kritieke periodes"
 
-#: ../../content/planning/configuration.md:220
+#: ../../content/planning/configuration.md:221
 msgid ""
 "A **critical period** is a time of day when enough staff must be present: "
-"rising, lunch, bedtime. The critical periods and the staff each role "
-"needs, hour by hour, are set in the **time ranges**, which the planning "
-"managers keep in **Planning → Time ranges**. A critical period reads the "
-"staff needed from the grid of its time range. See [Time ranges and "
-"critical periods](plages-horaires.md)."
+"rising, lunch, bedtime. The critical periods and the staff each role needs, "
+"hour by hour, are set in the **time ranges**, which the planning managers "
+"keep in **Planning → Time ranges**. A critical period reads the staff needed"
+" from the grid of its time range. See [Time ranges and critical "
+"periods](plages-horaires.md)."
 msgstr ""
-"Een **kritieke periode** is een moment van de dag waarop er genoeg "
-"personeel aanwezig moet zijn: opstaan, middagmaal, slapengaan. De kritieke"
-" periodes en het personeel dat elke rol uur per uur nodig heeft, worden "
-"ingesteld in de **tijdvakken**, die de verantwoordelijken van de planning "
-"bijhouden in **Planning → Tijdvakken**. Een kritieke periode leest het "
-"benodigde personeel uit het raster van haar tijdvak. Zie [Tijdvakken en "
-"kritieke periodes](plages-horaires.md)."
+"Een **kritieke periode** is een moment van de dag waarop er genoeg personeel"
+" aanwezig moet zijn: opstaan, middagmaal, slapengaan. De kritieke periodes "
+"en het personeel dat elke rol uur per uur nodig heeft, worden ingesteld in "
+"de **tijdvakken**, die de verantwoordelijken van de planning bijhouden in "
+"**Planning → Tijdvakken**. Een kritieke periode leest het benodigde "
+"personeel uit het raster van haar tijdvak. Zie [Tijdvakken en kritieke "
+"periodes](plages-horaires.md)."
 
-#: ../../content/planning/configuration.md:227
+#: ../../content/planning/configuration.md:228
 msgid ""
-"The schedule then shows, above the shifts, whether each period is covered."
-" See [Build the schedule](construire-le-planning.md) and [Hours, balance "
-"and coverage](heures-et-couverture.md)."
+"The schedule then shows, above the shifts, whether each period is covered. "
+"See [Build the schedule](construire-le-planning.md) and [Hours, balance and "
+"coverage](heures-et-couverture.md)."
 msgstr ""
-"Het rooster toont dan boven de diensten of elke periode gedekt is. Zie "
-"[Het rooster opstellen](construire-le-planning.md) en [Uren, saldo en "
+"Het rooster toont dan boven de diensten of elke periode gedekt is. Zie [Het "
+"rooster opstellen](construire-le-planning.md) en [Uren, saldo en "
 "dekking](heures-et-couverture.md)."
 
-#: ../../content/planning/configuration.md:231
+#: ../../content/planning/configuration.md:232
 msgid "Schedule templates"
 msgstr "Roostersjablonen"
 
-#: ../../content/planning/configuration.md:233
+#: ../../content/planning/configuration.md:234
 msgid ""
 "A **schedule template** holds the shifts a typical week needs. Open "
 "**Planning → Configuration → Schedule templates** and create one:"
 msgstr ""
-"Een **roostersjabloon** bevat de diensten die een typeweek nodig heeft. "
-"Open **Planning → Configuratie → Roostersjablonen** en maak er een aan:"
+"Een **roostersjabloon** bevat de diensten die een typeweek nodig heeft. Open"
+" **Planning → Configuratie → Roostersjablonen** en maak er een aan:"
 
-#: ../../content/planning/configuration.md:236
+#: ../../content/planning/configuration.md:237
 msgid ""
 "**Applied to** — **Week** (applied to one week), **Month** or **Quarter** "
-"(applied to every day of a month or of a calendar quarter, week after "
-"week)."
+"(applied to every day of a month or of a calendar quarter, week after week)."
 msgstr ""
 "**Toegepast op** — **Week** (toegepast op één week), **Maand** of "
 "**Kwartaal** (toegepast op elke dag van een maand of van een "
 "kalenderkwartaal, week na week)."
 
-#: ../../content/planning/configuration.md:238
+#: ../../content/planning/configuration.md:239
 msgid ""
-"One line per shift: **Day**, **From**, **To** (an end before the start = a"
-" night ending the next day), **Role**, **Sector**, **Period**, **Staff "
+"One line per shift: **Day**, **From**, **To** (an end before the start = a "
+"night ending the next day), **Role**, **Sector**, **Period**, **Staff "
 "member** (empty, the shift is open) and **Quantity** (identical shifts to "
 "create)."
 msgstr ""
-"Eén regel per dienst: **Dag**, **Van**, **Tot** (een einde vóór het begin "
-"= een nacht die de volgende dag eindigt), **Rol**, **Sector**, "
-"**Periode**, **Personeelslid** (leeg, de dienst is open) en "
-"**Hoeveelheid** (identieke diensten om aan te maken)."
+"Eén regel per dienst: **Dag**, **Van**, **Tot** (een einde vóór het begin = "
+"een nacht die de volgende dag eindigt), **Rol**, **Sector**, **Periode**, "
+"**Personeelslid** (leeg, de dienst is open) en **Hoeveelheid** (identieke "
+"diensten om aan te maken)."
 
-#: ../../content/planning/configuration.md:242
+#: ../../content/planning/configuration.md:243
 msgid "**Shifts per week** counts the shifts the template lays."
 msgstr "**Diensten per week** telt de diensten die het sjabloon aanlegt."
 
-#: ../../content/planning/configuration.md:243
+#: ../../content/planning/configuration.md:244
 msgid ""
-"A public holiday takes the shifts of Sunday. The person of a line gets the"
-" shift only if the rules of the schedule allow it; otherwise it stays "
-"open."
+"A public holiday takes the shifts of Sunday. The person of a line gets the "
+"shift only if the rules of the schedule allow it; otherwise it stays open."
 msgstr ""
-"Een feestdag krijgt de diensten van zondag. De persoon van een regel "
-"krijgt de dienst alleen als de regels van het rooster het toelaten; anders"
-" blijft hij open."
+"Een feestdag krijgt de diensten van zondag. De persoon van een regel krijgt "
+"de dienst alleen als de regels van het rooster het toelaten; anders blijft "
+"hij open."
 
-#: ../../content/planning/configuration.md:245
+#: ../../content/planning/configuration.md:246
 msgid "A note says what the template is for."
 msgstr "Een notitie zegt waarvoor het sjabloon dient."
 
-#: ../../content/planning/configuration.md:247
+#: ../../content/planning/configuration.md:248
 msgid ""
 "Applying a template never touches existing shifts. See [Build the "
 "schedule](construire-le-planning.md)."
 msgstr ""
-"Een sjabloon toepassen raakt nooit aan bestaande diensten. Zie [Het "
-"rooster opstellen](construire-le-planning.md)."
+"Een sjabloon toepassen raakt nooit aan bestaande diensten. Zie [Het rooster "
+"opstellen](construire-le-planning.md)."
 
-#: ../../content/planning/configuration.md:250
+#: ../../content/planning/configuration.md:251
 msgid ""
-"A planning manager can also make a template from a schedule already built:"
-" in the schedule chart, open the **Actions** menu (gear) and choose **Turn"
-" into a schedule template**. The shifts on screen become the lines of a "
-"new template, applied to a week, a month or a quarter depending on the "
-"days on screen, each line as many times as the busiest week had it. Tick "
-"**Keep the staff members** to keep the person of each line, then click "
-"**Create the template**."
+"A planning manager can also make a template from a schedule already built: "
+"in the schedule chart, open the **Actions** menu (gear) and choose **Turn "
+"into a schedule template**. The shifts on screen become the lines of a new "
+"template, applied to a week, a month or a quarter depending on the days on "
+"screen, each line as many times as the busiest week had it. Tick **Keep the "
+"staff members** to keep the person of each line, then click **Create the "
+"template**."
 msgstr ""
 "Een verantwoordelijke van de planning kan ook een sjabloon maken van een "
-"rooster dat al opgesteld is: open in het roosterdiagram het menu "
-"**Acties** (tandwiel) en kies **Omzetten in een planningsmodel**. De "
-"getoonde diensten worden de regels van een nieuw sjabloon, toegepast op "
-"een week, een maand of een kwartaal naargelang de getoonde dagen, elke "
-"regel zo vaak als de drukste week hem had. Vink **Toewijzingen behouden** "
-"aan om de persoon van elke regel te behouden, en klik daarna op **Het "
-"model aanmaken**."
+"rooster dat al opgesteld is: open in het roosterdiagram het menu **Acties** "
+"(tandwiel) en kies **Omzetten in een planningsmodel**. De getoonde diensten "
+"worden de regels van een nieuw sjabloon, toegepast op een week, een maand of"
+" een kwartaal naargelang de getoonde dagen, elke regel zo vaak als de "
+"drukste week hem had. Vink **Toewijzingen behouden** aan om de persoon van "
+"elke regel te behouden, en klik daarna op **Het model aanmaken**."
 
-#: ../../content/planning/configuration.md:258
+#: ../../content/planning/configuration.md:259
 msgid ""
 "![A schedule template: applied to a week, a month or a quarter, then one "
 "line per shift with its day, hours, role and sector, and a line without a "
@@ -950,55 +944,55 @@ msgid ""
 "open](../assets/screenshots/planning/configuration-modele.webp)"
 msgstr ""
 "![Een roostersjabloon: toegepast op een week, een maand of een kwartaal, "
-"daarna een regel per dienst met de dag, de uren, de rol en de sector, en "
-"een regel zonder personeelslid, die open "
+"daarna een regel per dienst met de dag, de uren, de rol en de sector, en een"
+" regel zonder personeelslid, die open "
 "blijft](../assets/screenshots/planning/configuration-modele.webp)"
 
-#: ../../content/planning/configuration.md:258
+#: ../../content/planning/configuration.md:259
 msgid ""
-"A schedule template: applied to a week, a month or a quarter, then one "
-"line per shift with its day, hours, role and sector, and a line without a "
-"staff member, which stays open"
+"A schedule template: applied to a week, a month or a quarter, then one line "
+"per shift with its day, hours, role and sector, and a line without a staff "
+"member, which stays open"
 msgstr ""
 "Een roostersjabloon: toegepast op een week, een maand of een kwartaal, "
-"daarna een regel per dienst met de dag, de uren, de rol en de sector, en "
-"een regel zonder personeelslid, die open blijft"
+"daarna een regel per dienst met de dag, de uren, de rol en de sector, en een"
+" regel zonder personeelslid, die open blijft"
 
-#: ../../content/planning/configuration.md:260
+#: ../../content/planning/configuration.md:261
 msgid "Users' access"
 msgstr "Toegang van de gebruikers"
 
-#: ../../content/planning/configuration.md:262
+#: ../../content/planning/configuration.md:263
 msgid ""
-"On each **user**, the **Staff planning** field sets the access level: **No"
-" access**, **User — own published shifts and the open shifts of their "
-"role**, **User — their team, published shifts**, **Manager — every shift, "
-"no settings** or **Administrator — everything and the settings**. What "
-"each level sees and does: [Staff planning](index.md)."
+"On each **user**, the **Staff planning** field sets the access level: **No "
+"access**, **User — own published shifts and the open shifts of their role**,"
+" **User — their team, published shifts**, **Manager — every shift, no "
+"settings** or **Administrator — everything and the settings**. What each "
+"level sees and does: [Staff planning](index.md)."
 msgstr ""
 "Op elke **gebruiker** stelt het veld **Personeelsplanning** het "
 "toegangsniveau in: **Geen toegang**, **Gebruiker — eigen gepubliceerde "
 "diensten en open diensten van de eigen rol**, **Gebruiker — eigen team, "
 "gepubliceerde diensten**, **Verantwoordelijke — alle diensten, zonder "
-"instellingen** of **Beheerder — alles, ook de instellingen**. Wat elk "
-"niveau ziet en doet: [Personeelsplanning](index.md)."
+"instellingen** of **Beheerder — alles, ook de instellingen**. Wat elk niveau"
+" ziet en doet: [Personeelsplanning](index.md)."
 
-#: ../../content/planning/configuration.md:268
+#: ../../content/planning/configuration.md:269
 msgid "Learn more"
 msgstr "Verder"
 
-#: ../../content/planning/configuration.md:270
+#: ../../content/planning/configuration.md:271
 msgid "[Time ranges and critical periods](plages-horaires.md)"
 msgstr "[Tijdvakken en kritieke periodes](plages-horaires.md)"
 
-#: ../../content/planning/configuration.md:271
+#: ../../content/planning/configuration.md:272
 msgid "[Build the schedule](construire-le-planning.md)"
 msgstr "[Het rooster opstellen](construire-le-planning.md)"
 
-#: ../../content/planning/configuration.md:272
+#: ../../content/planning/configuration.md:273
 msgid "[Shifts for the staff](postes-du-personnel.md)"
 msgstr "[Diensten voor het personeel](postes-du-personnel.md)"
 
-#: ../../content/planning/configuration.md:273
+#: ../../content/planning/configuration.md:274
 msgid "[Hours, balance and coverage](heures-et-couverture.md)"
 msgstr "[Uren, saldo en dekking](heures-et-couverture.md)"

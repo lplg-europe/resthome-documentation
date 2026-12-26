@@ -41,8 +41,8 @@ WideCare does it in one step.
    - the liaison pack printed on confirmation.
 6. Click **Confirm**.
 
-For a day-centre user, the sheet also asks where they left from (**The day
-centre** or **Home**).
+For a day-centre user expected that day whose arrival is not recorded yet, the
+sheet also asks where they left from (**The day centre** or **Home**).
 
 ![Hospitalization window for a departure: the hospital, the reason, and the summary of the prescriptions suspended and the cares cancelled](../assets/screenshots/soins/hospitalisation-depart-fenetre.webp)
 
@@ -57,7 +57,7 @@ centre** or **Home**).
 ## 3. Record the return
 
 1. Click **Return from hospital**.
-2. Check the **Date and time** and the hospital.
+2. Check the **Date and time**.
 3. Read what will happen:
    - the prescriptions resumed;
    - today's care planned again;
@@ -72,6 +72,10 @@ A return from hospital creates a record review: the team re-reads the record
 — treatments may have changed. It shows in the next
 [multidisciplinary meeting](reunion-pluridisciplinaire.md).
 :::
+
+The resident also shows under **Back From Hospital** on the Medicines
+workstation, until a nurse has compared the treatments with the discharge
+letter: see [Medication follow-up](../medicaments/suivi.md).
 
 ## The liaison pack
 

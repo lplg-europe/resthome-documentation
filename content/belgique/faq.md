@@ -56,9 +56,10 @@ behind it.
 
 ### Where do I configure the Belgian rooms and rates?
 
-In the **Configuration** application: give each room its type (**MR**,
-**MRS**, single, double…), define the **INAMI rates** (allowance per Katz
-category) next to the accommodation rates, and create the **mutualities**.
+In the **Nursing Home** app, menu **Configuration → Rooms**: give each room its type (**MR**,
+**MRS**, single, double…). In the **Billing** app, menu **Configuration**: define the
+**INAMI rates** (allowance per Katz category) next to the accommodation rates, under **Rates and
+Rules**, and create the **mutualities** under **Payers**.
 → [Configuration](../configuration/index.md) ·
 [The INAMI dependency allowance](forfait-inami.md)
 
@@ -68,9 +69,9 @@ category) next to the accommodation rates, and create the **mutualities**.
 
 ### What must I enter on a resident's file in Belgium?
 
-The **NISS** if known, and the **mutuality**. Without a NISS, the MDA check and
-the eAgreement agreements cannot be sent, but you can create the resident and
-complete the NISS later.
+The **NISS** if known, and the **mutuality**. Without a NISS, the eAgreement
+agreements cannot be sent; the MDA check can still be made with the membership number
+(**Insurance Member Code**). You can create the resident and complete the NISS later.
 → [Admitting a resident in Belgium](admission.md)
 
 ### Which stay types exist in Belgium?
@@ -126,7 +127,7 @@ signature completes the document.
 ### How do I transfer a resident MR ↔ MRS?
 
 On the **stay**, use **Internal Transfer**, give the new type and the date/time,
-then **Validate**. WideCare splits the billing on the right date, at the
+then **Confirm transfer**. WideCare splits the billing on the right date, at the
 matching rate; this is not a new admission and the INAMI intervention (the
 allowance) stays continuous.
 → [Internal transfer (MR ↔ MRS)](ehealth/eagreement-transfert.md)
@@ -134,8 +135,8 @@ allowance) stays continuous.
 ### How do I read a resident's eID card?
 
 Plug the reader into a Windows computer, install the eID reader once from the
-link WideCare offers, then click **Read eID Card** on the admission request, the
-resident's record or a contact. The identity, the NISS and the card's details
+link WideCare offers, then click **Read eID Card** on the admission request or on
+the person's record in the **Contacts** app. The identity, the NISS and the card's details
 fill in on their own.
 → [Reading the eID card](lecture-eid.md)
 

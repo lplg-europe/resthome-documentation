@@ -216,6 +216,31 @@ Some acts need the connection at the moment of the tap, because the hour of the
 tap is what counts: starting a room or marking it ready, for example. Without a
 connection, the app says so and the act is not kept.
 
+### An act refused when the connection comes back
+
+Things may have changed while the act was waiting: a treatment stopped, a dose
+recorded by a colleague. The act is then refused, and a band says how many
+actions were **refused and not recorded**. Tap it: the **Refused and not
+recorded** sheet lists each one, with the reason, the words typed and the photos
+taken.
+
+- **Send it again** — once the reason is gone;
+- **Entered at the desk** — you entered it in the back office: tap a second time
+  on **Remove it from this phone** to take it off the list.
+
+:::{warning}
+A refused act is in no record. Settle the list before the end of the shift.
+:::
+
+### What the phone keeps
+
+- A screen read earlier can be consulted for 48 hours without a connection.
+- An act more than a week old is no longer sent: enter it at the desk.
+- An observation, vital signs or a technical request left before saving is found
+  again when you come back to the form: **What you had entered was kept.** Tap
+  **Start over** for an empty form. Vital signs are kept for a quarter of an
+  hour.
+
 ## The menu behind your initials
 
 On the **My shift** screen, the round button with your initials opens:

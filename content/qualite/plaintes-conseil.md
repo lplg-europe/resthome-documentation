@@ -84,4 +84,5 @@ council has been held yet or when the last one is too old.
 
 ## Learn more
 
+- [Complaints and council in a residence](../residences-services/registres.md)
 - [Quality](index.md)

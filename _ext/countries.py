@@ -48,6 +48,15 @@ FLAGS = {
           'fill="#F1BF00"/>',
 }
 
+# Pictogramme de chaque secteur : dans son menu, et seul dans l'en-tête d'un
+# téléphone, où le nom ne tient pas (Material Design Icons, livrées par le thème).
+SECTOR_ICONS = {
+    "mr": "m2 12 10-9 10 9h-3v8H5v-8zm10 6 .72-.66C15.3 15 17 13.46 17 11.57c0-1.54-1.21-2.75-2.75-2.75-.87 0-1.7.41-2.25 1.05a3 3 0 0 0-2.25-1.05C8.21 8.82 7 10.03 7 11.57c0 1.89 1.7 3.43 4.28 5.77z",
+    "csj": "m3.55 19.09 1.41 1.41 1.8-1.79-1.42-1.42M12 6c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6c0-3.32-2.69-6-6-6m8 7h3v-2h-3m-2.76 7.71 1.8 1.79 1.41-1.41-1.79-1.8M20.45 5l-1.41-1.4-1.8 1.79 1.42 1.42M13 1h-2v3h2M6.76 5.39 4.96 3.6 3.55 5l1.79 1.81zM1 13h3v-2H1m12 9h-2v3h2",
+    "rs": "M5 3v18h6v-3.5h2V21h6V3zm2 2h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2zM7 9h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2zm-8 4h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2zm-8 4h2v2H7zm8 0h2v2h-2z",
+    "gp": "M19 8c.56 0 1 .43 1 1a1 1 0 0 1-1 1c-.57 0-1-.45-1-1 0-.57.43-1 1-1M2 2v9c0 2.96 2.19 5.5 5.14 5.91.62 3.01 3.28 5.09 6.36 5.09a6.5 6.5 0 0 0 6.5-6.5v-3.69c1.16-.42 2-1.52 2-2.81a3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 1.29.84 2.4 2 2.81v3.6c0 2.5-2 4.5-4.5 4.5-2 0-3.68-1.21-4.28-3.01C12 16.3 14 13.8 14 11V2h-4v3h2v6a4 4 0 0 1-4 4 4 4 0 0 1-4-4V5h2V2z",
+}
+
 LABELS = {
     "menu": {"en": "Country", "fr": "Pays", "nl": "Land"},
     "sector": {"en": "Care sector", "fr": "Secteur", "nl": "Sector"},
@@ -164,6 +173,8 @@ def _sector_template(app, pagename, lang, here):
                 if live else "")
         items.append(
             f'<a class="rh-country" role="menuitem" href="{home if live else portal}"{data}>'
+            f'<svg class="rh-secticon" viewBox="0 0 24 24" aria-hidden="true">'
+            f'<path d="{SECTOR_ICONS.get(s["code"], "")}"/></svg>'
             f'<span class="rh-country__name">{head}{sub}</span>{soon}</a>')
     is_portal = "1" if pagename == app.config.rh_portal else ""
     smap = json.dumps(sector_map(app), separators=(",", ":"))
@@ -251,7 +262,6 @@ def _nav_style(app, pathto=None):
     rules = []
     app_icons = app.config.rh_nav_app_icons
     for n, entries in enumerate(_nav_groups(app), 1):
-        first = entries[0] if entries else ""
         for m, doc in enumerate(entries, 1):
             icon = app_icons.get(doc)
             if not icon:
@@ -269,11 +279,14 @@ def _nav_style(app, pathto=None):
                 url = pathto("_static/app-icons/" + icon, 1)
                 rules.append(f'{link}::before{{background-image:url("{url}")}}')
         label = f"#__nav_{n}_label"
-        icon = app.config.rh_nav_group_icons.get(first)
+        # Ni l'icône ni le drapeau ne dépendent de la PREMIÈRE page du groupe :
+        # changer l'ordre des applications en faisait un groupe belge.
+        icons = app.config.rh_nav_group_icons
+        icon = next((icons[doc] for doc in entries if doc in icons), None)
         if icon:
             rules.append(f"{label}{{--rh-group-icon:var(--rh-icon-{icon})}}")
         for c in app.config.rh_countries:
-            if first == c["space"] or first.startswith(c["space"] + "/"):
+            if entries and all(page_country(app, doc) == c["code"] for doc in entries):
                 rules.append(
                     f"{label}::before{{-webkit-mask:none;mask:none;width:1.05rem;height:.7rem;"
                     f"border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18);"

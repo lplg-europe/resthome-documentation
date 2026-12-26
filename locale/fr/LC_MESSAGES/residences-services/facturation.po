@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 10:47+0100\n"
+"POT-Creation-Date: 2026-12-26 16:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: fr <LL@li.org>\n"
@@ -411,22 +411,24 @@ msgstr "Quand la garantie ne peut pas être facturée"
 
 #: ../../content/residences-services/facturation.md:106
 msgid ""
-"**Invoice the deposit** is refused, with the reason, when no deposit is "
-"expected, when the **Deposit journal** is not chosen, when that journal has "
-"no default account, or when the deposit is already invoiced. **Return the "
+"**Invoice the deposit** only shows to users with invoicing rights, when a "
+"deposit is expected and not invoiced yet, on a contract neither ended nor "
+"cancelled. It is refused, with the reason, when the **Deposit journal** is "
+"not chosen or when that journal has no default account. **Return the "
 "deposit** is refused while the deposit entry is not posted."
 msgstr ""
-"**Facturer la garantie** est refusé, avec la raison, quand aucune garantie "
-"n'est attendue, quand le **Journal des garanties** n'est pas choisi, quand "
-"ce journal n'a pas de compte par défaut, ou quand la garantie est déjà "
-"facturée. **Restituer la garantie** est refusé tant que l'écriture de "
-"garantie n'est pas comptabilisée."
+"**Facturer la garantie** ne s'affiche que pour les utilisateurs qui ont les "
+"droits de facturation, quand une garantie est attendue et pas encore "
+"facturée, sur un contrat ni terminé ni annulé. C'est refusé, avec la raison,"
+" quand le **Journal des garanties** n'est pas choisi ou quand ce journal n'a"
+" pas de compte par défaut. **Restituer la garantie** est refusé tant que "
+"l'écriture de garantie n'est pas comptabilisée."
 
-#: ../../content/residences-services/facturation.md:112
+#: ../../content/residences-services/facturation.md:113
 msgid "Billed from"
 msgstr "Facturé à partir du"
 
-#: ../../content/residences-services/facturation.md:114
+#: ../../content/residences-services/facturation.md:115
 msgid ""
 "**Billed from**, in the contract's dates, is the first day billed by the "
 "application — the entry date by default. Move it forward when earlier months"
@@ -438,11 +440,11 @@ msgstr ""
 "des mois antérieurs ont été facturés ailleurs, par exemple avant que la "
 "résidence ne démarre avec l'application."
 
-#: ../../content/residences-services/facturation.md:119
+#: ../../content/residences-services/facturation.md:120
 msgid "The month of entry, billed ahead"
 msgstr "Le mois d'entrée, facturé d'avance"
 
-#: ../../content/residences-services/facturation.md:121
+#: ../../content/residences-services/facturation.md:122
 msgid ""
 "For a resident billed in advance, the month of entry cannot wait for the "
 "monthly period. At the move-in, WideCare invoices it on its own, one line "
@@ -456,7 +458,7 @@ msgstr ""
 "contrat la montre ensuite dans **Première facture**, et la période du mois "
 "ne facture que ce qui a changé depuis."
 
-#: ../../content/residences-services/facturation.md:126
+#: ../../content/residences-services/facturation.md:127
 msgid ""
 "If it cannot be created (no price yet, no income account on a product…), "
 "WideCare shows **First invoice not created** with the reason, and writes it "
@@ -468,7 +470,7 @@ msgstr ""
 "avec la raison, et l'écrit sur le contrat. Corrigez la cause, puis cliquez "
 "sur **Facturer le mois d'entrée** sur le contrat."
 
-#: ../../content/residences-services/facturation.md:131
+#: ../../content/residences-services/facturation.md:132
 msgid ""
 "![The Invoice the month of entry button at the top of a running contract "
 "whose month of entry is not invoiced yet](../assets/screenshots/residences-"
@@ -478,7 +480,7 @@ msgstr ""
 "mois d'entrée n'est pas encore facturé](../assets/screenshots/residences-"
 "services/contrat-facturer-mois-entree.webp)"
 
-#: ../../content/residences-services/facturation.md:131
+#: ../../content/residences-services/facturation.md:132
 msgid ""
 "The Invoice the month of entry button at the top of a running contract whose"
 " month of entry is not invoiced yet"
@@ -486,7 +488,7 @@ msgstr ""
 "Le bouton Facturer le mois d'entrée en haut d'un contrat en cours dont le "
 "mois d'entrée n'est pas encore facturé"
 
-#: ../../content/residences-services/facturation.md:133
+#: ../../content/residences-services/facturation.md:134
 msgid ""
 "Nothing is invoiced ahead for a month before the first billing period: that "
 "month was billed elsewhere."
@@ -494,7 +496,7 @@ msgstr ""
 "Rien n'est facturé d'avance pour un mois antérieur à la première période de "
 "facturation : ce mois a été facturé ailleurs."
 
-#: ../../content/residences-services/facturation.md:136
+#: ../../content/residences-services/facturation.md:137
 msgid ""
 "When the resident is in [split billing](../facturation-partagee/index.md), "
 "the month of entry is shared like every later month: a statement plus one "
@@ -504,18 +506,18 @@ msgstr ""
 "partagee/index.md), le mois d'entrée est partagé comme chaque mois suivant :"
 " un décompte plus une facture par débiteur."
 
-#: ../../content/residences-services/facturation.md:140
+#: ../../content/residences-services/facturation.md:141
 msgid "The residence's own settings"
 msgstr "Les réglages propres de la résidence"
 
-#: ../../content/residences-services/facturation.md:142
+#: ../../content/residences-services/facturation.md:143
 msgid ""
 "On the residence (**Serviced Living → Configuration → Units → Residences**):"
 msgstr ""
 "Sur la résidence (**Résidence-services → Configuration → Logements → "
 "Résidences**) :"
 
-#: ../../content/residences-services/facturation.md:144
+#: ../../content/residences-services/facturation.md:145
 msgid ""
 "**Invoice journal** — numbers this residence's invoices apart. Empty, they "
 "use the company's resident journal."
@@ -523,7 +525,7 @@ msgstr ""
 "**Journal de facturation** — numérote à part les factures de cette "
 "résidence. Vide, elles utilisent le journal habitants de la société."
 
-#: ../../content/residences-services/facturation.md:146
+#: ../../content/residences-services/facturation.md:147
 msgid ""
 "**Included in the price** — the services the price already covers. A "
 "supplement, a service request or a meal on one of these products is never "
@@ -533,11 +535,11 @@ msgstr ""
 "supplément, une demande de service ou un repas sur l'un de ces produits "
 "n'est jamais facturé en plus."
 
-#: ../../content/residences-services/facturation.md:150
+#: ../../content/residences-services/facturation.md:151
 msgid "Billing the month"
 msgstr "Facturer le mois"
 
-#: ../../content/residences-services/facturation.md:152
+#: ../../content/residences-services/facturation.md:153
 msgid ""
 "Open the month's period in **Billing → Facturation → Periods → Billing "
 "Periods**."
@@ -545,11 +547,11 @@ msgstr ""
 "Ouvrez la période du mois dans **Facturation → Facturation → Périodes → "
 "Périodes de facturation**."
 
-#: ../../content/residences-services/facturation.md:153
+#: ../../content/residences-services/facturation.md:154
 msgid "Click **Generate**, as for any month."
 msgstr "Cliquez sur **Générer**, comme pour tout mois."
 
-#: ../../content/residences-services/facturation.md:154
+#: ../../content/residences-services/facturation.md:155
 msgid ""
 "In the **Residents** tab, the residents of the residence show beside the "
 "others, with their **Unit** and their **Contract**, and without presence or "
@@ -559,27 +561,27 @@ msgstr ""
 "côté des autres, avec leur **Logement** et leur **Contrat**, et sans jours "
 "de présence ou d'absence."
 
-#: ../../content/residences-services/facturation.md:157
+#: ../../content/residences-services/facturation.md:158
 msgid "Create and confirm the invoices as usual."
 msgstr "Créez et confirmez les factures comme d'habitude."
 
-#: ../../content/residences-services/facturation.md:159
+#: ../../content/residences-services/facturation.md:160
 msgid "For each contract, the generation bills:"
 msgstr "Pour chaque contrat, la génération facture :"
 
-#: ../../content/residences-services/facturation.md:161
+#: ../../content/residences-services/facturation.md:162
 msgid "one line per part of the price, on the person **Invoiced to**;"
 msgstr ""
 "une ligne par composante du prix, à la personne indiquée dans **Facturé à** "
 ";"
 
-#: ../../content/residences-services/facturation.md:162
+#: ../../content/residences-services/facturation.md:163
 msgid "the supplements of each occupant, on every day spent in the unit;"
 msgstr ""
 "les suppléments de chaque occupant, pour chaque jour passé dans le logement "
 ";"
 
-#: ../../content/residences-services/facturation.md:163
+#: ../../content/residences-services/facturation.md:164
 msgid ""
 "the meals taken at the residence, when they are billed — see [Meals in a "
 "residence](repas.md);"
@@ -587,12 +589,12 @@ msgstr ""
 "les repas pris à la résidence, quand ils sont facturés — voir [Les repas en "
 "résidence](repas.md) ;"
 
-#: ../../content/residences-services/facturation.md:165
+#: ../../content/residences-services/facturation.md:166
 msgid "the service requests done — see [Service requests](demandes.md)."
 msgstr ""
 "les demandes de service faites — voir [Demandes de service](demandes.md)."
 
-#: ../../content/residences-services/facturation.md:167
+#: ../../content/residences-services/facturation.md:168
 msgid ""
 "A second occupant only shows in the period when they have something of their"
 " own to pay. A contract's lines follow the contract: to change a price, "
@@ -602,23 +604,23 @@ msgstr ""
 "payer lui-même. Les lignes d'un contrat suivent le contrat : pour changer un"
 " prix, changez-le sur le contrat, pas sur la période."
 
-#: ../../content/residences-services/facturation.md:171
+#: ../../content/residences-services/facturation.md:172
 msgid "How an incomplete month is billed"
 msgstr "Comment un mois incomplet est facturé"
 
-#: ../../content/residences-services/facturation.md:173
+#: ../../content/residences-services/facturation.md:174
 msgid "The regime decides:"
 msgstr "Le régime décide :"
 
-#: ../../content/residences-services/facturation.md:175
+#: ../../content/residences-services/facturation.md:176
 msgid "**First month pro rata** — the month of entry is billed by the day;"
 msgstr "**Premier mois au prorata** — le mois d'entrée est facturé au jour ;"
 
-#: ../../content/residences-services/facturation.md:176
+#: ../../content/residences-services/facturation.md:177
 msgid "**Month started is due** — the month of departure is billed in full;"
 msgstr "**Mois entamé dû** — le mois du départ est facturé en entier ;"
 
-#: ../../content/residences-services/facturation.md:177
+#: ../../content/residences-services/facturation.md:178
 msgid ""
 "a price that changes during a month is billed by the day on each side of the"
 " change."
@@ -626,11 +628,11 @@ msgstr ""
 "un prix qui change en cours de mois est facturé au jour de chaque côté du "
 "changement."
 
-#: ../../content/residences-services/facturation.md:180
+#: ../../content/residences-services/facturation.md:181
 msgid "Corrections, adjustments and credit notes"
 msgstr "Corrections, ajustements et notes de crédit"
 
-#: ../../content/residences-services/facturation.md:182
+#: ../../content/residences-services/facturation.md:183
 msgid ""
 "Every generation compares, month by month, what is **due** with what was "
 "already **billed**. An entry recorded late, a release, a notice that ends "
@@ -643,16 +645,16 @@ msgstr ""
 "sur une ligne **Ajustement** pour la différence. Générer à nouveau donne la "
 "même réponse."
 
-#: ../../content/residences-services/facturation.md:187
+#: ../../content/residences-services/facturation.md:188
 msgid "When a month only gives money back, its invoice is a **credit note**."
 msgstr ""
 "Quand un mois ne fait que rembourser, sa facture est une **note de crédit**."
 
-#: ../../content/residences-services/facturation.md:189
+#: ../../content/residences-services/facturation.md:190
 msgid "Services on a separate invoice"
 msgstr "Services sur une facture distincte"
 
-#: ../../content/residences-services/facturation.md:191
+#: ../../content/residences-services/facturation.md:192
 msgid ""
 "When the regime ticks **Services on a separate invoice**, the optional "
 "services (supplements, meals, service requests) go on an invoice of their "
@@ -662,23 +664,23 @@ msgstr ""
 "optionnels (suppléments, repas, demandes de service) vont sur une facture à "
 "part, et le prix du contrat reste sur la facture ordinaire."
 
-#: ../../content/residences-services/facturation.md:195
+#: ../../content/residences-services/facturation.md:196
 msgid "What the period tells you"
 msgstr "Ce que la période vous dit"
 
-#: ../../content/residences-services/facturation.md:197
+#: ../../content/residences-services/facturation.md:198
 msgid "After the generation, the period's chatter names:"
 msgstr "Après la génération, le chatter de la période nomme :"
 
-#: ../../content/residences-services/facturation.md:199
+#: ../../content/residences-services/facturation.md:200
 msgid "the contracts without a price, which billed nothing;"
 msgstr "les contrats sans prix, qui n'ont rien facturé ;"
 
-#: ../../content/residences-services/facturation.md:200
+#: ../../content/residences-services/facturation.md:201
 msgid "the services included in the price, which were not billed;"
 msgstr "les services inclus dans le prix, qui n'ont pas été facturés ;"
 
-#: ../../content/residences-services/facturation.md:201
+#: ../../content/residences-services/facturation.md:202
 msgid ""
 "the contracts billed for several months at once — move **Billed from** "
 "forward if those months were billed elsewhere, then generate again."
@@ -686,11 +688,11 @@ msgstr ""
 "les contrats facturés pour plusieurs mois d'un coup — avancez **Facturé à "
 "partir du** si ces mois ont été facturés ailleurs, puis générez à nouveau."
 
-#: ../../content/residences-services/facturation.md:204
+#: ../../content/residences-services/facturation.md:205
 msgid "The billing dashboard"
 msgstr "Le tableau de bord de la facturation"
 
-#: ../../content/residences-services/facturation.md:206
+#: ../../content/residences-services/facturation.md:207
 msgid ""
 "When the house has a residence, **Billing → Dashboard** adds a **Serviced "
 "living** lane:"
@@ -698,27 +700,27 @@ msgstr ""
 "Quand la maison a une résidence, **Facturation → Tableau de bord** ajoute "
 "une colonne **Résidence-services** :"
 
-#: ../../content/residences-services/facturation.md:209
+#: ../../content/residences-services/facturation.md:210
 msgid "**Running contracts** — the units billed this month;"
 msgstr "**Contrats en cours** — les logements facturés ce mois-ci ;"
 
-#: ../../content/residences-services/facturation.md:210
+#: ../../content/residences-services/facturation.md:211
 msgid "**Contracts without a price** — running and billing nothing;"
 msgstr "**Contrats sans prix** — en cours et ne facturant rien ;"
 
-#: ../../content/residences-services/facturation.md:211
+#: ../../content/residences-services/facturation.md:212
 msgid "**Units to release** — nobody lives there, still billed."
 msgstr "**Logements à libérer** — plus personne n'y vit, toujours facturés."
 
-#: ../../content/residences-services/facturation.md:213
+#: ../../content/residences-services/facturation.md:214
 msgid "Each figure opens the contracts it counts."
 msgstr "Chaque chiffre ouvre les contrats qu'il compte."
 
-#: ../../content/residences-services/facturation.md:215
+#: ../../content/residences-services/facturation.md:216
 msgid "In Belgium"
 msgstr "En Belgique"
 
-#: ../../content/residences-services/facturation.md:218
+#: ../../content/residences-services/facturation.md:219
 msgid ""
 "A resident of a residence never enters the insurer's billing: no dependency "
 "category, no insurer share, no electronic invoicing. See [Serviced "
@@ -729,19 +731,19 @@ msgstr ""
 "facturation électronique. Voir [Les résidences-services en "
 "Belgique](../belgique/residences-services.md)."
 
-#: ../../content/residences-services/facturation.md:223
+#: ../../content/residences-services/facturation.md:224
 msgid "Going further"
 msgstr "Pour aller plus loin"
 
-#: ../../content/residences-services/facturation.md:225
+#: ../../content/residences-services/facturation.md:226
 msgid "[Changing the price](changement-prix.md)"
 msgstr "[Changer le prix](changement-prix.md)"
 
-#: ../../content/residences-services/facturation.md:226
+#: ../../content/residences-services/facturation.md:227
 msgid "[Notice and release of a unit](preavis-liberation.md)"
 msgstr "[Préavis et libération d'un logement](preavis-liberation.md)"
 
-#: ../../content/residences-services/facturation.md:227
+#: ../../content/residences-services/facturation.md:228
 msgid "[Supplements](../facturation/supplements.md)"
 msgstr "[Les suppléments](../facturation/supplements.md)"
 

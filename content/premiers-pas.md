@@ -26,6 +26,13 @@ Who is WideCareBot?
 This guide introduces WideCare in a few minutes: logging in, the apps, the
 dashboards, the guided tours and the parts of a screen.
 
+:::{admonition} A new house?
+:class: tip
+
+To fill an empty database in the right order, from the rooms to the first
+invoices, follow [Put the house into service](configuration/mise-en-route.md).
+:::
+
 ## Logging in
 
 1. Open your browser at the address provided by your facility.
@@ -65,12 +72,14 @@ icon, top left). They are listed in the order of a resident's journey:
 | **Planning** | The staff schedule. See [Staff planning](planning/index.md). |
 | **Sign** | Documents signed online or on the spot. See [Electronic signature](documents/signature.md). |
 | **Serviced Living** | Serviced residences: units, contracts, calls and requests. See [Serviced residences](residences-services/index.md). |
+| **Practice** | The patients and consultations of a general practice. See [General practice](medecins/index.md). |
 | **WideCare** | The field app of the staff, on a phone or a tablet. See [WideCare app](soins-mobile/index.md). |
 | **WideCare AI** | Questions, dictated records, documents to file and checks in your data. See [WideCare AI assistant](assistant/index.md). |
 
 Odoo's general apps — **Discuss**, **Calendar**, **Documents**, **Contacts** —
 come after them. Depending on your role (administrative, caregiver, kitchen,
-technical…), you only see the apps that concern you. You can rearrange your own
+technical…), you only see the apps that concern you: see [Users and access
+rights](configuration/utilisateurs-droits.md). You can rearrange your own
 grid: the order above is only the default.
 
 :::{admonition} In Belgium
@@ -80,6 +89,22 @@ The grid also shows the Belgian apps: **Forfait** (the institutional
 allowance), **eHealth** (the exchanges with the mutualities), the **Health
 Directory** and the **Day care centre**. See [Belgium](belgique/index.md).
 :::
+
+## Where to start, by job
+
+Read the pages of your job in this order:
+
+| Your job | Start with | Then |
+|---|---|---|
+| **Care assistant** | [WideCare app](soins-mobile/index.md) | [Tasks](soins-mobile/soins.md), [Observations](soins-mobile/notes.md), [Meals](soins-mobile/repas.md) |
+| **Nurse** | [The care dashboard](soins/tableau-de-bord.md) | [Care plans](soins/plans-de-soins.md), [Treatments](medicaments/traitements.md), [Medication round](soins-mobile/tour-medicaments.md) |
+| **Head nurse** | [Care](soins/index.md) | [Geriatric assessments](residents/evaluations.md), [Multidisciplinary meetings](soins/reunion-pluridisciplinaire.md), [Staff planning](planning/index.md) |
+| **Physician** | [Coordinating and external physicians](soins/medecins-coordinateur-externe.md) | [Prescriptions](soins/prescriptions.md), [Treatments](medicaments/traitements.md) |
+| **Admissions and administration** | [Admissions](admissions/index.md) | [Manage a resident](residents/gerer-un-resident.md), [The move-in procedure](residents/procedure-emmenagement.md) |
+| **Billing** | [Billing](facturation/index.md) | [Billing a month, step by step](facturation/facturer-un-mois.md), [Month-end checklist](facturation/checklist-fin-de-mois.md) |
+| **Kitchen** | [Meals](repas/index.md) | [Menus, diets and allergies](repas/menus-regimes.md), [The meal round](repas/distribution.md) |
+| **Housekeeping and technical staff** | [Room housekeeping](residents/entretien-chambres.md) | [Staff tasks](residents/taches.md), [Technical interventions](interventions/index.md) |
+| **Management** | [Put the house into service](configuration/mise-en-route.md) | [Users and access rights](configuration/utilisateurs-droits.md), [Quality](qualite/index.md) |
 
 ## The dashboards
 
@@ -192,6 +217,8 @@ The **Apps** app is reserved for the technical administrator. Contact
 
 ## What's next?
 
+- [Put the house into service](configuration/mise-en-route.md)
+- [Users and access rights](configuration/utilisateurs-droits.md)
 - [Manage a resident](residents/gerer-un-resident.md)
 - [Admissions](admissions/index.md)
 - [Configuration](configuration/index.md)

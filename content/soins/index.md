@@ -95,7 +95,7 @@ The **Scales** section also lists **Katz (INAMI)**: see
 ## The Care Tasks menus
 
 - **Care Tasks** — under **All Care**: **Today's Care**, **Round Sheet**, **To
-  Assign** and **Care Schedule**; under **My Care**: **My Assigned Care**, **My
+  Assign**, **Care Schedule** and **Group Activities**; under **My Care**: **My Assigned Care**, **My
   Care Plans** and **My Objectives**.
 - **Configuration** (managers) — the care catalogues the tasks run on.
 
@@ -125,9 +125,15 @@ the billing side, an [absence](../facturation/absences.md).
 
 - [The care dashboard](tableau-de-bord.md)
 - [The resident's medical record](dossier-medical.md)
+- [Multidisciplinary anamnesis](anamnese.md)
+- [The personalised support plan (PSP)](projet-de-vie.md)
 - [Care plans](plans-de-soins.md)
-- [Care tasks](taches-de-soins.md)
-- [Medicines](../medicaments/index.md)
+- [Care tasks](taches-de-soins.md) and their [automatic assignment](assignation-automatique.md)
 - [Observations and vital signs](observations.md)
+- [Stools and urine](selles-et-urines.md)
+- [Evaluations to validate](evaluations-a-valider.md)
 - [Multidisciplinary meetings](reunion-pluridisciplinaire.md)
 - [Clinical registers](registres.md)
+- [Group activities](activites-de-groupe.md)
+- [Hospital departure and return](hospitalisation.md)
+- [Prescriptions](prescriptions.md), then [Medicines](../medicaments/index.md)

@@ -113,7 +113,7 @@ language point to the cause. To look a code up, open **eHealth → Configuration
 | **Allowance declared beyond the end of the intervention** | Self-check: **"Over-declared OA allowance"**; the OA refuses the extra days | Issue a **credit note** for the over-declared days if they were accepted, or **correct** the refused line (see [Correcting a sending](efact-corrections.md)). |
 | **Room freed / death — accommodation still invoiced** | Self-check: **over-invoicing**; refusal of the undue days | **Close the accommodation** on the correct date + **credit note**. |
 | **Unclosed absence** | The **Absences** counter is active; allowance days are distorted | Close the period's absences, then re-check. |
-| **Missing Katz category or expired evaluation** | The **Katz à faire** counter; the resident's row shows **No Katz** and gets no allowance | Complete or renew the **Katz evaluation**, then **regenerate**. |
+| **Missing Katz category** | The **Katz à faire** counter; the resident's row shows **No Katz** and gets no allowance | Complete and validate the **Katz evaluation**, then **regenerate**. An older validated evaluation stays valid for billing. |
 | **Missing or incorrect NISS** | Mandatory identification data → technical rejection | Correct the **NISS** on the resident's record, then regenerate. |
 | **Duplicate sending** | The OA reports an **already received sending** | Do not resend an **already accepted** batch. An insurer accepts **one sending per month**: corrections leave inside the next ordinary sending. |
 | **Amount / rate mismatch** | The OA returns an **unexpected amount/rate** | Check the applied **rate** and the line amount, correct the configuration, regenerate, resend. |

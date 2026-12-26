@@ -1,6 +1,6 @@
 ---
 modules: [l10n_health_be_consent]
-sectors: [gp]
+sectors: [mr, gp]
 ---
 
 # eHealth consent

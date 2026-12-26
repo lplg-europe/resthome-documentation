@@ -42,7 +42,7 @@ One column per sector — **MR**, **CS** (short stay, an MR bed with its own
 approval and codes) and **MRS** — and a **Total**. One row per Katz category the
 sector may carry: MRS starts at B.
 
-Every figure is a link: click it to open the residents behind it.
+The numbers of residents are links: click one to open the residents behind it.
 
 Under the categories:
 
@@ -56,7 +56,8 @@ Under the categories:
 
 **Among them**, the residents in a particular situation:
 
-- **Hospitalised** and **Absent** at the end of the day;
+- **Hospitalised** and **Absent**: right now when the board shows today, at the
+  end of the day for another date;
 - **Without OA intervention**: no mutuality pays the allowance — the end of the
   intervention is declared while the room is not freed yet, or the resident is
   outside the INAMI financing;

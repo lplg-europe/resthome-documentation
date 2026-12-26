@@ -80,7 +80,8 @@ A plate with a critical dietary warning cannot be served as it is: change the
 dish first.
 
 **Serve all** marks every couvert still to serve as served, after a
-confirmation. The absent, the residents away, the plates put off to later and
+confirmation. With a place chosen, the button reads **Serve the dining room** or
+**Serve the rooms** and serves only that place. The absent, the residents away, the plates put off to later and
 the plates with a critical dietary warning are left out. The button shows
 neither after the meal nor during a search.
 

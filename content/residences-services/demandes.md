@@ -63,7 +63,8 @@ envelope.
 
 **Serviced Living → Requests** opens on the requests **To do**. The **Mine**
 filter keeps the ones assigned to you, and the residence's **Open requests**
-smart button opens the requests still to do there.
+smart button counts the ones still to do and opens all the requests of that
+residence.
 
 ## Going further
 

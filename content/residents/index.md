@@ -15,12 +15,12 @@ Managing residents in a nursing home with WideCare: the record and the stay, ger
 gerer-un-resident
 evaluations
 chambres
-changement-chambre
-entretien-chambres
-taches
 procedure-emmenagement
 etat-des-lieux
 mobilier
+changement-chambre
+entretien-chambres
+taches
 appels-urgence
 /belgique/dossier-resident
 /belgique/lecture-eid
@@ -60,7 +60,8 @@ meals and billing.
 The dependency scale is **Katz**, the stay types are the **MR** and **MRS**
 sectors, and the resident's file carries the NISS and the mutualité — see
 [The resident's file in Belgium](../belgique/dossier-resident.md) and
-[The Katz assessment](../belgique/katz.md).
+[The Katz assessment](../belgique/katz.md). The identity can be read from the
+card: see [Reading the eID card](../belgique/lecture-eid.md).
 :::
 
 ## What's next
@@ -68,10 +69,10 @@ sectors, and the resident's file carries the NISS and the mutualité — see
 - [Manage a resident](gerer-un-resident.md) — the list, the record, the stay.
 - [Geriatric assessments](evaluations.md) — MMSE, Braden, MNA, OHAT, Tinetti, MHU and pain.
 - [Rooms and occupancy](chambres.md) — the board, the room record, generating the rooms.
-- [Room change and transfer](changement-chambre.md) — now or on a later date.
-- [Room housekeeping](entretien-chambres.md) — to prepare, to clean, ready.
-- [Staff tasks](taches.md) — the chores of the house, by team.
 - [The move-in procedure](procedure-emmenagement.md) — the tasks every new stay opens.
 - [The condition report (move-in and move-out)](etat-des-lieux.md)
 - [The resident's private furniture](mobilier.md)
+- [Room change and transfer](changement-chambre.md) — now or on a later date.
+- [Room housekeeping](entretien-chambres.md) — to prepare, to clean, ready.
+- [Staff tasks](taches.md) — the chores of the house, by team.
 - [Emergency calls](appels-urgence.md) — the call register and the duty rota.

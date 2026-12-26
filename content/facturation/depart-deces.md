@@ -115,6 +115,11 @@ lines and draft credit notes after the old date are withdrawn, and the next
 refresh rebuilds them from the new date. Nothing posted is touched.
 :::
 
+## Take back a departure announced by mistake
+
+While the stay is still active, click **Undo end-of-stay declaration**: the
+announced date is cleared, and the treatments and the care go on as before.
+
 ## Reopen a stay closed by mistake
 
 If you closed a stay in error, click **Undo end of stay (reopen)** on the ended

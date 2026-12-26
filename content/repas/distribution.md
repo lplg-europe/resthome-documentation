@@ -49,8 +49,9 @@ allergies](menus-regimes.md).
 
 1. Open **Meals → Operations → Menus** and the menu of the meal.
 2. Click **Confirm**. Every resident served at that meal gets a place.
-3. A resident arrived since? Click **Lay Missing Couverts**: the missing places
-   are laid and the list of the meal's places opens.
+3. A resident who arrives afterwards gets their places by themselves, from the
+   hour of arrival. If a place is still missing, click **Lay Missing Couverts**:
+   it is laid and the list of the meal's places opens.
 
 Residents away follow the attendance on their own:
 
@@ -99,6 +100,9 @@ the plate:
 
 The **Location** field says where the meal is eaten: **Dining Room** or **In
 Room**.
+
+A plate served or refused keeps the room, the sector, the diet and the alert of
+that moment, even if the resident changes room or diet afterwards.
 
 :::{admonition} Correct with Undo
 :class: tip

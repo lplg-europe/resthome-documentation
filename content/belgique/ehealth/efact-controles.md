@@ -11,7 +11,7 @@ What WideCare checks in an eFact batch before it leaves for the mutuality, why e
 
 :::{rh-faq}
 Why is the Send button of my eFact batch hidden?
-: The insurability coverage of the batch is not **OK**, or a blocking check fails. Open **Checks**, fix each problem, or click **Hold back what blocks the envoi** to send the rest.
+: The batch is not **Ready** yet, is already in the send queue, or its insurability coverage is not **OK**. A blocking check does not hide the button: the send is refused and names the problem. Open **Checks**, fix each problem, or click **Hold back what blocks the envoi** to send the rest.
 
 Does a warning stop the send?
 : No. Only a **Blocking** check stops it, and a **Blocking in production** check in production. A warning deserves a look.
@@ -19,7 +19,7 @@ Does a warning stop the send?
 
 Before a batch leaves, WideCare inspects it against everything it can verify
 without asking the insurer: the **Checks** button of a batch in Draft or Ready
-is green (**Checks OK**) or red with the number of problems found. This page
+is green (**Checks OK**), amber (**Warnings**) when only warnings remain, or red with the number of problems found. This page
 lists those problems. The whole month, from the period to the responses, is in
 [Electronic invoicing (eFact)](efact.md).
 
@@ -51,14 +51,19 @@ lists those problems. The whole month, from the period to the responses, is in
 | **Last day not reimbursed at this departure time** *(warning)* | The departure is before 14:00 on the last billed day (reject **300653**). With no departure time recorded, 12:00 is sent. | Record the real departure time on the stay. If it is before 14:00, the last billed day is the day before. |
 | **Admission date unknown to the mutual insurer** *(warning)* | The admission date declared matches none that the OA accepted (reject **200520**). | Correct the admission date of the stay, or send the admission request for that date. |
 | **Sector not licensed for this INAMI number** | The service's sector (MR, MRS…) is billed under an approval that does not license it. | Record the sector on the approval whose INAMI number licenses it (tab **Sectors**), then regenerate the eFact. |
-| **Billed window contradicts a recorded absence** | The line claims days the recorded absences exclude (rejects **300545 / 302240**). | Correct the line (pencil, pre-filled from the absence) or fix the absence, then regenerate the message. |
+| **Billed window contradicts a recorded absence** | The line claims days the recorded absences exclude (rejects **300545 / 302240**). | Regenerate the **billing period**: the allowance is then split around the absence. On a resend, correct the rejected line. If the absence itself is wrong, fix it first. |
 | **Service not linked to a stay** *(warning)* / **No forfait code for this category in its sector** | Without a stay, or for a category its sector does not bill, the envoi would use another sector's pseudo-code. | Link the service to the resident's stay; for the category, check the evaluation and agreement, then regenerate. |
-| **Credit note and re-invoice split across envois** / **Re-invoice without its credit note** | The two halves of a correction must travel together. | Release both halves for the same month, or take this one out until its partner is ready. |
+| **Credit note and re-invoice split across envois** / **Re-invoice without its credit note** | The two halves of a correction must travel together. | Release both halves for the same month, or take this one out until its partner is ready. For a re-invoice whose credit note is gone, remove the line, then raise the credit note again from the envoi being corrected. |
 | **Credit notes left out of this envoi** *(information)* | Some credit lines are not in the envoi; sending them would reject the whole file. | Nothing, unless the reason given is wrong. |
 | **Services excluded from eFact** *(information)* | Services taken out on purpose that will not be claimed again. | Nothing, unless one was excluded by mistake. |
+| **Reintroduction of unresolved rejects** | The batch claims again services whose reject cause is not marked as settled. | Fix the cause, then tick **Reject cause resolved** on the batch. |
+| **Residents not in this envoi** *(warning)* | Residents of the period are held by another envoi, for instance a rejected one that was waived. | Open that envoi and click **Release the services**. |
+| **Care forfait and incontinence rebate are split** *(warning)* | The two must travel together (rejects **300458 / 300459**). | Put the missing half back in the envoi, or take this one out. |
+| **Service without its own pseudo-code** | The service has no billing code of its own to declare. | Set the billing code of the service, then regenerate the message. |
 
 The wording above is the check's **Problem**; its **What to do** column on
-screen gives the exact action for your case.
+screen gives the exact action for your case. When the record to correct is
+known, the tool icon at the end of the line opens it.
 
 ## When the MDA coverage blocks
 

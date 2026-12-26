@@ -23,7 +23,7 @@ What is the Katz activity assignee for?
 : It is the user to whom WideCare assigns the "New Katz required" activity when a readmission after hospitalization exceeds 30 days. If the field is empty, the activity goes to the current user if they are clinical, otherwise to the first head nurse, nurse or doctor found.
 
 Where do I record the INAMI number and the approvals of the home?
-: In **Healthcare → Configuration → General → Approvals** (also reachable from **Manage approvals** in the settings). One approval per INAMI number, with one line per approved sector (MR, MRS, CSJ) and the number of beds or places it covers.
+: In **Nursing Home → Configuration → General → Approvals** (also reachable from **Manage approvals** in the settings). One approval per INAMI number, with one line per approved sector (MR, MRS, CSJ) and the number of beds or places it covers.
 
 What default values should I use for stay duration and room capacity in an MR/MRS?
 : 30 days for the stay duration and 1 bed for the capacity suit most MR/MRS. These are only pre-fill values, editable afterwards on each stay or each room.
@@ -52,12 +52,13 @@ With the Belgian pack, some common screens change their name:
 - an **eHealth** settings tab appears — see [eHealth and eFact
   settings](reglages-ehealth.md).
 
-The settings are only visible to the home's **managers**, and are set **once**,
+The settings are visible to the home's **managers** who also administer the
+database (Odoo's **Access Rights**), and are set **once**,
 at start-up.
 
 ## Approvals
 
-*Healthcare → Configuration → General → Approvals.* The home is licensed by
+*Nursing Home → Configuration → General → Approvals.* The home is licensed by
 sector: **MR** (rest home), **MRS** (rest and care home) and, for a day care
 centre, **CSJ**. WideCare records these sectors on the **approval** of the
 INAMI number they were granted to. A company holds one approval per type of

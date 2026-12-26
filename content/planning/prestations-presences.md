@@ -103,5 +103,6 @@ With the work entries from attendances installed, the **Employees** app gets a
 
 ## Learn more
 
+- [Premium hours](heures-a-supplement.md)
 - [Hours, balance and coverage](heures-et-couverture.md)
 - [Staff planning](index.md)

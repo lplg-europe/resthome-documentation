@@ -69,3 +69,9 @@ On a request the mutuality agreed to, the buttons at the top let you **Extend** 
 WideCare lists the agreements the mutuality holds for the period, with their dates, the quantity granted and what is still reimbursed. From a line you can **Extend** or **Close the agreement**.
 
 Consulting needs a therapeutic link with the patient. When eHealth knows none, WideCare says so: declare it, then consult again. See [Therapeutic link](lien-therapeutique.md).
+
+## Going further
+
+- [Electronic prescriptions (Recip-e)](recip-e.md)
+- [Therapeutic link](lien-therapeutique.md)
+- [Treatments](../../medicaments/traitements.md)

@@ -105,7 +105,7 @@ As soon as you choose the **resident**, WideCare fills in:
 - **Send the PDF to**: the resident's contact address, or the next person of
   the file who has an e-mail address.
 
-Both remain editable, and both are required.
+All three remain editable; the room and the representative are required.
 :::
 
 **Tags** classify the reports as you wish; they are managed in **Nursing Home →
@@ -148,8 +148,8 @@ Equipment**.
 
 To avoid re-entering the same list every time:
 
-1. Create your templates in **Nursing Home → Configuration → Property
-   Inspections → Inspection Templates** — a name (for example *Standard single
+1. As a nursing home manager, create your templates in **Nursing Home →
+   Configuration → Property Inspections → Inspection Templates** — a name (for example *Standard single
    room*), its **Lines** (lines, sections and notes) and its **General
    Observations**.
 2. On a condition report, choose the **Inspection Template**: its content fills

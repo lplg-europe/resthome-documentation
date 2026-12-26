@@ -13,13 +13,13 @@ Billing periods, the care allowance, supplements, absences, invoice types and in
 :hidden:
 
 tableau-de-bord
-checklist-fin-de-mois
-facturer-un-mois
 type-de-facture
 supplements
 application-supplements
 refacturation-fournisseur
 absences
+facturer-un-mois
+checklist-fin-de-mois
 depart-deces
 indexation-des-prix
 pont-comptable
@@ -109,15 +109,17 @@ The care allowance is the INAMI dependency allowance, set from the Katz
 assessment and sent to the mutualities through eFact after an MDA insurability
 check; absences and departures are notified through eAgreement. See
 [Billing a month in Belgium](../belgique/facturation.md) and
-[The billing journey](../belgique/parcours-facturation.md).
+[The billing journey](../belgique/parcours-facturation.md), then
+[The INAMI dependency allowance](../belgique/forfait-inami.md),
+[The expense note (Annexe 12)](../belgique/note-de-frais-annexe12.md),
+[CPAS coverage](../belgique/cpas.md), [eHealth](../belgique/ehealth/index.md) and
+[Management reports](../belgique/rapports-gestion.md).
 :::
 
 ## What's next
 
 - [The billing dashboard](tableau-de-bord.md) — the month at a glance.
-- [Billing a month, step by step](facturer-un-mois.md) — the complete month guide.
-- [Month-end checklist](checklist-fin-de-mois.md) — everything a month-end
-  requires, in order.
+
 - [Invoice type](type-de-facture.md) — in advance or in arrears, for a stay or
   for one month.
 - [Supplements](supplements.md) — supplements envelope, one-time or recurring.
@@ -127,6 +129,9 @@ check; absences and departures are notified through eAgreement. See
   supplier's bill on to the residents.
 - [Absences and hospitalisations](absences.md) — absence discount rules and
   their effect on the month.
+- [Billing a month, step by step](facturer-un-mois.md) — the complete month guide.
+- [Month-end checklist](checklist-fin-de-mois.md) — everything a month-end
+  requires, in order.
 - [Departure and death](depart-deces.md) — stopping billing, giving back the
   accommodation billed in advance.
 - [Price indexation](indexation-des-prix.md) — raising the prices from a date.

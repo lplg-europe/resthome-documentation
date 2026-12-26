@@ -35,6 +35,9 @@ The **Residents** screen lists the residents of the chosen sector, with their
 photo, their room and, when they are away, where they are. The house's
 **warning** for the staff follows the name: see **Points of attention** below.
 
+- Under the name, a word says why someone is not in their room: **In hospital**,
+  **Not here today** for someone who comes by day, **Left the house** or
+  **Deceased** while the room is still held.
 - Type part of a **name or room** in the search field; the cross clears it.
 - Tap a resident to open the sheet.
 
@@ -102,6 +105,15 @@ The warning is written in the back office, on the resident's record: in the
 characters at most. It then heads the sheet and follows the resident's name on
 the lists of the app. Untick the box and it shows nowhere.
 
+### Care profile and end of life
+
+- The **care profile** of the record — mobility, risk of falling, catheter,
+  communication, hearing, sight… — shows only what calls for attention: read it
+  before getting someone up alone.
+- **Palliative care**, the hospitalisation and end-of-life **instructions** and
+  the advance directive show as they are written on the record: read them before
+  calling an ambulance.
+
 ### Restraint log
 
 While a restraint is in force, the sheet carries its **Restraint log**. Tap
@@ -158,7 +170,8 @@ A recorded dose shows **corrected** or **recorded afterwards** when it was.
 Past the few seconds of **Undo**, a nurse or a physician corrects a dose record:
 
 1. Tap **Correct** on the dose.
-2. Under **What happened**, choose what really happened.
+2. Under **What happened**, choose what really happened. For a dose given at any
+   time, also fill in **At what hour it happened**, unless it was not given.
 3. Under **Why the record was wrong**, write the reason: ticked on the wrong
    resident, given but not recorded…
 4. Tap **Record the correction**.

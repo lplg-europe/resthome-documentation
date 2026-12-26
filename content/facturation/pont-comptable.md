@@ -124,8 +124,11 @@ select them in the list.
 :::{admonition} When a document fails
 :class: note
 
-A document the accounting database refuses (a missing account, for example)
-stays queued and is retried automatically. The notification after sending says
+While the accounting database does not answer, documents wait and leave as soon
+as it is back. A document it refuses (a missing account, for example) is retried
+four times (after 1 minute, 5 minutes, 30 minutes and 2 hours), then counted as
+could not be filed: fix the cause, select the document in the list, then use
+**Actions → Send to accounting** again. The notification after sending says
 how many went through, how many will be retried and how many could not be
 filed. Run the preflight check to see what is missing.
 :::

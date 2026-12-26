@@ -172,7 +172,7 @@ removes that whole class of problems before the eFact leaves.
 
 The billed Katz category is the profile declared to the mutuality with the
 allowance. A resident without a validated assessment gets **no allowance** at
-all, and an expired one no longer matches the agreement. The period's **Katz à
+all; a validated one stays in force until a new one replaces it. The period's **Katz à
 faire** counter lists them; the billing dashboard counts the **Katz to assess**.
 
 → [The Katz assessment](katz.md) · [The INAMI dependency allowance](forfait-inami.md)

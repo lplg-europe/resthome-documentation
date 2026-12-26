@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-08 20:39+0100\n"
+"POT-Creation-Date: 2026-12-26 16:34+0100\n"
 "PO-Revision-Date: 2026-11-08 20:50+0100\n"
 "Last-Translator: LPLG\n"
 "Language-Team: nl <LL@li.org>\n"
@@ -67,11 +67,11 @@ msgstr "Verzendt WideCare het bestand naar MyCareNet?"
 
 #: ../../content/belgique/medecins/efact-a-l-acte.md:20
 msgid ""
-"Not yet. WideCare builds and checks the 920000 file; **Mark as sent** "
-"records that it left."
+"You send it yourself. WideCare builds and checks the 920000 file, which you "
+"download; **Mark as sent** records that it left."
 msgstr ""
-"Nog niet. WideCare maakt en controleert het bestand 920000; **Als verzonden "
-"markeren** registreert dat het vertrokken is."
+"U verzendt het zelf. WideCare maakt en controleert het bestand 920000, dat u"
+" downloadt; **Als verzonden markeren** registreert dat het vertrokken is."
 
 #: ../../content/belgique/medecins/efact-a-l-acte.md:22
 msgid "What must I set before the first batch?"
@@ -127,14 +127,20 @@ msgstr ""
 "**eFact-bankrekening**: de rekening waarop de ziekenfondsen u betalen."
 
 #: ../../content/belgique/medecins/efact-a-l-acte.md:40
-msgid "Each patient needs a mutuality on their card."
-msgstr "Elke patiënt moet een ziekenfonds op zijn fiche hebben."
+msgid ""
+"Each patient needs a mutuality, a NISS and a sex on their card, and an "
+"insurability check (MDA) that covers the day of the act. The company needs "
+"its VAT number and a bank account."
+msgstr ""
+"Elke patiënt heeft een ziekenfonds, een INSZ en een geslacht op zijn fiche "
+"nodig, en een verzekerbaarheidscontrole (MDA) die de dag van de verstrekking"
+" dekt. De vennootschap heeft haar btw-nummer en een bankrekening nodig."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:42
+#: ../../content/belgique/medecins/efact-a-l-acte.md:44
 msgid "Claim the acts"
 msgstr "De verstrekkingen aanvragen"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:44
+#: ../../content/belgique/medecins/efact-a-l-acte.md:46
 msgid ""
 "Open **Practice → Billable Acts** and select the acts in third-party "
 "payment."
@@ -142,11 +148,11 @@ msgstr ""
 "Open **Praktijk → Factureerbare prestaties** en selecteer de verstrekkingen "
 "in derdebetalersregeling."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:45
+#: ../../content/belgique/medecins/efact-a-l-acte.md:47
 msgid "Click **Actions → Claim in eFact**."
 msgstr "Klik op **Acties → Aanvragen via eFact**."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:47
+#: ../../content/belgique/medecins/efact-a-l-acte.md:49
 msgid ""
 "WideCare puts the acts in today's batches, **one per doctor and per "
 "mutuality**, and opens them. An act that cannot be claimed is left aside, "
@@ -156,11 +162,11 @@ msgstr ""
 " en per ziekenfonds**, en opent ze. Een verstrekking die niet aangevraagd "
 "kan worden, blijft opzij, met de reden in de discussie van de batch."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:51
+#: ../../content/belgique/medecins/efact-a-l-acte.md:53
 msgid "The batch"
 msgstr "De batch"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:53
+#: ../../content/belgique/medecins/efact-a-l-acte.md:55
 msgid ""
 "**eHealth → eFact per act** lists the batches: reference, envoi date, "
 "practitioner, insurer, envoi number, number of acts, amount claimed and "
@@ -170,7 +176,7 @@ msgstr ""
 "verzenddatum, zorgverlener, verzekeringsinstelling, zendingsnummer, aantal "
 "verstrekkingen, gevraagd bedrag en status."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:56
+#: ../../content/belgique/medecins/efact-a-l-acte.md:58
 msgid ""
 "A batch shows, under **Envoi**, the **Practitioner certificate**, the "
 "**Third-party payer NIHII**, the **Insurer** and its **OA code**; under "
@@ -227,26 +233,29 @@ msgstr ""
 "De verstrekkingen hebben de batch verlaten en kunnen opnieuw aangevraagd "
 "worden."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:71
+#: ../../content/belgique/medecins/efact-a-l-acte.md:73
 msgid ""
-"Click **Generate the file**. When the file cannot be built, the **Validation"
-" errors** say why: correct the acts or the patient, then click **Generate "
-"again**."
+"Click **Generate the file**. When the file cannot be built, a message lists "
+"every reason and the batch stays a draft: correct the acts or the patient, "
+"then click **Generate the file** once more. **Generate again** rebuilds a "
+"file already generated."
 msgstr ""
 "Klik op **Het bestand aanmaken**. Kan het bestand niet aangemaakt worden, "
-"dan zeggen de **Validatiefouten** waarom: verbeter de verstrekkingen of de "
-"patiënt en klik daarna op **Opnieuw aanmaken**."
+"dan somt een melding alle redenen op en blijft de batch een concept: "
+"verbeter de verstrekkingen of de patiënt en klik daarna nogmaals op **Het "
+"bestand aanmaken**. **Opnieuw aanmaken** maakt een al aangemaakt bestand "
+"opnieuw."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:74
+#: ../../content/belgique/medecins/efact-a-l-acte.md:77
 msgid "Download the **920000 file**."
 msgstr "Download het **Bestand 920000**."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:75
+#: ../../content/belgique/medecins/efact-a-l-acte.md:78
 msgid "Once the file has left, click **Mark as sent**."
 msgstr ""
 "Zodra het bestand vertrokken is, klikt u op **Als verzonden markeren**."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:77
+#: ../../content/belgique/medecins/efact-a-l-acte.md:80
 msgid ""
 "**Reset to Draft** brings a generated batch back to draft; **Cancel** frees "
 "its acts, until it is sent."
@@ -255,28 +264,39 @@ msgstr ""
 "voorlopige versie; **Annuleren** maakt de verstrekkingen ervan vrij, zolang "
 "hij niet verzonden is."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:80
+#: ../../content/belgique/medecins/efact-a-l-acte.md:83
 msgid "Sending and answers"
 msgstr "Verzending en antwoorden"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:83
+#: ../../content/belgique/medecins/efact-a-l-acte.md:86
 msgid ""
-"WideCare builds and checks the file; it does not send it to MyCareNet nor "
-"read the mutualities' answers yet. The approvals of WideCare for the general"
-" practitioners' eFact are in preparation."
+"WideCare builds and checks the file. You download it, send it yourself, then"
+" click **Mark as sent** to record that it left."
 msgstr ""
-"WideCare maakt en controleert het bestand; het verzendt het nog niet naar "
-"MyCareNet en leest de antwoorden van de ziekenfondsen nog niet. De "
-"erkenningen van WideCare voor eFact van huisartsen zijn in voorbereiding."
+"WideCare maakt en controleert het bestand. U downloadt het, verzendt het "
+"zelf en klikt daarna op **Als verzonden markeren** om te registreren dat het"
+" vertrokken is."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:88
+#: ../../content/belgique/medecins/efact-a-l-acte.md:90
 msgid "What's next"
 msgstr "Hoe verder"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:90
+#: ../../content/belgique/medecins/efact-a-l-acte.md:92
 msgid "[Per-act billing](../../medecins/facturation-a-l-acte.md)"
 msgstr "[Facturatie per verstrekking](../../medecins/facturation-a-l-acte.md)"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:91
+#: ../../content/belgique/medecins/efact-a-l-acte.md:93
 msgid "[The INAMI nomenclature](nomenclature.md)"
 msgstr "[De RIZIV-nomenclatuur](nomenclature.md)"
+
+#~ msgid "Each patient needs a mutuality on their card."
+#~ msgstr "Elke patiënt moet een ziekenfonds op zijn fiche hebben."
+
+#~ msgid ""
+#~ "WideCare builds and checks the file; it does not send it to MyCareNet nor "
+#~ "read the mutualities' answers yet. The approvals of WideCare for the general"
+#~ " practitioners' eFact are in preparation."
+#~ msgstr ""
+#~ "WideCare maakt en controleert het bestand; het verzendt het nog niet naar "
+#~ "MyCareNet en leest de antwoorden van de ziekenfondsen nog niet. De "
+#~ "erkenningen van WideCare voor eFact van huisartsen zijn in voorbereiding."

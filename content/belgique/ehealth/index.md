@@ -28,6 +28,12 @@ Where do I see what was exchanged with the platform?
 
 mda
 mda-erreurs
+eagreement
+eagreement-signature
+eagreement-suivi
+eagreement-refus
+eagreement-transfert
+vacances-collectives
 efact
 efact-controles
 efact-attente
@@ -35,24 +41,19 @@ efact-rejets
 efact-assistant
 efact-corrections
 efact-paiements
-eagreement
-eagreement-signature
-eagreement-suivi
-eagreement-refus
-eagreement-transfert
-vacances-collectives
 ehealthbox
 annuaire-sante
 consentement
-chapitre-iv
-recip-e
 lien-therapeutique
+recip-e
+chapitre-iv
 :::
 
 WideCare is connected to the Belgian e-health ecosystem (eHealth, MyCareNet,
 WalCareNet) to exchange directly with the mutualities and the other caregivers.
 Most of it lives in the **eHealth** application; some services also show up
-where you need them, on the resident's record or in the billing period.
+where you need them: on the resident's record, in the billing period and in the
+menus of the **Billing** application.
 
 ## The services
 
@@ -68,7 +69,9 @@ where you need them, on the resident's record or in the billing period.
   Sends the **mutuality share** (message 920000) to the insurance organisations
   and follows the acknowledgements and settlements.
 
-  → [eFact invoicing in detail](efact.md) · [Rejections](efact-rejets.md)
+  → [eFact invoicing in detail](efact.md) · [eFact checks](efact-controles.md)
+  · [Services on hold](efact-attente.md) · [Rejections](efact-rejets.md)
+  · [Rejections explained by the assistant](efact-assistant.md)
   · [Corrections and credit notes](efact-corrections.md) · [Settlements](efact-paiements.md)
 
 - **eAgreement — Agreements**

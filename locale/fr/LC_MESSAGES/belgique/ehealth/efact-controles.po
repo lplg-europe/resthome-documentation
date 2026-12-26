@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WideCare\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:26+0100\n"
+"POT-Creation-Date: 2026-12-26 16:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: fr <LL@li.org>\n"
@@ -39,13 +39,16 @@ msgstr "Pourquoi le bouton Envoyer de mon lot eFact est-il caché ?"
 
 #: ../../content/belgique/ehealth/efact-controles.md:14
 msgid ""
-"The insurability coverage of the batch is not **OK**, or a blocking check "
-"fails. Open **Checks**, fix each problem, or click **Hold back what blocks "
-"the envoi** to send the rest."
+"The batch is not **Ready** yet, is already in the send queue, or its "
+"insurability coverage is not **OK**. A blocking check does not hide the "
+"button: the send is refused and names the problem. Open **Checks**, fix each"
+" problem, or click **Hold back what blocks the envoi** to send the rest."
 msgstr ""
-"La couverture d'assurabilité du lot n'est pas **OK**, ou un contrôle "
-"bloquant échoue. Ouvrez **Contrôles**, corrigez chaque problème, ou cliquez "
-"sur **Mettre en attente ce qui bloque l'envoi** pour envoyer le reste."
+"Le lot n'est pas encore **Prêt**, il est déjà dans la file d'envoi, ou sa "
+"couverture d'assurabilité n'est pas **OK**. Un contrôle bloquant ne cache "
+"pas le bouton : l'envoi est refusé et nomme le problème. Ouvrez "
+"**Contrôles**, corrigez chaque problème, ou cliquez sur **Mettre en attente "
+"ce qui bloque l'envoi** pour envoyer le reste."
 
 #: ../../content/belgique/ehealth/efact-controles.md:16
 msgid "Does a warning stop the send?"
@@ -63,13 +66,15 @@ msgstr ""
 msgid ""
 "Before a batch leaves, WideCare inspects it against everything it can verify"
 " without asking the insurer: the **Checks** button of a batch in Draft or "
-"Ready is green (**Checks OK**) or red with the number of problems found. "
-"This page lists those problems. The whole month, from the period to the "
-"responses, is in [Electronic invoicing (eFact)](efact.md)."
+"Ready is green (**Checks OK**), amber (**Warnings**) when only warnings "
+"remain, or red with the number of problems found. This page lists those "
+"problems. The whole month, from the period to the responses, is in "
+"[Electronic invoicing (eFact)](efact.md)."
 msgstr ""
 "Avant qu'un lot parte, WideCare l'inspecte contre tout ce qu'il peut "
 "vérifier sans interroger la mutuelle : le bouton **Contrôles** d'un lot en "
-"Brouillon ou Prêt est vert (**Contrôles OK**) ou rouge avec le nombre de "
+"Brouillon ou Prêt est vert (**Contrôles OK**), orange (**Avertissements**) "
+"quand il ne reste que des avertissements, ou rouge avec le nombre de "
 "problèmes trouvés. Cette page liste ces problèmes. Le mois entier, de la "
 "période aux réponses, est dans [Facturation électronique (eFact)](efact.md)."
 
@@ -490,11 +495,13 @@ msgstr ""
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
 msgid ""
-"Correct the line (pencil, pre-filled from the absence) or fix the absence, "
-"then regenerate the message."
+"Regenerate the **billing period**: the allowance is then split around the "
+"absence. On a resend, correct the rejected line. If the absence itself is "
+"wrong, fix it first."
 msgstr ""
-"Corrigez la ligne (crayon, prérempli depuis l'absence) ou corrigez "
-"l'absence, puis régénérez le message."
+"Régénérez la **période de facturation** : le forfait est alors scindé autour"
+" de l'absence. Sur un renvoi, corrigez la ligne rejetée. Si c'est l'absence "
+"qui est fausse, corrigez-la d'abord."
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
 msgid ""
@@ -535,10 +542,13 @@ msgstr "Les deux moitiés d'une correction doivent voyager ensemble."
 #: ../../content/belgique/ehealth/efact-controles.md:12
 msgid ""
 "Release both halves for the same month, or take this one out until its "
-"partner is ready."
+"partner is ready. For a re-invoice whose credit note is gone, remove the "
+"line, then raise the credit note again from the envoi being corrected."
 msgstr ""
 "Libérez les deux moitiés pour le même mois, ou sortez celle-ci jusqu'à ce "
-"que l'autre soit prête."
+"que l'autre soit prête. Pour une refacturation dont la note de crédit a "
+"disparu, retirez la ligne, puis refaites la note de crédit depuis l'envoi à "
+"corriger."
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
 msgid "**Credit notes left out of this envoi** *(information)*"
@@ -568,19 +578,78 @@ msgstr "Des prestations sorties volontairement qui ne seront plus réclamées."
 msgid "Nothing, unless one was excluded by mistake."
 msgstr "Rien, sauf si l'une d'elles a été exclue par erreur."
 
-#: ../../content/belgique/ehealth/efact-controles.md:60
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "**Reintroduction of unresolved rejects**"
+msgstr "**Réintroduction de rejets non résolus**"
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid ""
+"The batch claims again services whose reject cause is not marked as settled."
+msgstr ""
+"Le lot réclame à nouveau des prestations dont la cause du rejet n'est pas "
+"marquée comme résolue."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "Fix the cause, then tick **Reject cause resolved** on the batch."
+msgstr "Corrigez la cause, puis cochez **Cause du rejet résolue** sur le lot."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "**Residents not in this envoi** *(warning)*"
+msgstr "**Habitants absents de cet envoi** *(avertissement)*"
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid ""
+"Residents of the period are held by another envoi, for instance a rejected "
+"one that was waived."
+msgstr ""
+"Des habitants de la période sont retenus par un autre envoi, par exemple un "
+"envoi rejeté auquel on a renoncé."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "Open that envoi and click **Release the services**."
+msgstr "Ouvrez cet envoi et cliquez sur **Libérer les prestations**."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "**Care forfait and incontinence rebate are split** *(warning)*"
+msgstr ""
+"**Forfait de soins et ristourne incontinence séparés** *(avertissement)*"
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "The two must travel together (rejects **300458 / 300459**)."
+msgstr "Les deux doivent partir ensemble (rejets **300458 / 300459**)."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "Put the missing half back in the envoi, or take this one out."
+msgstr "Remettez la moitié manquante dans l'envoi, ou sortez celle-ci."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "**Service without its own pseudo-code**"
+msgstr "**Prestation sans son pseudo-code propre**"
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "The service has no billing code of its own to declare."
+msgstr "La prestation n'a pas de code de facturation propre à déclarer."
+
+#: ../../content/belgique/ehealth/efact-controles.md:12
+msgid "Set the billing code of the service, then regenerate the message."
+msgstr ""
+"Indiquez le code de facturation de la prestation, puis régénérez le message."
+
+#: ../../content/belgique/ehealth/efact-controles.md:64
 msgid ""
 "The wording above is the check's **Problem**; its **What to do** column on "
-"screen gives the exact action for your case."
+"screen gives the exact action for your case. When the record to correct is "
+"known, the tool icon at the end of the line opens it."
 msgstr ""
 "Le libellé ci-dessus est le **Problème** du contrôle ; sa colonne **À "
-"faire** à l'écran donne l'action exacte pour votre cas."
+"faire** à l'écran donne l'action exacte pour votre cas. Quand la fiche à "
+"corriger est connue, l'icône d'outil en bout de ligne l'ouvre."
 
-#: ../../content/belgique/ehealth/efact-controles.md:63
+#: ../../content/belgique/ehealth/efact-controles.md:68
 msgid "When the MDA coverage blocks"
 msgstr "Quand la couverture MDA bloque"
 
-#: ../../content/belgique/ehealth/efact-controles.md:65
+#: ../../content/belgique/ehealth/efact-controles.md:70
 msgid ""
 "Each batch carries an **MDA Coverage** badge — **OK**, **Partial (not "
 "insured)**, **Missing** or **Pending** — with a count of the residents that "
@@ -592,7 +661,7 @@ msgstr ""
 "réellement envoyables (*« 5/7 envoyables »*). Le même indicateur figure dans"
 " l'onglet eHealth de la période."
 
-#: ../../content/belgique/ehealth/efact-controles.md:70
+#: ../../content/belgique/ehealth/efact-controles.md:75
 msgid ""
 "The **Send** button stays hidden until coverage is **OK**. When part of the "
 "batch blocks the envoi, you do not have to choose between delaying everyone "
@@ -602,7 +671,7 @@ msgstr ""
 "Quand une partie du lot bloque l'envoi, vous n'avez pas à choisir entre "
 "retarder tout le monde et envoyer un fichier que la mutuelle renverra :"
 
-#: ../../content/belgique/ehealth/efact-controles.md:74
+#: ../../content/belgique/ehealth/efact-controles.md:79
 msgid ""
 "**Hold back what blocks the envoi** — the main button as soon as a service "
 "blocks. It moves every service the insurer would reject (MDA answered *\"not"
@@ -615,7 +684,7 @@ msgstr ""
 "accord de l'OA toujours attendu), chacune avec le motif qui la libérera. Le "
 "reste de l'envoi peut alors partir."
 
-#: ../../content/belgique/ehealth/efact-controles.md:78
+#: ../../content/belgique/ehealth/efact-controles.md:83
 msgid ""
 "**Put non-insured on the waiting list** — the narrower gesture: only the "
 "services the MDA answered *\"not insured\"* for."
@@ -623,7 +692,7 @@ msgstr ""
 "**Mettre les non assurés sur la liste d'attente** — le geste plus étroit : "
 "seulement les prestations pour lesquelles la MDA a répondu *« non assuré »*."
 
-#: ../../content/belgique/ehealth/efact-controles.md:80
+#: ../../content/belgique/ehealth/efact-controles.md:85
 msgid ""
 "**Re-run MDA** (eHealth managers) — asks the insurers again for the "
 "residents that need it. The requests are queued and sent one at a time: a "
@@ -638,7 +707,7 @@ msgstr ""
 "**Actualiser** pour le mettre à jour, puis régénérez le message une fois la "
 "file vide."
 
-#: ../../content/belgique/ehealth/efact-controles.md:86
+#: ../../content/belgique/ehealth/efact-controles.md:91
 msgid ""
 "![Draft eFact batch blocked by a not-insured resident, with the Hold back "
 "what blocks the envoi and Put non-insured on the waiting list "
@@ -648,7 +717,7 @@ msgstr ""
 "Retenir ce qui bloque l'envoi et Mettre les non-assurés en liste "
 "d'attente](../../assets/screenshots/efact/efact-retenir-bloquant.webp)"
 
-#: ../../content/belgique/ehealth/efact-controles.md:86
+#: ../../content/belgique/ehealth/efact-controles.md:91
 msgid ""
 "Draft eFact batch blocked by a not-insured resident, with the Hold back what"
 " blocks the envoi and Put non-insured on the waiting list buttons"
@@ -656,7 +725,7 @@ msgstr ""
 "Envoi eFact brouillon bloqué par un habitant non assuré, avec les boutons "
 "Retenir ce qui bloque l'envoi et Mettre les non-assurés en liste d'attente"
 
-#: ../../content/belgique/ehealth/efact-controles.md:88
+#: ../../content/belgique/ehealth/efact-controles.md:93
 msgid ""
 "The held services leave with a later envoi, with their own dates, once the "
 "insurer has answered — see [Services on hold (eFact waiting list)](efact-"
@@ -666,11 +735,11 @@ msgstr ""
 " dates, une fois que l'organisme assureur a répondu — voir [Prestations en "
 "attente (liste d'attente eFact)](efact-attente.md)."
 
-#: ../../content/belgique/ehealth/efact-controles.md:91
+#: ../../content/belgique/ehealth/efact-controles.md:96
 msgid "Batches held before the waiting list"
 msgstr "Les lots retenus d'avant la liste d'attente"
 
-#: ../../content/belgique/ehealth/efact-controles.md:94
+#: ../../content/belgique/ehealth/efact-controles.md:99
 msgid ""
 "A batch held as a whole (state shown by the **Held batch** banner) dates "
 "from before the waiting list. **Release Held** puts it back into circulation"
@@ -684,21 +753,35 @@ msgstr ""
 "changé sont réacheminées vers le lot du bon organisme assureur. Les "
 "nouvelles générations ne créent plus de lots retenus."
 
-#: ../../content/belgique/ehealth/efact-controles.md:101
+#: ../../content/belgique/ehealth/efact-controles.md:106
 msgid "Going further"
 msgstr "Pour aller plus loin"
 
-#: ../../content/belgique/ehealth/efact-controles.md:103
+#: ../../content/belgique/ehealth/efact-controles.md:108
 msgid "[Electronic invoicing (eFact)](efact.md)"
 msgstr "[Facturation électronique (eFact)](efact.md)"
 
-#: ../../content/belgique/ehealth/efact-controles.md:104
+#: ../../content/belgique/ehealth/efact-controles.md:109
 msgid "[Services on hold (eFact waiting list)](efact-attente.md)"
 msgstr "[Prestations en attente (liste d'attente eFact)](efact-attente.md)"
 
-#: ../../content/belgique/ehealth/efact-controles.md:105
+#: ../../content/belgique/ehealth/efact-controles.md:110
 msgid "[eFact rejections](efact-rejets.md)"
 msgstr "[Rejets eFact](efact-rejets.md)"
 
 #~ msgid "Insurability coverage and held services"
 #~ msgstr "Couverture d'assurabilité et prestations mises en attente"
+
+#~ msgid ""
+#~ "Correct the line (pencil, pre-filled from the absence) or fix the absence, "
+#~ "then regenerate the message."
+#~ msgstr ""
+#~ "Corrigez la ligne (crayon, prérempli depuis l'absence) ou corrigez "
+#~ "l'absence, puis régénérez le message."
+
+#~ msgid ""
+#~ "Release both halves for the same month, or take this one out until its "
+#~ "partner is ready."
+#~ msgstr ""
+#~ "Libérez les deux moitiés pour le même mois, ou sortez celle-ci jusqu'à ce "
+#~ "que l'autre soit prête."

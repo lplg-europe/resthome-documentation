@@ -11,7 +11,7 @@ The WideCare Admissions application: a pipeline from the first call to the move-
 
 :::{rh-faq}
 Where is the admissions pipeline?
-: In the **Admissions** application. Each request is a card that you move from stage to stage on a kanban board. The board opens on every request of the house, not only on yours.
+: In the **Admissions** application. Each request is a card that you move from stage to stage on a kanban board. The board opens on every request you have access to, not only on yours.
 
 Who is the card about, the resident or the relative who calls?
 : The card is about the person to admit: their name, age, sex, dependency category and the room planned. The relative who calls is recorded as their **Contact Person**, with their own e-mail and phone.

@@ -117,7 +117,8 @@ field app and recharged vendor bills are not dated.
 
 ## Envelopes for every resident
 
-Envelopes are opened on their own when the month is generated. To open the
+Envelopes are opened on their own on the 1st of each month for every admitted
+resident; generating the month opens any that is missing. To open the
 missing ones of a period in advance, use **Create missing supplement envelopes
 (SOs)** from the gear menu of the billing period.
 

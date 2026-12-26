@@ -23,7 +23,7 @@ The height is missing for the nutrition scale. Can I enter it?
 : Yes. In the **On file** block, tap **Enter the height**, type it in centimetres and confirm: the BMI is computed at once.
 
 I left the form before saving. Are my answers lost?
-: No. Coming back, the form says **Your answers were kept**. Tap **Start over** to begin again.
+: No. Coming back, the form says **What you had entered was kept.** Tap **Start over** to begin again.
 :::
 
 The **Evaluations** button of the resident's sheet lists the evaluation scales

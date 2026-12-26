@@ -128,8 +128,9 @@ Between Doses**, and skips the days. The treatment then shows the doses
 **Given Today**.
 
 An *as needed* treatment has no place on the round: the dose is given from the
-resident's card in the care app, and refused past the daily maximum or before
-the interval.
+resident's card in the care app, or at the desk with **New** in
+**Administrations**, always with its reason. It is refused past the daily
+maximum or before the interval.
 
 ### At any time
 

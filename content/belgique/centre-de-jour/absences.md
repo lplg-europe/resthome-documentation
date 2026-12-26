@@ -94,7 +94,7 @@ door, in the register or in **Add a day of attendance**.
 - **Died during the day** records the date of death on the file, which
   closes the stay.
 
-Either way, the day earns the forfait. The register is never undone by the
+Either way, the day earns the forfait as long as the arrival hour is recorded. The register is never undone by the
 file: an absence or a date of death is corrected where it lives.
 
 ## The unannounced absence

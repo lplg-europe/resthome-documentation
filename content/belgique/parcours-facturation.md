@@ -6,7 +6,7 @@ sectors: [mr, csj]
 # The billing journey
 
 :::{rh-description}
-From admission to payment: the complete billing journey of a nursing home resident with WideCare (MDA, eAgreement, Katz, eFact).
+From admission to payment: the complete billing journey of a nursing home resident with WideCare (MDA, Katz, eAgreement, eFact).
 :::
 
 From **admission** to **payment**, a correct invoice always follows the same
@@ -16,23 +16,23 @@ page.
 ```mermaid
 flowchart TD
     A[Admission] --> B[Insurability — MDA]
-    B --> C[Admission agreement — eAgreement]
-    C --> D[Katz evaluation]
+    B --> C[Katz evaluation]
+    C --> D[Admission agreement — eAgreement]
     D --> E[Electronic invoicing — eFact]
     E --> F[Payment / settlement]
 ```
 
 ```text
-Admission ─► MDA ─► eAgreement ─► Katz ─► eFact ─► Payment
+Admission ─► MDA ─► Katz ─► eAgreement ─► eFact ─► Payment
 ```
 
 1. **Admission** — Create the resident's file and open their stay.
 2. **Insurability (MDA)** — Check the insurability and the exact mutuality with
    MyCareNet / WalCareNet.
-3. **Admission agreement (eAgreement)** — The care notification (Annex 7) is
-   prepared for the mutuality.
-4. **Katz evaluation** — Score the dependency: the Katz category is declared to
-   the mutuality for the INAMI allowance.
+3. **Katz evaluation** — Score the dependency and validate it: the Katz category
+   is the one requested from the mutuality for the INAMI allowance.
+4. **Admission agreement (eAgreement)** — The care notification (Annexe 7) goes
+   to the mutuality with the Katz.
 5. **Electronic invoicing (eFact)** — Generate the period, check the MDA,
    generate the eFact, create the resident invoices, then send the mutuality
    share to the insurance organisations.

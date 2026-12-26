@@ -40,3 +40,9 @@ WideCare registers the link, checks it and revokes it.
 **Check at eHealth** asks whether the platform knows the link. On an active link, **Revoke** ends it; no proof is needed.
 
 The link shows as **Draft**, **Active**, **Revoked**, **Not found at eHealth** or **Error**, with the message of the platform in case of an error.
+
+## Going further
+
+- [eHealth consent](consentement.md)
+- [Chapter IV agreements](chapitre-iv.md)
+- [Electronic prescriptions (Recip-e)](recip-e.md)

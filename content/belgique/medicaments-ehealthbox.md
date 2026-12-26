@@ -14,7 +14,7 @@ What happens when a physician sends a prescription to the house's eHealthBox?
 : The message becomes a draft prescription, as an e-mail to the prescriptions address does: its PDF beside the form, its lines read where the house reads them, for a nurse to check before confirming.
 
 How does WideCare know which resident the prescription is for?
-: By the national number sealed with the message. The physician is recognised by the INAMI number of the box the message came from. Nothing is guessed from the subject.
+: By the national number sealed with the message; failing that, by the renewal it answers, or by the full name in its title, which you are then asked to check. The physician is recognised by the INAMI number of the box the message came from.
 
 What if a message does not become a prescription?
 : It is handed to the users of the box to read, with an activity.
@@ -48,9 +48,12 @@ or its photo becomes a **draft prescription**:
   house reads its prescriptions (see the setting **Read the lines off the
   PDF**);
 - the **resident** is the one whose national number was sealed with the
-  message; the discussion says how they were recognised, or why not;
+  message; failing that, the resident of the renewal it answers, or the one
+  whose full name the title holds, to be checked. The discussion says how they
+  were recognised, or why not;
 - the **physician** is the one whose INAMI number (or national number) the box
-  belongs to;
+  belongs to; when a practice's box sent it, the physician of the renewal it
+  answers, else the resident's own physician;
 - the sender receives the *read* receipt when the draft is made.
 
 A nurse then checks each line against the PDF and confirms, as for any

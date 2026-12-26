@@ -20,7 +20,7 @@ What if a room cannot be done today?
 : Swipe it to the left and say why, or press and hold it and choose **Postpone to another day**. The room stays on the board, and the desk reads your words.
 
 Why does a room say "Handled at the desk"?
-: It was put on the board by hand at the desk, with no task behind it: the desk moves it on.
+: Its task of the day was cancelled: the desk moves the room on. A room marked not done today says **Room not done** with the reason instead. A room the desk puts on the board by hand can be started from the phone like any other.
 
 Can I start a room without Wi-Fi?
 : No. A room is started and marked ready live, on the board's own state: tap again once the network is back.
@@ -69,7 +69,9 @@ When every room is done, the screen says **Every room is ready**.
 ## A room not done, or put off
 
 Swipe the room to the left for **Not done, say why**, and write the reason. The
-room stays on the list, and the desk sees why.
+room stays on the list with **Room not done** and your reason, and the desk sees
+why. It can no longer be started from the phone that day: **Undo**, offered for a
+few seconds, takes the gesture back.
 
 Press and hold a room for every choice, among them:
 

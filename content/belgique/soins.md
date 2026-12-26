@@ -11,7 +11,7 @@ What the Belgian country pack adds to the Care app in a nursing home (MR/MRS): t
 
 :::{rh-faq}
 Where is the Katz category shown in the resident's medical record?
-: In the Dependency section of the Care tab, read-only: the current Katz category (O, A, B, C, Cd), the end of validity of the Katz assessment and the active care plan. A Katz button above the tab opens the resident's assessments.
+: In the Dependency section of the Care tab, read-only: the current Katz category (O, A, B, C, Cd), the date of the next Katz evaluation when one is planned, and the active care plan. A Katz button above the tab opens the resident's assessments.
 
 Where does the medication catalogue come from in Belgium?
 : From SAM, the official Belgian medication database. It provides the name, form and dosage of each medication, with its CNK code, active ingredient and ATC code, and serves as the source for treatments.
@@ -42,10 +42,10 @@ app shows the resident's dependency:
 
 - **Medical record** — above the **Care** tab, a **Katz** stat
   button opens the resident's assessments. The **Dependency** section shows,
-  read-only, the current **Katz category** (O, A, B, C, Cd), the **end of
-  validity** of the Katz assessment and the **active care plan**.
+  read-only, the current **Katz category** (O, A, B, C, Cd), the **Next Katz
+  Evaluation** when one is planned, and the **active care plan**.
 - **Care plans** — the plan and the list of plans show the resident's Katz
-  category and its validity.
+  category and the date of the next evaluation, when one is planned.
 - **Anamnesis** — the clinical context it composes includes the resident's
   **Katz** assessments and their current category, never re-entered.
 - **Residents list** — the side panel filters residents by Katz category.

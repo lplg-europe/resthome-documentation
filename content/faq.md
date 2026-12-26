@@ -77,10 +77,11 @@ items to handle.
 
 ### Where do I configure the rooms and rates?
 
-In the **Configuration** menu of the **Nursing Home** app: create your rooms with their type (the
-sector they belong to, single, double…) and equipment, define the
-**accommodation rates** and, where the country pays one, the care allowance
-rates, then the supplement types and the health insurers. WideCare also handles
+In the **Nursing Home** app, menu **Configuration → Rooms**: create your rooms with their type (the
+sector they belong to, single, double…) and equipment. In the **Billing** app, menu
+**Configuration**: define the **accommodation rates** and, where the country pays one, the care
+allowance rates, and the supplement types under **Rates and Rules**, then the health insurers
+under **Payers**. WideCare also handles
 **multiple companies** in the same database, each with its own residents, rooms
 and billing kept separate.
 → [Configuration](configuration/index.md)
@@ -119,7 +120,7 @@ it also prepares the admission notification to the health insurer.
 Each country has its own dependency scale. The assessment is recorded on the
 resident's file; it gives the **dependency category**, which drives the care
 allowance where the country pays one. As long as no assessment is validated,
-the resident keeps the country's default category and a reminder appears on the
+the resident has no category and no care allowance, and a reminder appears on the
 dashboard.
 → [Managing a resident](residents/gerer-un-resident.md)
 
@@ -154,7 +155,7 @@ WideCare runs the resident share and the insurer share in parallel.
 
 A period goes through four states, in order: **Draft** (created, nothing
 computed), **Generated** (allowances and shares computed, to be checked),
-**Invoiced** (invoices posted) and **Closed** (finished and locked).
+**Invoiced** (invoices created, to check and confirm) and **Closed** (finished and locked).
 → [Invoice a month, step by step](facturation/facturer-un-mois.md)
 
 ### How do I check a period before invoicing?

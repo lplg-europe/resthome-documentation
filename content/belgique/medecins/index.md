@@ -16,8 +16,8 @@ Where are the Belgian services of the practice?
 What must the practice obtain before using the eHealth services?
 : Your own eHealth certificate as a doctor, issued to you by the eHealth platform; an eID card reader with the Belgian eID software on your workstation; and the access to the MyCareNet services you use. WideCare does not supply them.
 
-Is WideCare approved for the MyCareNet services of general practitioners?
-: The approvals for the general practitioners' services are in preparation. Until your practice goes live, keep the test mode described below: the answers are simulated and nothing reaches the mutualities.
+Can I try the MyCareNet services before my access is open?
+: Each service is opened practice by practice, with the doctor's own access. Until yours is open, keep the test mode described below: the answers are simulated and nothing reaches the mutualities.
 
 Do I need the eID card of the patient?
 : No, but it saves typing: read from the card, the NISS and the identity are right the first time.
@@ -29,9 +29,9 @@ Do I need the eID card of the patient?
 identite-ehealth
 patients-belgique
 assurabilite
+nomenclature
 eattest
 dmg
-nomenclature
 efact-a-l-acte
 :::
 
@@ -56,8 +56,7 @@ See [eHealth identity and eID sign-in](identite-ehealth.md).
 :::{admonition} Test mode
 :class: warning
 
-The approvals of WideCare for the general practitioners' MyCareNet services are
-in preparation. As long as **Stub Mode (Development)** is ticked in
+As long as **Stub Mode (Development)** is ticked in
 **Settings**, on the **eHealth** tab, the insurability and DMG answers are
 simulated: nothing leaves WideCare. The eAttest has its own test mode, shown by
 a **Stub** ribbon on the attestation. Keep them on until your practice goes
@@ -85,9 +84,9 @@ Elsewhere:
 - [eHealth identity and eID sign-in](identite-ehealth.md)
 - [The patient's file in Belgium](patients-belgique.md) — NISS, mutuality, eID.
 - [Insurability (MDA)](assurabilite.md)
+- [The INAMI nomenclature](nomenclature.md)
 - [eAttest](eattest.md)
 - [Global medical file (DMG)](dmg.md)
-- [The INAMI nomenclature](nomenclature.md)
 - [eFact per act](efact-a-l-acte.md)
 - Depending on the modules installed: [Electronic prescriptions (Recip-e)](../ehealth/recip-e.md), [Chapter IV agreements](../ehealth/chapitre-iv.md) and [Therapeutic link](../ehealth/lien-therapeutique.md).
 - [General practice](../../medecins/index.md) — the practice in every country.

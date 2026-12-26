@@ -80,8 +80,8 @@ on its own.
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
 
-The **Katz** assessments must be up to date: a missing or expired one leaves
-the resident in category O. The **Katz to do** counter lists them. See
+The **Katz** assessments must be up to date: a resident without a validated one
+gets no allowance. The **Katz à faire** counter lists them. See
 [The Katz assessment](../belgique/katz.md).
 :::
 

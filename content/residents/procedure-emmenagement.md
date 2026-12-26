@@ -103,7 +103,9 @@ In parallel, the housekeeping team receives the room tasks:
 - **Put the room back in order — departure of …**, on the **room being left**,
   only on a **room change** or an **internal transfer**.
 
-No room task is created for a waiting-list room or a shared day place. See
+No room task is created for a waiting-list room or a shared day place. On a
+waiting-list room, the move-in steps that are about the room wait too: they are
+asked once the resident is given a real one. See
 [Room housekeeping](entretien-chambres.md).
 
 ## Naming a person on the tasks

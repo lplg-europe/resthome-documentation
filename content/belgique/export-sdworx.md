@@ -1,5 +1,5 @@
 ---
-modules: [l10n_health_be_sdworx]
+modules: [l10n_health_be_work_entry_sd_worx]
 howto_auto: true
 sectors: [mr, csj, rs, gp]
 ---

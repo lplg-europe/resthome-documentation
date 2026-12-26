@@ -15,7 +15,7 @@ Where is the room occupancy board in WideCare?
 : In **Nursing Home → Accommodation → Rooms**. Rooms are shown as a kanban, grouped by status: Available, Occupied, Under Maintenance and Reserved.
 
 What does the colored badge on each room mean?
-: It shows the occupancy "occupied / capacity" (for example 1/2) and its color reflects the status: green for Available, blue for Occupied, orange for Under Maintenance, cyan for Reserved. A two-bed room with only one bed taken stays Available.
+: It shows the occupancy "occupied / capacity" (for example 1/2) and its color reflects the status: green for Available, blue for Occupied, orange for Under Maintenance, cyan for Reserved. A two-bed room with only one bed taken reads Occupied, and its free bed is still offered.
 
 How do I make a room unavailable for works?
 : On the room record, click **Set Maintenance** (or **Set Reserved**). The room is then excluded from the assignable rooms. **Set Automatic** puts it back to the automatic status.
@@ -62,11 +62,20 @@ Each room card shows:
 :::{admonition} The occupancy / capacity badge
 :class: note
 
-A capacity-2 room with only one bed taken shows **1/2** and stays **Available**:
-there is still a spot. It only switches to **Occupied** when **all** beds are
-taken. A bed counts as taken from the moment its stay is **Confirmed**, before
+A capacity-2 room with only one bed taken shows **1/2** and reads **Occupied**,
+but its free bed is still offered: **Assign Resident** stays on its record and
+the room lists of the admission and the room change propose it. A bed counts as taken from the moment its stay is **Confirmed**, before
 the resident arrives.
 :::
+
+### Beds A, B… in a shared room
+
+In a room of several beds, the stay says which **Bed** the resident holds. The
+first free bed is proposed at the admission, by **Assign Resident** and by
+**Change Room**; choose another one if needed. Two stays never hold the same bed
+at the same time, and the lists show the room with its bed.
+
+### Kanban, list or form
 
 In the top right, switch from the **kanban** to the **list** (number, floor,
 sector, type, capacity, occupancy, planned departure, rate, equipment, status)
@@ -75,7 +84,7 @@ or the **form**.
 ### Filtering and grouping
 
 The search bar offers quick **filters**: **Active (not maintenance)** — applied
-on opening —, **Available**, **Occupied**, **Maintenance**, **Reserved** and
+on opening: remove it to see the rooms under maintenance —, **Available**, **Occupied**, **Maintenance**, **Reserved** and
 **Frees up (date known)**. Group the rooms by **State**, **Floor**, **Type**,
 **Sector** or **Planned Departure**, and search by number, floor, building,
 sector or planned departure.
@@ -148,7 +157,8 @@ however, **force** a status from the record header:
 - **Set Maintenance** — the room switches to **Under Maintenance** (works, deep
   cleaning, breakdown…) and is no longer offered for assignment.
 - **Set Reserved** — the room becomes **Reserved** and drops out of the available
-  rooms.
+  rooms. An empty room whose beds are all kept by scheduled room changes reads
+  **Reserved** by itself: cancel the scheduled change on the stay to free it.
 - **Set Automatic** — cancels the manual override: the status is again
   **computed** from occupancy.
 
@@ -176,7 +186,7 @@ graph LR
 You can open a stay directly from a free room, without going through the admission
 pipeline:
 
-1. Open the record of an **Available** room (neither full, nor under maintenance,
+1. Open the record of a room with a free bed (neither full, nor under maintenance,
    nor reserved — otherwise the button does not appear).
 2. Click **Assign Resident**.
 3. In the wizard, choose the **Resident** (only residents are offered).
@@ -241,13 +251,14 @@ The default capacity of a new room is set in the settings — see
 
 - The occupancy board lives in **Nursing Home → Accommodation → Rooms**, as a
   **kanban grouped by status**.
-- A shared room stays **Available** as long as one bed is free; a bed counts as
+- A shared room reads **Occupied** from its first resident, and its free bed is
+  still offered; a bed counts as
   taken from the **Confirmed** stay.
 - **Set Maintenance** / **Set Reserved** force a status; **Set Automatic**
   restores it.
 - **Frees up (date known)** shows the rooms that free up on a known date.
 - **Assign Resident** creates an active stay; for an already-housed resident it
-  becomes a **transfer**.
+  becomes a **room change**, or a **transfer** when the room is of another sector.
 - **Generate Rooms** lays out a new home in one go.
 
 ## Going further

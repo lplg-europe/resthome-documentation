@@ -17,7 +17,7 @@ Do I need the Care application to use Planning?
 : No. Planning is an application of its own on the home screen. It uses the sectors, the teams and the staff records, not the residents' care records.
 
 Who sees what in Planning?
-: Depending on their level, a user sees their own confirmed shifts and the open shifts of their role, or also the confirmed shifts of their team. A manager sees and plans every shift and keeps the time ranges. An administrator also changes the settings, the roles, the periods and the schedule templates.
+: Depending on their level, a user sees their own confirmed shifts and the open shifts of their role, or also the confirmed shifts of their team. A manager sees and plans every shift and keeps the time ranges. An administrator also changes the roles, the periods and the schedule templates, and the settings when they also administer the database.
 
 Do the staff see a shift as soon as it is created?
 : No. A new shift is a draft, seen only by the planners. It becomes visible to the staff when it is confirmed, and the staff concerned are told when the schedule is sent.
@@ -32,9 +32,7 @@ Can a staff member take a free shift?
 configuration
 plages-horaires
 construire-le-planning
-
 conges
-
 postes-du-personnel
 heures-et-couverture
 prestations-presences
@@ -87,7 +85,8 @@ an **open shift** when one is offered to their role.
   Attendances app, **Planned versus attended** and **Late alerts** (managers).
   → [Hours, balance and coverage](heures-et-couverture.md)
 - **Configuration** — **Settings**, **Roles**, **Periods**, **Schedule
-  templates** (administrators).
+  templates** (administrators). **Settings** also asks for Odoo's **Access
+  Rights**, held by whoever administers the database.
 
 ## Access levels
 
@@ -127,4 +126,12 @@ screens. See [Automatic assignment of care tasks](../soins/assignation-automatiq
 - [Shifts for the staff](postes-du-personnel.md)
 - [Hours, balance and coverage](heures-et-couverture.md)
 - [Work entries from attendances or shifts](prestations-presences.md)
+- [Premium hours](heures-a-supplement.md)
 - [Automatic assignment of care tasks](../soins/assignation-automatique.md)
+
+:::{admonition} In Belgium
+:class: rh-country rh-country-be
+
+The hours worked in the month go to SD Worx as a file: see
+[Export to SD Worx](../belgique/export-sdworx.md).
+:::

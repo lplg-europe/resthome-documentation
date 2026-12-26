@@ -17,7 +17,7 @@ How do I know what was sent?
 : **AI → Privacy → Privacy log** lists every call: when, by whom, to which engine and model, for what purpose, and whether it was sent or refused. Never its content.
 
 A person asks for a copy of their conversations or their deletion: what do I do?
-: Open **AI → Privacy → Request from a person**, choose the user, then **Export** or **Erase**.
+: Open **AI → Privacy → Request from a person**, type the person's name or choose the user, then **Export** or **Erase**.
 :::
 
 WideCare AI works with no language model at all: it then searches the
@@ -50,17 +50,22 @@ network**, **Last 30 days**; group by **Day**, **Model**, **Engine**,
 
 ![The privacy log: the purpose, the engine, the outcome and the volume of each call, never its text](../assets/screenshots/assistant/confidentialite-01-journal.webp)
 
-**AI → Usage** shows the same calls as a chart and a pivot table.
+**AI → Usage** counts the calls sent to the engine for written answers, action
+drafts, transcriptions and key tests, as a chart and a pivot table, over the last
+30 days by default. The log is kept for one year.
 
 ## A request from a person
 
-A user may ask for a copy of their conversations or for their deletion.
+A resident, a relative or a member of staff may ask to see, or to have erased,
+what the conversations hold about them. You see only how many conversations match,
+never their text.
 
 1. Open **AI → Privacy → Request from a person**.
-2. Fill in **Conversations of** (the user) and, if needed, **Name or text** to
-   look for.
-3. Click **Export** to download their conversations as a file, or **Erase** to
-   delete them now.
+2. Fill in **Name or text** (three characters at least), **Conversations of** (all
+   the conversations of one user), or both. **Matching conversations** says how many
+   are found.
+3. Click **Export** to download them as a file, or **Erase**, then confirm, to
+   delete them for good. The two buttons appear once a conversation matches.
 
 ![The window that answers a person's request: whose conversations, a name or a text to look for, Export and Erase](../assets/screenshots/assistant/confidentialite-02-demande.webp)
 

@@ -68,7 +68,8 @@ A new template takes the usual validity and reminders of the home, set in the
 
 Each signer receives an e-mail with their own link, in their language. A signer
 without an e-mail address receives nothing, and the history says so: add an
-address, or use **Sign now**.
+address, use **Sign now**, or copy their link from the **Link** column of the
+**Signers** tab.
 
 ## On the signing page
 
@@ -84,9 +85,13 @@ On the spot, **Next signer** then passes the device to the next person.
 **Signed**, **Refused**, **Canceled** or **Expired**. On a document, the
 **Signers** tab shows who has signed, and when.
 
-**Resend** sends the e-mail again and **Cancel** stops the request. A document
-that was sent can no longer be changed: cancel it and send a new one. When a
+**Resend** sends the e-mail again and **Cancel** stops the request. Once sent,
+the document itself no longer changes: only **Valid until**, **Reminder every
+(days)** and **Copy to** do. For the rest, cancel it and send a new one. When a
 signer refuses, the request stops and the sender is told, with an activity.
+
+Once the document is sent, its **Audit trail** tab lists every event of the
+request, with its date and its author.
 
 :::{admonition} The link signs
 :class: warning
@@ -102,6 +107,13 @@ followed by a certificate: who signed, when and from where. It is e-mailed to
 the signers, to the people in copy and to the sender. **Download signed** gets
 it from the document.
 
-On a resident's record, the **Signatures** button lists their documents, and a
-copy of the signed PDF is kept in the record's history. A signer who has a
+On a resident's record, the **Signatures** button lists their documents. When
+the document was sent from that record with **Send for signature**, a copy of the
+signed PDF is also kept in the record's history. A signer who has a
 portal account also finds **Signatures** there.
+
+## What's next
+
+- [The resident's documents](index.md)
+- [Managing a resident](../residents/gerer-un-resident.md)
+- [Notebook, documents and invoices](../portail-famille/carnet-documents.md)

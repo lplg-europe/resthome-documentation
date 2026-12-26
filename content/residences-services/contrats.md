@@ -142,7 +142,9 @@ An application for a residence follows the same pipeline as any other: see
   contract of that unit when there is one (a second occupant joins it), or a new
   contract **To sign**.
 
-Price the contract, complete its file, then **Sign** and **Move in**.
+Price the contract, complete its file, then **Sign** and **Move in**. The
+resident's record offers the next step at the top: **Sign the contract**, then
+**Move in**; both open the contract.
 
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
@@ -165,8 +167,8 @@ a flat:
 - **Home nurse** and **Home care service / coordination**: the resident's own
   care providers.
 
-The stay exists underneath, but the residence's screens never show it: it opens
-and closes with the contract.
+The stay exists underneath: it opens and closes with the contract, whose
+**Stays** smart button lists it.
 
 :::{admonition} No absences in a residence
 :class: note

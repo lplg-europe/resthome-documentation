@@ -81,6 +81,9 @@ as the responsible practitioner. WideCare then uses the assessor if they are a
 physician (with a NIHII), otherwise the configured **coordinating physician**. If
 no physician is available, sending is **blocked** with an explicit message:
 configure a coordinating physician in the eHealth settings.
+
+A request of category **D** can also be **sent** only by a user whose **eHealth
+Role** is physician: WideCare refuses the send to anyone else.
 :::
 
 :::{admonition} The generic number is a last resort
@@ -191,7 +194,10 @@ confirm. The purple button shows what is left to do (for instance
 **Sign Annexe 10** or **Sign Annexe 11**), and the grey **Send Request** button
 displays *"This request is not ready: an annex is missing or unsigned, or the
 MDA does not cover the period. The purple button shows what is left to do. Send
-it anyway?"*. Cancel to sign first, or confirm to send as-is.
+it anyway?"*. Cancel to sign first, or confirm to send
+with an unsigned annex. Confirming does not lift the other two causes: a
+**missing** annex, or an insurability that does not cover the period, still
+refuses the send.
 
 If you confirm, the request leaves with an **unsigned annex** and WideCare records
 a warning in the request's thread: *"Sent with an UNSIGNED annex"*. Since the

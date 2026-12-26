@@ -26,7 +26,7 @@ How do I see every assessment still waiting for validation?
 : **Nursing Care → Evaluations → Follow-up → Evaluations to Validate** lists the drafts and confirmed assessments of every scale, by resident and evaluator.
 
 How do I reassess a resident?
-: Enter a new assessment on a new date — one per day and per scale. The history of each scale is kept.
+: Enter a new assessment on a new date — one per day and per scale, except pain, which can be assessed several times a day. The history of each scale is kept.
 :::
 
 Beyond the dependency assessment, which follows each country's scale,
@@ -228,8 +228,12 @@ Choose the **Scale**:
 | **Moderate** | 4–6 | 11–17 |
 | **Severe** | 7–10 | 18 and above |
 
-**Analgesia Indicated** is ticked from **4/10** on EVA and from **5/30** on
-DOLOPLUS-2. The list filters on **Pain Retained**, **EVA** and **DOLOPLUS-2**,
+With the medical record installed, click **where it hurts** on the body map: the
+zones show in words next to the scale.
+
+An EVA of 0 is an answer: no pain. A DOLOPLUS-2 with no item answered is
+refused. **Analgesia Indicated** is ticked from **4/10** on EVA and from **5/30**
+on DOLOPLUS-2. The list filters on **Pain Retained**, **EVA** and **DOLOPLUS-2**,
 and groups by resident or by pain level.
 
 ## Entering and validating an assessment
@@ -267,14 +271,16 @@ it cannot be deleted — health data is kept. To correct it:
 
 **Reset to Draft** is offered on a confirmed or cancelled assessment, to the head
 nurse. A validated **pain** assessment is the exception: it has no **Cancel**,
-and **Reset to Draft** reopens it directly.
+and **Reset to Draft** reopens it directly. Whoever may record a pain assessment
+can also validate it and reopen it.
 :::
 
 :::{admonition} One assessment per day and per scale
 :class: note
 
 A resident has **one assessment per date and per scale**; a cancelled one does
-not count, so it frees its day. The date cannot be in the future, nor after the
+not count, so it frees its day. **Pain** is the exception: it can be assessed
+several times a day. The date cannot be in the future, nor after the
 resident's death.
 :::
 
@@ -307,7 +313,8 @@ validate](../soins/evaluations-a-valider.md).
   physician.
 - A validated assessment is **locked and kept**: cancel, then reset to draft to
   correct it.
-- One assessment per resident, per date and per scale.
+- One assessment per resident, per date and per scale — except pain, which can
+  be assessed several times a day.
 
 ## Learn more
 

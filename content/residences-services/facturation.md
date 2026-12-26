@@ -103,9 +103,10 @@ journal is chosen in **Settings → Serviced living**, block **Invoicing**,
 :::{admonition} When the deposit cannot be invoiced
 :class: note
 
-**Invoice the deposit** is refused, with the reason, when no deposit is
-expected, when the **Deposit journal** is not chosen, when that journal has no
-default account, or when the deposit is already invoiced. **Return the deposit**
+**Invoice the deposit** only shows to users with invoicing rights, when a deposit
+is expected and not invoiced yet, on a contract neither ended nor cancelled. It is
+refused, with the reason, when the **Deposit journal** is not chosen or when that
+journal has no default account. **Return the deposit**
 is refused while the deposit entry is not posted.
 :::
 

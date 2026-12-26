@@ -175,9 +175,10 @@ and its re-invoice are always abandoned together.
 
 ## Services the insurer refused
 
-When a settlement refuses part of an envoi (state **Partial Reject**), click
-**Put refused services on the waiting list** on the envoi. The refused services
-land on the list as **To correct**, and the envoi is closed. Correct them,
+When a settlement refuses part of an envoi (state **Partial Reject**), WideCare
+puts the refused services on the list as **To correct** as soon as it arrives. On
+the envoi, **Put refused services on the waiting list** then closes it, once every
+service has been answered. Correct them,
 release them, and the next envoi to that insurer claims them again as a
 reintroduction referring to the first one.
 

@@ -21,13 +21,13 @@ One eFact batch per mutuality or per union?
 : One batch per union of mutualities (100 National Alliance, 300 Solidaris, 500 National Union, 600 CAAMI, 900 HR Rail…), not per small individual mutuality. WideCare does the grouping automatically.
 
 How do I correct a rejected eFact batch?
-: The rejection code and reason state the cause (insurability, allowance, dates). Fix it and resend; the Resends counter avoids duplicates. When only some services were refused, put them on the waiting list (**Put refused services on the waiting list**): corrected, they leave in the next envoi.
+: The rejection code and reason state the cause (insurability, allowance, dates). Fix it and resend; the **Follow-ups** button of the batch lists its resends. When only some services were refused, put them on the waiting list (**Put refused services on the waiting list**): corrected, they leave in the next envoi.
 
 What is the difference between the acknowledgement (931000) and the settlement (920900)?
 : The 931000 only confirms that the insurance organisation received your batch and passed the first check. The settlement (920900) is the final result: it states the amounts actually accepted and/or rejected. Until the settlement arrives, nothing is final — but there is nothing to resend.
 
 What does a global rejection (920099) on an eFact batch mean?
-: The whole batch was refused by the insurance organisation. The rejection code and reason give the cause (insurability, allowance, dates…). Fix it, then resend the batch; the Resends counter keeps track of retransmissions to avoid duplicates.
+: The whole batch was refused by the insurance organisation. The rejection code and reason give the cause (insurability, allowance, dates…). Fix it, then resend the batch; its **Follow-ups** button lists the retransmissions.
 
 How do I send rejected eFact lines again?
 : Put them on the eFact waiting list (**eHealth → eFact → To Handle → Services on hold**), correct them, then click **Ready for the next envoi**: the next ordinary envoi to that insurer claims them again, without redoing the whole period.
@@ -162,7 +162,7 @@ The other tabs: **Billing Lines** (the line details), **Invoices**, **eHealth**
 This is the most important step. At the top of the period, **counters** give
 the health state of the month: **Supplements**, **Invoices**, **Absences**,
 **Unbilled**, **eFact Batches**, **MDA**, **Agreements** and **Katz à faire**
-(residents whose Katz evaluation is missing or to renew). A counter with
+(residents billed to a mutuality without any validated Katz evaluation). A counter with
 nothing behind it is not shown, except **MDA** and **Agreements**. A resident without a validated Katz gets no allowance: their row shows
 **No Katz**.
 
@@ -289,7 +289,8 @@ correction is needed.
 
 Before a batch leaves, WideCare inspects it against everything it can verify
 **without asking the insurer**. A batch in Draft or Ready carries a **Checks**
-button: green **Checks OK**, or red with the number of problems found.
+button: green **Checks OK**, amber **Warnings** when only warnings remain, or red
+**Checks** with the number of problems found.
 
 Opening it lists one row per problem, with the resident concerned (or *"(whole
 batch)"*), a **Severity**, the reject the insurer would return, and a **What to
@@ -371,16 +372,23 @@ The response cycle is automatic:
    **reconciles** the responses and updates each batch (rejection code and
    reason). **Process Response** fetches the answers on demand.
 
+:::{admonition} No answer after two weeks
+:class: note
+
+A **Response overdue** banner shows on the batch: contact the insurer. Do not
+send the batch again.
+:::
+
 :::{admonition} Handling a rejection
 :class: warning
 If the whole batch is **rejected**, the rejection **code** and **reason** tell
 you why (insurability, allowance, dates…). Fix the cause, then **Retransmit**:
-the same envoi is posted again, with the same mailing number. The **Resends**
-counter keeps track of retransmissions to avoid duplicates.
+the same envoi is posted again, with the same mailing number. The
+**Follow-ups** button of the batch lists its retransmissions.
 
-If only some services are refused (**Partial Reject**), click **Put refused
-services on the waiting list**: correct them there, and the next envoi to that
-insurer claims them again. Details: [eFact rejections](efact-rejets.md).
+If only some services are refused (**Partial Reject**), WideCare puts them on the
+waiting list by itself: correct them there, and the next envoi to that insurer
+claims them again. **Put refused services on the waiting list** closes the batch. Details: [eFact rejections](efact-rejets.md).
 :::
 
 ## 9. The eFact Cockpit
@@ -442,7 +450,16 @@ In the **eHealth** application:
 - **One eFact batch per union** of mutualities, not per mutuality.
 - The sending deadline was **abolished**, but send as soon as the month is
   billed: the insurer's payment deadline runs from the sending.
-- A **rejection** is fixed then **resent** — the Resends counter avoids
-  duplicates.
+- A **rejection** is fixed then **resent** — the **Follow-ups** button of
+  the batch lists its resends.
 - **One envoi per month per insurer**: what cannot leave now waits on
   **Services on hold** and leaves with the next ordinary envoi.
+
+## Going further
+
+- [eFact checks](efact-controles.md)
+- [Services on hold (eFact waiting list)](efact-attente.md)
+- [eFact rejections](efact-rejets.md)
+- [Rejections explained by the assistant](efact-assistant.md)
+- [Correcting an already-settled sending](efact-corrections.md)
+- [Settlements and payments](efact-paiements.md)

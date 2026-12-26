@@ -139,5 +139,7 @@ index. See [Serviced residences in Belgium](../belgique/residences-services.md).
 
 ## Going further
 
+- [Contracts and occupants](contrats.md)
+
 - [Residences and units](residences-logements.md)
 - [Changing the price](changement-prix.md)

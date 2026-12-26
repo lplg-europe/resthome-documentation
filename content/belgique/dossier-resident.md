@@ -17,7 +17,7 @@ What is a BIS number?
 : The number the Crossroads Bank issues to someone who is not in the National Register — a cross-border worker, a person under MediPrima. It has the NISS shape, with the birth month shifted by 20 or 40, and eHealth accepts it where a NISS is asked. WideCare recognises it and shows it in the NISS type field.
 
 How do I fill in the identity from the eID card?
-: With a card reader and the eID reader program on the workstation, click **Read eID Card** on the admission request or on the record: WideCare fills in the identity and the NISS from the chip. See [Reading the eID card](lecture-eid.md).
+: With a card reader and the eID reader program on the workstation, click **Read eID Card** on the admission request or on the person's record in the **Contacts** app: WideCare fills in the identity and the NISS from the chip. See [Reading the eID card](lecture-eid.md).
 
 What does WideCare do automatically when a stay starts?
 : On top of the billing steps common to every country, it creates the admission eAgreement (Annexe 7) when the NISS is present.
@@ -64,8 +64,9 @@ the **card**, which expires and is renewed. The admission file keeps both.
 Rather than typing the identity in, you can **read the resident's eID card**:
 **Read eID Card** fills in the name, the date of birth, the gender, the
 nationality, the place of birth and the **NISS** from the chip itself — no typo,
-no transposed digit. The card number and its validity dates go to the **eID
-Card** tab. See [Reading the eID card](lecture-eid.md).
+no transposed digit. The button is on the admission request and on
+the person's record in the **Contacts** app; the card's number and expiry date
+then show on the resident's record. See [Reading the eID card](lecture-eid.md).
 
 ## The mutualité (OA)
 
@@ -74,7 +75,7 @@ federation, not one of its local contacts. Around it, the record keeps:
 
 | Field | Purpose |
 | --- | --- |
-| **Code OA** | The 3-digit INAMI code of the mutualité: 1xx CM, 3xx Solidaris, 5xx MLOZ, 6xx CAAMI, 9xx HR Rail. |
+| **Code OA** | The 3-digit INAMI code of the mutualité: 1xx CM, 2xx neutral mutualities, 3xx Solidaris, 4xx liberal mutualities, 5xx MLOZ, 6xx CAAMI, 9xx HR Rail. |
 | **Insurance Member Code** | The resident's membership number with the mutualité. |
 | **Holder Code** | The holder's code for billing, when it differs. |
 | **BIM Status** | Beneficiary of increased intervention. |
@@ -128,11 +129,16 @@ with the flag ticked. It has its own AViQ pseudo-codes (123214 to 123516), its
 own forfait, and the "Court Séjour OUI" toggle on the Annexe 7. WideCare refuses
 the flag on any other sector.
 
+The record of the resident counts the short-stay days of the calendar year, those
+spent in other homes included. From 15 days left, the resident's card reads
+**Short stay ending** and a to-do asks to plan the long stay; past the limit, it
+reads **Short stay over 90 days**.
+
 :::{admonition} MRS and the Katz category
 :class: warning
 
 WideCare refuses to **put or keep a stay in MRS** for a resident assessed at O
-or A — at admission and at transfer time. A room change is not blocked; the
+or A — at admission and at transfer time. A room change is refused too: **Internal Transfer** to MR is the way out. The
 banner on the record and the **MRS → MR** badge flag the resident until the
 transfer is entered — see [The Katz assessment](katz.md).
 :::
@@ -155,7 +161,7 @@ Depending on the modules installed, the record also carries:
 - **Find in the Health Directory**, under the attending physician: looks the
   doctor up in the eHealth directory — see [Health Directory and
   CoBRHA](ehealth/annuaire-sante.md);
-- the **Voting certificate** tile, on the **Documents** tab: it prints the certificate the attending physician signs when the resident cannot go to vote. Fill in the attending physician first.
+- the **Voting certificate** tile, on the **Documents** tab — see below;
 - the **Consent** smart button: the resident's consent to share health
   data — see [eHealth consent](ehealth/consentement.md);
 - the **MediPrima** smart button: the medical card a CPAS granted — see [CPAS
@@ -184,7 +190,7 @@ billing; the **Admission Date** is the start of the **INAMI intervention** — t
 
 | Event | What WideCare prepares for the mutualité |
 | --- | --- |
-| **Start of the stay** | The **admission eAgreement** (Annexe 7), when the NISS is present. |
+| **Start of the stay** | The **admission eAgreement** (Annexe 7), when the NISS is present. A return within 30 days with the same bed type and the same Katz category needs none: the existing agreement still applies. |
 | **Room change** | Nothing: the INAMI intervention stays continuous, the Admission Date is unchanged, no new agreement is requested. |
 | **Internal transfer (MR ↔ MRS)** | An end-of-stay notice (**Annexe 11**) then a new request (**Annexe 7**); the Admission Date moves to the transfer date. |
 | **Worsening of dependency** | The agreement update (**Annexe 10**), with the new Katz assessment. |

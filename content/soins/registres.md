@@ -57,8 +57,9 @@ are described under [Geriatric assessments](../residents/evaluations.md).
 
 - A state: **Active** or **Closed**. A restraint that is over reads **Ended**.
 - **Re-evaluation Every** (weeks), with the **Next Evaluation** and the **Last
-  Evaluation**. A register due for re-evaluation shows up in the list's filter
-  and in the [multidisciplinary meeting](reunion-pluridisciplinaire.md).
+  Evaluation**. A register due for re-evaluation shows up in the
+  [multidisciplinary meeting](reunion-pluridisciplinaire.md); the restraint
+  register also has the filter **Needs Re-evaluation**.
 - An **Evaluations** tab: each re-evaluation records what was seen and the
   **Decision** taken.
 - **Close** when the situation is over (**Close the infection** on an
@@ -160,8 +161,9 @@ has not been informed yet: **Inform the family** prepares the email to the
 resident's contact persons.
 :::
 
-A fall written as an observation can be opened in the fall register, and a
-fall creates a record review. Filters: **Assessments**, **Incidents**,
+A fall written as an observation opens its entry in the fall register by
+itself, prefilled, for the nurse to complete; the observation's **Register
+Entry** button leads to it. A fall creates a record review. Filters: **Assessments**, **Incidents**,
 **Active**, **High Risk**, **To Read**, **Read**.
 
 ![The fall register: one line per fall with the severity of the injury, where on the body, and the head nurse’s reading](../assets/screenshots/soins/registre-chutes-liste.webp)
@@ -190,8 +192,8 @@ protocol, refer to a specialist, escalate, mark healed. Filters: **Open**,
 
 The site, the origin, a **Multi-resistant** ribbon, the sample, the
 **Antibiotic Therapy**, whether isolation is required and the coordinating
-physician informed, and the **Outcome**: Ongoing, Cured, Hospitalised,
-Deceased. Tabs: **Management** and **Evaluations**.
+physician informed, and the **Outcome**: Ongoing, Ended, Cured,
+Hospitalised, Deceased. Tabs: **Management** and **Evaluations**.
 
 ## Procedures
 
@@ -213,8 +215,10 @@ precautions, lift. **Lift Isolation** closes it.
 - The **WideCare app** writes into the registers from the bedside: a fall
   observation, a wound observation with its photo and its measurements, a
   continence observation. See [Observations](../soins-mobile/notes.md).
-- An observation of a fall or a wound offers **Open in the fall register** or
-  **Open in the wound register**.
+- An observation of a wound or an infection offers **Open in the wound
+  register** or **Open in the infection register**. A fall or a continence
+  observation opens its entry by itself; **Register Entry** leads to a fall's,
+  a wound's or an infection's.
 - The [multidisciplinary meeting](reunion-pluridisciplinaire.md) can ask for a
   new entry (**Register a fall**, **Open a wound register**…) as a care task to
   plan. A restraint is different: the meeting opens, evaluates and lifts it on

@@ -22,7 +22,9 @@ Who reads the document?
 :::
 
 WideCare AI reads the documents you **drop** in its window — a PDF or a picture
-of a scanned letter — and files them where they belong. The document is
+(JPEG, PNG, WebP) of a scanned letter, 15 MB at most — and files them where they
+belong. An administrator shows the paper clip by ticking **Actions and dictation**
+in **AI → Configuration**. The document is
 attached once, never copied, and a document you drop again is recognised.
 
 ## 1. Drop the document

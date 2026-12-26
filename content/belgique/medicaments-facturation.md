@@ -52,6 +52,10 @@ billable medicines recorded as **Given** during the period and not billed yet:
 
 In the billing lines, the **Medications** filter shows these lines.
 
+A dose recorded or corrected after the period was generated follows by itself:
+the month is made again, or corrected when the invoice is already posted. When
+the month is closed, the dose is settled with the next one.
+
 <!-- screenshot to add: billing line of type Medication with its Administrations tab -->
 
 ## The pharmacy's invoice, recharged

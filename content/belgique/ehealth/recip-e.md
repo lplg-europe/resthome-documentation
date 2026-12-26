@@ -45,4 +45,10 @@ WideCare prepares one prescription per medicine and period, with its posology; t
 
 ## Follow and revoke
 
-**Refresh status** asks Recip-e where the prescription stands: **Sent**, **Delivered** or **Revoked**. To withdraw it from every pharmacy, fill in the **Revoke Reason**, click **Revoke** and confirm.
+**Refresh status** asks Recip-e where the prescription stands: **Sent**, **Delivered** or **Revoked**. To withdraw it from every pharmacy, fill in the **Revoke Reason**, click **Revoke** and confirm. A prescription in **Error** was not filed: read the message, correct and send it again.
+
+## Going further
+
+- [Treatments](../../medicaments/traitements.md)
+- [Chapter IV agreements](chapitre-iv.md)
+- [Therapeutic link](lien-therapeutique.md)

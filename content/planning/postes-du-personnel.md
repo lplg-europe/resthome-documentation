@@ -55,7 +55,7 @@ email is about:
 - **Week** — the days of the week side by side: a **My shifts** row and, when
   you may take open shifts, an **Open shifts** row where each shift has a
   **Take** button. The arrows go to the previous or next week, from this week
-  to six weeks ahead; **Open shifts in other weeks:** links to the weeks that
+  to six weeks ahead, or up to your last published shift when it is later; **Open shifts in other weeks:** links to the weeks that
   still have some;
 - **List** — **My shifts**, your shifts of the coming six weeks with their
   notes, then **Open shifts you can take**, each with a **Take** button.
@@ -140,8 +140,9 @@ once the colleague has accepted and a manager has validated.
 
 - The colleague gets a To Do on your shift exchange, and answers from the shift
   with **Validate the exchange** or **Refuse the exchange**.
-- Once the colleague has accepted, your manager (or else the planner) gets a To
-  Do and validates or refuses in the same way. A planning manager can validate
+- Once the colleague has accepted, your manager and your colleague's (or else
+  the planner) get a To Do and validate or refuse in the same way. They can also
+  refuse before the colleague has answered. A planning manager can validate
   any request of the establishment.
 - You can withdraw your request with **Cancel the request**.
 - A request is cancelled by itself when one of the two shifts changes, is

@@ -35,13 +35,13 @@ Does a residence record absences?
 residences-logements
 regimes
 contrats
-preavis-liberation
 facturation
 changement-prix
-repas
+preavis-liberation
 appels
 demandes
 registres
+repas
 app-terrain
 /belgique/residences-services
 /belgique/residences-services-maison-de-repos
@@ -124,11 +124,20 @@ is hidden.
 
 The Belgian pack brings the regional regimes, the operating title of the
 residence, the health index and the Katz a residence may ask for at
-application. See [Serviced residences in Belgium](../belgique/residences-services.md).
+application. See [Serviced residences in Belgium](../belgique/residences-services.md) and
+[Moving between a serviced residence and the nursing home](../belgique/residences-services-maison-de-repos.md).
 :::
 
 ## Going further
 
 - [Residences and units](residences-logements.md)
+- [Regimes](regimes.md)
 - [Contracts and occupants](contrats.md)
 - [Billing a residence](facturation.md)
+- [Changing the price](changement-prix.md)
+- [Notice and release of a unit](preavis-liberation.md)
+- [Calls and duty rota](appels.md)
+- [Service requests](demandes.md)
+- [Complaints and council](registres.md)
+- [Meals in a residence](repas.md)
+- [The serviced living residence in the app](app-terrain.md)

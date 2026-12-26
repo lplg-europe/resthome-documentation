@@ -17,7 +17,7 @@ In whose name is a DMG notified?
 : In yours: the notification carries your practitioner certificate. WideCare asks you to confirm before it leaves.
 
 The patient has no NISS: can I still ask?
-: Yes. Fill in the **OA code** and the **Membership number** of the patient instead.
+: Yes. Fill in the **OA code** and the **Membership number** of the patient instead. The gender must be on the patient's file.
 :::
 
 The **global medical file** (DMG) is held by one general practitioner per
@@ -50,9 +50,10 @@ asks the register once more.
 ## Notify a DMG
 
 1. Open **Practice → Global Medical File → Notifications** and click **New**.
-2. Under **Declaration**, choose the **Patient**, check the **Nomenclature
-   code** — it proposes 102771, the yearly fee for managing the DMG — and the
-   **Encounter Date**.
+2. Under **Declaration**, choose the **Patient**, type the **Nomenclature
+   code** of the consultation or visit that opens the DMG (101076, for example)
+   — not 102771, the yearly fee, which the mutuality pays by itself — and check
+   the **Encounter Date**, at most 7 days ago.
 3. Click **Notify** and confirm.
 
 The notification shows **Accepted**, or **Refused / error** with the reason

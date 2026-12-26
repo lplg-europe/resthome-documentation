@@ -138,7 +138,9 @@ On a re-evaluation, the **Tasks** button lists the care tasks asked from it.
 
 ## 3. Close and print
 
-**Close the meeting** when every resident is handled. The **Minutes** tab holds
+**Close the meeting** when every resident is handled. A resident whose
+**Decisions** are written is recorded as re-evaluated; the others are carried
+over to the next meeting. The **Minutes** tab holds
 the **Decisions by resident** and the notes; **Print the minutes** gives the
 PDF.
 

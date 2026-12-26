@@ -98,8 +98,8 @@ limits:
 - an A1 nurse surplus fills a reactivation shortage — up to 20 % of that norm;
 - an A2, then an A1 nurse surplus fills a care assistant shortage — without
   limit;
-- a reactivation, then a therapist surplus fills a nurse shortage — up to
-  20 % of that norm each;
+- a reactivation, then a therapist surplus fills a nurse shortage, then a care
+  assistant shortage — up to 20 % of that norm each;
 - a therapist shortage is never made up.
 
 The **Lowest Norm Held**, after compensation, decides the **Verdict** (4):

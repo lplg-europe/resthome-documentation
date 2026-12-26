@@ -14,7 +14,7 @@ Do I have to enter the calories of every dish by hand?
 : No. Add the ingredients with their quantity in grams, then click **Compute Nutrition**: WideCare looks up the values per 100 g in the reference table chosen in the settings and adds them up.
 
 Why does a resident's intake stay at zero?
-: The intake is computed from the values **per portion**. Check that the dishes served carry their nutritional values and the right **Portions per Recipe**.
+: Check first that the **amount eaten** is noted: a plate served without an amount brings nothing. Then check that the dishes served carry their nutritional values **per portion** and the right **Portions per Recipe**.
 
 What does Available Textures change?
 : It says in which textures the kitchen can prepare the dish. Left empty, the dish is offered in every texture. WideCare uses it to warn when a dish does not suit a resident's texture.
@@ -65,8 +65,10 @@ carbohydrates, fat, sugar and salt).
 :class: tip
 
 When a resident eats half a plate, WideCare counts half of the **per portion**
-values of the dishes served. A dish without values or with the wrong number of
-portions gives a wrong intake.
+values of the dishes served. When none of the dishes of a meal carries values, the coverage counts the
+share eaten of what that meal should bring. When only some of them do, the others
+count for nothing and the intake is too low. A wrong number of portions also gives
+a wrong intake.
 :::
 
 The reference table (**CIQUAL (ANSES - France)** or **NUBEL (Belgium)**) is

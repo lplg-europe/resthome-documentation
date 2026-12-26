@@ -32,9 +32,9 @@ A care that asks for a weighing opens it too.
 
 - **Temperature** (°C)
 - **Blood pressure** — the two figures, systolic and diastolic, in mmHg
-- **Pulse** (bpm)
-- **Oxygen** (%)
-- **Breathing** (per minute)
+- **Heart rate** (bpm)
+- **O2 saturation** (%)
+- **Respiratory rate** (per minute)
 - **Weight** (kg)
 - **Blood sugar** (mg/dL)
 
@@ -73,3 +73,9 @@ proposes it after **Save**: **Give** or **Do not give**.
 The measures are recorded as a vital signs observation on the resident. They
 feed the same history and the same curves as in the back office. See
 [Observations and vital signs](../soins/observations.md).
+
+## Going further
+
+- [Observations](notes.md)
+- [Stools and urine](selles-urines.md)
+- [Observations and vital signs in the back office](../soins/observations.md)

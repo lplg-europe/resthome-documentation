@@ -168,13 +168,14 @@ The automatic planning **never** breaks:
   weekly flexibility for a full time;
 - the hours of the contract over the period of the hours balance;
 - the **Min. working time/day** and **Max. working time/day** of the contract;
-- "no nights" and "no weekends" on the staff record;
+- "no nights" and "no weekends" on the staff record ("no weekends" also covers
+  public holidays);
 - the hard preferences.
 
 Among the people allowed, it **prefers** the person assigned to the shift's
 sector, the one whose preferred shift matches, the soft preferences, the person
 with the most hours left in the week and the one behind on their contract hours.
-It also shares out the less wanted shifts (weekends, nights, a start before
+It also shares out the less wanted shifts (weekends, public holidays, nights, a start before
 07:00, an end after 20:00) among the people of the role over each calendar
 quarter: a person who already holds more of them than a colleague steps back.
 These are preferences, not obligations: when nobody suitable is free, the

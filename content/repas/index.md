@@ -140,8 +140,6 @@ allergies to the kitchen team, without opening the medical record to them.
 
 ## Going further
 
-- [Menus, diets and allergies](menus-regimes.md)
-- [The meal round](distribution.md)
-- [Nutritional monitoring and undernutrition](suivi-nutritionnel.md)
+- [Meals in the WideCare app](../soins-mobile/repas.md)
 - [Meal and nutrition settings](../configuration/reglages-repas.md)
 - [Supplements application](../facturation/application-supplements.md)

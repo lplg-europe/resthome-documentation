@@ -26,6 +26,7 @@ extensions = [
     "resthome_meta",          # _ext/ : description/faq + JSON-LD + hreflang
     "redirects",              # _ext/ : redirige les anciennes URLs (redirects.txt)
     "countries",              # _ext/ : sélecteur de pays (en-tête) + espaces pays
+    "habillage",              # _ext/ : espaces insécables (FR), noms du mode sombre, page 404
 ]
 source_suffix = {".md": "markdown"}
 master_doc = "index"
@@ -72,14 +73,20 @@ html_theme_options = {
     # sous-pages de la section active, et les autres sections ne peuvent pas
     # porter de chevron dépliable (disposition « à la Odoo »).
     "globaltoc_collapse": False,
+    # « custom » : sans lui, le thème pose sa palette indigo sur <body>, plus
+    # forte que les couleurs WideCare de resthome-brand.css (liens violets).
+    # Les noms des bascules sont traduits par _ext/habillage.py.
     "palette": [
         {"media": "(prefers-color-scheme: light)", "scheme": "default",
+         "primary": "custom", "accent": "custom",
          "toggle": {"icon": "material/weather-night", "name": "Mode sombre"}},
         {"media": "(prefers-color-scheme: dark)", "scheme": "slate",
+         "primary": "custom", "accent": "custom",
          "toggle": {"icon": "material/weather-sunny", "name": "Mode clair"}},
     ],
     "features": [
         "navigation.top",
+        "navigation.footer",   # précédent / suivant, dans l'ordre du secteur (rh-country.js)
         "navigation.sections",
         "search.highlight",
         "search.share",
@@ -157,8 +164,9 @@ rh_sectors = [
 rh_default_sector = "mr"   # secteur montré tant que le lecteur n'en a pas choisi
 rh_portal = "widecare"       # page portail WideCare (content/widecare.md)
 rh_default_country = "be"   # pays montré tant que le lecteur n'en a pas choisi
-# Icône de chaque groupe de la barre latérale, repéré par la PREMIÈRE page de son
-# toctree dans content/index.md (les groupes pays reçoivent leur drapeau).
+# Icône de chaque groupe de la barre latérale, repéré par UNE page de son toctree
+# dans content/index.md, où qu'elle soit rangée (les groupes dont toutes les pages
+# sont d'un pays reçoivent son drapeau).
 rh_nav_group_icons = {
     "premiers-pas": "start",
     "residents/index": "apps",
@@ -188,6 +196,7 @@ rh_nav_app_icons = {
     "planning/index": "planning.png",
     "qualite/index": "mono:quality",
     "assistant/index": "widecare-ai.png",
+    "configuration/index": "mono:settings",
 }
 
 # -- Multi-version (modèle docs-as-code) ----------------------------------------------

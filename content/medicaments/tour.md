@@ -66,8 +66,8 @@ moment). On each dose:
 - **Given Earlier** — given at its hour and not recorded then: choose when and
   by whom, for one dose or several. Never an hour to come, never more than
   seven days back.
-- **Say Why** — opens the dose to record that it was refused, not taken or not
-  available.
+- **Say Why** — on a missed dose only: opens it to record that it was refused,
+  not taken or not available.
 
 The filters **Still to give**, **Missed**, **Incidents** and **Corrected**,
 and the grouping **By Moment**, narrow the list. **Administrations** opens all

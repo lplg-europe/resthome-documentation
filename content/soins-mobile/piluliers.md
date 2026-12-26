@@ -110,3 +110,8 @@ checks them.
 When a treatment stops or changes after the box was prepared, the resident shows
 **To take out of the box**, with the medicines concerned. Tap each one once it is
 removed.
+
+## Going further
+
+- [Medication round](tour-medicaments.md)
+- [Pillboxes and the pharmacy's sachets](../medicaments/piluliers.md)

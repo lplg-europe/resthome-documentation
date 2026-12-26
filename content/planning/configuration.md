@@ -11,7 +11,7 @@ Set up staff planning: the roles and periods to plan, the settings of the automa
 
 :::{rh-faq}
 Where are the planning settings?
-: In Planning → Configuration → Settings, or in the Settings app under Planning. They are set per establishment and are reserved for planning administrators.
+: In Planning → Configuration → Settings, or in the Settings app under Planning. They are set per establishment, by a planning administrator who also administers the database (Odoo's Access Rights). The roles, periods and schedule templates only need the planning administrator level.
 
 Where do the roles of the planning come from?
 : They are the staff roles of the Employees app. In Planning → Configuration → Roles, click Add a role and pick one from the list; a role is never typed in Planning.
@@ -153,7 +153,8 @@ The schedule plans **staff members** (employees). On each staff record:
   **Personal weekly maximum** (the most hours this person may be planned in one
   week; 00:00 = no limit of their own, the rules of the schedule apply), **Can
   Work Night Shifts** (a night: a shift with three hours, or half of its hours,
-  between 22:00 and 06:00), **Can Work Weekends**, **Can Work Split Shifts**
+  between 22:00 and 06:00), **Can Work Weekends** (unticked: neither weekends
+  nor public holidays), **Can Work Split Shifts**
   (see below), then the person's preferences.
 - **Nursing Home** tab, **Sectors** — the **Assigned Sectors**: the automatic
   planning prefers a person in the sector they are assigned to.

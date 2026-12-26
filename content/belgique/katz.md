@@ -141,8 +141,9 @@ resident in Belgium](admission.md).
 
 ## Renewal of the assessment
 
-Each assessment carries a **Next Evaluation** date, and the list shows how many
-days remain. The filters **Reassessment Overdue**, **Reassessment Due Soon (30
+You may set a **Next Evaluation** date on an assessment, even once validated. It
+is only a reminder, empty until you fill it in: the assessment stays in force
+until a new one replaces it. The list shows how many days remain. The filters **Reassessment Overdue**, **Reassessment Due Soon (30
 days)**, **No Katz** and **All Needs Attention** gather what to do; the last
 one also lists the Katz assessments still in draft or confirmed, which
 [Evaluations to validate](../soins/evaluations-a-valider.md) shows with the
@@ -169,8 +170,8 @@ settings](reglages.md).
 An **MRS** bed only takes categories **B and above**. A resident assessed at
 **O or A** belongs in an **MR** bed. WideCare refuses to **put or keep a stay in
 MRS** for a resident assessed at O or A — at admission and at transfer time.
-A **room change is not blocked**, though: the resident can still be moved from
-one room to another while the banner below stays up.
+Once the O or A assessment is validated, a **room change is refused** as well:
+the message sends you to **Internal Transfer**, which moves the resident to MR.
 
 When a new assessment comes out at A while the resident occupies an MRS bed,
 WideCare says so instead of letting it pass. The banner appears on the

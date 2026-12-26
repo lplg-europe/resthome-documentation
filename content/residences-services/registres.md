@@ -40,7 +40,7 @@ When the author has been told what came of it, fill in **Author told on**, then
 click **Close**. **Reopen** puts the complaint back to **Open**.
 
 The list opens on the open complaints; the residence's **Open complaints** smart
-button opens them for one residence.
+button counts the open ones and opens all the complaints of that residence.
 
 ## Council
 

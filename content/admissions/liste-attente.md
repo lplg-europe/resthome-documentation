@@ -70,7 +70,7 @@ asks about:
 - in **Nursing Home → Accommodation → Rooms**, the **Frees up (date known)**
   filter lists those rooms, and **Planned Departure** groups them by date;
 - the list shows the **Planned Departure** column, and the room record its date;
-- in every room picker (admission, room change), such a room reads **frees up**
+- in every room picker (admission, room change), such a room reads **free from**
   followed by the first free day.
 
 When you choose such a room in the admission wizard, the **Stay start date**

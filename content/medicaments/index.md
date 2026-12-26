@@ -48,7 +48,8 @@ Everything about medicines sits behind **one** entry of the Care app:
 screen that follows the circuit in the order things happen: the physician's
 prescription, the treatments it starts, the pharmacy that supplies them, the
 pillboxes prepared then checked, the round that gives the doses, and the
-follow-up of what did not go as planned. The **Medicines** card of the Care
+follow-up of what did not go as planned. It starts with the prescription: see
+[Prescriptions](../soins/prescriptions.md). The **Medicines** card of the Care
 dashboard opens the same screen.
 
 ![The Medicines workstation: its seven tabs in the order of the circuit, the figures of the day above them, the sector on the right, and the list of what to do now with an Open button per line](../assets/screenshots/medicaments/poste-a-faire.webp)
@@ -146,6 +147,18 @@ national product code) and, with the pharmacy link, **Files Not Received**,
 **Schedules Sent**, **Available in PMI**, **Stock** and **Invoices**: see
 [The SAM medication database](../belgique/sam-base-medicaments.md) and
 [The pharmacy link](../belgique/medicaments-lien-pharmacie.md).
+:::
+
+:::{admonition} In Belgium
+:class: rh-country rh-country-be
+
+- [The SAM medication database](../belgique/sam-base-medicaments.md)
+- [Medication rules in Belgium](../belgique/medicaments-regles.md)
+- [The pharmacy link](../belgique/medicaments-lien-pharmacie.md)
+- [Prescriptions through the eHealthBox](../belgique/medicaments-ehealthbox.md)
+- [Medical adviser agreements](../belgique/accords-medecin-conseil.md)
+- [Billing the medicines](../belgique/medicaments-facturation.md)
+- [Electronic prescriptions (Recip-e)](../belgique/ehealth/recip-e.md) and [Chapter IV agreements](../belgique/ehealth/chapitre-iv.md)
 :::
 
 ## Going further

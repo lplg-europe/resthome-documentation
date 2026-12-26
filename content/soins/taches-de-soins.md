@@ -11,7 +11,7 @@ The care tasks in WideCare: the worklist of the day by room, done, not done, pos
 
 :::{rh-faq}
 Where do care tasks come from?
-: From the care lines of the residents' [care plans](plans-de-soins.md). Every night, WideCare plans the care of the next seven days, never for a moment already over. A care can also be added on the spot.
+: From the care lines of the residents' [care plans](plans-de-soins.md). A daily care with no end date is planned seven days ahead; any other care up to its end date, or a year ahead at most. Every night WideCare adds what is missing, never for a moment already over. A care can also be added on the spot.
 
 What is the difference between Not done and Missed?
 : **Not done** is an answer: someone says why the care was not given (refused, asleep, absent…). **Missed** means nobody answered: WideCare marks the care missed two hours after the end of its moment, or after its planned hour.
@@ -49,7 +49,7 @@ the hour, the criticality and the status.
 |---|---|
 | **Planned** | To do |
 | **In progress** | Started |
-| **Completed** | Given |
+| **Performed** | Given |
 | **Not done** | Not given, with a reason |
 | **Postponed** | Moved to another moment or day |
 | **Missed** | Nobody answered in time |
@@ -81,7 +81,9 @@ directly. See [Stools and urine](selles-et-urines.md).
 
 Click **Not Done** or **Postpone**. One sheet handles both:
 
-1. **Answer** — Not done or Postpone.
+1. **Answer** — Not done, Alternative care given or Postpone. For an
+   alternative, pick the **Care Given Instead**: it is recorded as done, now, by
+   you, and the planned care is closed as not done for that reason.
 2. For a postponement: **Postpone To** (the date), then a **Moment of the Day**
    or, with **At a Precise Time**, an hour — midnight included. A care can be
    postponed to later the same day.
@@ -114,7 +116,8 @@ Click **New**, pick the resident and the care, and save. The care is marked
 
 **Stop this care** stops the whole series behind the task: the occurrences
 still planned are cancelled, care already given or missed is kept. The
-**Options** tab also offers **Suspend this care** and **Resume this care**.
+**Options** tab holds this button, with **Suspend** and **Resume**, for whoever
+may prescribe care: nurses, physicians, therapists and managers.
 
 ## The care task form
 
@@ -138,7 +141,7 @@ or **This care only**.
 ## Search and group
 
 Filters: **Today**, **This Week**, **Upcoming**, **To Do**, **Planned**, **In
-Progress**, **Completed**, **Not Done**, **Missed**, **Postponed**, **Carried
+Progress**, **Performed**, **Not Done**, **Missed**, **Postponed**, **Carried
 Over**, **Added on the Spot**, **My Assigned Care**, and by kind: **Vital
 Signs**, **Wound Care**, **Medication**, **Doctor Visits**.
 

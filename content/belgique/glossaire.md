@@ -50,7 +50,7 @@ See: [The pharmacy link](medicaments-lien-pharmacie.md)
 
 The **INAMI approval** of a facility: its INAMI number, its establishment type and,
 per sector (MR, MRS, CSJ), the number of approved beds. Each approval carries its own
-eHealth certificate and its eFact settings, in **Healthcare → Configuration → General →
+eHealth certificate and its eFact settings, in **Nursing Home → Configuration → General →
 Approvals**.
 See: [Belgian settings](reglages.md)
 
@@ -237,7 +237,7 @@ for the MDA, the eAgreement and eFact. WalCareNet is the Walloon counterpart.
 ## NISS
 
 **Social Security Identification Number** (the national register number). Essential for
-sending a resident's MDA and eAgreement agreements.
+sending a resident's eAgreement agreements; the MDA check can also use the membership number.
 See: [Admitting a resident in Belgium](admission.md)
 
 ## No Katz

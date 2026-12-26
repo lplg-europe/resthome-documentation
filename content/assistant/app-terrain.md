@@ -78,11 +78,13 @@ assistant prepares **one card per resident, one line per fact**:
    assistant asks what you did not say; it does not guess it.
 3. **Check or correct** opens a line to change its text, its type or the places
    on the body.
-4. Tap **Record the ticked lines**, or say « OK »: all the open cards are
-   recorded with your name.
+4. Tap **Record the ticked lines**, or say « OK »: the cards just prepared are
+   recorded with your name. A card left open from an earlier sentence, or for more
+   than ten minutes, is not: the assistant names it, and you record it on the card.
+5. **Ignore** drops a card: nothing of it is recorded.
 
 **Nothing is written** before that. Forgot something? Say more: a new card
-replaces the previous one. When two medicines or two cares could be the one you
+replaces the open one of the same resident; the cards of the others stay. When two medicines or two cares could be the one you
 mean, the line lets you choose.
 
 ## Without leaving the screen

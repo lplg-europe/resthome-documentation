@@ -35,8 +35,9 @@ side:
 
 **Portal** opens the **Portal Access** dialog of that pair: the existing access,
 or a new one ready to be granted. The **Portal Access** column next to it shows
-where the relative stands: **Not invited**, **Invited, never signed in**,
-**Signed in** or **Revoked**.
+where the relative stands: **Not invited** (an access is prepared), **Invited,
+never signed in**, **Signed in** or **Revoked**; it stays empty as long as no
+access was prepared.
 
 ![The resident's contact persons: the relative's line, with its Portal Access status and the Portal button](../assets/screenshots/portail-famille/acces-personnes-contact.webp)
 

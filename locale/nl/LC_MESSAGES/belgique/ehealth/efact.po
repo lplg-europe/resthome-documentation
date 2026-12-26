@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:15+0100\n"
+"POT-Creation-Date: 2026-12-26 16:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: nl <LL@li.org>\n"
@@ -93,15 +93,16 @@ msgstr "Hoe corrigeer ik een geweigerd eFact-lot?"
 #: ../../content/belgique/ehealth/efact.md:24
 msgid ""
 "The rejection code and reason state the cause (insurability, allowance, "
-"dates). Fix it and resend; the Resends counter avoids duplicates. When only "
-"some services were refused, put them on the waiting list (**Put refused "
-"services on the waiting list**): corrected, they leave in the next envoi."
+"dates). Fix it and resend; the **Follow-ups** button of the batch lists its "
+"resends. When only some services were refused, put them on the waiting list "
+"(**Put refused services on the waiting list**): corrected, they leave in the"
+" next envoi."
 msgstr ""
 "De weigeringscode en -reden geven de oorzaak aan (verzekerbaarheid, forfait,"
-" data). Corrigeer en verstuur opnieuw; de teller Herzendingen vermijdt "
-"dubbels. Wanneer slechts enkele prestaties geweigerd werden, zet u ze op de "
-"wachtlijst (**Geweigerde diensten in wachtlijst plaatsen**): eenmaal "
-"gecorrigeerd, vertrekken ze in de volgende zending."
+" data). Corrigeer en verstuur opnieuw; de knop **Opvolgingen** van de batch "
+"somt de herzendingen op. Wanneer slechts enkele prestaties geweigerd werden,"
+" zet u ze op de wachtlijst (**Geweigerde diensten in wachtlijst plaatsen**):"
+" eenmaal gecorrigeerd, vertrekken ze in de volgende zending."
 
 #: ../../content/belgique/ehealth/efact.md:26
 msgid ""
@@ -132,13 +133,12 @@ msgstr "Wat betekent een globale weigering (920099) op een eFact-lot?"
 msgid ""
 "The whole batch was refused by the insurance organisation. The rejection "
 "code and reason give the cause (insurability, allowance, dates…). Fix it, "
-"then resend the batch; the Resends counter keeps track of retransmissions to"
-" avoid duplicates."
+"then resend the batch; its **Follow-ups** button lists the retransmissions."
 msgstr ""
 "Het volledige lot werd geweigerd door de verzekeringsinstelling. De "
 "weigeringscode en -reden geven de oorzaak (verzekerbaarheid, forfait, "
-"data…). Corrigeer en verstuur het lot opnieuw; de teller Herzendingen houdt "
-"de herzendingen bij om dubbels te vermijden."
+"data…). Corrigeer en verstuur het lot opnieuw; de knop **Opvolgingen** somt "
+"de herzendingen op."
 
 #: ../../content/belgique/ehealth/efact.md:32
 msgid "How do I send rejected eFact lines again?"
@@ -647,18 +647,19 @@ msgid ""
 "This is the most important step. At the top of the period, **counters** give"
 " the health state of the month: **Supplements**, **Invoices**, **Absences**,"
 " **Unbilled**, **eFact Batches**, **MDA**, **Agreements** and **Katz à "
-"faire** (residents whose Katz evaluation is missing or to renew). A counter "
-"with nothing behind it is not shown, except **MDA** and **Agreements**. A "
-"resident without a validated Katz gets no allowance: their row shows **No "
-"Katz**."
+"faire** (residents billed to a mutuality without any validated Katz "
+"evaluation). A counter with nothing behind it is not shown, except **MDA** "
+"and **Agreements**. A resident without a validated Katz gets no allowance: "
+"their row shows **No Katz**."
 msgstr ""
 "Dit is de belangrijkste stap. Bovenaan de periode geven **tellers** de "
 "gezondheidstoestand van de maand: **Supplementen**, **Facturen**, "
 "**Afwezigheden**, **Niet gefactureerd**, **eFact-batches**, **MDA**, "
-"**Akkoorden** en **Katz te doen** (bewoners van wie de Katz-evaluatie "
-"ontbreekt of te hernieuwen is). Een teller zonder inhoud wordt niet getoond,"
-" behalve **MDA** en **Akkoorden**. Een bewoner zonder gevalideerde Katz "
-"krijgt geen forfait: zijn lijn toont **Geen Katz**."
+"**Akkoorden** en **Katz te doen** (bewoners die aan een ziekenfonds "
+"gefactureerd worden zonder enige gevalideerde Katz-evaluatie). Een teller "
+"zonder inhoud wordt niet getoond, behalve **MDA** en **Akkoorden**. Een "
+"bewoner zonder gevalideerde Katz krijgt geen forfait: zijn lijn toont **Geen"
+" Katz**."
 
 #: ../../content/belgique/ehealth/efact.md:169
 msgid "WideCare's self-check"
@@ -1025,15 +1026,16 @@ msgstr "6\\. De controles vóór verzending"
 msgid ""
 "Before a batch leaves, WideCare inspects it against everything it can verify"
 " **without asking the insurer**. A batch in Draft or Ready carries a "
-"**Checks** button: green **Checks OK**, or red with the number of problems "
-"found."
+"**Checks** button: green **Checks OK**, amber **Warnings** when only "
+"warnings remain, or red **Checks** with the number of problems found."
 msgstr ""
 "Voordat een zending vertrekt, toetst WideCare ze aan alles wat het kan "
 "nagaan **zonder het ziekenfonds te bevragen**. Een zending in Concept of "
-"Klaar draagt een knop **Controles**: groen **Controles OK**, of rood met het"
-" aantal gevonden problemen."
+"Klaar draagt een knop **Controles**: groen **Controles OK**, oranje "
+"**Waarschuwingen** wanneer er alleen waarschuwingen overblijven, of rood "
+"**Controles** met het aantal gevonden problemen."
 
-#: ../../content/belgique/ehealth/efact.md:294
+#: ../../content/belgique/ehealth/efact.md:295
 msgid ""
 "Opening it lists one row per problem, with the resident concerned (or "
 "*\"(whole batch)\"*), a **Severity**, the reject the insurer would return, "
@@ -1043,7 +1045,7 @@ msgstr ""
 "(of *« (volledige zending) »*), een **Ernst**, de verwerping die het "
 "ziekenfonds zou terugsturen, en een kolom **Wat te doen**."
 
-#: ../../content/belgique/ehealth/efact.md:298
+#: ../../content/belgique/ehealth/efact.md:299
 msgid ""
 "![Pre-send checks list of a batch with one problem per row, its severity "
 "badge and what to do](../../assets/screenshots/efact/efact-controles-"
@@ -1053,7 +1055,7 @@ msgstr ""
 "regel, met de ernstbadge en wat er te doen "
 "is](../../assets/screenshots/efact/efact-controles-liste.webp)"
 
-#: ../../content/belgique/ehealth/efact.md:298
+#: ../../content/belgique/ehealth/efact.md:299
 msgid ""
 "Pre-send checks list of a batch with one problem per row, its severity badge"
 " and what to do"
@@ -1105,7 +1107,7 @@ msgstr ""
 "Fout noch riskant: een reeds genomen beslissing (uitgesloten prestaties, "
 "weggelaten creditnota's), getoond zodat ze niet vergeten wordt."
 
-#: ../../content/belgique/ehealth/efact.md:307
+#: ../../content/belgique/ehealth/efact.md:308
 msgid ""
 "The batch also shows a **Chance of passing without a reject**. A blocking "
 "check puts it at 0. Otherwise it starts from how your real envois to that "
@@ -1117,7 +1119,7 @@ msgstr ""
 "die verzekeringsinstelling verlopen zijn, en daalt ze bij elke waarschuwing;"
 " de details eronder tonen elke term."
 
-#: ../../content/belgique/ehealth/efact.md:311
+#: ../../content/belgique/ehealth/efact.md:312
 msgid ""
 "![Ready eFact batch with its Checks button and its Chance of passing without"
 " a reject](../../assets/screenshots/efact/efact-controles-chance.webp)"
@@ -1126,7 +1128,7 @@ msgstr ""
 "verwerping door te gaan](../../assets/screenshots/efact/efact-controles-"
 "chance.webp)"
 
-#: ../../content/belgique/ehealth/efact.md:311
+#: ../../content/belgique/ehealth/efact.md:312
 msgid ""
 "Ready eFact batch with its Checks button and its Chance of passing without a"
 " reject"
@@ -1134,11 +1136,11 @@ msgstr ""
 "eFact-zending klaar met haar knop Controles en haar Kans om zonder "
 "verwerping door te gaan"
 
-#: ../../content/belgique/ehealth/efact.md:313
+#: ../../content/belgique/ehealth/efact.md:314
 msgid "A refused send is the feature working"
 msgstr "Een geweigerde verzending betekent dat de functie werkt"
 
-#: ../../content/belgique/ehealth/efact.md:316
+#: ../../content/belgique/ehealth/efact.md:317
 msgid ""
 "If the send is refused, that is deliberate. Every transmission consumes a "
 "**mailing number**, and a batch sent with a known defect comes back as a "
@@ -1150,7 +1152,7 @@ msgstr ""
 "keert terug als verwerping nadat dat nummer voor niets is opgebruikt. "
 "Corrigeer de oorzaak, genereer het bericht opnieuw, verzend opnieuw."
 
-#: ../../content/belgique/ehealth/efact.md:322
+#: ../../content/belgique/ehealth/efact.md:323
 msgid ""
 "The checks, one by one, with what each one asks you to do, and the gestures "
 "that hold back the services the insurer would reject, are on their own page:"
@@ -1160,11 +1162,11 @@ msgstr ""
 "de prestaties inhouden die het ziekenfonds zou weigeren, staan op een aparte"
 " pagina: [De eFact-controles](efact-controles.md)."
 
-#: ../../content/belgique/ehealth/efact.md:326
+#: ../../content/belgique/ehealth/efact.md:327
 msgid "7. Insurability coverage and held services"
 msgstr "7\\. Verzekerbaarheidsdekking en tegengehouden prestaties"
 
-#: ../../content/belgique/ehealth/efact.md:328
+#: ../../content/belgique/ehealth/efact.md:329
 msgid ""
 "Each batch carries an **MDA Coverage** badge — **OK**, **Partial (not "
 "insured)**, **Missing** or **Pending**. The **Send** button stays hidden "
@@ -1178,11 +1180,11 @@ msgstr ""
 " blokkeert** verplaatst wat het ziekenfonds zou weigeren naar de wachtlijst,"
 " en de rest vertrekt — zie [De eFact-controles](efact-controles.md)."
 
-#: ../../content/belgique/ehealth/efact.md:334
+#: ../../content/belgique/ehealth/efact.md:335
 msgid "8. Send and follow the responses"
 msgstr "8\\. Verzenden en de antwoorden opvolgen"
 
-#: ../../content/belgique/ehealth/efact.md:336
+#: ../../content/belgique/ehealth/efact.md:337
 msgid ""
 "Once a batch is **Ready** and its checks are clean, click **Send**. The "
 "**Send to OA** window asks when:"
@@ -1190,11 +1192,11 @@ msgstr ""
 "Zodra een lot **Klaar** is en de controles in orde zijn, klikt u op "
 "**Verzenden**. Het venster **Verzenden naar VI** vraagt wanneer:"
 
-#: ../../content/belgique/ehealth/efact.md:339
+#: ../../content/belgique/ehealth/efact.md:340
 msgid "**Send now** — transmits at once."
 msgstr "**Nu verzenden** — verzendt meteen."
 
-#: ../../content/belgique/ehealth/efact.md:340
+#: ../../content/belgique/ehealth/efact.md:341
 msgid ""
 "**Schedule the send** — puts the batch in the send queue with a **Do not "
 "send before** time. Several insurers only process during office hours: the "
@@ -1207,7 +1209,7 @@ msgstr ""
 "uitvoering van de wachtrij na dat tijdstip (de wachtrij draait om de 2 "
 "minuten)."
 
-#: ../../content/belgique/ehealth/efact.md:345
+#: ../../content/belgique/ehealth/efact.md:346
 msgid ""
 "![Send to OA window with Send now, Schedule the send and the Do not send "
 "before time](../../assets/screenshots/efact/efact-envoyer-oa.webp)"
@@ -1216,7 +1218,7 @@ msgstr ""
 "het uur Niet verzenden vóór](../../assets/screenshots/efact/efact-envoyer-"
 "oa.webp)"
 
-#: ../../content/belgique/ehealth/efact.md:345
+#: ../../content/belgique/ehealth/efact.md:346
 msgid ""
 "Send to OA window with Send now, Schedule the send and the Do not send "
 "before time"
@@ -1224,7 +1226,7 @@ msgstr ""
 "Venster Verzenden naar de VI met Nu verzenden, De verzending plannen en het "
 "uur Niet verzenden vóór"
 
-#: ../../content/belgique/ehealth/efact.md:347
+#: ../../content/belgique/ehealth/efact.md:348
 msgid ""
 "A queued batch shows **Cancel scheduled send** to take it out of the queue. "
 "The list's filters **In send queue** and **Scheduled for later** find them. "
@@ -1242,7 +1244,7 @@ msgstr ""
 "Vanuit de **eFact-cockpit** doet **Alles verzenden** hetzelfde voor elk lot "
 "dat nog verzonden moet worden."
 
-#: ../../content/belgique/ehealth/efact.md:354
+#: ../../content/belgique/ehealth/efact.md:355
 msgid ""
 "On a **Draft** or **Ready** batch, **Refresh** (eHealth managers) re-syncs "
 "it with the current billing: residents who no longer belong to this insurer "
@@ -1253,11 +1255,11 @@ msgstr ""
 "niet meer bij deze verzekeringsinstelling horen, worden verwijderd, en het "
 "lot gaat terug naar voorlopige versie."
 
-#: ../../content/belgique/ehealth/efact.md:358
+#: ../../content/belgique/ehealth/efact.md:359
 msgid "The response cycle is automatic:"
 msgstr "De antwoordcyclus is automatisch:"
 
-#: ../../content/belgique/ehealth/efact.md:360
+#: ../../content/belgique/ehealth/efact.md:361
 msgid ""
 "**Sent (platform)** — the file reached the MyCareNet / WalCareNet platform, "
 "not yet the insurer. **Transmitted (OA)** follows when the platform has "
@@ -1267,7 +1269,7 @@ msgstr ""
 "platform bereikt, nog niet de verzekeringsinstelling. **Doorgestuurd naar "
 "VI** volgt wanneer het platform het heeft afgeleverd."
 
-#: ../../content/belgique/ehealth/efact.md:363
+#: ../../content/belgique/ehealth/efact.md:364
 msgid ""
 "**Acknowledgement of receipt (931000)** — **Acknowledged (OA)**: the OA "
 "confirms having **received** the batch and passed the first check. **This is"
@@ -1278,7 +1280,7 @@ msgstr ""
 "doorstaan. **Dit is normaal: er is niets opnieuw te versturen, wacht op de "
 "afrekening** (enkele dagen)."
 
-#: ../../content/belgique/ehealth/efact.md:366
+#: ../../content/belgique/ehealth/efact.md:367
 msgid ""
 "**Notification with warnings (920098)** or **global rejection (920099)** — "
 "where applicable: either the batch is accepted despite minor errors, or the "
@@ -1289,7 +1291,7 @@ msgstr ""
 "kleine fouten, ofwel wordt het volledige lot geweigerd (**Geweigerd**, te "
 "corrigeren en opnieuw te versturen)."
 
-#: ../../content/belgique/ehealth/efact.md:369
+#: ../../content/belgique/ehealth/efact.md:370
 msgid ""
 "**Settlement (920900)** — the final result: **accepted** and/or **rejected**"
 " amounts (**Settled** or **Partial Reject**). WideCare **reconciles** the "
@@ -1301,41 +1303,53 @@ msgstr ""
 "WideCare **stemt** de antwoorden af en werkt elk lot bij (weigeringscode en "
 "-reden). **Antwoord verwerken** haalt de antwoorden op verzoek op."
 
-#: ../../content/belgique/ehealth/efact.md:374
+#: ../../content/belgique/ehealth/efact.md:375
+msgid "No answer after two weeks"
+msgstr "Geen antwoord na twee weken"
+
+#: ../../content/belgique/ehealth/efact.md:378
+msgid ""
+"A **Response overdue** banner shows on the batch: contact the insurer. Do "
+"not send the batch again."
+msgstr ""
+"Een banner **Antwoord te laat** verschijnt op de batch: neem contact op met "
+"de verzekeringsinstelling. Verzend de batch niet opnieuw."
+
+#: ../../content/belgique/ehealth/efact.md:382
 msgid "Handling a rejection"
 msgstr "Een weigering behandelen"
 
-#: ../../content/belgique/ehealth/efact.md:376
+#: ../../content/belgique/ehealth/efact.md:384
 msgid ""
 "If the whole batch is **rejected**, the rejection **code** and **reason** "
 "tell you why (insurability, allowance, dates…). Fix the cause, then "
 "**Retransmit**: the same envoi is posted again, with the same mailing "
-"number. The **Resends** counter keeps track of retransmissions to avoid "
-"duplicates."
+"number. The **Follow-ups** button of the batch lists its retransmissions."
 msgstr ""
 "Als het volledige lot **geweigerd** wordt, geven de weigerings**code** en "
 "**-reden** aan waarom (verzekerbaarheid, forfait, data…). Corrigeer de "
 "oorzaak en klik dan op **Opnieuw verzenden**: dezelfde zending wordt opnieuw"
-" gepost, met hetzelfde zendingsnummer. De teller **Herzendingen** houdt de "
-"herzendingen bij om dubbels te vermijden."
+" gepost, met hetzelfde zendingsnummer. De knop **Opvolgingen** van de batch "
+"somt de herzendingen op."
 
-#: ../../content/belgique/ehealth/efact.md:381
+#: ../../content/belgique/ehealth/efact.md:389
 msgid ""
-"If only some services are refused (**Partial Reject**), click **Put refused "
-"services on the waiting list**: correct them there, and the next envoi to "
-"that insurer claims them again. Details: [eFact rejections](efact-"
-"rejets.md)."
+"If only some services are refused (**Partial Reject**), WideCare puts them "
+"on the waiting list by itself: correct them there, and the next envoi to "
+"that insurer claims them again. **Put refused services on the waiting list**"
+" closes the batch. Details: [eFact rejections](efact-rejets.md)."
 msgstr ""
 "Als slechts enkele prestaties geweigerd worden (**Gedeeltelijke "
-"afwijzing**), klikt u op **Geweigerde diensten in wachtlijst plaatsen**: "
-"corrigeer ze daar, en de volgende zending naar die verzekeringsinstelling "
-"rekent ze opnieuw aan. Details: [eFact-weigeringen](efact-rejets.md)."
+"afwijzing**), zet WideCare ze zelf op de wachtlijst: corrigeer ze daar, en "
+"de volgende zending naar die verzekeringsinstelling rekent ze opnieuw aan. "
+"**Geweigerde diensten in wachtlijst plaatsen** sluit de batch af. Details: "
+"[eFact-weigeringen](efact-rejets.md)."
 
-#: ../../content/belgique/ehealth/efact.md:386
+#: ../../content/belgique/ehealth/efact.md:394
 msgid "9. The eFact Cockpit"
 msgstr "9\\. De eFact-cockpit"
 
-#: ../../content/belgique/ehealth/efact.md:388
+#: ../../content/belgique/ehealth/efact.md:396
 msgid ""
 "From a period or a dashboard card, the **eFact Cockpit** offers a **steering"
 " view**: the state of all batches and sendings at a glance — transmitted, "
@@ -1348,11 +1362,11 @@ msgstr ""
 " scherm om **een maandelijkse campagne op te volgen** en te zien wat "
 "blokkeert."
 
-#: ../../content/belgique/ehealth/efact.md:393
+#: ../../content/belgique/ehealth/efact.md:401
 msgid "10. Credit notes and regularisations"
 msgstr "10\\. Creditnota's en regularisaties"
 
-#: ../../content/belgique/ehealth/efact.md:395
+#: ../../content/belgique/ehealth/efact.md:403
 msgid ""
 "When a resident **leaves** or **dies** during an already invoiced month, "
 "part of the accommodation or the allowance was **over-invoiced**. WideCare "
@@ -1363,11 +1377,11 @@ msgstr ""
 "gefactureerd**. WideCare detecteert dit en vermeldt het in de banner "
 "**Correcties in behandeling** van de periode:"
 
-#: ../../content/belgique/ehealth/efact.md:399
+#: ../../content/belgique/ehealth/efact.md:407
 msgid "on the resident side, **Refresh** raises the corrective document;"
 msgstr "aan bewonerszijde maakt **Vernieuwen** het corrigerende document aan;"
 
-#: ../../content/belgique/ehealth/efact.md:400
+#: ../../content/belgique/ehealth/efact.md:408
 msgid ""
 "on the mutuality side, an eHealth manager clicks **Prepare the due credit "
 "notes**. The credit notes (with their corrected re-invoice) go to the "
@@ -1381,7 +1395,7 @@ msgstr ""
 "**Klaar voor de volgende zending**, en ze vertrekken met de volgende gewone "
 "zending. Er is geen apart corrigerend lot."
 
-#: ../../content/belgique/ehealth/efact.md:405
+#: ../../content/belgique/ehealth/efact.md:413
 msgid ""
 "Details: [Correcting an already-settled sending](efact-corrections.md) and "
 "[Services on hold (eFact waiting list)](efact-attente.md)."
@@ -1389,15 +1403,15 @@ msgstr ""
 "Details: [Een reeds afgerekende zending corrigeren](efact-corrections.md) en"
 " [Prestaties in wacht (eFact-wachtlijst)](efact-attente.md)."
 
-#: ../../content/belgique/ehealth/efact.md:408
+#: ../../content/belgique/ehealth/efact.md:416
 msgid "11. Where to find eFact"
 msgstr "11\\. Waar u eFact vindt"
 
-#: ../../content/belgique/ehealth/efact.md:410
+#: ../../content/belgique/ehealth/efact.md:418
 msgid "In the **eHealth** application:"
 msgstr "In de toepassing **eHealth**:"
 
-#: ../../content/belgique/ehealth/efact.md:412
+#: ../../content/belgique/ehealth/efact.md:420
 msgid ""
 "**eFact → To Handle → Cockpit** — the stacks of work: to send, awaiting the "
 "insurer, to correct, to reconcile."
@@ -1405,7 +1419,7 @@ msgstr ""
 "**eFact → Te behandelen → Cockpit** — de werkstapels: te verzenden, in "
 "afwachting van de verzekeringsinstelling, te corrigeren, af te punten."
 
-#: ../../content/belgique/ehealth/efact.md:414
+#: ../../content/belgique/ehealth/efact.md:422
 msgid ""
 "**eFact → To Handle → eFact Control** — every batch, grouped by approval and"
 " state: awaiting an answer, overdue, resent, regenerated but not "
@@ -1415,18 +1429,18 @@ msgstr ""
 "erkenning en per status: in afwachting van een antwoord, achterstallig, "
 "opnieuw verzonden, opnieuw gegenereerd maar niet doorgestuurd."
 
-#: ../../content/belgique/ehealth/efact.md:416
+#: ../../content/belgique/ehealth/efact.md:424
 msgid ""
 "**eFact → To Handle → To invoice** — settled batches to book in the "
 "accounts."
 msgstr ""
 "**eFact → Te behandelen → Te factureren** — afgerekende loten om te boeken."
 
-#: ../../content/belgique/ehealth/efact.md:417
+#: ../../content/belgique/ehealth/efact.md:425
 msgid "**eFact → To Handle → Services on hold** — the waiting list."
 msgstr "**eFact → Te behandelen → Prestaties in wacht** — de wachtlijst."
 
-#: ../../content/belgique/ehealth/efact.md:418
+#: ../../content/belgique/ehealth/efact.md:426
 msgid ""
 "**eFact → Batches and Settlements → eFact Batches**, **eFact Lines** and "
 "**eFact Settlements**."
@@ -1434,7 +1448,7 @@ msgstr ""
 "**eFact → Zendingen en afrekeningen → eFact-batches**, **eFact-lijnen** en "
 "**eFact-afrekeningen**."
 
-#: ../../content/belgique/ehealth/efact.md:420
+#: ../../content/belgique/ehealth/efact.md:428
 msgid ""
 "**Configuration → eFact Tools** (eHealth managers): **eFact Decoder** (reads"
 " an eFact file zone by zone), **eFact Queue** (the messages waiting in the "
@@ -1449,38 +1463,38 @@ msgstr ""
 "halen). **eFact-weigeringscodes**, in hetzelfde menu, toont de "
 "weigeringscodes en is doorzoekbaar op code of omschrijving."
 
-#: ../../content/belgique/ehealth/efact.md:426
+#: ../../content/belgique/ehealth/efact.md:434
 msgid "Prerequisites"
 msgstr "Vereisten"
 
-#: ../../content/belgique/ehealth/efact.md:428
+#: ../../content/belgique/ehealth/efact.md:436
 msgid "To check before sending"
 msgstr "Te controleren vóór het versturen"
 
-#: ../../content/belgique/ehealth/efact.md:430
+#: ../../content/belgique/ehealth/efact.md:438
 msgid "**Insurability (MDA)** requested for the period (**Check MDA**)."
 msgstr ""
 "**Verzekerbaarheid (MDA)** aangevraagd voor de periode (**Controleer MDA**)."
 
-#: ../../content/belgique/ehealth/efact.md:431
+#: ../../content/belgique/ehealth/efact.md:439
 msgid "Correct **mutuality** on each resident."
 msgstr "Correcte **mutualiteit** op elke bewoner."
 
-#: ../../content/belgique/ehealth/efact.md:432
+#: ../../content/belgique/ehealth/efact.md:440
 msgid "A **Katz** assessment for every resident billed to a mutuality."
 msgstr ""
 "Een **Katz**-evaluatie voor elke bewoner die aan een ziekenfonds wordt "
 "gefactureerd."
 
-#: ../../content/belgique/ehealth/efact.md:433
+#: ../../content/belgique/ehealth/efact.md:441
 msgid "Active **eHealth certificate**."
 msgstr "Actief **eHealth-certificaat**."
 
-#: ../../content/belgique/ehealth/efact.md:436
+#: ../../content/belgique/ehealth/efact.md:444
 msgid "Key points to remember"
 msgstr "Belangrijke punten om te onthouden"
 
-#: ../../content/belgique/ehealth/efact.md:438
+#: ../../content/belgique/ehealth/efact.md:446
 msgid ""
 "The period always follows the order **Draft → Generated → Invoiced → "
 "Closed**."
@@ -1488,11 +1502,11 @@ msgstr ""
 "De periode volgt altijd de volgorde **Concept → Gegenereerd → Gefactureerd →"
 " Afgesloten**."
 
-#: ../../content/belgique/ehealth/efact.md:439
+#: ../../content/belgique/ehealth/efact.md:447
 msgid "**Check before invoicing**: handle every self-check message."
 msgstr "**Controleer vóór het factureren**: behandel elk zelfcontrolebericht."
 
-#: ../../content/belgique/ehealth/efact.md:440
+#: ../../content/belgique/ehealth/efact.md:448
 msgid ""
 "**Check MDA, then Generate eFact, then Create Invoices** — no third-party "
 "payment without valid insurability."
@@ -1500,12 +1514,12 @@ msgstr ""
 "**Controleer MDA, dan Genereer eFact, dan Facturen aanmaken** — geen "
 "derdebetaler zonder geldige verzekerbaarheid."
 
-#: ../../content/belgique/ehealth/efact.md:442
+#: ../../content/belgique/ehealth/efact.md:450
 msgid "**One eFact batch per union** of mutualities, not per mutuality."
 msgstr ""
 "**Eén eFact-lot per landsbond** van mutualiteiten, niet per mutualiteit."
 
-#: ../../content/belgique/ehealth/efact.md:443
+#: ../../content/belgique/ehealth/efact.md:451
 msgid ""
 "The sending deadline was **abolished**, but send as soon as the month is "
 "billed: the insurer's payment deadline runs from the sending."
@@ -1514,15 +1528,15 @@ msgstr ""
 "gefactureerd is: de betaaltermijn van de verzekeringsinstelling loopt vanaf "
 "de verzending."
 
-#: ../../content/belgique/ehealth/efact.md:445
+#: ../../content/belgique/ehealth/efact.md:453
 msgid ""
-"A **rejection** is fixed then **resent** — the Resends counter avoids "
-"duplicates."
+"A **rejection** is fixed then **resent** — the **Follow-ups** button of the "
+"batch lists its resends."
 msgstr ""
-"Een **weigering** wordt gecorrigeerd en dan **opnieuw verstuurd** — de "
-"teller Herzendingen vermijdt dubbels."
+"Een **weigering** wordt gecorrigeerd en dan **opnieuw verstuurd** — de knop "
+"**Opvolgingen** van de batch somt de herzendingen op."
 
-#: ../../content/belgique/ehealth/efact.md:447
+#: ../../content/belgique/ehealth/efact.md:455
 msgid ""
 "**One envoi per month per insurer**: what cannot leave now waits on "
 "**Services on hold** and leaves with the next ordinary envoi."
@@ -1530,6 +1544,34 @@ msgstr ""
 "**Eén zending per maand per verzekeringsinstelling**: wat nu niet kan "
 "vertrekken, wacht op **Prestaties in wacht** en vertrekt met de volgende "
 "gewone zending."
+
+#: ../../content/belgique/ehealth/efact.md:458
+msgid "Going further"
+msgstr "Meer weten"
+
+#: ../../content/belgique/ehealth/efact.md:460
+msgid "[eFact checks](efact-controles.md)"
+msgstr "[De eFact-controles](efact-controles.md)"
+
+#: ../../content/belgique/ehealth/efact.md:461
+msgid "[Services on hold (eFact waiting list)](efact-attente.md)"
+msgstr "[Prestaties in wacht (eFact-wachtlijst)](efact-attente.md)"
+
+#: ../../content/belgique/ehealth/efact.md:462
+msgid "[eFact rejections](efact-rejets.md)"
+msgstr "[eFact-weigeringen](efact-rejets.md)"
+
+#: ../../content/belgique/ehealth/efact.md:463
+msgid "[Rejections explained by the assistant](efact-assistant.md)"
+msgstr "[Weigeringen uitgelegd door de assistent](efact-assistant.md)"
+
+#: ../../content/belgique/ehealth/efact.md:464
+msgid "[Correcting an already-settled sending](efact-corrections.md)"
+msgstr "[Een reeds afgerekende zending corrigeren](efact-corrections.md)"
+
+#: ../../content/belgique/ehealth/efact.md:465
+msgid "[Settlements and payments](efact-paiements.md)"
+msgstr "[Afrekeningen en betalingen](efact-paiements.md)"
 
 #~ msgid ""
 #~ "After fixing the cause of the rejection, use the Reintegration button: it "

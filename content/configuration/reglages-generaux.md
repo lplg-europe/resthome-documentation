@@ -11,7 +11,7 @@ Configure the general settings of a nursing home in WideCare: guided tours, demo
 
 :::{rh-faq}
 Where are the general settings?
-: In Settings → Nursing Home (guided tours, demonstration data, accommodation) and in Settings → Medical (dashboard, falls, prescriptions, clinical records). These screens are reserved for the establishment's managers.
+: In Settings → Nursing Home (guided tours, demonstration data, accommodation) and in Settings → Medical (dashboard, falls, prescriptions, clinical records). These screens are reserved for the establishment's managers who also administer the database.
 
 Who receives the room preparation when a resident arrives?
 : A room task is created for the housekeeping team. Fill in Named on room tasks to name one person on those tasks instead.
@@ -54,8 +54,8 @@ establishment's INAMI numbers, its MR/MRS approvals and their beds) and a
 :::{admonition} Reserved for managers
 :class: info
 
-These settings are only visible to users who hold the establishment
-**manager** role. They are set once and then rarely change afterwards.
+These settings are visible to users who hold the establishment **manager**
+level and also administer the database (Odoo's **Access Rights**). They are set once and then rarely change afterwards.
 :::
 
 ## Guided tours
@@ -87,6 +87,8 @@ buttons on a test or training database, **never** on your production
 environment.
 :::
 
+![The Nursing Home tab of the settings: the Guided tours block, and the Demo Data block with its button](../assets/screenshots/configuration/reglages-visites-demo.webp)
+
 ## Accommodation
 
 *Settings → Nursing Home → Accommodation.* This block sets the default values
@@ -108,6 +110,15 @@ At every **[admission](../residents/gerer-un-resident.md)**, as well as at every
 a new stay and creates the room and move-in tasks on its own. These are work
 reminders: they avoid oversights on arrival.
 :::
+
+## Technical interventions
+
+*Settings → Nursing Home → Technical Interventions*, when interventions are
+followed in the Project app.
+
+| Setting | What it does | Recommended value |
+|---|---|---|
+| **Technical interventions project** | The **Technical** requests of the WideCare app become tasks of this project. While it is empty, the app shows no **Technical** button. | The project that follows the work in the rooms: see [Interventions with the Project app](../interventions/projet.md). |
 
 ## Medical tab
 
@@ -131,7 +142,7 @@ reminders: they avoid oversights on arrival.
 |---|---|---|
 | **Receive prescriptions by e-mail** | Each e-mail sent to the **Alias** address becomes a draft prescription, with its PDF beside the form. | On, if doctors or the pharmacy send prescriptions by e-mail. |
 | **Read the lines off the PDF** | Fills in the lines of a received prescription: **Typed by hand** or **Local OCR**. The nurse checks each line before confirming. | Establishment-specific. |
-| **Create a missing medicine from the reference catalogue from this certainty (%)** | When a line read off the PDF names a medicine the home does not have yet, it is created from the reference catalogue only above this certainty. | **85** (default). |
+| **Create a missing medicine from the reference catalogue from this certainty (%)** | When a line read off the PDF names a medicine the home does not have yet, it is created from the reference catalogue only above this certainty. At **0**, it is never created, only proposed. | **85** (default). |
 | **Track the pillboxes** | Each dose records who prepared it and who checked it; a care assistant gives only a prepared dose, a nurse prepares an unprepared one on the spot. | Establishment-specific. |
 | **House Pharmacy** | Every resident's orders and medication schedule go to it. | The home's usual pharmacy. |
 | **The pharmacy's basket leaves at** | Every morning from this hour, what is missing leaves for the pharmacy by itself, with the medication schedule. | **8:00** (default). |
@@ -143,8 +154,9 @@ reminders: they avoid oversights on arrival.
 | Setting | What it does | Recommended value |
 |---|---|---|
 | **Body location entry** | How the staff points at a place on the body: a **Drawing** to tap, or a **List** to pick from. | **Drawing** on tablets; **List** if staff prefer it. |
+| **Restraint decision circuit** | A restraint is asked for, confirmed by the physician by e-mail, then activated; the family is informed by e-mail. See [Clinical registers](../soins/registres.md). | Establishment-specific. |
 
-![The Nursing Home tab of the settings: the Guided tours block, and the Demo Data block with its button](../assets/screenshots/configuration/reglages-visites-demo.webp)
+
 
 ## Going further
 

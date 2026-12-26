@@ -61,3 +61,9 @@ The status shows:
 The volume over 24 hours adds up the volumes recorded. It is only as complete as
 the recording, and is not a fluid balance.
 :::
+
+## Going further
+
+- [Hydration](hydratation.md)
+- [Vital signs](signes-vitaux.md)
+- [Stools and urine in the back office](../soins/selles-et-urines.md)

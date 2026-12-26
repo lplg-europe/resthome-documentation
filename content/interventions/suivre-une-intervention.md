@@ -30,9 +30,8 @@ edition of Odoo. In the Community edition, interventions are tasks of the
 **Project** app: see [Interventions with the Project app](projet.md).
 :::
 
-With the **Helpdesk** app (Enterprise edition), an intervention is a ticket of
-a **room maintenance** team (see [Technical interventions](index.md)). With the
-**Project** app, see [Interventions with the Project app](projet.md).
+An intervention is a ticket of a **room maintenance** team: set that team up
+first, as described in [Technical interventions](index.md).
 
 ## 1. Create the ticket
 

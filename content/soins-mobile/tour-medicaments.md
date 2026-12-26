@@ -76,6 +76,9 @@ Press and hold the dose for the other choices:
 - **Not given** — see below;
 - **Given earlier** — see below.
 
+A dose a colleague has already recorded is not recorded twice: the app says who
+gave it and at what hour. If you gave it again, tell the nurse.
+
 A wrong swipe is taken back with **Undo**, offered for a few seconds. Later, the
 record is corrected from the [resident's sheet](habitants.md) by a nurse or a
 physician.
@@ -95,8 +98,9 @@ At the top of the round and under each resident:
 A sheet first says how many doses and residents are concerned, and lists what is
 **Left aside** and why: a dose waiting on the phone, an insulin whose glucose is
 to read first, a dose given at any time (recorded one by one)… Confirm with the
-button of the sheet. A refusal or a dose not taken is then recorded dose by
-dose.
+button of the sheet. After **Distribute all**, a refusal or a dose not taken is
+recorded dose by dose. Before **All taken**, record first, dose by dose, the doses
+that were not taken: all the others are recorded as taken.
 
 ## Recording a dose not given
 

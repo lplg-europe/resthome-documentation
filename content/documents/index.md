@@ -164,8 +164,13 @@ setting. See
 ## Automatic filing of attachments
 
 A file attached to a resident's record or discussion thread lands in their
-folder by itself, with the default tags. See
+folder by itself — with the default tags when the app is Odoo's Documents. See
 [Automatic centralization of attachments](centralisation.md).
+
+## Having a document signed
+
+The **Sign** app sends a PDF to its signers, or has it signed on the spot, and
+files the signed copy: see [Electronic signature](signature.md).
 
 ## Not to be confused with the family's documents
 
@@ -187,6 +192,7 @@ see it: see [Notebook, documents and invoices](../portail-famille/carnet-documen
 ## Further reading
 
 - [Automatic centralization of attachments](centralisation.md)
+- [Electronic signature](signature.md)
 - [Managing a resident](../residents/gerer-un-resident.md)
 - [Document settings](../configuration/reglages-documents.md)
 - [FAQ](../faq.md) · [Glossary](../glossaire.md)

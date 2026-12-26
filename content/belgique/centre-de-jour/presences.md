@@ -175,8 +175,8 @@ day — the right tool to catch up a fortnight for one person.
 
 1. Choose the **Date** (1): today by default. Only the days of the user's care
    are offered.
-2. Check **Arrival** and **Departure** (2): they start from the centre's
-   hours.
+2. Check **Arrival** and **Departure** (2): they start from the user's
+   usual hours when the stay has some, otherwise from the centre's hours.
 3. If a hospitalisation or a death interrupted the day, choose it under
    **Day Cut Short** (3).
 4. Read the verdict before saving (4): the forfait is due, or the reason it
@@ -194,7 +194,8 @@ day — the right tool to catch up a fortnight for one person.
   unannounced. Nothing is written in the register — which lists who came —:
   the day goes in as an unannounced absence. See
   [Absences and hospitalisation](absences.md).
-- The next day always starts blank, on the centre's hours.
+- The next day always starts blank, on the user's usual hours or, without them,
+  on the centre's hours.
 - A notification confirms each day saved, and says whether the forfait is due.
 
 ## A day that earns the forfait
@@ -205,7 +206,7 @@ A day earns the forfait when the user:
 - arrived by **12:00**;
 
 or when the day was **cut short** by a hospitalisation or a death, however
-short. Otherwise the register says why: **Less than 6 hours**, **Arrived after
+short, as long as the arrival hour is recorded. Otherwise the register says why: **Less than 6 hours**, **Arrived after
 12:00**, or **Arrival or departure time missing**.
 
 A day that earns no forfait is still recorded: the user came, and the centre

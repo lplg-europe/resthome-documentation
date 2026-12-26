@@ -82,7 +82,7 @@ from the phone.
 :class: note
 
 When **Track the pillboxes** is on, a care assistant gives only a dose that was
-prepared and checked without an issue. See [Pillboxes and the pharmacy's
+prepared and on which no issue was found. See [Pillboxes and the pharmacy's
 sachets](../medicaments/piluliers.md).
 :::
 

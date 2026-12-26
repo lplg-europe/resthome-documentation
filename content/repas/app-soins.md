@@ -17,7 +17,7 @@ Why is the Meals screen empty?
 : The places are laid when the kitchen confirms its menu. As long as the menu is a draft, the screen says the kitchen has not confirmed it yet.
 
 How do I mark a resident served?
-: Swipe the resident's line to the right. Swipe to the left for **Refused**, or press and hold the line for every other choice.
+: Swipe the resident's line to the right. Swipe to the left for **Meal refused**, or press and hold the line for every other choice.
 
 Does it work without Wi-Fi?
 : Yes. What you record is kept on the phone, marked **On this phone**, and sent when the connection comes back, with the hour of your gesture.
@@ -53,12 +53,15 @@ Open it from the meal card. At the top:
 - the **meals of the day**, the one of the hour already chosen;
 - the dishes of the menu, with its alternatives;
 - the counts: to serve, served, absent, and the amounts still to note;
-- **Dining room**, **Room** or **All**, to show where the meal is eaten;
-- **Serve all**, to mark everyone at the table served in one go. The absent,
+- **All places**, **Dining room** or **Room**, to show where the meal is eaten;
+- **Serve all**, to mark everyone at the table served in one go. With a place
+  chosen, the button reads **Serve the dining room** or **Serve the rooms** and
+  serves only that place. The absent,
   the residents away, the plates put off to later and the plates with a
   critical dietary alert are left out.
 
-Then three lists, in the order of the round: **To serve**, **Served**, **Absent**.
+Then three lists, in the order of the round: **To serve**, **Served or refused**,
+**Absent from meal**.
 
 ### What each line shows
 
@@ -79,11 +82,12 @@ Then three lists, in the order of the round: **To serve**, **Served**, **Absent*
 ### Recording a plate
 
 - **Swipe right** — **Served**.
-- **Swipe left** — **Refused**: choose why (**Not hungry**, **Does not like
+- **Swipe left** — **Meal refused**: choose why (**Not hungry**, **Does not like
   it**, **Nausea / unwell**, **Asleep**, **Other**); **Other** needs a word.
 - **Press and hold** — every other choice the plate allows: **In room** or
-  **Dining room**, **Refused**, **Later** (stays to serve, with an optional
-  reason), **Absent**, **Change dish**, **Note the amount**, **Undo**.
+  **Dining room**, **Meal refused**, **Later** (stays to serve, with an optional
+  reason), **Absent from meal**, **Change dish**, **Note the amount**, **Undo this
+  gesture**.
 
 **Change dish** only offers the dishes of the menu, alternatives included, that
 raise **no warning** for this resident. If none suits, ask the kitchen.
@@ -127,8 +131,8 @@ the allergies, and two buttons open:
 
 ## The Hydration screen
 
-Open it from the **Hydration** card. The chips **All**, **No drink yet** and
-**Below target** narrow the list.
+Open it from the **Hydration** card. The chips **All residents**, **No drink
+yet** and **Below target** narrow the list.
 
 Each line shows what the resident drank today against their target, the hour of
 the last drink and, in amber, **Below target these last days**.

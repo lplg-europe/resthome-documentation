@@ -23,7 +23,7 @@ How do I flag a do-not-resuscitate (DNR) order?
 : In the **Wishes** tab, under **Advance Directives**, tick **DNR Order (Do Not Resuscitate)**. An orange banner appears at the top of the resident's form, a DNR badge on their card and in the list, and a **DNR** filter finds the residents concerned.
 
 How do I export the medical record as a PDF?
-: In the **Documents** tab, click the **Medical Record** tile. Choose **Summary** (the current state) or **Full** (state and history over a period), tick the sections to include, then click **Export PDF**.
+: In the **Documents** tab, click the **Medical Record** tile. Choose **Summary** (the current state), **Full** (state and history over a period) or **Vital signs only, over a period**, tick what to include, then click **Export PDF**.
 
 Do allergies really block a prescription?
 : For drug allergens, yes. A **Critical** allergy blocks the prescription of the medicine concerned; **High**, **Medium** or **Low** shows a warning. Food and environmental allergies are for documentation.
@@ -86,8 +86,8 @@ the country pack provides a dependency scale, the current dependency category.
 :::{admonition} In Belgium
 :class: rh-country rh-country-be
 
-The Dependency group shows the current Katz category and the end of validity of
-the Katz assessment, and a **Katz** button opens the assessments. See
+The Dependency group shows the current Katz category and the **Next Katz
+Evaluation** when one is planned, and a **Katz** button opens the assessments. See
 [Care in Belgium](../belgique/soins.md).
 :::
 

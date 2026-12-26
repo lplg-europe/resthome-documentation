@@ -138,7 +138,10 @@ At the top of the form: **Prescription Date**, **Expiry Date** and
 ## 3. Confirm
 
 Click **Confirm**. WideCare asks for what is missing — the resident, the
-physician, at least one line, a medicine and a dose on each line. Then each
+physician, at least one line, and on each line a medicine, a dose and when it is
+given. It also refuses a line that ends before it starts, and a medicine the
+resident already takes at the same moment: close the prescription it comes from,
+or stop the treatment, first. Then each
 line becomes a **treatment** of the resident, on the round from its start
 date, or from today when that date has passed. The prescription moves to **In
 Force**; its **Treatments** smart button and tab show the treatments it

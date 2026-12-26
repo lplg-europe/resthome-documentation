@@ -20,7 +20,7 @@ Can several disciplines fill in an anamnesis for the same resident?
 : Yes. Each discipline keeps its own anamnesis. A resident can only have one anamnesis per discipline and per date.
 
 What is the difference between the Draft and Complete states?
-: A draft can still be edited or deleted. Once marked complete, the anamnesis is part of the clinical record: it can no longer be deleted, only reopened if it was completed by mistake.
+: A draft can still be edited, and a manager can delete it. Once marked complete, the anamnesis is part of the clinical record: it can no longer be deleted, only reopened if it was completed by mistake.
 
 Where are the end-of-life wishes recorded?
 : In the **Wishes** tab of the anamnesis. They are stored on the resident, so they also show in the **Wishes** tab of the resident's form.
@@ -61,27 +61,43 @@ record.
 
 WideCare refuses a duplicate for the same resident, discipline and date. To
 revise a same-day entry, edit the existing one. Only a resident with a stay in
-the house can be picked.
+the house, or a future resident being admitted, can be picked.
 :::
 
 ## 2. The Physical tab
 
 | Group | Items |
 |---|---|
-| **Measurements** | Weight and height |
+| **Measurements** | Weight, height and blood type |
 | **Senses** | Vision, contact lenses, hearing, dental status |
-| **Cardiac Device** | Pacemaker, its rhythm and device number |
+| **Medical Devices** | Pacemaker (with its rhythm and device number), urinary catheter, stoma, gastric tube |
 | **Mobility Aids** | Mobility, cane, crutches, walking frame, wheelchair (with its number) |
 
 A free-text area holds the remarks on the physical assessment. These fields
 belong to the resident: they show on the resident's form and in the other apps
 that need them.
 
-## 3. The Autonomy tab
+## 3. The Medical tab
 
-Free text for habits, rhythms and preferences for daily care.
+- **History** — the attending physician, the medical history and the
+  vaccinations.
+- **Risks and Habits** — carrier of a resistant germ (and which one), tobacco and
+  alcohol.
 
-## 4. The Wishes tab
+Diagnoses, allergies and treatments are not typed here: they are recorded through
+the buttons at the top.
+
+## 4. The Autonomy tab
+
+- **Status at Entry** — continence, cognitive status, communication, fall risk
+  and pressure sore risk.
+- **Daily Life** — sleep and daily rhythm, mood and behaviour.
+- **Entry Assessments** — one button per scale: **Nutrition (MNA)**, **Pressure
+  Sores (Braden)**, **Falls (Tinetti)**, **Cognition (MMSE)**, **Pain**, **Oral
+  Health (OHAT)** and **Continence (MHU)**.
+- A free text for habits, rhythms and preferences for daily care.
+
+## 5. The Wishes tab
 
 - **In Case of Hospitalisation** — preferred hospitals, refused hospitals, room
   type and complementary insurance. They feed the **liaison pack** printed at a
@@ -92,6 +108,9 @@ Free text for habits, rhythms and preferences for daily care.
 - **End-of-life Wishes** — religion, funeral preference, will, burial
   concession, funeral contract.
 - **Contacts** — funeral home and notary, with their city.
+- **Representation** — the legal representative and the legal protection, the
+  trusted person and what they may decide.
+- **Goals** — what the person expects from their care.
 - End-of-life and hospitalisation **instructions**, and the remarks on the
   wishes.
 
@@ -107,12 +126,12 @@ this conversation took place.
 The resident's life story, habits, likes and projects are written in the
 [personalised support plan (PSP)](projet-de-vie.md), not in the anamnesis.
 
-## 5. Notes and clinical context
+## 6. Notes and clinical context
 
 The **Notes** tab holds the general notes of the anamnesis. Smart buttons open
 the existing record without leaving the page:
 
-- **Allergies** and **Treatments**, with their counters;
+- **Allergies**, **Treatments** and **Diagnoses**, with their counters;
 - **Evaluations** — the scale suited to the discipline: Tinetti for
   physiotherapy, MMSE for occupational therapy.
 
@@ -123,21 +142,21 @@ The anamnesis also reaches the resident's Katz assessments and their current
 category. See [Care in Belgium](../belgique/soins.md).
 :::
 
-## 6. Complete the anamnesis
+## 7. Complete the anamnesis
 
 When the intake is done, click **Mark Complete**. WideCare records the
 completion date.
 
 | State | Meaning |
 |---|---|
-| **Draft** | Being filled in; editable and deletable |
+| **Draft** | Being filled in; a manager can still delete it |
 | **Complete** | Part of the clinical record: no longer deletable |
 
 :::{admonition} A completed anamnesis cannot be deleted
 :class: warning
 
 It belongs to the clinical record. If it was completed by mistake, click
-**Reopen**: it returns to draft and becomes editable again.
+**Reopen**: it returns to draft.
 :::
 
 The list filters by state (**Draft**, **Complete**) and by discipline, and

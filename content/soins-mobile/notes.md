@@ -126,3 +126,9 @@ photos (tap one to enlarge it) and the attached files.
 
 The observations also appear in the back office, in the resident's nursing
 notes. See [Observations and vital signs](../soins/observations.md).
+
+## Going further
+
+- [Residents](habitants.md)
+- [Vital signs](signes-vitaux.md)
+- [Observations and vital signs in the back office](../soins/observations.md)

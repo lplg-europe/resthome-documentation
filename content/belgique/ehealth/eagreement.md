@@ -82,7 +82,8 @@ Each annex attached to a request has a **preview** button (eye icon) next to it:
 it opens the PDF in a new tab so you can check its content **before sending** —
 no download needed.
 
-Once the request has been sent, the **Preview sent annexes** button shows the
+Once the request has been sent, the **Preview sent annexes (PDF)** button, in the
+**Debug** tab of the request (eHealth managers, in developer mode), shows the
 **merged PDF exactly as it was embedded in the message transmitted** to the
 health insurer. This is the authoritative view of *what the insurer actually
 received*: handy to confirm that every annex page really went out.
@@ -92,7 +93,8 @@ received*: handy to confirm that every annex page really went out.
 
 - **Eye icon next to an annex** — the *source* document, available from the
   Draft state onwards.
-- **Preview sent annexes** — the *transmitted* document, available only once
+- **Preview sent annexes (PDF)** (**Debug** tab, eHealth managers in developer
+  mode) — the *transmitted* document, available only once
   the request has been sent.
 :::
 
@@ -135,7 +137,13 @@ the incoming message:
   Annexe 15 or 16 for short stays, or a **tacit agreement**.
 
 The **PDF** stays attached to the entry. What the extraction finds is a
-starting point, not a verdict: you confirm and attach it to the right request.
+starting point, not a verdict. On the entry:
+
+- **Open paper-decision wizard** — records the decision on the request found;
+- **Link manually** — chooses the request when none was found;
+- **Re-run matching** — looks for it again, once the resident's NISS is corrected
+  for example;
+- **Mark processed** or **Discard** — closes an entry that needs nothing more.
 
 ### In case of rejection
 
@@ -163,7 +171,10 @@ know what to fix (often: NISS, mutuality, or dates) before resending.
 
 ## Going further
 
+- [Signing the annexes](eagreement-signature.md) — before sending.
+- [Following a request](eagreement-suivi.md) — deadlines and decisions.
 - [Refused agreement (eAgreement) — causes and solutions](eagreement-refus.md)
+- [Internal transfer (MR ↔ MRS)](eagreement-transfert.md)
 - [Absences and hospitalisations](../../facturation/absences.md)
 - [Departure and death](../../facturation/depart-deces.md)
 - [eHealth overview](index.md)

@@ -21,6 +21,9 @@ Can the assistant open a screen for me?
 : Yes. Type « open the planning » or « open the file of Mrs Dupont »: the screen or the file opens when one matches, otherwise the assistant proposes the closest ones.
 :::
 
+An administrator shows this feature by ticking **Actions and dictation** in **AI →
+Configuration**, block **Where the assistant works**.
+
 Besides questions, WideCare AI takes requests: « add a new admission request,
 Mr Roger Dubois, coming from the hospital, his daughter's phone is… ». It
 recognises a request, prepares the record and shows it on a **card** that you
@@ -47,7 +50,11 @@ to check before creating.
 
 - Correct or complete any field on the card.
 - Click **Create** (or **Ctrl + Enter**): the record is created with your
-  rights, and the card shows **Created:** with a link to it.
+  rights, and the card shows **Created:** with a link to it. The button reads
+  **Rename** when rooms are renamed, and **Open the room change** when a resident
+  changes room.
+- **Complete in the form**, on an admission request, opens the full form filled
+  in, not saved yet.
 - **Discard** drops the card.
 
 ![The card of a new admission request filled in from one sentence, with Create and Discard](../assets/screenshots/assistant/actions-01-demande.webp)
@@ -81,9 +88,10 @@ ones. Nothing opens that your rights do not allow.
 ## Dictation
 
 Dictation uses the microphone of your computer or tablet. The browser asks
-once to allow it for WideCare. Depending on the settings, the speech is
-transcribed on your computer or by the house's engine; it is never sent outside
-the house's network or the European Union.
+once to allow it for WideCare. The speech is transcribed on the computer itself
+when the browser can do it; otherwise by Mistral, in the European Union, or by
+the house's own transcription server. It is never sent outside the house's
+network or the European Union.
 
 ## Learn more
 

@@ -27,17 +27,21 @@ right person, and offers the button that fixes each finding.
 
 ## The agents
 
-**AI → Agents → Agents** lists the agents of the database. WideCare comes with
-agents for billing, admissions and agreements, **delivered inactive**: an
-administrator activates the ones the house wants.
+**AI → Agents → Agents** lists the agents of the database, for the database
+administrators. WideCare comes with agents for billing, admissions and
+agreements, **delivered inactive**: an administrator activates the ones the
+house wants.
 
 On an agent:
 
 - when it runs — **On demand**, **Every day** or **Every week**, with its
   **Next run**;
-- **Runs as** — the user whose rights it reads with — and **To-dos for** — who
-  receives the to-dos it leaves;
-- the **Tools** tab — the checks it runs, each with a short explanation.
+- **Runs as** — the user whose rights it reads with — and **To-dos for** — who receives the to-dos it leaves; empty, the person it runs as;
+- the **Tools** tab — the checks it runs, each with a short explanation and,
+  when time counts, a **Threshold (days)**.
+
+A finding leaves **one** to-do, not a new one at every run. Someone only receives
+to-dos about records that are in their own menus. The runs are kept 90 days.
 
 ![An agent: when it runs, whose rights it reads with, who receives its to-dos and its checks](../assets/screenshots/assistant/agents-01-agent.webp)
 

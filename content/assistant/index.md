@@ -95,8 +95,8 @@ without searching the documentation or counting towards the daily limit.
 
 ## Length of the answers and model
 
-The button **Model, length of the answers, usage** at the top of the window
-sets:
+When a language model writes the answers, the button **Model, length of the
+answers, usage**, in the question field next to **Send**, sets:
 
 - the **length** of the answers: **Concise** (the essentials, in a few lines),
   **Standard** (the steps, complete — the default) or **In depth** (more
@@ -125,8 +125,8 @@ section **WideCare AI**):
   processing agreement is signed.
 - **Key** — for a hosted engine, paste the provider's key and save, then test
   it. It is never shown again; delete it to go back to search only.
-- **Model** — the engine's model; for a local server, **List the models
-  installed** shows the ones it has. Several models can be offered in the
+- **Model** — the engine's model; **List the models** shows the ones the
+  engine has. Several models can be offered in the
   window.
 - **Consumption** — how much a paid engine may cost: **None** (no paid engine is
   called), **Saving** (the default: a cheaper model, shorter exchanges) or
@@ -147,8 +147,10 @@ section **WideCare AI**):
 ![The block Where the assistant works: one switch for each possibility, in the window and in the field app](../assets/screenshots/assistant/index-05-ou-travaille.webp)
 
 In the same settings, the block **Where the assistant works** opens more to the
-assistant. The first four need a local server or Mistral, and are off by
-default:
+assistant. All are off by default. **Actions and dictation** shows the
+microphone, the paper clip and the cards in the window: see
+[Actions and dictation](actions.md). The four below need a local server or
+Mistral:
 
 - **The engine reads the database** — in the window, the assistant answers
   about what you may see, residents and rooms for instance, with your rights
@@ -189,6 +191,6 @@ house's local server or by an engine in the European Union. See
 - [Actions and dictation](actions.md)
 - [Documents dropped in the assistant](documents.md)
 - [Agents and checks](agents.md)
-- [Privacy of the assistant](confidentialite.md)
 - [WideCare AI on the phone](app-terrain.md)
+- [Privacy of the assistant](confidentialite.md)
 - [Getting started](../premiers-pas.md)

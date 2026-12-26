@@ -142,6 +142,9 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 .md-typeset details.tip,
 .md-typeset .admonition.hint,
 .md-typeset .admonition.success { border-color: #bfe6cf; background: var(--wc-vert-fond); }
+.md-typeset .note > .admonition-title::before,
+.md-typeset .info > .admonition-title::before,
+.md-typeset .seealso > .admonition-title::before { background-color: var(--md-primary-fg-color); }
 .md-typeset .tip > .admonition-title::before,
 .md-typeset .hint > .admonition-title::before,
 .md-typeset .success > .admonition-title::before { background-color: var(--wc-vert); }
@@ -211,20 +214,35 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   .rh-zoom img:not([src*="/phone-"]) { max-width: none; max-height: none; width: 900px; }
 }
 
-/* ---------- Tableaux ---------- */
-.md-typeset table:not([class]) {
+/* ---------- Tableaux ----------
+   Sphinx donne ses propres classes à chaque tableau (docutils data) : un
+   sélecteur `table:not([class])` n'en touche aucun. */
+.md-typeset table.data:not(.plain) {
   border: 1px solid var(--lplg-border);
   border-radius: 12px;
-  overflow: hidden;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   box-shadow: none;
 }
-.md-typeset table:not([class]) th {
+.md-typeset table.data:not(.plain) th {
   background: var(--lplg-blue-2);
   color: var(--wc-heading);
   font-weight: 700;
 }
-.md-typeset table:not([class]) td { border-top-color: var(--lplg-border); }
+.md-typeset table.data:not(.plain) th,
+.md-typeset table.data:not(.plain) td { padding: 0.75em 1em; }
+.md-typeset table.data:not(.plain) td { border-top-color: var(--lplg-border); }
+.md-typeset table.data:not(.plain) tbody tr:hover { background-color: var(--wc-hover-bg); box-shadow: none; }
+
+/* ---------- Diagrammes (rh-mermaid.js) ----------
+   Un schéma large garde des libellés lisibles : il défile dans son cadre
+   au lieu de rétrécir. */
+.rh-mermaid-diagram { margin: 1.2em 0; overflow-x: auto; }
+.rh-mermaid-diagram svg { display: block; height: auto; }
+
+/* L'ancre « ¶ » d'un titre, invisible, passait seule à la ligne quand le titre
+   remplissait la sienne : un blanc d'une ligne sous le titre. */
+.md-typeset :is(h1, h2, h3, h4, h5, h6) > .headerlink { position: absolute; }
+@media screen and (max-width: 59.9375em) { .md-typeset .headerlink { display: none; } }
 
 /* ---------- En-tête CLAIR ---------- */
 .md-header {
@@ -261,9 +279,9 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   .md-header__inner > label.md-header__button[for="__drawer"] { order: 0; }
   .md-header__inner > :not(.md-logo):not(label[for="__drawer"]) { order: 2; }
 }
-/* Téléphone : le symbole seul (petits formats de la charte), pour laisser la
-   place au secteur et au pays. */
-@media screen and (max-width: 44.9375em) {
+/* Téléphone et petite tablette : le symbole seul (petits formats de la charte),
+   pour laisser la place au secteur et au pays. */
+@media screen and (max-width: 47.9375em) {
   .md-header__button.md-logo { margin-right: 0.3rem; }
   .md-header__button.md-logo img { content: url("logos/widecare-symbole-positif.svg"); height: 1.5rem; }
   [data-md-color-scheme="slate"] .md-header__button.md-logo img { content: url("logos/widecare-symbole-blanc.svg"); }
@@ -293,6 +311,11 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
    très loin à droite sur un grand écran. */
 .md-content { max-width: 40rem; margin-left: auto; margin-right: auto; }
 .md-header__inner { position: relative; gap: 0.35rem; }
+/* De gauche à droite : marque, secteur, pays, recherche, puis les contrôles.
+   Le thème écrit la bascule clair / sombre avant la recherche. */
+.md-header .md-header__inner > .md-header__option.md-header__option { order: 3; }
+.md-header .md-header__inner > .lplg-site-link.lplg-site-link { order: 4; }
+.md-header .md-header__inner > .lplg-langswitch.lplg-langswitch { order: 5; }
 
 /* Recherche CENTRÉE sur écran large : logo à gauche, contrôles à droite.
    Centrée par `left` et une marge négative, jamais par `transform` : un
@@ -316,15 +339,26 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   .md-search__form { width: 100%; height: 1.9rem; }
   .md-search__input { height: 100%; }
 }
-/* Tant que l'écran n'est pas assez large, le champ centré recouvrait le choix du
-   pays (jusqu'à 1800 px). Il se cale alors à droite, contre les contrôles, et
-   prend la place qui reste. Au-delà de 2000 px, le thème grossit les rem : la
-   place manque de nouveau un moment. */
-@media screen and (min-width: 76.25em) and (max-width: 119.9375em),
+/* Téléphone : ouverte, la recherche occupe tout l'écran ; ni filet ni arrondi. */
+@media screen and (max-width: 59.9375em) {
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__form,
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__output { border-radius: 0; border-width: 0 0 1px; }
+}
+/* Tant que l'écran n'est pas assez large, un champ centré ou de largeur fixe
+   recouvrait le choix du pays ou poussait les langues hors de l'écran, selon la
+   longueur des noms dans chaque langue. Il prend donc la place qui reste entre
+   le pays et les contrôles ; ouvert, il s'élargit vers la gauche. Au-delà de
+   2000 px, le thème grossit les rem : la place manque de nouveau un moment. */
+@media screen and (min-width: 60em) and (max-width: 119.9375em),
        screen and (min-width: 125em) and (max-width: 134.9375em) {
   .md-search {
-    --rh-search-w: min(22rem, 100vw - 50.9rem);
-    left: auto; right: 17rem; margin-left: 0;
+    position: relative; left: auto; margin-left: auto;
+    flex: 1 1 0; width: auto; min-width: 0; max-width: 22rem;
+  }
+  .md-search__inner { float: none; width: 100%; }
+  .md-search__scrollwrap { width: 100%; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__inner {
+    flex: none; width: 30rem; margin-left: calc(100% - 30rem);
   }
 }
 /* Champ de recherche : fond-page, filet bordure, arrondi 12 px. */
@@ -409,7 +443,25 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 .md-footer, .md-footer-meta { border-top: 1px solid var(--lplg-border); }
 .md-footer__link, .md-footer-meta a, .md-copyright a { color: var(--md-footer-fg-color) !important; }
 .md-footer__link:hover, .md-footer-meta a:hover { color: var(--wc-bleu) !important; }
-.md-footer__title { font-family: var(--wc-display); }
+/* Précédent / suivant : centrés sous le texte, à sa largeur. */
+.md-footer__inner.md-grid { max-width: 40rem; padding: 0.4rem 1rem; }
+.md-footer .md-footer__link { margin: 0.5rem 0; padding: 0; opacity: 1; align-items: center;
+  flex: 0 1 auto; width: auto; max-width: 50%; min-width: 0; }
+.md-footer .md-footer__link .md-footer__title { display: block; flex: 0 1 auto; min-width: 0; margin: 0; padding: 0 0.4rem;
+  max-width: none; font-family: var(--wc-display); font-weight: 600; font-size: 0.8rem; line-height: 1.35; }
+.md-footer .md-footer__link .md-ellipsis { white-space: normal; overflow: visible; overflow-wrap: anywhere; hyphens: auto; }
+@media screen and (max-width: 44.9375em) {
+  .md-footer__inner.md-grid { padding: 0.4rem 0.4rem; }
+  .md-footer .md-footer__link .md-footer__title { font-size: 0.75rem; padding: 0 0.2rem; }
+}
+/* La colonne de texte est centrée entre le menu (17rem) et la table des
+   matières (12,1rem) : le pied s'aligne sur elle, pas sur la fenêtre. */
+@media screen and (min-width: 76.25em) {
+  .md-main:has(.md-sidebar--primary:not([hidden])) ~ .md-footer .md-footer__inner { position: relative; left: 2.45rem; }
+}
+.md-footer__direction { position: static; display: block; padding: 0; font-family: var(--wc-label); font-weight: 500;
+  font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 1; color: var(--md-footer-fg-color--light); }
+.md-footer__button { margin: 0; padding: 0.3rem; }
 .md-copyright { color: var(--md-footer-fg-color--light); font-size: 0.66rem; }
 [data-md-color-scheme="slate"] .md-footer__link,
 [data-md-color-scheme="slate"] .md-footer-meta a,
@@ -439,6 +491,8 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 @media screen and (max-width: 44.9375em) {
   .md-footer-meta .lplg-cta { flex-direction: column; padding-right: calc(1.1rem + 2.35rem + 0.4rem); }
   .md-footer-meta a.lplg-cta__link { justify-content: space-between; padding: 0.55rem 0.8rem; }
+  /* La même colonne reste libre à côté des mentions. */
+  .md-footer-meta .md-copyright { padding-right: calc(1.1rem + 2.35rem + 0.4rem); }
 }
 @media print { .md-footer-meta .lplg-cta { display: none; } }
 
@@ -478,8 +532,10 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
    (globaltoc_collapse = False dans conf.py) : chaque section se déplie sur place.
    Rien n'est ciblé par position : les groupes et les sections portent un id
    stable (#__nav_N_label, #__nav_2_N) donné par le thème dans l'ordre du sommaire. */
-.md-sidebar--primary { border-right: 1px solid var(--lplg-border); }
-.md-nav__title { font-family: var(--wc-label); }
+.md-nav__title { font-family: var(--wc-label); font-weight: 500; color: var(--wc-heading); }
+/* Le thème coupe les mots composés dans le menu (« e|Fact », « Wide|Care ») :
+   « (e » restait seul en bout de ligne. */
+.md-nav wbr { display: none; }
 .md-sidebar--primary .md-nav--primary { background: transparent; }
 .md-nav { font-size: 0.76rem; line-height: 1.4; }
 .md-nav--primary > .md-nav__title {
@@ -491,6 +547,16 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   /* Plus large que les 12,1rem du thème : à 15rem encore, la moitié des
      sous-pages (« Les admissions (pipeline CRM) ») passaient sur deux lignes. */
   .md-sidebar--primary { width: 17rem; }
+  /* Le filet de la colonne est peint sur le corps de page : la colonne du
+     thème n'a pas de hauteur propre, son bord s'arrêtait au premier titre. */
+  .md-main__inner:has(> .md-sidebar--primary:not([hidden])) {
+    background: linear-gradient(var(--lplg-border), var(--lplg-border)) 17rem 0 / 1px 100% no-repeat;
+  }
+  /* « WideCare » : déjà dit par le logo, juste au-dessus ; il restait collé
+     en haut de la colonne et recouvrait le premier groupe. */
+  .md-nav--primary > .md-nav__title { display: none; }
+  /* Le bouton Support ne couvre pas la fin d'une longue table des matières. */
+  .md-sidebar--secondary .md-sidebar__inner { padding-bottom: 3.6rem; }
   /* Le thème réserve à droite `100% - 11,5rem` : sans ça le contenu restait
      à 230 px quelle que soit la largeur de la colonne. */
   .md-sidebar--primary .md-sidebar__inner { padding-right: 0; }
@@ -571,6 +637,7 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   .md-nav--primary .md-nav__item { padding: 0; }
   .md-nav--primary .md-nav__list .md-nav__link {
     display: flex; align-items: center;
+    gap: 0;  /* le thème en met 8px : les applications sortaient du rail */
     margin: 1px 0; padding: 0.32rem 0.5rem 0.32rem var(--rh-nav-rail);
     border-radius: 8px; color: var(--wc-link);
   }
@@ -604,7 +671,7 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 
   /* Sous-pages : un cran à droite du titre de leur section, jamais à gauche. */
   .md-nav--primary .md-nav__item--nested:not(.md-nav__item--section) > .md-nav > .md-nav__list {
-    margin-left: var(--rh-nav-step); padding: 0;  /* le thème remet 12px à gauche */
+    margin-left: var(--rh-nav-step); padding: 0 0 0.4rem;  /* le thème remet 12px à gauche */
   }
   /* Le dépliage du thème anime la hauteur de la boîte, mais la laissait
      `overflow: visible` : en se refermant, les sous-pages débordaient sur la
@@ -616,7 +683,8 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   .md-nav--primary .md-nav__list .md-nav__container:has(> a.md-nav__link--active) {
     background: var(--lplg-blue); color: #fff !important; font-weight: 700;
   }
-  .md-nav--primary .md-nav__list .md-nav__container:has(> a.md-nav__link--active) > .md-nav__link { color: #fff !important; }
+  .md-nav--primary .md-nav__list .md-nav__container:has(> a.md-nav__link--active) > .md-nav__link,
+  .md-nav--primary .md-nav__list .md-nav__container:has(> a.md-nav__link--active) > label .md-nav__icon { color: #fff !important; }
   .md-nav--primary .md-nav__list .md-nav__link--active:hover,
   .md-nav--primary .md-nav__list .md-nav__container:has(> a.md-nav__link--active):hover { background: var(--lplg-blue); }
 
@@ -629,6 +697,7 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
      « mono:<nom> » dans conf.py) : quelle entrée les reçoit est calculé au
      build par _ext/countries.py, d'après sa page et non sa position. */
   :root {
+    --rh-appicon-settings: var(--rh-icon-admin);
     --rh-appicon-document: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M6 2h8l4 4v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1.5V8h4.5L13 3.5zM8 13h8v-2H8zm0 4h8v-2H8z'/></svg>");
     --rh-appicon-pill: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M4.2 13.4l9.2-9.2a5 5 0 017.1 7.1l-9.2 9.2a5 5 0 01-7.1-7.1zm1.4 1.4a3 3 0 004.2 4.2l4.6-4.6-4.2-4.2z'/></svg>");
     --rh-appicon-stethoscope: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M5 2h2v2H6v5a4 4 0 008 0V4h-1V2h2a1 1 0 011 1v6a6 6 0 01-5 5.9V16a4 4 0 008 0v-1.2a3 3 0 112 0V16a6 6 0 01-12 0v-1.1A6 6 0 014 9V3a1 1 0 011-1zm14 9a1 1 0 100 2 1 1 0 000-2z'/></svg>");
@@ -643,18 +712,18 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   /* Espace Belgique : eHealth, Forfait et Centre de jour sont les seules
      sections dépliables. On les reconnaît à leurs sous-pages (jamais à leur
      position, qui change dès qu'on ajoute une page). */
-  .md-nav__item--nested:has(> nav a[href*="suivi-simulations/"]) > .md-nav__container > a { --rh-app-icon: url("app-icons/funding.png"); }
+  .md-nav__item--nested:has(> nav > .md-nav__list > .md-nav__item > a[href*="suivi-simulations/"]) > .md-nav__container > a { --rh-app-icon: url("app-icons/funding.png"); }
   /* eHealth et Centre de jour n'ont pas d'icône d'app propre :
      pictogramme à la couleur du texte. */
-  .md-nav__item--nested:has(> nav a[href*="mda-erreurs/"]) > .md-nav__container > a::before,
-  .md-nav__item--nested:has(> nav a[href*="norme-personnel/"]) > .md-nav__container > a::before {
+  .md-nav--primary .md-nav__list .md-nav__item--nested:has(> nav > .md-nav__list > .md-nav__item > a[href*="mda-erreurs/"]) > .md-nav__container > a::before,
+  .md-nav--primary .md-nav__list .md-nav__item--nested:has(> nav > .md-nav__list > .md-nav__item > a[href*="norme-personnel/"]) > .md-nav__container > a::before {
     background: currentColor; opacity: 0.75;
     -webkit-mask: var(--rh-app-icon) center / contain no-repeat;
     mask: var(--rh-app-icon) center / contain no-repeat;
   }
   /* Le Centre de jour a un soleil : on vient la journée. */
-  .md-nav__item--nested:has(> nav a[href*="norme-personnel/"]) > .md-nav__container > a { --rh-app-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9zM11 1h2v3.2h-2zm0 18.8h2V23h-2zM1 11h3.2v2H1zm18.8 0H23v2h-3.2zM4.1 5.5l1.4-1.4 2.3 2.3-1.4 1.4zm12.1 12.1l1.4-1.4 2.3 2.3-1.4 1.4zM4.1 18.5l2.3-2.3 1.4 1.4-2.3 2.3zm12.1-12.1l2.3-2.3 1.4 1.4-2.3 2.3z'/></svg>"); }
-  .md-nav__item--nested:has(> nav a[href*="mda-erreurs/"]) > .md-nav__container > a { --rh-app-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M20.5 9.5C20.5 12 12 20 12 20S3.5 12 3.5 9.5 5.5 5 8 5c1.5 0 3 1 4 2.5C13 6 14.5 5 16 5c2.5 0 4.5 2 4.5 4.5z'/></svg>"); }
+  .md-nav__item--nested:has(> nav > .md-nav__list > .md-nav__item > a[href*="norme-personnel/"]) > .md-nav__container > a { --rh-app-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9zM11 1h2v3.2h-2zm0 18.8h2V23h-2zM1 11h3.2v2H1zm18.8 0H23v2h-3.2zM4.1 5.5l1.4-1.4 2.3 2.3-1.4 1.4zm12.1 12.1l1.4-1.4 2.3 2.3-1.4 1.4zM4.1 18.5l2.3-2.3 1.4 1.4-2.3 2.3zm12.1-12.1l2.3-2.3 1.4 1.4-2.3 2.3z'/></svg>"); }
+  .md-nav__item--nested:has(> nav > .md-nav__list > .md-nav__item > a[href*="mda-erreurs/"]) > .md-nav__container > a { --rh-app-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M20.5 9.5C20.5 12 12 20 12 20S3.5 12 3.5 9.5 5.5 5 8 5c1.5 0 3 1 4 2.5C13 6 14.5 5 16 5c2.5 0 4.5 2 4.5 4.5z'/></svg>"); }
 
   /* --- Mode sombre ------------------------------------------------------ */
   [data-md-color-scheme="slate"] .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link { color: #8fb0ff; }
@@ -720,8 +789,8 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18); }
 .rh-caret { width: 0.9rem; height: 0.9rem; fill: currentColor; opacity: 0.75; margin-right: -0.15rem; }
 .rh-switch__menu {
-  display: none; position: absolute; top: calc(100% + 0.35rem); right: 0; z-index: 10;
-  min-width: 12rem; padding: 0.3rem; border-radius: 12px;
+  display: none; position: absolute; top: calc(100% + 0.35rem); left: 0; z-index: 10;
+  min-width: 12rem; max-width: calc(100vw - 1rem); padding: 0.3rem; border-radius: 12px;
   background: var(--md-default-bg-color); color: var(--md-default-fg-color);
   box-shadow: 0 1px 2px rgba(11, 31, 77, 0.06), 0 10px 30px rgba(11, 31, 77, 0.12); border: 1px solid var(--lplg-border);
 }
@@ -740,8 +809,8 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   padding: 0.12rem 0.45rem; border-radius: 6px; background: var(--wc-bordure); color: var(--wc-navy);
 }
 [data-md-color-scheme="slate"] .rh-switch__menu .rh-country.is-current { background: #3b63ff; }
-/* Téléphone : le drapeau seul dans l'en-tête, le nom reste dans le menu. */
-@media screen and (max-width: 44.9375em) { .rh-switch__name { display: none; } }
+.rh-secticon { width: 1rem; height: 1rem; flex: 0 0 auto; fill: currentColor; }
+.rh-switch__button .rh-secticon { display: none; }
 
 /* Encadré pays dans une page commune — `:class: rh-country rh-country-be`.
    Il ne s'affiche que pour le pays choisi (CSS émise par _ext/countries.py)
@@ -761,18 +830,17 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
    suit, et ce qui vient ensuite (recherche, langues) est poussé à droite. */
 .rh-countryswitch { margin-right: auto; }
 .rh-switch { margin-left: 0.1rem; }
+.rh-switch__button { white-space: nowrap; }
 .rh-switch::before {
   content: "›"; margin-right: 0.45rem; opacity: 0.55; font-weight: 400;
 }
 .rh-switch { display: inline-flex; align-items: center; }
 .rh-crumb-sep { margin: 0 0.45rem; opacity: 0.55; font-weight: 400; }
 .rh-suite { font-family: var(--wc-display); font-weight: 600; }
-.rh-suite-label {
-  margin-left: 0.45rem; padding: 0.08rem 0.45rem; border-radius: 6px;
-  font-family: var(--wc-label); font-size: 0.56rem; font-weight: 500;
-  letter-spacing: 0.14em; text-transform: uppercase; vertical-align: middle;
-  background: var(--lplg-blue-2); border: 1px solid var(--lplg-border);
-}
+.rh-suite-label { white-space: nowrap; }
+@media screen and (min-width: 45em) { .rh-suiteswitch .rh-switch__menu { min-width: 16rem; } }
+@media screen and (min-width: 60em) { .rh-switch__menu { left: 0.85rem; } }
+.rh-switch__menu .rh-country:focus-visible { outline: 2px solid var(--md-primary-fg-color); outline-offset: -2px; }
 /* Tablette : la barre du haut débordait de l'écran (jusqu'à 250 px à 768 px).
    Le lien vitrine (repris dans le pied de page) et le nom du pays (repris dans
    son menu) s'effacent ; sous 960 px, les « › » et la bascule clair / sombre. */
@@ -781,16 +849,27 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
   .md-header__option[data-md-component="palette"], .md-header [data-md-component="palette"] { display: none; }
   .rh-switch::before { display: none; }
 }
-/* Téléphone : symbole, secteur et drapeau ; le nom du pays reste dans son menu. */
+/* Téléphone : le symbole WideCare, le pictogramme du secteur, le drapeau, la
+   loupe et les langues ; les noms sont dans les menus, qui prennent la largeur
+   de l'écran (calés sur leur bouton, ils sortaient à gauche). */
 @media screen and (max-width: 44.9375em) {
   .rh-switch__name, .rh-suite-label { display: none; }
+  .rh-switch__button .rh-secticon { display: block; }
   /* Le mode suit le téléphone ; la bascule rendrait la place aux langues. */
   .md-header__option[data-md-component="palette"], .md-header [data-md-component="palette"] { display: none; }
-  .lplg-langswitch { margin: 0 0.1rem; }
-  .lplg-langswitch .lplg-lang { padding: 0.2rem 0.35rem; letter-spacing: 0.06em; }
-  .rh-switch::before { display: none; }
+  .md-header__inner { gap: 0.1rem; }
+  .lplg-langswitch { margin: 0 0.2rem 0 0; }
+  .lplg-langswitch .lplg-lang { padding: 0.3rem 0.35rem; letter-spacing: 0.06em; }
   .rh-switch { margin: 0 0.1rem; }
-  .rh-switch__button { padding: 0.2rem 0.35rem; gap: 0.2rem; }
+  .rh-switch__button { height: 1.6rem; padding: 0 0.35rem; gap: 0.2rem; }
+  .rh-switch__menu { position: fixed; top: 2.6rem; left: 0.5rem; right: 0.5rem; }
+  .rh-switch__menu .rh-country { padding: 0.6rem; font-size: 0.8rem; }
+  .rh-suite-sub { font-size: 0.68rem; }
+}
+/* Très petit téléphone : les flèches des deux menus cèdent la place. */
+@media screen and (max-width: 23.4em) {
+  .rh-switch__button .rh-caret { display: none; }
+  .lplg-langswitch .lplg-lang { padding: 0.3rem 0.28rem; }
 }
 
 /* Menu des suites : le nom de la suite, et son métier en petit dessous. */
@@ -815,15 +894,18 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 .rh-suite-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
 @media (max-width: 40em) { .rh-suite-cards { grid-template-columns: 1fr; } }
 .md-typeset a.rh-suite-card.is-live { position: relative; overflow: hidden; justify-content: flex-end;
-  min-height: 12rem; padding: 1.1rem 1.2rem; border: 2px solid transparent; border-radius: 20px; color: #fff;
-  background: var(--wc-navy) center / cover no-repeat border-box; box-shadow: none;
-  transition: border-color 0.15s ease; }
+  min-height: 12rem; padding: 1.1rem 1.2rem; border: 0; border-radius: 20px; color: #fff;
+  background: var(--wc-navy) center / cover no-repeat; box-shadow: none; }
+/* Pas de bordure, même transparente : la photo y passait sans le voile et
+   dessinait un liseré clair. Le survol est un contour, posé par-dessus. */
 .md-typeset a.rh-suite-card.is-live::before { content: ""; position: absolute; inset: 0;
-  background: rgba(11, 31, 77, 0.42); }
+  background: rgba(11, 31, 77, 0.56); }
 .md-typeset a.rh-suite-card.is-live > * { position: relative; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55); }
 .md-typeset a.rh-suite-card.is-live .rh-suite-card__name { font-size: 1.35rem; line-height: 1.2; }
 .md-typeset a.rh-suite-card.is-live .rh-suite-card__label { font-size: 0.8rem; color: #fff; }
-.md-typeset a.rh-suite-card.is-live:hover { border-color: var(--wc-bleu); transform: none; box-shadow: none; }
+.md-typeset a.rh-suite-card.is-live:hover,
+.md-typeset a.rh-suite-card.is-live:focus-visible { outline: 3px solid var(--md-primary-fg-color); outline-offset: -3px;
+  transform: none; box-shadow: none; }
 .md-typeset a.rh-suite-card[data-pick-sector="mr"] { background-image: url("sectors/mr.webp"); }
 .md-typeset a.rh-suite-card[data-pick-sector="csj"] { background-image: url("sectors/csj.webp"); }
 .md-typeset a.rh-suite-card[data-pick-sector="rs"] { background-image: url("sectors/rs.webp"); }
@@ -850,4 +932,5 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 .rh-hidden { display: none !important; }
 
 /* Pendant une recherche, le bouton Support ne recouvre pas les résultats. */
-body:has(#__search:checked) .lplg-support-fab { display: none; }
+body:has(#__search:checked) .lplg-support-fab,
+body:has(#__drawer:checked) .lplg-support-fab { display: none; }

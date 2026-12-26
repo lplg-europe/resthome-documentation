@@ -61,6 +61,7 @@ WideCare picks the right shape on its own:
 | Both rooms cost the same | The stay simply changes room. Nothing is credited or re-issued. |
 | The resident has not moved in yet (change dated on or before the arrival) | A correction: the whole stay is re-priced on the right room, with no split. |
 | The rooms are priced differently and the resident is already in | The stay is **split** at the change date: the old room is billed up to the day before, the new room from that day. Documents already issued are corrected — a supplementary invoice or a credit note for what was already billed. |
+| The new room is in another house of the group | The stay ends the day before the change and goes on as a new stay in the other house, whatever the price. Each house bills its own days. |
 
 :::{admonition} No new admission
 :class: note
@@ -75,7 +76,8 @@ insurer. Only the **accommodation** follows the new rate.
 Each room change also:
 
 - puts the **new room** on the housekeeping board **To prepare** and the room
-  being left **To clean**, with a task for the housekeeping team — see [Room
+  being left **To clean** (unless the resident had not arrived yet), with a task
+  for the housekeeping team — see [Room
   housekeeping](entretien-chambres.md);
 - opens the **move-in tasks** of the resident, due on the change date — see
   [The move-in procedure](procedure-emmenagement.md);
@@ -178,12 +180,8 @@ assessment](../belgique/katz.md).
 
 ## Assigning from the room
 
-The **Assign Resident** button of a free room also moves an already-housed
-resident. Within the same sector it is a room change: enter the **Change date**
-and click **Change Room**; the price follows the room, and a date to come is
-only scheduled. For another sector, **Transfer Resident** leads to the transfer
-between sectors described above — see
-[Rooms and occupancy](chambres.md).
+The **Assign Resident** button of a room also moves a resident who is already
+housed: see [Rooms and occupancy](chambres.md).
 
 ## Learn more
 

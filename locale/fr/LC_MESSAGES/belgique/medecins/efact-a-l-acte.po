@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-08 20:39+0100\n"
+"POT-Creation-Date: 2026-12-26 16:34+0100\n"
 "PO-Revision-Date: 2026-11-08 20:50+0100\n"
 "Last-Translator: LPLG\n"
 "Language-Team: fr <LL@li.org>\n"
@@ -66,11 +66,11 @@ msgstr "WideCare envoie-t-il le fichier à MyCareNet ?"
 
 #: ../../content/belgique/medecins/efact-a-l-acte.md:20
 msgid ""
-"Not yet. WideCare builds and checks the 920000 file; **Mark as sent** "
-"records that it left."
+"You send it yourself. WideCare builds and checks the 920000 file, which you "
+"download; **Mark as sent** records that it left."
 msgstr ""
-"Pas encore. WideCare construit et contrôle le fichier 920000 ; **Marquer "
-"comme envoyé** enregistre qu'il est parti."
+"Vous l'envoyez vous-même. WideCare construit et contrôle le fichier 920000, "
+"que vous téléchargez ; **Marquer comme envoyé** enregistre qu'il est parti."
 
 #: ../../content/belgique/medecins/efact-a-l-acte.md:22
 msgid "What must I set before the first batch?"
@@ -129,14 +129,20 @@ msgstr ""
 "**Compte bancaire eFact** : le compte sur lequel les mutualités vous paient."
 
 #: ../../content/belgique/medecins/efact-a-l-acte.md:40
-msgid "Each patient needs a mutuality on their card."
-msgstr "Chaque patient doit avoir une mutualité sur sa fiche."
+msgid ""
+"Each patient needs a mutuality, a NISS and a sex on their card, and an "
+"insurability check (MDA) that covers the day of the act. The company needs "
+"its VAT number and a bank account."
+msgstr ""
+"Chaque patient a besoin d'une mutuelle, d'un NISS et d'un sexe sur sa fiche,"
+" et d'une vérification d'assurabilité (MDA) qui couvre le jour de l'acte. La"
+" société a besoin de son numéro de TVA et d'un compte bancaire."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:42
+#: ../../content/belgique/medecins/efact-a-l-acte.md:44
 msgid "Claim the acts"
 msgstr "Réclamer les actes"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:44
+#: ../../content/belgique/medecins/efact-a-l-acte.md:46
 msgid ""
 "Open **Practice → Billable Acts** and select the acts in third-party "
 "payment."
@@ -144,11 +150,11 @@ msgstr ""
 "Ouvrez **Cabinet → Actes facturables** et sélectionnez les actes en tiers "
 "payant."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:45
+#: ../../content/belgique/medecins/efact-a-l-acte.md:47
 msgid "Click **Actions → Claim in eFact**."
 msgstr "Cliquez sur **Actions → Réclamer en eFact**."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:47
+#: ../../content/belgique/medecins/efact-a-l-acte.md:49
 msgid ""
 "WideCare puts the acts in today's batches, **one per doctor and per "
 "mutuality**, and opens them. An act that cannot be claimed is left aside, "
@@ -158,11 +164,11 @@ msgstr ""
 "mutualité**, et les ouvre. Un acte qui ne peut pas être réclamé est laissé "
 "de côté, avec la raison dans le fil du lot."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:51
+#: ../../content/belgique/medecins/efact-a-l-acte.md:53
 msgid "The batch"
 msgstr "Le lot"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:53
+#: ../../content/belgique/medecins/efact-a-l-acte.md:55
 msgid ""
 "**eHealth → eFact per act** lists the batches: reference, envoi date, "
 "practitioner, insurer, envoi number, number of acts, amount claimed and "
@@ -172,7 +178,7 @@ msgstr ""
 "praticien, organisme assureur, numéro d'envoi, nombre d'actes, montant "
 "réclamé et statut."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:56
+#: ../../content/belgique/medecins/efact-a-l-acte.md:58
 msgid ""
 "A batch shows, under **Envoi**, the **Practitioner certificate**, the "
 "**Third-party payer NIHII**, the **Insurer** and its **OA code**; under "
@@ -226,25 +232,28 @@ msgstr "**Annulé**"
 msgid "The acts left the batch and can be claimed again."
 msgstr "Les actes ont quitté le lot et peuvent être réclamés à nouveau."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:71
+#: ../../content/belgique/medecins/efact-a-l-acte.md:73
 msgid ""
-"Click **Generate the file**. When the file cannot be built, the **Validation"
-" errors** say why: correct the acts or the patient, then click **Generate "
-"again**."
+"Click **Generate the file**. When the file cannot be built, a message lists "
+"every reason and the batch stays a draft: correct the acts or the patient, "
+"then click **Generate the file** once more. **Generate again** rebuilds a "
+"file already generated."
 msgstr ""
 "Cliquez sur **Générer le fichier**. Quand le fichier ne peut pas être "
-"construit, les **Erreurs de validation** disent pourquoi : corrigez les "
-"actes ou le patient, puis cliquez sur **Générer à nouveau**."
+"construit, un message en donne toutes les raisons et le lot reste en "
+"brouillon : corrigez les actes ou le patient, puis cliquez encore une fois "
+"sur **Générer le fichier**. **Générer à nouveau** refait un fichier déjà "
+"généré."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:74
+#: ../../content/belgique/medecins/efact-a-l-acte.md:77
 msgid "Download the **920000 file**."
 msgstr "Téléchargez le **Fichier 920000**."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:75
+#: ../../content/belgique/medecins/efact-a-l-acte.md:78
 msgid "Once the file has left, click **Mark as sent**."
 msgstr "Une fois le fichier parti, cliquez sur **Marquer comme envoyé**."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:77
+#: ../../content/belgique/medecins/efact-a-l-acte.md:80
 msgid ""
 "**Reset to Draft** brings a generated batch back to draft; **Cancel** frees "
 "its acts, until it is sent."
@@ -252,28 +261,39 @@ msgstr ""
 "**Remettre en brouillon** ramène un lot généré en brouillon ; **Annuler** "
 "libère ses actes, tant qu'il n'est pas envoyé."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:80
+#: ../../content/belgique/medecins/efact-a-l-acte.md:83
 msgid "Sending and answers"
 msgstr "Envoi et réponses"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:83
+#: ../../content/belgique/medecins/efact-a-l-acte.md:86
 msgid ""
-"WideCare builds and checks the file; it does not send it to MyCareNet nor "
-"read the mutualities' answers yet. The approvals of WideCare for the general"
-" practitioners' eFact are in preparation."
+"WideCare builds and checks the file. You download it, send it yourself, then"
+" click **Mark as sent** to record that it left."
 msgstr ""
-"WideCare construit et contrôle le fichier ; il ne l'envoie pas encore à "
-"MyCareNet et ne lit pas encore les réponses des mutualités. Les agréments de"
-" WideCare pour l'eFact des médecins généralistes sont en préparation."
+"WideCare construit et contrôle le fichier. Vous le téléchargez, vous "
+"l'envoyez vous-même, puis vous cliquez sur **Marquer comme envoyé** pour "
+"enregistrer qu'il est parti."
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:88
+#: ../../content/belgique/medecins/efact-a-l-acte.md:90
 msgid "What's next"
 msgstr "Pour continuer"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:90
+#: ../../content/belgique/medecins/efact-a-l-acte.md:92
 msgid "[Per-act billing](../../medecins/facturation-a-l-acte.md)"
 msgstr "[Facturation à l'acte](../../medecins/facturation-a-l-acte.md)"
 
-#: ../../content/belgique/medecins/efact-a-l-acte.md:91
+#: ../../content/belgique/medecins/efact-a-l-acte.md:93
 msgid "[The INAMI nomenclature](nomenclature.md)"
 msgstr "[La nomenclature INAMI](nomenclature.md)"
+
+#~ msgid "Each patient needs a mutuality on their card."
+#~ msgstr "Chaque patient doit avoir une mutualité sur sa fiche."
+
+#~ msgid ""
+#~ "WideCare builds and checks the file; it does not send it to MyCareNet nor "
+#~ "read the mutualities' answers yet. The approvals of WideCare for the general"
+#~ " practitioners' eFact are in preparation."
+#~ msgstr ""
+#~ "WideCare construit et contrôle le fichier ; il ne l'envoie pas encore à "
+#~ "MyCareNet et ne lit pas encore les réponses des mutualités. Les agréments de"
+#~ " WideCare pour l'eFact des médecins généralistes sont en préparation."

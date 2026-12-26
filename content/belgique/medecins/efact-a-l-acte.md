@@ -17,7 +17,7 @@ Why did some acts stay out of the batch?
 : One batch holds one billed month, and a doctor sends at most one file a day to each mutuality. The acts of a later month, or those beyond today's file, wait for the next batch: the batch's thread says how many.
 
 Does WideCare send the file to MyCareNet?
-: Not yet. WideCare builds and checks the 920000 file; **Mark as sent** records that it left.
+: You send it yourself. WideCare builds and checks the 920000 file, which you download; **Mark as sent** records that it left.
 
 What must I set before the first batch?
 : On your eHealth certificate: the **eFact profession code**, your **Agreement status** and the **eFact bank account** the mutualities pay you on.
@@ -37,7 +37,9 @@ On your certificate (**eHealth → Configuration → Identity and Certificates �
   agreement**, **2 - Partially adhering** or **9 - Not adhering**;
 - **eFact bank account**: the account the mutualities pay you on.
 
-Each patient needs a mutuality on their card.
+Each patient needs a mutuality, a NISS and a sex on their card, and an
+insurability check (MDA) that covers the day of the act. The company needs its
+VAT number and a bank account.
 
 ## Claim the acts
 
@@ -68,9 +70,10 @@ lists the acts with their **eFact invoice number**.
 | **Sent** | The file left. |
 | **Cancelled** | The acts left the batch and can be claimed again. |
 
-1. Click **Generate the file**. When the file cannot be built, the **Validation
-   errors** say why: correct the acts or the patient, then click **Generate
-   again**.
+1. Click **Generate the file**. When the file cannot be built, a
+   message lists every reason and the batch stays a draft: correct the acts or
+   the patient, then click **Generate the file** once more. **Generate again**
+   rebuilds a file already generated.
 2. Download the **920000 file**.
 3. Once the file has left, click **Mark as sent**.
 
@@ -80,9 +83,8 @@ acts, until it is sent.
 :::{admonition} Sending and answers
 :class: warning
 
-WideCare builds and checks the file; it does not send it to MyCareNet nor read
-the mutualities' answers yet. The approvals of WideCare for the general
-practitioners' eFact are in preparation.
+WideCare builds and checks the file. You download it, send it yourself, then
+click **Mark as sent** to record that it left.
 :::
 
 ## What's next

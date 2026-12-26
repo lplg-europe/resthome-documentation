@@ -150,7 +150,7 @@ billing**. Without one of these two levers, the resident share keeps being sent
 - CPAS coverage concerns the **resident share** (room + supplements), not the
   **dependency allowance** (health-insurance-fund share, via eFact).
 - First create the CPAS in **Billing → Configuration → Payers → CPAS**, then link it to
-  the resident in the **Billing** tab.
+  the resident in the **Invoicing** tab of their contact.
 - Coverage is **full** or **partial**; the **CPAS Monthly Amount** only applies
   to partial coverage.
 - The CPAS fields **record** the decision; to **route** the invoice, use the

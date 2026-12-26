@@ -23,7 +23,7 @@ How is actual intake calculated?
 : From the meal round: for each plate served, you record the amount eaten (Not Eaten, 25%, 50%, 75%, Fully Eaten). WideCare multiplies the per-portion values of the dishes served by this percentage, adds the logged drinks, then compares the 3-day average with the targets.
 
 Why does the Nutrition tab say nothing was recorded?
-: No meal was served or refused, or no drink was logged, over the last three days. WideCare then shows no coverage and raises no deficit: an empty record is not a good score. Record the round and the drinks.
+: No amount eaten was noted and no meal was refused, or no drink was logged, over the last three days. WideCare then shows no coverage and raises no deficit: an empty record is not a good score. Record the round and the drinks.
 
 Who receives the undernutrition or deficit alerts?
 : A daily task creates a to-do activity. The undernutrition alert goes to the head nurse (then the manager); nutritional deficit or hydration deficit alerts go first to the kitchen staff, then to the head nurse, then to the manager. Each alert is repeated at most once every 30 days per resident.
@@ -158,14 +158,19 @@ consumed with their targets.
 - **Energy Coverage**, **Protein Coverage** and **Fluid Coverage** — the
   **3-day average** as a percentage of the target.
 - **Nutrition Deficit** and **Hydration Deficit** — ticked when coverage falls
-  below the configured threshold (75% by default).
+  below the configured threshold (75% by default). **Nutrition Deficit** also
+  needs at least a third of the meals expected over the three days to be noted.
 - **Log Drink** records a drink for this resident; **Hydration History** opens
   their drinks.
 
 How the average is read:
 
-- Only the meals **served or refused** count as recorded; a place laid but not
-  dealt with is not a meal.
+- Only a meal **refused**, or **served with its amount eaten**, counts as
+  recorded. A plate served without an amount and a meal marked **Absent** are
+  left out of the average.
+- A meal of a past day that nobody dealt with counts as not eaten. The day in
+  progress counts only for what is noted, until an hour and a half after its last
+  meal.
 - A resident admitted less than three days ago is averaged over the days since
   their arrival.
 - A resident who eats only some meals in the home is compared with the share of
@@ -175,9 +180,9 @@ How the average is read:
 :::{admonition} Nothing recorded is not a good score
 :class: warning
 
-When no meal or no drink was recorded over the last three days, the tab says so
-(**No meal recorded over the last three days**, **No drink recorded over the
-last three days**) instead of showing a coverage, and no deficit is raised.
+When no amount eaten or no drink was noted over the last three days, the tab says
+so (**No amount eaten noted over the last three days**, **No drink recorded over
+the last three days**) instead of showing a coverage, and no deficit is raised.
 Record the round and the drinks: see [The meal round](distribution.md).
 :::
 
@@ -202,8 +207,10 @@ the **Amount Eaten** of the plate (**Not Eaten**, **25%**, **50%**, **75%**,
 eaten.
 
 WideCare multiplies the **per-portion** values of the dishes served by this
-percentage. The dishes must carry their values and portions: see [Dishes and
-nutritional values](plats.md).
+percentage. When none of the dishes of the meal carries values, the coverage counts the share
+eaten of what that meal should bring to the resident. For a precise figure, give
+the dishes their values and portions: see [Dishes and nutritional
+values](plats.md).
 
 For the residents followed for nutrition (status at risk or confirmed, a
 deficit, or an **Intake monitoring** care at that meal), the amount is **owed**:

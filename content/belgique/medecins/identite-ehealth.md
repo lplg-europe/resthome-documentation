@@ -95,8 +95,7 @@ In **Settings**, the **eHealth** tab sets for the whole practice:
   and no call leaves WideCare.
 
 Keep the **Acceptance** environment and the stub mode until your access to the
-MyCareNet services is in place: the approvals of WideCare for the general
-practitioners' services are in preparation.
+MyCareNet services is in place.
 
 ## What's next
 

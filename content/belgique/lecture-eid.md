@@ -67,10 +67,12 @@ one stops: no forgotten "please wait".
 
 See [Admitting a resident in Belgium](admission.md).
 
-## On a resident's or a contact's record
+## On the contact record
 
-**Read eID Card**, in the header of the record, updates that person from the
-card: identity, NISS, address and photo.
+**Read eID Card** is in the header of the **contact** record: open the person
+from the **Contacts** app, a resident included. It updates that person from the
+card: identity, NISS, address and photo. The resident's own record then shows
+the values read, with the card's number and expiry date.
 
 The **eID Card** tab of the record keeps:
 

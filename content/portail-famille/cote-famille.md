@@ -70,9 +70,10 @@ while the stay is in progress — see
 [Management reports](../belgique/rapports-gestion.md).
 :::
 
-When a scope is not open, the page says so instead of staying empty: the
-notebook announces that it is not open on this access, the health panel that
-there is nothing to show yet, the documents that none has been shared.
+When the notebook is not open on the access, the page says so. The other panels
+only show for the scopes that are open; an open panel that is still empty says so
+too: nothing to show yet for the health panel, no document shared yet for the
+documents.
 
 ![The resident's page: the header with the photo, the room and the My Family button, the liaison notebook, and the side panel with Health, Documents, Invoices and Meals](../assets/screenshots/portail-famille/cote-habitant.webp)
 

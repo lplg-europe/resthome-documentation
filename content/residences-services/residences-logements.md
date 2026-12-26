@@ -18,7 +18,7 @@ How do I create the units of a residence?
 : On the residence, click **Generate units**: give the number of floors, the units per floor and the unit type, and the units are numbered floor by floor behind the residence's prefix.
 
 Why do unit numbers carry a prefix?
-: A unit number is unique across the whole database: the prefix tells apart the 101 of two residences, or of a residence and a nursing home on the same database.
+: A unit number is unique within an establishment: the prefix tells apart the 101 of two residences, or of a residence and a nursing home, of the same establishment.
 
 Can a unit of the residence hold a nursing home resident?
 : No. A unit of a residence only holds residents of the residence, and a nursing home room never holds one.
@@ -96,7 +96,8 @@ carries no daily rate: the price lives on the contract.
 
 Open **Serviced Living → Units**. The units show as a board grouped by status —
 **Available**, **Occupied**, **Under maintenance**, **Reserved** — like the rooms
-of a nursing home. Each card shows the unit, its residence and its surface.
+of a nursing home. The filter set on opening hides the units under maintenance:
+remove it to see them. Each card shows the unit, its residence and its surface.
 
 On the **unit's record**:
 

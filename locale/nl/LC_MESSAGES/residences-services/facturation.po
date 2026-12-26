@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 10:47+0100\n"
+"POT-Creation-Date: 2026-12-26 16:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: nl <LL@li.org>\n"
@@ -418,22 +418,24 @@ msgstr "Wanneer de waarborg niet kan worden gefactureerd"
 
 #: ../../content/residences-services/facturation.md:106
 msgid ""
-"**Invoice the deposit** is refused, with the reason, when no deposit is "
-"expected, when the **Deposit journal** is not chosen, when that journal has "
-"no default account, or when the deposit is already invoiced. **Return the "
+"**Invoice the deposit** only shows to users with invoicing rights, when a "
+"deposit is expected and not invoiced yet, on a contract neither ended nor "
+"cancelled. It is refused, with the reason, when the **Deposit journal** is "
+"not chosen or when that journal has no default account. **Return the "
 "deposit** is refused while the deposit entry is not posted."
 msgstr ""
-"**Waarborg factureren** wordt geweigerd, met de reden, wanneer geen waarborg"
-" wordt verwacht, wanneer het **Dagboek waarborgen** niet gekozen is, wanneer"
-" dat dagboek geen standaardrekening heeft, of wanneer de waarborg al "
-"gefactureerd is. **Waarborg terugbetalen** wordt geweigerd zolang de "
-"waarborgboeking niet geboekt is."
+"**Waarborg factureren** verschijnt alleen voor gebruikers met "
+"facturatierechten, wanneer een waarborg verwacht en nog niet gefactureerd "
+"is, op een contract dat niet beëindigd of geannuleerd is. Het wordt "
+"geweigerd, met de reden, wanneer het **Dagboek waarborgen** niet gekozen is "
+"of wanneer dat dagboek geen standaardrekening heeft. **Waarborg "
+"terugbetalen** wordt geweigerd zolang de waarborgboeking niet geboekt is."
 
-#: ../../content/residences-services/facturation.md:112
+#: ../../content/residences-services/facturation.md:113
 msgid "Billed from"
 msgstr "Gefactureerd vanaf"
 
-#: ../../content/residences-services/facturation.md:114
+#: ../../content/residences-services/facturation.md:115
 msgid ""
 "**Billed from**, in the contract's dates, is the first day billed by the "
 "application — the entry date by default. Move it forward when earlier months"
@@ -445,11 +447,11 @@ msgstr ""
 "wanneer eerdere maanden elders werden gefactureerd, bijvoorbeeld voordat de "
 "residentie met de app begon."
 
-#: ../../content/residences-services/facturation.md:119
+#: ../../content/residences-services/facturation.md:120
 msgid "The month of entry, billed ahead"
 msgstr "De maand van intrek, op voorschot gefactureerd"
 
-#: ../../content/residences-services/facturation.md:121
+#: ../../content/residences-services/facturation.md:122
 msgid ""
 "For a resident billed in advance, the month of entry cannot wait for the "
 "monthly period. At the move-in, WideCare invoices it on its own, one line "
@@ -463,7 +465,7 @@ msgstr ""
 "factuur aangemaakt**. Het contract toont ze daarna in **Eerste factuur**, en"
 " de periode van de maand factureert alleen wat sindsdien veranderd is."
 
-#: ../../content/residences-services/facturation.md:126
+#: ../../content/residences-services/facturation.md:127
 msgid ""
 "If it cannot be created (no price yet, no income account on a product…), "
 "WideCare shows **First invoice not created** with the reason, and writes it "
@@ -475,7 +477,7 @@ msgstr ""
 "reden, en schrijft het op het contract. Verhelp de oorzaak en klik daarna op"
 " **Maand van intrek factureren** op het contract."
 
-#: ../../content/residences-services/facturation.md:131
+#: ../../content/residences-services/facturation.md:132
 msgid ""
 "![The Invoice the month of entry button at the top of a running contract "
 "whose month of entry is not invoiced yet](../assets/screenshots/residences-"
@@ -486,7 +488,7 @@ msgstr ""
 "is](../assets/screenshots/residences-services/contrat-facturer-mois-"
 "entree.webp)"
 
-#: ../../content/residences-services/facturation.md:131
+#: ../../content/residences-services/facturation.md:132
 msgid ""
 "The Invoice the month of entry button at the top of a running contract whose"
 " month of entry is not invoiced yet"
@@ -494,7 +496,7 @@ msgstr ""
 "De knop De maand van intrede factureren bovenaan een lopend contract waarvan"
 " de maand van intrede nog niet gefactureerd is"
 
-#: ../../content/residences-services/facturation.md:133
+#: ../../content/residences-services/facturation.md:134
 msgid ""
 "Nothing is invoiced ahead for a month before the first billing period: that "
 "month was billed elsewhere."
@@ -502,7 +504,7 @@ msgstr ""
 "Niets wordt op voorschot gefactureerd voor een maand vóór de eerste "
 "facturatieperiode: die maand werd elders gefactureerd."
 
-#: ../../content/residences-services/facturation.md:136
+#: ../../content/residences-services/facturation.md:137
 msgid ""
 "When the resident is in [split billing](../facturation-partagee/index.md), "
 "the month of entry is shared like every later month: a statement plus one "
@@ -512,18 +514,18 @@ msgstr ""
 "partagee/index.md) staat, wordt de maand van intrek verdeeld zoals elke "
 "volgende maand: een afrekening plus één factuur per schuldenaar."
 
-#: ../../content/residences-services/facturation.md:140
+#: ../../content/residences-services/facturation.md:141
 msgid "The residence's own settings"
 msgstr "De eigen instellingen van de residentie"
 
-#: ../../content/residences-services/facturation.md:142
+#: ../../content/residences-services/facturation.md:143
 msgid ""
 "On the residence (**Serviced Living → Configuration → Units → Residences**):"
 msgstr ""
 "Op de residentie (**Assistentiewoningen → Configuratie → Wooneenheden → "
 "Residenties**):"
 
-#: ../../content/residences-services/facturation.md:144
+#: ../../content/residences-services/facturation.md:145
 msgid ""
 "**Invoice journal** — numbers this residence's invoices apart. Empty, they "
 "use the company's resident journal."
@@ -531,7 +533,7 @@ msgstr ""
 "**Facturatiedagboek** — nummert de facturen van deze residentie apart. Leeg "
 "gebruiken ze het bewonersdagboek van het bedrijf."
 
-#: ../../content/residences-services/facturation.md:146
+#: ../../content/residences-services/facturation.md:147
 msgid ""
 "**Included in the price** — the services the price already covers. A "
 "supplement, a service request or a meal on one of these products is never "
@@ -541,11 +543,11 @@ msgstr ""
 "supplement, een dienstaanvraag of een maaltijd op een van deze producten "
 "wordt nooit bijkomend gefactureerd."
 
-#: ../../content/residences-services/facturation.md:150
+#: ../../content/residences-services/facturation.md:151
 msgid "Billing the month"
 msgstr "De maand factureren"
 
-#: ../../content/residences-services/facturation.md:152
+#: ../../content/residences-services/facturation.md:153
 msgid ""
 "Open the month's period in **Billing → Facturation → Periods → Billing "
 "Periods**."
@@ -553,11 +555,11 @@ msgstr ""
 "Open de periode van de maand in **Facturatie → Facturering → Periodes → "
 "Factureringsperioden**."
 
-#: ../../content/residences-services/facturation.md:153
+#: ../../content/residences-services/facturation.md:154
 msgid "Click **Generate**, as for any month."
 msgstr "Klik op **Genereren**, zoals voor elke maand."
 
-#: ../../content/residences-services/facturation.md:154
+#: ../../content/residences-services/facturation.md:155
 msgid ""
 "In the **Residents** tab, the residents of the residence show beside the "
 "others, with their **Unit** and their **Contract**, and without presence or "
@@ -567,25 +569,25 @@ msgstr ""
 "de anderen, met hun **Wooneenheid** en hun **Contract**, en zonder "
 "aanwezigheids- of afwezigheidsdagen."
 
-#: ../../content/residences-services/facturation.md:157
+#: ../../content/residences-services/facturation.md:158
 msgid "Create and confirm the invoices as usual."
 msgstr "Maak de facturen aan en bevestig ze zoals gewoonlijk."
 
-#: ../../content/residences-services/facturation.md:159
+#: ../../content/residences-services/facturation.md:160
 msgid "For each contract, the generation bills:"
 msgstr "Voor elk contract factureert de generatie:"
 
-#: ../../content/residences-services/facturation.md:161
+#: ../../content/residences-services/facturation.md:162
 msgid "one line per part of the price, on the person **Invoiced to**;"
 msgstr ""
 "één regel per onderdeel van de prijs, aan de persoon in **Gefactureerd "
 "aan**;"
 
-#: ../../content/residences-services/facturation.md:162
+#: ../../content/residences-services/facturation.md:163
 msgid "the supplements of each occupant, on every day spent in the unit;"
 msgstr "de supplementen van elke bewoner, voor elke dag in de wooneenheid;"
 
-#: ../../content/residences-services/facturation.md:163
+#: ../../content/residences-services/facturation.md:164
 msgid ""
 "the meals taken at the residence, when they are billed — see [Meals in a "
 "residence](repas.md);"
@@ -593,11 +595,11 @@ msgstr ""
 "de maaltijden die in de residentie worden genomen, wanneer ze gefactureerd "
 "worden — zie [Maaltijden in een residentie](repas.md);"
 
-#: ../../content/residences-services/facturation.md:165
+#: ../../content/residences-services/facturation.md:166
 msgid "the service requests done — see [Service requests](demandes.md)."
 msgstr "de uitgevoerde dienstaanvragen — zie [Dienstaanvragen](demandes.md)."
 
-#: ../../content/residences-services/facturation.md:167
+#: ../../content/residences-services/facturation.md:168
 msgid ""
 "A second occupant only shows in the period when they have something of their"
 " own to pay. A contract's lines follow the contract: to change a price, "
@@ -607,27 +609,27 @@ msgstr ""
 "betalen heeft. De regels van een contract volgen het contract: om een prijs "
 "te wijzigen, wijzigt u hem op het contract, niet op de periode."
 
-#: ../../content/residences-services/facturation.md:171
+#: ../../content/residences-services/facturation.md:172
 msgid "How an incomplete month is billed"
 msgstr "Hoe een onvolledige maand wordt gefactureerd"
 
-#: ../../content/residences-services/facturation.md:173
+#: ../../content/residences-services/facturation.md:174
 msgid "The regime decides:"
 msgstr "Het regime beslist:"
 
-#: ../../content/residences-services/facturation.md:175
+#: ../../content/residences-services/facturation.md:176
 msgid "**First month pro rata** — the month of entry is billed by the day;"
 msgstr ""
 "**Eerste maand pro rata** — de maand van de intrek wordt per dag "
 "gefactureerd;"
 
-#: ../../content/residences-services/facturation.md:176
+#: ../../content/residences-services/facturation.md:177
 msgid "**Month started is due** — the month of departure is billed in full;"
 msgstr ""
 "**Aangevatte maand is verschuldigd** — de maand van het vertrek wordt "
 "volledig gefactureerd;"
 
-#: ../../content/residences-services/facturation.md:177
+#: ../../content/residences-services/facturation.md:178
 msgid ""
 "a price that changes during a month is billed by the day on each side of the"
 " change."
@@ -635,11 +637,11 @@ msgstr ""
 "een prijs die in de loop van een maand wijzigt, wordt aan beide kanten van "
 "de wijziging per dag gefactureerd."
 
-#: ../../content/residences-services/facturation.md:180
+#: ../../content/residences-services/facturation.md:181
 msgid "Corrections, adjustments and credit notes"
 msgstr "Correcties, aanpassingen en creditnota's"
 
-#: ../../content/residences-services/facturation.md:182
+#: ../../content/residences-services/facturation.md:183
 msgid ""
 "Every generation compares, month by month, what is **due** with what was "
 "already **billed**. An entry recorded late, a release, a notice that ends "
@@ -652,17 +654,17 @@ msgstr ""
 "komt telkens op één regel **Aanpassing** voor het verschil. Opnieuw "
 "genereren geeft hetzelfde resultaat."
 
-#: ../../content/residences-services/facturation.md:187
+#: ../../content/residences-services/facturation.md:188
 msgid "When a month only gives money back, its invoice is a **credit note**."
 msgstr ""
 "Wanneer een maand alleen geld terugbetaalt, is de factuur een "
 "**creditnota**."
 
-#: ../../content/residences-services/facturation.md:189
+#: ../../content/residences-services/facturation.md:190
 msgid "Services on a separate invoice"
 msgstr "Diensten op een aparte factuur"
 
-#: ../../content/residences-services/facturation.md:191
+#: ../../content/residences-services/facturation.md:192
 msgid ""
 "When the regime ticks **Services on a separate invoice**, the optional "
 "services (supplements, meals, service requests) go on an invoice of their "
@@ -672,24 +674,24 @@ msgstr ""
 "optionele diensten (supplementen, maaltijden, dienstaanvragen) op een eigen "
 "factuur, en blijft de prijs van het contract op de gewone factuur."
 
-#: ../../content/residences-services/facturation.md:195
+#: ../../content/residences-services/facturation.md:196
 msgid "What the period tells you"
 msgstr "Wat de periode u vertelt"
 
-#: ../../content/residences-services/facturation.md:197
+#: ../../content/residences-services/facturation.md:198
 msgid "After the generation, the period's chatter names:"
 msgstr "Na de generatie noemt de chatter van de periode:"
 
-#: ../../content/residences-services/facturation.md:199
+#: ../../content/residences-services/facturation.md:200
 msgid "the contracts without a price, which billed nothing;"
 msgstr "de contracten zonder prijs, die niets factureerden;"
 
-#: ../../content/residences-services/facturation.md:200
+#: ../../content/residences-services/facturation.md:201
 msgid "the services included in the price, which were not billed;"
 msgstr ""
 "de diensten die in de prijs inbegrepen zijn en niet werden gefactureerd;"
 
-#: ../../content/residences-services/facturation.md:201
+#: ../../content/residences-services/facturation.md:202
 msgid ""
 "the contracts billed for several months at once — move **Billed from** "
 "forward if those months were billed elsewhere, then generate again."
@@ -698,11 +700,11 @@ msgstr ""
 "verschuif **Gefactureerd vanaf** naar later als die maanden elders werden "
 "gefactureerd, en genereer daarna opnieuw."
 
-#: ../../content/residences-services/facturation.md:204
+#: ../../content/residences-services/facturation.md:205
 msgid "The billing dashboard"
 msgstr "Het facturatiedashboard"
 
-#: ../../content/residences-services/facturation.md:206
+#: ../../content/residences-services/facturation.md:207
 msgid ""
 "When the house has a residence, **Billing → Dashboard** adds a **Serviced "
 "living** lane:"
@@ -710,30 +712,30 @@ msgstr ""
 "Wanneer het huis een residentie heeft, voegt **Facturatie → Dashboard** een "
 "baan **Assistentiewoningen** toe:"
 
-#: ../../content/residences-services/facturation.md:209
+#: ../../content/residences-services/facturation.md:210
 msgid "**Running contracts** — the units billed this month;"
 msgstr ""
 "**Lopende contracten** — de wooneenheden die deze maand gefactureerd worden;"
 
-#: ../../content/residences-services/facturation.md:210
+#: ../../content/residences-services/facturation.md:211
 msgid "**Contracts without a price** — running and billing nothing;"
 msgstr "**Contracten zonder prijs** — lopend en zonder iets te factureren;"
 
-#: ../../content/residences-services/facturation.md:211
+#: ../../content/residences-services/facturation.md:212
 msgid "**Units to release** — nobody lives there, still billed."
 msgstr ""
 "**Vrij te geven wooneenheden** — niemand woont er nog, nog steeds "
 "gefactureerd."
 
-#: ../../content/residences-services/facturation.md:213
+#: ../../content/residences-services/facturation.md:214
 msgid "Each figure opens the contracts it counts."
 msgstr "Elk cijfer opent de contracten die het telt."
 
-#: ../../content/residences-services/facturation.md:215
+#: ../../content/residences-services/facturation.md:216
 msgid "In Belgium"
 msgstr "In België"
 
-#: ../../content/residences-services/facturation.md:218
+#: ../../content/residences-services/facturation.md:219
 msgid ""
 "A resident of a residence never enters the insurer's billing: no dependency "
 "category, no insurer share, no electronic invoicing. See [Serviced "
@@ -744,19 +746,19 @@ msgstr ""
 "verzekeraar, geen elektronische facturatie. Zie [Assistentiewoningen in "
 "België](../belgique/residences-services.md)."
 
-#: ../../content/residences-services/facturation.md:223
+#: ../../content/residences-services/facturation.md:224
 msgid "Going further"
 msgstr "Verder lezen"
 
-#: ../../content/residences-services/facturation.md:225
+#: ../../content/residences-services/facturation.md:226
 msgid "[Changing the price](changement-prix.md)"
 msgstr "[De prijs wijzigen](changement-prix.md)"
 
-#: ../../content/residences-services/facturation.md:226
+#: ../../content/residences-services/facturation.md:227
 msgid "[Notice and release of a unit](preavis-liberation.md)"
 msgstr "[Opzeg en vrijgave van een wooneenheid](preavis-liberation.md)"
 
-#: ../../content/residences-services/facturation.md:227
+#: ../../content/residences-services/facturation.md:228
 msgid "[Supplements](../facturation/supplements.md)"
 msgstr "[De supplementen](../facturation/supplements.md)"
 

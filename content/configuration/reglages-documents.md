@@ -51,9 +51,9 @@ enables centralization; once ticked, it reveals the **root folder** and the
 
 | Setting | What it does | Recommended value |
 |---|---|---|
-| **Nursing home** (centralization) | Enables automatic filing: every attachment added to a resident's record is filed in their personal folder in the Documents app. | **Enabled** (ticked) |
-| **Root folder** | The Documents app folder under which WideCare files all resident folders. | The **"Residents"** folder (created automatically) |
-| **Default tags** | The tags automatically applied to centralized documents, to find and filter them. | **Optional** — leave empty, or choose 1 or 2 tags |
+| **Nursing Home** (centralization) | Enables automatic filing: every attachment added to a resident's record is filed in their personal folder in the Documents app. | **Enabled** (ticked) |
+| **Root Folder** | The Documents app folder under which WideCare files all resident folders. | The **"Residents"** folder (created automatically) |
+| **Default Tags** | The tags automatically applied to centralized documents, to find and filter them. | **Optional** — leave empty, or choose 1 or 2 tags |
 
 :::{admonition} The root folder is created for you
 :class: tip

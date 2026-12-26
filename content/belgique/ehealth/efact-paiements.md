@@ -252,7 +252,9 @@ Three stacks answer the payment question directly.
 ![eFact Cockpit with its top buttons and the action stacks, with Send all, View settlements and the rejects by cause](../../assets/screenshots/efact/paiement-cockpit.webp)
 
 - **To reconcile** — the batches with an **accepted amount** whose **Paid** box
-  is not ticked yet (settled, closed, or the accepted part of a partial reject).
+  is not ticked yet (settled, closed, or the accepted part of a partial reject)
+  and whose OA payment deadline has not passed: beyond it, they move to **OA
+  payments overdue**.
   The total expected amount is shown; the **Reconcile payments** button opens the
   list. A batch leaves this stack when it becomes **Paid**: on its own when the
   settlement carries a real payment reference and a positive amount, otherwise

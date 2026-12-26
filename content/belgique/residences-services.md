@@ -96,8 +96,10 @@ In the residence's **Application** tab:
 - **Most dependent category** — above it, the contract shows a warning, and the
   signature stays possible.
 
-A resident of an RS without a Katz shows no Katz button on their record, and the
-residents list is not sorted by Katz category. See
+When the residence asks for a Katz, the **Occupants** of the contract show each
+person's Katz, with a **Katz** button to open or enter it. Otherwise, a resident
+of an RS without a Katz shows no Katz button on their record. The residents list
+is not sorted by Katz category. See
 [The Katz assessment](katz.md).
 
 ## The health index

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Resthome docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 10:47+0100\n"
+"POT-Creation-Date: 2026-12-26 16:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: nl <LL@li.org>\n"
@@ -819,20 +819,23 @@ msgstr ""
 msgid ""
 "**To reconcile** — the batches with an **accepted amount** whose **Paid** "
 "box is not ticked yet (settled, closed, or the accepted part of a partial "
-"reject). The total expected amount is shown; the **Reconcile payments** "
-"button opens the list. A batch leaves this stack when it becomes **Paid**: "
-"on its own when the settlement carries a real payment reference and a "
-"positive amount, otherwise with **Mark paid**."
+"reject) and whose OA payment deadline has not passed: beyond it, they move "
+"to **OA payments overdue**. The total expected amount is shown; the "
+"**Reconcile payments** button opens the list. A batch leaves this stack when"
+" it becomes **Paid**: on its own when the settlement carries a real payment "
+"reference and a positive amount, otherwise with **Mark paid**."
 msgstr ""
 "**Af te punten** — de zendingen met een **aanvaard bedrag** waarvan het "
 "vakje **Betaald** nog niet aangevinkt is (afgerekend, afgesloten, of het "
-"aanvaarde deel van een gedeeltelijke weigering). Het verwachte totaalbedrag "
-"wordt getoond; de knop **Betalingen afpunten** opent de lijst. Een zending "
-"verlaat deze stapel wanneer ze **Betaald** wordt: vanzelf wanneer de "
-"afrekening een echte betalingsreferentie en een positief bedrag draagt, "
-"anders met **Betaald markeren**."
+"aanvaarde deel van een gedeeltelijke weigering) en waarvan de "
+"betalingstermijn van de VI niet verstreken is: daarna gaan ze naar "
+"**Achterstallige VI-betalingen**. Het verwachte totaalbedrag wordt getoond; "
+"de knop **Betalingen afpunten** opent de lijst. Een zending verlaat deze "
+"stapel wanneer ze **Betaald** wordt: vanzelf wanneer de afrekening een echte"
+" betalingsreferentie en een positief bedrag draagt, anders met **Betaald "
+"markeren**."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:260
+#: ../../content/belgique/ehealth/efact-paiements.md:262
 msgid ""
 "**OA payments overdue** — the batches **accepted but still unpaid** whose "
 "**OA payment deadline has passed**. See chasing below."
@@ -841,7 +844,7 @@ msgstr ""
 "steeds onbetaald** zijn en waarvan de **VI-betaaltermijn verstreken** is. "
 "Zie het aanmanen hieronder."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:262
+#: ../../content/belgique/ehealth/efact-paiements.md:264
 msgid ""
 "**Rejected lines** — the **worklist** of rejected lines still to be resent "
 "(resident + code + amount), filterable by cause, OA and month."
@@ -850,11 +853,11 @@ msgstr ""
 "opnieuw verzonden moeten worden (bewoner + code + bedrag), filterbaar op "
 "oorzaak, VI en maand."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:265
+#: ../../content/belgique/ehealth/efact-paiements.md:267
 msgid "Two markers round out the picture:"
 msgstr "Twee bakens vervolledigen het beeld:"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:267
+#: ../../content/belgique/ehealth/efact-paiements.md:269
 msgid ""
 "**OA retrievals** — the **complete log** of everything the OA has returned: "
 "acknowledgements, settlements and rejections, filterable by OA, month and "
@@ -864,7 +867,7 @@ msgstr ""
 "terugstuurde: ontvangstbewijzen, afrekeningen en weigeringen, filterbaar op "
 "VI, maand en type, met een knop **XLSX exporteren**."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:270
+#: ../../content/belgique/ehealth/efact-paiements.md:272
 msgid ""
 "**Rejects by cause** — a table that groups the rejected lines **by reason**,"
 " to tackle the systemic cause rather than line by line."
@@ -873,11 +876,11 @@ msgstr ""
 "reden** groepeert, om de systemische oorzaak aan te pakken in plaats van "
 "regel per regel."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:273
+#: ../../content/belgique/ehealth/efact-paiements.md:275
 msgid "Fetch the responses"
 msgstr "De antwoorden gaan ophalen"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:276
+#: ../../content/belgique/ehealth/efact-paiements.md:278
 msgid ""
 "If batches stay pending, the **Fetch responses** button queries the OA "
 "platform and updates the statuses. WideCare also fetches the responses on "
@@ -887,11 +890,11 @@ msgstr ""
 "VI-platform en werkt hij de statussen bij. WideCare haalt de antwoorden ook "
 "zelf op **om de 8 uur**; deze knop dwingt een onmiddellijke controle af."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:281
+#: ../../content/belgique/ehealth/efact-paiements.md:283
 msgid "6. Chasing an overdue OA"
 msgstr "6\\. Een laattijdig ziekenfonds aanmanen"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:283
+#: ../../content/belgique/ehealth/efact-paiements.md:285
 msgid ""
 "The **OA payments overdue** stack lists the batches **accepted** by the OA "
 "but **unpaid** beyond the OA payment deadline. The **Chase (by OA)** button "
@@ -904,7 +907,7 @@ msgstr ""
 "verzekeringsinstelling**: u ziet meteen **wie u moet aanmanen** en **voor "
 "welk bedrag** (het aanvaarde totaal wordt per VI opgeteld)."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:288
+#: ../../content/belgique/ehealth/efact-paiements.md:290
 msgid ""
 "To write to the OA, open the batch and click **Contact OA** in the message "
 "bar at the bottom of the form, next to **Log note**: it prepares an e-mail "
@@ -914,11 +917,11 @@ msgstr ""
 "in de berichtenbalk onderaan het formulier, naast **Notitie loggen**: dat "
 "bereidt een e-mail voor aan de juiste facturatiecorrespondent."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:292
+#: ../../content/belgique/ehealth/efact-paiements.md:294
 msgid "7. Late-payment interest (moratory interest)"
 msgstr "7\\. Verwijlintresten (moratoire intresten)"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:294
+#: ../../content/belgique/ehealth/efact-paiements.md:296
 msgid ""
 "A batch paid too late may entitle you to **late-payment interest**. WideCare"
 " applies the regional rule:"
@@ -926,7 +929,7 @@ msgstr ""
 "Een te laat betaalde zending kan recht geven op **nalatigheidsintresten**. "
 "WideCare past de regionale regel toe:"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:297
+#: ../../content/belgique/ehealth/efact-paiements.md:299
 msgid ""
 "every **sent** batch is eligible: the former condition of sending by the "
 "20th of the following month fell with that deadline, which was abolished;"
@@ -935,7 +938,7 @@ msgstr ""
 "verzending uiterlijk de 20e van de volgende maand is met die termijn "
 "vervallen, want die werd afgeschaft;"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:299
+#: ../../content/belgique/ehealth/efact-paiements.md:301
 msgid ""
 "the OA must pay **by the end of the 2nd month following submission**: this "
 "is the **OA Payment Deadline**;"
@@ -943,7 +946,7 @@ msgstr ""
 "de VI moet betalen **tegen het einde van de 2e maand na de indiening**: dat "
 "is de **Betalingstermijn VI**;"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:301
+#: ../../content/belgique/ehealth/efact-paiements.md:303
 msgid ""
 "past this date, interest accrues, calculated as: **accepted amount × annual "
 "legal rate × days late / 365**."
@@ -951,7 +954,7 @@ msgstr ""
 "na die datum lopen de intresten, berekend als: **aanvaard bedrag × "
 "jaarlijkse wettelijke rentevoet × dagen vertraging / 365**."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:304
+#: ../../content/belgique/ehealth/efact-paiements.md:306
 msgid ""
 "On the batch, as soon as the deadline has passed and the batch is still "
 "unpaid, a **Late-payment interest (OA)** group appears with the "
@@ -965,11 +968,11 @@ msgstr ""
 " **Betaling VI te laat** en een kolom **Betaaldeadline VI** (rood indien "
 "verstreken)."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:309
+#: ../../content/belgique/ehealth/efact-paiements.md:311
 msgid "Enter the legal rate"
 msgstr "De wettelijke rentevoet invullen"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:312
+#: ../../content/belgique/ehealth/efact-paiements.md:314
 msgid ""
 "The calculation stays at **0 as long as the legal rate is not entered**. "
 "Enter the **annual legal interest rate** published under **eHealth → "
@@ -984,11 +987,11 @@ msgstr ""
 "ehealth.md). Dat is een waarde **eigen aan uw instelling / aan het lopende "
 "jaar**."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:318
+#: ../../content/belgique/ehealth/efact-paiements.md:320
 msgid "Key points to remember"
 msgstr "Belangrijkste punten"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:320
+#: ../../content/belgique/ehealth/efact-paiements.md:322
 msgid ""
 "The **acknowledgement (931000)** pays nothing; only the **settlement "
 "(920900)** tells you what is actually paid."
@@ -996,7 +999,7 @@ msgstr ""
 "Het **ontvangstbewijs (931000)** betaalt niets; enkel de **afrekening "
 "(920900)** zegt wat effectief betaald wordt."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:322
+#: ../../content/belgique/ehealth/efact-paiements.md:324
 msgid ""
 "WideCare **reconciles the settlement automatically**: lines allocated, batch"
 " status updated, refused services put back on the waiting list."
@@ -1004,7 +1007,7 @@ msgstr ""
 "WideCare **punt de afrekening automatisch af**: regels toegewezen, status "
 "van de zending bijgewerkt, geweigerde prestaties terug op de wachtlijst."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:324
+#: ../../content/belgique/ehealth/efact-paiements.md:326
 msgid ""
 "Under **Account C**, a settlement with a real payment reference marks the "
 "batch **Paid** automatically (the payment date may stay empty)."
@@ -1012,7 +1015,7 @@ msgstr ""
 "In **Rekening C** markeert een afrekening met echte betalingsreferentie het "
 "lot automatisch als **Betaald** (de betaaldatum kan leeg blijven)."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:326
+#: ../../content/belgique/ehealth/efact-paiements.md:328
 msgid ""
 "**Reconciling** a settlement (**Mark Reconciled**) means confirming the "
 "money received; the Cockpit's **To reconcile** stack follows the batch's "
@@ -1022,7 +1025,7 @@ msgstr ""
 "bevestigen; de stapel **Af te punten** van de Cockpit volgt het vakje "
 "**Betaald** van de zending, en de **aan te manen VI's** staan ernaast."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:329
+#: ../../content/belgique/ehealth/efact-paiements.md:331
 msgid ""
 "A balance that was never owed is closed with **This balance is not due — "
 "write it off**."
@@ -1030,7 +1033,7 @@ msgstr ""
 "Een saldo dat nooit verschuldigd was, wordt afgesloten met **Dit saldo is "
 "niet verschuldigd — boek het af**."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:331
+#: ../../content/belgique/ehealth/efact-paiements.md:333
 msgid ""
 "**Late-payment interest** is only calculated after entering the **legal "
 "rate** in the eHealth settings."
@@ -1038,27 +1041,27 @@ msgstr ""
 "**Nalatigheidsintresten** worden pas berekend nadat u de **wettelijke "
 "rentevoet** in de eHealth-instellingen hebt ingevuld."
 
-#: ../../content/belgique/ehealth/efact-paiements.md:334
+#: ../../content/belgique/ehealth/efact-paiements.md:336
 msgid "Further reading"
 msgstr "Meer weten"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:336
+#: ../../content/belgique/ehealth/efact-paiements.md:338
 msgid "[Electronic billing (eFact)](efact.md)"
 msgstr "[Elektronische facturatie (eFact)](efact.md)"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:337
+#: ../../content/belgique/ehealth/efact-paiements.md:339
 msgid "[eFact rejections — causes and solutions](efact-rejets.md)"
 msgstr "[eFact-weigeringen — oorzaken en oplossingen](efact-rejets.md)"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:338
+#: ../../content/belgique/ehealth/efact-paiements.md:340
 msgid "[Billing a month](../../facturation/facturer-un-mois.md)"
 msgstr "[Een maand factureren](../../facturation/facturer-un-mois.md)"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:339
+#: ../../content/belgique/ehealth/efact-paiements.md:341
 msgid "[eHealth settings](../reglages-ehealth.md)"
 msgstr "[eHealth-instellingen](../reglages-ehealth.md)"
 
-#: ../../content/belgique/ehealth/efact-paiements.md:340
+#: ../../content/belgique/ehealth/efact-paiements.md:342
 msgid "[eHealth overview](index.md)"
 msgstr "[eHealth-overzicht](index.md)"
 

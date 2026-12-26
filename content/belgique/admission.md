@@ -20,7 +20,7 @@ The NISS already belongs to a resident. What do I do?
 : Click **Link to that resident**: the file is repointed at the existing record, and the empty duplicate is archived. This is also the normal path for readmitting a former resident.
 
 How many short-stay days can a resident use?
-: **90 days per calendar year**. Enter the days already used on the file — ask the family, or confirm with the mutuality — before accepting the admission.
+: **90 days per calendar year**. Enter the days already spent in other homes on the file — ask the family, or confirm with the mutuality — before accepting the admission; WideCare adds the days spent in yours.
 
 When is the mutuality told about the admission?
 : When the stay is **started**. WideCare then prepares the admission agreement (Annexe 7), sent through eAgreement.
@@ -47,7 +47,8 @@ mutuality.
 ## The stay type: MR, MRS or day care
 
 The **Desired stay type** on the **Resident Admission** tab offers **MR**,
-**MRS** or **day care (CSJ)**, according to the facility's approvals. It is not
+**MRS**, **CS** (short stay, on an MR bed) or **day care (CSJ)**, according to
+the facility's approvals. It is not
 required to fill in the file, but it is required to admit: it determines the
 bed and **Annexe 7**, the admission document sent to the mutuality.
 
@@ -69,16 +70,20 @@ establishment has no approval for.
 :class: info
 
 The law caps short stays at **90 days per calendar year**. Enter the days
-already used in **number of short-stay days used** — ask the family, or confirm
-with the mutuality — before accepting the admission. The mutuality answers a
+already spent **in other homes** this year in **# short-stay days used** — ask
+the family, or confirm with the mutuality — before accepting the admission. The
+days spent in your home are counted by WideCare, which shows the **Short-stay
+days left this year** and proposes the **Planned end of the short stay**, which
+you can bring forward. A message warns when that date goes beyond the days left,
+or when none is left: admit in long stay. The day of entry counts; the day of
+departure and the days of absence do not. The mutuality answers a
 short-stay request with Annexe 15 or 16 — see [Agreements
 (eAgreement)](ehealth/eagreement.md).
 :::
 
 ## The NISS
 
-The **NISS** is entered with the candidate's identity on the **Resident
-Admission** tab. Everything that follows depends on it: the MDA request and the
+The **NISS** is entered at the top of the request, under the contact. Everything that follows depends on it: the MDA request and the
 admission agreement cannot be sent without it.
 
 Rather than typing it, click **Read eID Card** in the header of the admission
@@ -94,7 +99,8 @@ the place of birth, and the request takes the name read from the chip. See
   candidate](../admissions/admettre.md).
 - Before any MDA reply, the identity fields are free: that is how the candidate
   is created. Once a reply exists, the insurer's values for name, date of birth,
-  sex and mutuality win and the fields lock — see [Insurability
+  sex and mutuality win and, on the resident's record, the NISS, the date of
+  birth, the sex and the mutuality lock — see [Insurability
   (MDA)](ehealth/mda.md).
 
 ## Insurability before the admission (MDA)

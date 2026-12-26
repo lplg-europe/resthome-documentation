@@ -22,6 +22,9 @@ reglages-documents
 
 Before day-to-day use, a few basic settings give WideCare its structure. They are set up once, then only change at the margins.
 
+- [Put the house into service](mise-en-route.md): the whole set-up, in order.
+- [Users and access rights](utilisateurs-droits.md): who sees and does what.
+
 ## Application settings
 
 The **Settings** menu brings together all the parameters, organized by tab. For a nursing home, follow these guides — each one details **every field** and its **recommended value**:

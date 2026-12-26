@@ -46,8 +46,8 @@ nature and the hour of the call.
 
 - **Answered** — records the answer now, and you as the person on duty if nobody
   was named.
-- **Close** — asks *What came of it?*; write what was done and who was told, then
-  tap **Close the call**.
+- **Close** — takes its place once the call is answered. It asks *What came of
+  it?*; write what was done and who was told, then tap **Close the call**.
 
 ## Take a new call
 

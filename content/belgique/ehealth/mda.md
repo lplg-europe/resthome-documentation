@@ -139,6 +139,9 @@ and the hospital, so the allowance is not billed over the hospitalised days.
 For a whole period, run the **batch** check: select the residents (you can
 **paste a column** of names/NISS), the period, and send the whole batch at once.
 
+From the list of residents, select them and choose **Create MDA Requests** in the
+**Actions** menu.
+
 When the selected residents belong to different approvals, WideCare makes one
 batch per approval.
 
@@ -274,7 +277,7 @@ tab of the billing period, under **MDA overview**:
   and leave with the next sending to the health insurance fund, on their own
   dates. There is no separate action to run.
 
-See [Electronic invoicing (eFact)](efact.md) for the waiting list.
+See [Services on hold (eFact waiting list)](efact-attente.md).
 
 ## Error handling
 

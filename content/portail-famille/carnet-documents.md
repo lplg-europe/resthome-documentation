@@ -11,7 +11,7 @@ Writing in the liaison notebook and sharing documents with the family in WideCar
 
 :::{rh-faq}
 How do I write to the family?
-: In the resident's family space, click **Send message** in the discussion thread. It reaches the relatives who hold the **Liaison Notebook** scope.
+: In the resident's family space, click **Send message** in the discussion thread. The message shows on the portal of the relatives who hold the **Liaison Notebook** scope.
 
 How do I note something for the team only?
 : Use **Log note** instead. It stays with the team and is never shown on the portal.
@@ -36,8 +36,8 @@ tabs, **Accesses** and **Shared Documents**, and the discussion thread.
 
 The discussion thread of the family space **is** the liaison notebook:
 
-- **Send message** — the message reaches the relatives who hold the
-  **Liaison Notebook** scope, and appears on their portal;
+- **Send message** — the message shows on the portal of the relatives who hold
+  the **Liaison Notebook** scope;
 - **Log note** — an internal note, which stays with the team.
 
 Relatives can **answer** from the portal: their reply comes back into the same
@@ -55,7 +55,8 @@ unsubscribes them. Nobody has to be added to the thread by hand.
 
 ## Shared documents
 
-Add documents in the family space, **Shared Documents** tab — or from **Nursing
+Administrative staff, managers and directors add documents in the family space,
+**Shared Documents** tab — or from **Nursing
 Home → Family Portal → Shared Documents** for all residents at once. Each
 document has:
 

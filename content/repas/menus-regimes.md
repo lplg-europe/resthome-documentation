@@ -17,7 +17,7 @@ What does Confirm do?
 : It lays a place (a meal service) for every resident served at that meal, with the menu's dishes. Residents in hospital or away that day get no place.
 
 A resident arrived after the menu was confirmed. What do I do?
-: Open the menu and click **Lay Missing Couverts**: WideCare lays the places still missing and opens the list.
+: Nothing: when the stay starts, WideCare lays the resident's places on the menus already confirmed, from the hour of arrival. If a place is still missing, **Lay Missing Couverts** on the menu lays it and opens the list.
 
 Can I change a dish after confirming?
 : Yes. The places nobody has served yet follow the new dishes. A plate already served or refused, or a dish changed for one resident, is left as it is.
@@ -89,8 +89,11 @@ portal and the care app show the menus of the home concerned.
 - **Confirm** lays a place for every resident served at that meal, with the
   menu's dishes. Nobody in hospital or away that day gets one, and a resident who
   comes only part of the day gets the meals of their hours.
-- **Lay Missing Couverts** (on a confirmed menu) lays the places of residents
-  arrived since the confirmation, then opens the list of the meal's places.
+- A resident who arrives after the confirmation gets their places by themselves,
+  from the hour of arrival; whoever leaves loses the places still open after their
+  departure.
+- **Lay Missing Couverts** (on a confirmed menu) lays any place still missing,
+  then opens the list of the meal's places.
 - **Cancel** takes off the round the places nobody has dealt with yet. A plate
   already served or refused stays.
 - **Reset to Draft** brings a cancelled menu back to draft.

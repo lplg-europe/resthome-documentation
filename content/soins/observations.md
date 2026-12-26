@@ -14,7 +14,7 @@ Where do I write an observation?
 : **Nursing Care → Care → Observations → Observations**, then **New**. Or from a care task or an objective with the **Observation** button, or with **New → Observation** on the care dashboard.
 
 What does "To read" mean on an observation?
-: The observation waits for a head nurse to read it. A fall always does; the head nurse clicks **I have read it**. A fall written by a head nurse waits for another head nurse.
+: The observation waits for a head nurse to read it. A fall always does; the head nurse clicks **I have read it**. A fall written by the head nurse on duty counts as read; written by anyone else, it waits for the head nurse on duty.
 
 How do I record blood pressure, temperature or weight?
 : With **Vital Signs** on the resident's form or on the care dashboard. Out-of-range values show an alert at once; **Trends**, on the resident's form, draws the curves.
@@ -46,10 +46,11 @@ On the resident's care plan, opened with **Care Plan** at the top of their form,
 
 1. Click **New**.
 2. Pick the **Resident** and the **Type**: General Observation, Vital Signs,
-   Wound Care, Behavior, Continence, Pain, Fall, Incident, Family Visit, Doctor
-   Visit, Transfer, Other.
+   Wound Care, Infection, Behavior, Continence, Pain, Fall, Incident, Family
+   Visit, Doctor Visit, Transfer, Other.
 3. Set the **Priority**: Low, Normal, High or Urgent. A fall or an incident is
-   always high.
+   at least High, and Urgent for a fall with a major injury or a medication
+   error; **Requires Attention** is then ticked by itself.
 4. Write what you saw in the **Observation** tab. **Body location** marks where,
    on a body drawing or in a list, as the house chose.
 5. Tick **Requires Attention** when the team must act on it.
@@ -62,6 +63,7 @@ The type opens its own tab:
 | **Vital Signs** | The measurements of the moment |
 | **Pain** | The pain level from 0 to 10 and where it hurts |
 | **Wound Care** | Photo, identification, dimensions, assessment, treatment and the decision |
+| **Infection** | The site and whether a sample was taken |
 | **Incident** | What happened, the witnesses |
 | **Follow-up** | What was done afterwards |
 | **Photos** | The photos taken |
@@ -80,7 +82,9 @@ An observation written from a care task or an objective stays linked to it.
 - **Reopen** (head nurse, physician or management) lets the author correct a
   closed observation; the reason stays in its thread.
 - A vital signs observation with a value outside the norms shows an **Out of
-  Range** button: whoever may resolve it clicks it to mark it resolved.
+  Range** button: whoever may resolve it clicks it to mark it resolved. A to-do
+  **Vital signs out of range** goes to the coordinator of the resident's care
+  plan.
 - When a care of the plan names a medicine that a reading calls for, the
   observation shows **If needed: the reading calls for a medicine**, with
   **Give**. See [Care plans](plans-de-soins.md).
@@ -88,8 +92,8 @@ An observation written from a care task or an objective stays linked to it.
 :::{admonition} A fall always waits for a head nurse
 :class: warning
 
-A **Fall** observation stays **To read** until a head nurse has read it. When a
-head nurse writes it, another head nurse reads it. The setting **Falls** in
+A **Fall** observation stays **To read** until a head nurse has read it. Written by the
+head nurse on duty, it counts as read at once. The setting **Falls** in
 **Nursing Care → Configuration → General → Settings** chooses how the head nurses are
 told: by an activity only, or also by email.
 :::
@@ -114,7 +118,11 @@ Click **Vital Signs** on the resident's form, or **New → Vital signs** on the
    - **Vital Parameters** — temperature, heart rate, respiratory rate, oxygen
      saturation;
    - **Other Measurements** — blood sugar, weight, notes.
-4. A banner warns at once of any value outside the **Reference Norms**.
+4. A banner warns at once of a value that calls for attention: a systolic
+   pressure below 100 or from 140, a diastolic pressure from 90, a heart rate
+   below 50 or above 110, an oxygen saturation below 95%, a temperature below 35
+   or above 38 °C, a respiratory rate below 12 or above 20, a blood sugar below
+   70 or above 180 mg/dL. The **Reference Norms** box recalls the usual values.
 5. Click **Save**.
 
 The measurements become a **Vital Signs** observation. The weight updates the
@@ -124,7 +132,8 @@ resident's record and their BMI.
 
 **Trends** on the resident's form, or the **Vital Signs Trends** tile of the
 [care dashboard](tableau-de-bord.md), opens **Vital Signs Trends**: pick the
-resident and the measure, then **View Trends** to see its curve over time.
+resident and the measure, then **View Trends** to see its curve over time, or
+**Export PDF** to print it or hand it to the physician.
 
 ## Configure the observations
 

@@ -117,18 +117,18 @@ Coming soon.
 Log in, discover the apps and the dashboard, and find your way around a screen.
 :::
 
-:::{grid-item-card} Residents
-:link: residents/index
+:::{grid-item-card} Put the house into service
+:link: configuration/mise-en-route
 :link-type: doc
 
-The resident's file, the stay, the assessments, the rooms and the condition report.
+An empty database, step by step: establishment, rooms, users, settings, residents and the first month.
 :::
 
-:::{grid-item-card} Admissions
-:link: admissions/index
+:::{grid-item-card} Users and access rights
+:link: configuration/utilisateurs-droits
 :link-type: doc
 
-From the first enquiry to the move-in: the pipeline, the candidate's file, the admission.
+Who sees and does what: access levels, roles, sectors, arrivals and departures of the staff.
 :::
 
 :::{grid-item-card} Day care centre
@@ -150,6 +150,20 @@ Units, regimes and contracts of a serviced residence: notice, billing, meals, ca
 :link-type: doc
 
 The practice of a general practitioner: patients, appointments, consultations and the acts billed.
+:::
+
+:::{grid-item-card} Admissions
+:link: admissions/index
+:link-type: doc
+
+From the first enquiry to the move-in: the pipeline, the candidate's file, the admission.
+:::
+
+:::{grid-item-card} Residents
+:link: residents/index
+:link-type: doc
+
+The resident's file, the stay, the assessments, the rooms and the condition report.
 :::
 
 :::{grid-item-card} Care
@@ -266,6 +280,8 @@ readable by AI assistants — you can ask your question in plain language.
 :caption: Getting started
 
 premiers-pas
+configuration/mise-en-route
+configuration/utilisateurs-droits
 :::
 
 :::{toctree}
@@ -273,11 +289,11 @@ premiers-pas
 :maxdepth: 2
 :caption: Applications
 
-residents/index
-admissions/index
 belgique/centre-de-jour/index
 residences-services/index
 medecins/index
+admissions/index
+residents/index
 soins/index
 medicaments/index
 soins-mobile/index
