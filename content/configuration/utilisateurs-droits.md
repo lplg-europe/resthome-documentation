@@ -65,7 +65,8 @@ how far the person goes:
 | **Manager** | Whoever runs a service | Also **Billing**, **Nursing Care** and **Care Tasks**, every resident, and the **Configuration** menus. |
 | **Administrator** | The management | Everything: also **Admissions**, and the rights of a head nurse and of the coordinating physician. |
 
-The **Billing** app opens from the **Manager** level.
+The **Billing** app opens from the **Manager** level, and with the
+**Administrative Staff** role.
 
 ## The roles
 
@@ -79,7 +80,7 @@ Under **Roles**, tick what the person does. Several roles add up.
 | **Coordinating Physician** | Every resident and every care app. |
 | **External Physician** | Their own patients only: see [Coordinating and external physicians](../soins/medecins-coordinateur-externe.md). |
 | **Kitchen Staff** | The dishes, the menus, the diets and the textures in **Meals**. No medical data. |
-| **Administrative Staff** | **Admissions**, and the **Accommodation** menu: rooms, housekeeping and stays. |
+| **Administrative Staff** | **Admissions**, **Billing**, and the **Accommodation** menu: rooms, housekeeping and stays. |
 | **Maintenance Staff** | The **Accommodation** menu: the rooms and their housekeeping. |
 | **Activities Staff** | No more than the level **User**. |
 | **Service Provider** | An outside hairdresser, pedicurist…: records the supplements of their own services, and nothing else. |

@@ -496,6 +496,19 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 }
 @media print { .md-footer-meta .lplg-cta { display: none; } }
 
+/* ---------- Impression ----------
+   Toujours en clair : rh-country.js quitte le mode sombre le temps d'imprimer. */
+@media print {
+  /* Un titre ne reste pas seul en bas de page. */
+  .md-typeset :is(h1, h2, h3, h4, h5, h6) { break-after: avoid; break-inside: avoid; }
+  /* Rien n'est coupé entre deux pages : carte, encadré, ligne de tableau, image. */
+  .md-typeset :is(.sd-col, .sd-card, .rh-suite-card, .admonition, tr, figure, img, .rh-mermaid-diagram) { break-inside: avoid; }
+  .md-typeset img { max-height: 22cm; object-fit: contain; }
+  /* Un schéma large tient dans la page : il ne peut pas défiler. */
+  .rh-mermaid-diagram { overflow: visible; }
+  .rh-mermaid-diagram svg { min-width: 0 !important; max-width: 100% !important; }
+}
+
 /* Sélecteur de langue FR|NL|EN (injecté dans l'en-tête par layout.html). */
 .lplg-langswitch {
   display: inline-flex; align-items: center; flex: 0 0 auto;
@@ -541,6 +554,12 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 .md-nav--primary > .md-nav__title {
   font-family: var(--wc-label); font-weight: 500; font-size: 0.62rem;
   text-transform: uppercase; letter-spacing: 0.18em; color: var(--wc-gris-texte);
+}
+/* Titres du tiroir en sombre : blanc sur bleu clair et gris sur gris étaient
+   sous le contraste de 4,5. */
+@media screen and (max-width: 76.1875em) {
+  [data-md-color-scheme="slate"] .md-nav--primary .md-nav__title { color: #c4cde0; }
+  [data-md-color-scheme="slate"] .md-nav--primary .md-nav__title[for="__drawer"] { background-color: #13224a; color: #ffffff; }
 }
 
 @media screen and (min-width: 76.25em) {
@@ -899,7 +918,8 @@ body, input, button, .md-typeset { font-family: Karla, "Helvetica Neue", Arial, 
 /* Pas de bordure, même transparente : la photo y passait sans le voile et
    dessinait un liseré clair. Le survol est un contour, posé par-dessus. */
 .md-typeset a.rh-suite-card.is-live::before { content: ""; position: absolute; inset: 0;
-  background: rgba(11, 31, 77, 0.56); }
+  /* 0.62 : le texte garde un contraste de 4,5 même sur un coin blanc de photo. */
+  background: rgba(11, 31, 77, 0.62); }
 .md-typeset a.rh-suite-card.is-live > * { position: relative; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55); }
 .md-typeset a.rh-suite-card.is-live .rh-suite-card__name { font-size: 1.35rem; line-height: 1.2; }
 .md-typeset a.rh-suite-card.is-live .rh-suite-card__label { font-size: 0.8rem; color: #fff; }

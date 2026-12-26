@@ -495,7 +495,7 @@ Dans l’onglet **Droits d’accès**, sous **Maison de repos**, le **Niveau d�
 | **Responsable** | La personne qui dirige un service | En plus **Facturation**, **Soins** et **Tâches de soins**, tous les habitants, et les menus **Configuration**. |
 | **Administrateur** | La direction | Tout : en plus **Admissions**, et les droits d’un infirmier en chef et du médecin coordinateur. |
 
-L’application **Facturation** s’ouvre à partir du niveau **Responsable**.
+L’application **Facturation** s’ouvre à partir du niveau **Responsable**, et avec le rôle **Personnel administratif**.
 
 ## Les rôles
 
@@ -509,7 +509,7 @@ Sous **Rôles**, cochez ce que fait la personne. Plusieurs rôles s’additionne
 | **Médecin coordinateur** | Tous les habitants et toutes les applications de soins. |
 | **Médecin externe** | Ses propres patients seulement : voir [Médecin coordinateur et médecin externe](https://widecare.eu/documentation/2026/soins/medecins-coordinateur-externe/). |
 | **Personnel de cuisine** | Les plats, les menus, les régimes et les textures dans **Repas**. Aucune donnée médicale. |
-| **Personnel administratif** | **Admissions**, et le menu **Hébergement** : chambres, entretien et séjours. |
+| **Personnel administratif** | **Admissions**, **Facturation** et le menu **Hébergement** : chambres, entretien et séjours. |
 | **Personnel Maintenance** | Le menu **Hébergement** : les chambres et leur entretien. |
 | **Personnel Animation** | Rien de plus que le niveau **Utilisateur**. |
 | **Prestataire** | Un coiffeur, un pédicure… extérieur à la maison : enregistre les suppléments de ses propres prestations, et rien d’autre. |
@@ -15114,7 +15114,7 @@ Cliquez sur **Donner l’accès**. WideCare :
 
 - crée le **compte portail** du proche s’il n’en a pas (identifiant = son adresse e-mail) — une personne qui a déjà un compte utilisateur le garde ;
 - passe l’accès à **Actif** et le date dans **Invité le** ;
-- abonne la personne au **carnet de liaison** ;
+- abonne la personne au **carnet de liaison**, quand cette portée est cochée : chaque message de l’équipe lui parvient alors aussi par e-mail ;
 - envoie l’**e-mail d’invitation**, avec un bouton pour ouvrir le portail famille et, pour un nouveau compte, un lien pour choisir un mot de passe. Quand une date **Valable jusqu’au** est fixée, l’e-mail l’indique.
 
 Sur un accès actif, **Réinviter** renvoie l’invitation — utile quand le proche l’a perdue ou n’a jamais défini son mot de passe.
@@ -15187,7 +15187,7 @@ L’espace montre le nombre d’**Accès actifs** et de **Documents**, puis deux
 
 Le fil de discussion de l’espace famille **est** le carnet de liaison :
 
-- **Envoyer message** — le message s’affiche sur le portail des proches qui ont la portée **Carnet de liaison** ;
+- **Envoyer message** — le message parvient aux proches qui ont la portée **Carnet de liaison**, par e-mail et sur leur portail ;
 - **Note** — une note interne, qui reste dans l’équipe.
 
 Les proches peuvent **répondre** depuis le portail : leur réponse revient dans le même fil, et l’équipe l’y lit.

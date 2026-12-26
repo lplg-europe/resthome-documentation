@@ -82,7 +82,8 @@ Click **Grant Access**. WideCare:
 - creates the relative's **portal account** if they have none (login = their
   e-mail address) — someone who already has a user account keeps it;
 - sets the access to **Active** and dates it in **Invited On**;
-- subscribes the person to the **liaison notebook**;
+- subscribes the person to the **liaison notebook**, when that scope is ticked:
+  each message of the team then reaches them by e-mail as well;
 - sends the **invitation e-mail**, with a button to open the family portal and,
   for a new account, a link to choose a password. When a **Valid Until** date
   is set, the e-mail states it.

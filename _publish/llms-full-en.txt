@@ -598,7 +598,8 @@ how far the person goes:
 | **Manager** | Whoever runs a service | Also **Billing**, **Nursing Care** and **Care Tasks**, every resident, and the **Configuration** menus. |
 | **Administrator** | The management | Everything: also **Admissions**, and the rights of a head nurse and of the coordinating physician. |
 
-The **Billing** app opens from the **Manager** level.
+The **Billing** app opens from the **Manager** level, and with the
+**Administrative Staff** role.
 
 ## The roles
 
@@ -612,7 +613,7 @@ Under **Roles**, tick what the person does. Several roles add up.
 | **Coordinating Physician** | Every resident and every care app. |
 | **External Physician** | Their own patients only: see [Coordinating and external physicians](https://widecare.eu/documentation/2026/en/soins/medecins-coordinateur-externe/). |
 | **Kitchen Staff** | The dishes, the menus, the diets and the textures in **Meals**. No medical data. |
-| **Administrative Staff** | **Admissions**, and the **Accommodation** menu: rooms, housekeeping and stays. |
+| **Administrative Staff** | **Admissions**, **Billing**, and the **Accommodation** menu: rooms, housekeeping and stays. |
 | **Maintenance Staff** | The **Accommodation** menu: the rooms and their housekeeping. |
 | **Activities Staff** | No more than the level **User**. |
 | **Service Provider** | An outside hairdresser, pedicurist…: records the supplements of their own services, and nothing else. |
@@ -21432,7 +21433,8 @@ Click **Grant Access**. WideCare:
 - creates the relative’s **portal account** if they have none (login = their
   e-mail address) — someone who already has a user account keeps it;
 - sets the access to **Active** and dates it in **Invited On**;
-- subscribes the person to the **liaison notebook**;
+- subscribes the person to the **liaison notebook**, when that scope is ticked:
+  each message of the team then reaches them by e-mail as well;
 - sends the **invitation e-mail**, with a button to open the family portal and,
   for a new account, a link to choose a password. When a **Valid Until** date
   is set, the e-mail states it.
@@ -21528,8 +21530,8 @@ tabs, **Accesses** and **Shared Documents**, and the discussion thread.
 
 The discussion thread of the family space **is** the liaison notebook:
 
-- **Send message** — the message shows on the portal of the relatives who hold
-  the **Liaison Notebook** scope;
+- **Send message** — the message reaches the relatives who hold the
+  **Liaison Notebook** scope, by e-mail and on their portal;
 - **Log note** — an internal note, which stays with the team.
 
 Relatives can **answer** from the portal: their reply comes back into the same

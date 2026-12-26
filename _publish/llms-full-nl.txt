@@ -492,10 +492,10 @@ Op het tabblad **Toegangsrechten**, onder **Rusthuis**, zegt het **Toegangsnivea
 | --- | --- | --- |
 | **Geen toegang** | Een externe arts, een boekhouder | Op zich niets van het huis. |
 | **Gebruiker** | Iedereen die in het huis werkt | De apps **Rusthuis**, **Maaltijden** en **Supplementen**, en de WideCare-app. De rollen voegen de rest toe. |
-| **Beheerder** | Wie een dienst leidt | Ook **Facturatie**, **Zorg** en **Zorgtaken**, alle bewoners, en de menu’s **Configuratie**. |
-| **Beheerder** (de onderste) | De directie | Alles: ook **Opnames**, en de rechten van een hoofdverpleegkundige en van de coördinerend arts. |
+| **Verantwoordelijke** | Wie een dienst leidt | Ook **Facturatie**, **Zorg** en **Zorgtaken**, alle bewoners, en de menu’s **Configuratie**. |
+| **Beheerder** | De directie | Alles: ook **Opnames**, en de rechten van een hoofdverpleegkundige en van de coördinerend arts. |
 
-De app **Facturatie** gaat open vanaf het eerste niveau **Beheerder**, net onder **Gebruiker**.
+De app **Facturatie** gaat open vanaf het niveau **Verantwoordelijke**, en met de rol **Administratief personeel**.
 
 ## De rollen
 
@@ -509,11 +509,11 @@ Vink onder **Rollen** aan wat de persoon doet. Meerdere rollen tellen op.
 | **Coördinerend arts** | Alle bewoners en alle zorgapps. |
 | **Externe arts** | Alleen zijn eigen patiënten: zie [Coördinerend arts en externe arts](https://widecare.eu/documentation/2026/nl/soins/medecins-coordinateur-externe/). |
 | **Keukenpersoneel** | De gerechten, de menu’s, de diëten en de texturen in **Maaltijden**. Geen medische gegevens. |
-| **Administratief personeel** | **Opnames**, en het menu **Huisvesting**: kamers, onderhoud en verblijven. |
+| **Administratief personeel** | **Opnames**, **Facturatie**, en het menu **Huisvesting**: kamers, onderhoud en verblijven. |
 | **Onderhoudspersoneel** | Het menu **Huisvesting**: de kamers en hun onderhoud. |
 | **Animatiepersoneel** | Niets meer dan het niveau **Gebruiker**. |
 | **Dienstverlener** | Een kapper, een pedicure… van buiten het huis: registreert de supplementen van zijn eigen prestaties, en niets anders. |
-| **Directie** | Hetzelfde als het hoogste niveau **Beheerder**, en het **Activiteitenlogboek**. |
+| **Directie** | Hetzelfde als **Beheerder**, en het **Activiteitenlogboek**. |
 
 Een rol van het huis aanvinken geeft tegelijk het niveau **Gebruiker**; de **Externe arts** is er geen, en behoudt **Geen toegang**.
 
@@ -15114,7 +15114,7 @@ Klik op **Toegang verlenen**. WideCare:
 
 - maakt het **portaalaccount** van de naaste aan als hij er geen heeft (login = zijn e-mailadres) — wie al een gebruikersaccount heeft, behoudt het;
 - zet de toegang op **Actief** en dateert ze in **Uitgenodigd op**;
-- abonneert de persoon op het **heen-en-weerschrift**;
+- abonneert de persoon op het **heen-en-weerschrift**, wanneer dat onderdeel is aangevinkt: elk bericht van het team komt dan ook per e-mail aan;
 - verstuurt de **uitnodigingsmail**, met een knop om het familieportaal te openen en, voor een nieuw account, een link om een wachtwoord te kiezen. Wanneer een datum **Geldig tot** ingesteld is, vermeldt de e-mail die.
 
 Op een actieve toegang verstuurt **Opnieuw uitnodigen** de uitnodiging opnieuw — handig wanneer de naaste ze kwijt is of nooit zijn wachtwoord ingesteld heeft.
@@ -15187,7 +15187,7 @@ De ruimte toont het aantal **Actieve toegangen** en **Documenten**, daarna twee 
 
 De discussiedraad van de familieruimte **is** het heen-en-weerschrift:
 
-- **Bericht verzenden** — het bericht verschijnt op het portaal van de naasten die het onderdeel **Heen-en-weerschrift** hebben;
+- **Bericht verzenden** — het bericht bereikt de naasten die het onderdeel **Heen-en-weerschrift** hebben, per e-mail en op hun portaal;
 - **Notitie loggen** — een interne nota, die bij het team blijft.
 
 Naasten kunnen vanuit het portaal **antwoorden**: hun antwoord komt in dezelfde draad terug, en het team leest het daar.

@@ -407,3 +407,19 @@
     start();
   }
 })();
+
+/* A page read in dark mode is printed in light mode: dark titles vanished on
+ * white paper. Diagrams redraw by themselves (rh-mermaid.js). */
+(function () {
+  "use strict";
+  var KEY = "data-md-color-scheme", before = null;
+  window.addEventListener("beforeprint", function () {
+    if (document.body.getAttribute(KEY) === "slate") {
+      before = "slate";
+      document.body.setAttribute(KEY, "default");
+    }
+  });
+  window.addEventListener("afterprint", function () {
+    if (before) { document.body.setAttribute(KEY, before); before = null; }
+  });
+})();
