@@ -509,7 +509,7 @@ Vink onder **Rollen** aan wat de persoon doet. Meerdere rollen tellen op.
 | **Coördinerend arts** | Alle bewoners en alle zorgapps. |
 | **Externe arts** | Alleen zijn eigen patiënten: zie [Coördinerend arts en externe arts](https://widecare.eu/documentation/2026/nl/soins/medecins-coordinateur-externe/). |
 | **Keukenpersoneel** | De gerechten, de menu’s, de diëten en de texturen in **Maaltijden**. Geen medische gegevens. |
-| **Administratief personeel** | **Opnames**, **Facturatie**, en het menu **Huisvesting**: kamers, onderhoud en verblijven. |
+| **Administratief personeel** | **Opnames**, **Facturatie** met de facturen van de bewoners, en het menu **Huisvesting**: kamers, onderhoud en verblijven. |
 | **Onderhoudspersoneel** | Het menu **Huisvesting**: de kamers en hun onderhoud. |
 | **Animatiepersoneel** | Niets meer dan het niveau **Gebruiker**. |
 | **Dienstverlener** | Een kapper, een pedicure… van buiten het huis: registreert de supplementen van zijn eigen prestaties, en niets anders. |
@@ -11487,10 +11487,6 @@ flowchart TD
     E --> F[Betaling / afrekening]
 ```
 
-```
-Admission ─► MDA ─► Katz ─► eAgreement ─► eFact ─► Payment
-```
-
 1. **Opname** — Maak het bewonersdossier aan en open het verblijf.
 2. **Verzekerbaarheid (MDA)** — Controleer de verzekerbaarheid en het exacte ziekenfonds bij MyCareNet / WalCareNet.
 3. **Katz-evaluatie** — Scoor de afhankelijkheid en valideer ze: de Katz-categorie is die welke aan het ziekenfonds wordt gevraagd voor het RIZIV-forfait.
@@ -16419,7 +16415,7 @@ Om een dienst op te nemen vanuit de kantooromgeving moet uw gebruiker gekoppeld 
 
 ## Een dienst ruilen
 
-Wanneer de instelling **Het personeel ruilt zijn diensten** ingeschakeld is (**Planning → Configuratie → Instellingen**), kunt u een collega met dezelfde rol vragen een gepubliceerde dienst te ruilen met een van de zijne. De diensten wisselen pas van eigenaar wanneer de collega aanvaard heeft en een verantwoordelijke goedgekeurd heeft.
+Wanneer de instelling **Het personeel ruilt zijn diensten** ingeschakeld is (**Planning → Configuratie → Instellingen**), kunt u een collega met dezelfde rol vragen een gepubliceerde dienst te ruilen met een van de zijne. De diensten wisselen van eigenaar zodra de collega aanvaard heeft en een verantwoordelijke goedgekeurd heeft.
 
 1. Open uw dienst in **Planning → Mijn diensten** en klik op **Ruil aanvragen**. De dienst moet bevestigd zijn, nog niet begonnen en niet behouden tijdens een verlof.
 2. Kies de **Collega** en vink de ene dienst van hem aan die u zou overnemen. U kunt een **Bericht** toevoegen. Alleen collega’s die zich bij WideCare aanmelden, worden voorgesteld; wanneer geen van zijn diensten met de uwe geruild kan worden, zegt het venster waarom.
@@ -16427,6 +16423,7 @@ Wanneer de instelling **Het personeel ruilt zijn diensten** ingeschakeld is (**P
 
 - De collega krijgt een activiteit over uw ruil, en antwoordt vanuit de dienst met **Ruil goedkeuren** of **Ruil weigeren**.
 - Zodra de collega aanvaard heeft, krijgen uw leidinggevende en die van uw collega (of anders de planner) een activiteit en keuren ze op dezelfde manier goed of weigeren ze. Ze kunnen ook weigeren voordat de collega geantwoord heeft. Een verantwoordelijke van de planning kan elke aanvraag van de instelling goedkeuren.
+- Kan er niet op het antwoord van de collega worden gewacht, dan kan een verantwoordelijke op **Goedkeuren zonder te wachten** klikken: de diensten wisselen meteen van eigenaar, als de planningsregels het toelaten, en u wordt allebei verwittigd. Niemand kan dit voor zijn eigen aanvraag doen.
 - U kunt uw aanvraag intrekken met **Aanvraag annuleren**.
 - Een aanvraag wordt vanzelf geannuleerd wanneer een van de twee diensten verandert, verwijderd wordt of begint, of wanneer de instelling uitgeschakeld wordt; u wordt allebei verwittigd.
 

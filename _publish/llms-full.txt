@@ -509,7 +509,7 @@ Sous **Rôles**, cochez ce que fait la personne. Plusieurs rôles s’additionne
 | **Médecin coordinateur** | Tous les habitants et toutes les applications de soins. |
 | **Médecin externe** | Ses propres patients seulement : voir [Médecin coordinateur et médecin externe](https://widecare.eu/documentation/2026/soins/medecins-coordinateur-externe/). |
 | **Personnel de cuisine** | Les plats, les menus, les régimes et les textures dans **Repas**. Aucune donnée médicale. |
-| **Personnel administratif** | **Admissions**, **Facturation** et le menu **Hébergement** : chambres, entretien et séjours. |
+| **Personnel administratif** | **Admissions**, **Facturation** avec les factures des habitants, et le menu **Hébergement** : chambres, entretien et séjours. |
 | **Personnel Maintenance** | Le menu **Hébergement** : les chambres et leur entretien. |
 | **Personnel Animation** | Rien de plus que le niveau **Utilisateur**. |
 | **Prestataire** | Un coiffeur, un pédicure… extérieur à la maison : enregistre les suppléments de ses propres prestations, et rien d’autre. |
@@ -11487,10 +11487,6 @@ flowchart TD
     E --> F[Paiement / décompte]
 ```
 
-```
-Admission ─► MDA ─► Katz ─► eAgreement ─► eFact ─► Payment
-```
-
 1. **Admission** — Créez le dossier de l’habitant et ouvrez son séjour.
 2. **Assurabilité (MDA)** — Vérifiez l’assurabilité et la mutuelle exacte auprès de MyCareNet / WalCareNet.
 3. **Évaluation Katz** — Cotez la dépendance et validez-la : la catégorie Katz est celle demandée à la mutuelle pour le forfait INAMI.
@@ -16419,7 +16415,7 @@ Pour prendre un poste depuis le bureau, votre utilisateur doit être lié à vot
 
 ## Échanger un poste
 
-Quand le réglage **Le personnel échange ses postes** est activé (**Planning → Configuration → Paramètres**), vous pouvez demander à un collègue du même rôle d’échanger un poste publié contre l’un des siens. Les postes ne changent de main que quand le collègue a accepté et qu’un responsable a validé.
+Quand le réglage **Le personnel échange ses postes** est activé (**Planning → Configuration → Paramètres**), vous pouvez demander à un collègue du même rôle d’échanger un poste publié contre l’un des siens. Les postes changent de main une fois que le collègue a accepté et qu’un responsable a validé.
 
 1. Ouvrez votre poste dans **Planning → Mes postes** et cliquez sur **Demander un échange**. Le poste doit être confirmé, pas encore commencé et pas gardé pendant un congé.
 2. Choisissez le **Collègue**, puis cochez le seul de ses postes que vous prendriez. Vous pouvez ajouter un **Message**. Seuls les collègues qui se connectent à WideCare sont proposés ; quand aucun de ses postes ne peut être échangé contre le vôtre, la fenêtre dit pourquoi.
@@ -16427,6 +16423,7 @@ Quand le réglage **Le personnel échange ses postes** est activé (**Planning �
 
 - Le collègue reçoit une activité à faire pour votre échange de poste, et répond depuis le poste avec **Valider l’échange** ou **Refuser l’échange**.
 - Une fois que le collègue a accepté, votre responsable et celui de votre collègue (ou à défaut le planificateur) reçoivent une activité à faire et valident ou refusent de la même façon. Ils peuvent aussi refuser avant la réponse du collègue. Un responsable du planning peut valider toute demande de l’établissement.
+- Quand on ne peut pas attendre la réponse du collègue, un responsable peut cliquer sur **Valider sans attendre** : les postes changent de main tout de suite, si les règles du planning le permettent, et vous êtes prévenus tous les deux. Personne ne peut le faire pour sa propre demande.
 - Vous pouvez retirer votre demande avec **Annuler la demande**.
 - Une demande est annulée d’elle-même quand l’un des deux postes change, est supprimé ou commence, ou quand le réglage est désactivé ; vous êtes tous deux prévenus.
 

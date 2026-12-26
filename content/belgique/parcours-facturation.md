@@ -22,10 +22,6 @@ flowchart TD
     E --> F[Payment / settlement]
 ```
 
-```text
-Admission ─► MDA ─► Katz ─► eAgreement ─► eFact ─► Payment
-```
-
 1. **Admission** — Create the resident's file and open their stay.
 2. **Insurability (MDA)** — Check the insurability and the exact mutuality with
    MyCareNet / WalCareNet.

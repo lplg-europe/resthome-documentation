@@ -126,8 +126,8 @@ record; a soft preference does not.
 
 When the setting **Staff exchange their shifts** is on (**Planning →
 Configuration → Settings**), you can ask a colleague of the same role to
-exchange a published shift with one of theirs. The shifts change hands only
-once the colleague has accepted and a manager has validated.
+exchange a published shift with one of theirs. The shifts change hands once
+the colleague has accepted and a manager has validated.
 
 1. Open your shift in **Planning → My shifts** and click **Request an
    exchange**. The shift must be confirmed, not started yet and not kept during
@@ -144,6 +144,10 @@ once the colleague has accepted and a manager has validated.
   the planner) get a To Do and validate or refuse in the same way. They can also
   refuse before the colleague has answered. A planning manager can validate
   any request of the establishment.
+- When there is no time to wait for the colleague's answer, a manager can click
+  **Validate without waiting**: the shifts change hands at once, if the rules of
+  the schedule allow it, and you are both told. Nobody can do this for their own
+  request.
 - You can withdraw your request with **Cancel the request**.
 - A request is cancelled by itself when one of the two shifts changes, is
   deleted or starts, or when the setting is switched off; you are both told.

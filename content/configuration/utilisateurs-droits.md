@@ -80,7 +80,7 @@ Under **Roles**, tick what the person does. Several roles add up.
 | **Coordinating Physician** | Every resident and every care app. |
 | **External Physician** | Their own patients only: see [Coordinating and external physicians](../soins/medecins-coordinateur-externe.md). |
 | **Kitchen Staff** | The dishes, the menus, the diets and the textures in **Meals**. No medical data. |
-| **Administrative Staff** | **Admissions**, **Billing**, and the **Accommodation** menu: rooms, housekeeping and stays. |
+| **Administrative Staff** | **Admissions**, **Billing** with the resident invoices, and the **Accommodation** menu: rooms, housekeeping and stays. |
 | **Maintenance Staff** | The **Accommodation** menu: the rooms and their housekeeping. |
 | **Activities Staff** | No more than the level **User**. |
 | **Service Provider** | An outside hairdresser, pedicurist…: records the supplements of their own services, and nothing else. |
