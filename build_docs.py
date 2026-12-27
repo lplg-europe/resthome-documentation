@@ -292,6 +292,8 @@ def main():
     # AVANT copy_publish qui le recopie à la racine du site.
     run([sys.executable, str(ROOT / "docs-ops" / "gen-llms.py")])
     copy_publish()
+    # L'index que l'assistant de chaque base relit la nuit (site/doc-index/).
+    run([sys.executable, str(ROOT / "docs-ops" / "gen_doc_index.py")])
     build_sitemap()
     add_social_meta()
     fix_search_assets()

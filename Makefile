@@ -46,12 +46,10 @@ check:
 gettext:
 	$(PY) build_docs.py --gettext
 
-# L'index que l'assistant WideCare AI (module `ai_base`) interroge dans Odoo. Le
-# site doit etre construit AVANT : l'index est decoupe dans le HTML publie,
-# traductions comprises. A relancer apres chaque publication : sans cela
-# l'assistant repond avec une documentation perimee. La copie vers le module
-# est demandee ici (--copy-to) ; sans cette option le script n'ecrit que dans
-# _publish/doc-index/.
+# L'index que l'assistant WideCare AI (module `ai_base`) interroge dans Odoo est
+# publie avec le site (site/doc-index/, fait par build_docs.py) et chaque base
+# le relit la nuit. Cette cible ne fait que rafraichir la copie livree dans le
+# module, pour une base neuve ou sans internet : de temps en temps, sans urgence.
 AI_MODULE ?= ../widecare-odoo/widecare/addons/ai_base/data/doc-index
 ai-index:
 	$(PY) docs-ops/gen_doc_index.py --copy-to "$(AI_MODULE)"

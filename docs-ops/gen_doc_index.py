@@ -12,17 +12,22 @@ publié, traductions comprises. Les pages sont trouvées en parcourant le site :
 aucune liste à tenir à jour ici — celle de l’ancien gen-llms-full.py avait pris trois
 sections de retard.
 
-Sortie : _publish/doc-index/<lang>.json, repris par le module Odoo.
-Rien ne l'appelle tout seul : à lancer après chaque publication, par
-`make ai-index` (qui recopie aussi l'index dans le module), ou à la main :
-    .venv/Scripts/python.exe docs-ops/gen_doc_index.py
+Sortie : site/doc-index/<lang>.json, publié avec le site, et index.json qui dit
+sa version : chaque base le relit la nuit (`ai_base`, `_cron_update_index`) et ne
+télécharge les textes que si la version a changé. `build_docs.py` le lance.
+
+Le module livre aussi une copie, pour une base neuve ou sans internet ; elle se
+rafraîchit de temps en temps par `make ai-index`, sans urgence :
     .venv/Scripts/python.exe docs-ops/gen_doc_index.py --copy-to <dossier du module>
 """
 import argparse
+import hashlib
 import json
 import re
 import shutil
 import sys
+from concurrent.futures import ProcessPoolExecutor
+from datetime import date
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -31,6 +36,10 @@ from markdownify import markdownify
 
 REPO = Path(__file__).resolve().parent.parent
 BASE = "https://widecare.eu/documentation/"
+
+# À augmenter si un enregistrement change de forme : un module qui ne connaît pas
+# ce format garde l'index qu'il a.
+FORMAT = 1
 
 # Pages construites qui ne sont pas du contenu.
 SKIP = {"search", "genindex", "404"}
@@ -198,21 +207,33 @@ def main() -> None:
     if not site.exists():
         raise SystemExit(f"Site introuvable ({site}). Lance d'abord build_docs.py.")
 
-    out_dir = REPO / "_publish" / "doc-index"
+    out_dir = REPO / "site" / "doc-index"
     out_dir.mkdir(parents=True, exist_ok=True)
-    for lang, subdir in LANGS.items():
-        records = build(site, lang, subdir, ns["rh_version"])
+    with ProcessPoolExecutor(len(LANGS)) as pool:
+        jobs = {lang: pool.submit(build, site, lang, subdir, ns["rh_version"])
+                for lang, subdir in LANGS.items()}
+        catalogues = {lang: job.result() for lang, job in jobs.items()}
+    files = {}
+    for lang, records in catalogues.items():
+        if not records:
+            raise SystemExit(f"Index vide en {lang} : le site n'est pas construit dans cette langue.")
         out = out_dir / f"{lang}.json"
-        out.write_text(
-            json.dumps(records, ensure_ascii=False, indent=1),
-            encoding="utf-8",
-        )
+        # En octets : sous Windows, write_text changerait les fins de ligne, donc l'empreinte.
+        content = json.dumps(records, ensure_ascii=False, indent=1).encode("utf-8")
+        out.write_bytes(content)
+        files[lang] = hashlib.sha256(content).hexdigest()
         chars = sum(len(r["text"]) for r in records)
         pages = len({r["id"].partition("#")[0] for r in records})
         print(
             f"{lang} : {len(records)} sections, {pages} pages, {chars} caracteres, "
-            f"{out.stat().st_size // 1024} Ko -> {out.relative_to(REPO)}"
+            f"{len(content) // 1024} Ko -> {out.relative_to(REPO)}"
         )
+    (out_dir / "index.json").write_text(json.dumps({
+        "format": FORMAT,
+        "version": hashlib.sha256("".join(files.values()).encode()).hexdigest(),
+        "published": date.today().isoformat(),
+        "files": files,
+    }, indent=1), encoding="utf-8")
 
     # Un script de construction n'écrit dans un autre dépôt que si on le lui
     # demande : c'est l'objet de --copy-to.
@@ -222,9 +243,9 @@ def main() -> None:
             raise SystemExit(
                 f"Dossier du module introuvable ({target}) : index laisse dans "
                 f"{out_dir.relative_to(REPO)}")
-        for lang in LANGS:
-            shutil.copyfile(out_dir / f"{lang}.json", target / f"{lang}.json")
-        print(f"Index copie dans {target} - mettre a jour le module ai sur la base (-u ai)")
+        for name in ("index", *LANGS):
+            shutil.copyfile(out_dir / f"{name}.json", target / f"{name}.json")
+        print(f"Index copie dans {target}")
 
 
 if __name__ == "__main__":
