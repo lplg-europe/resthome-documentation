@@ -176,6 +176,10 @@ it concerns:
 Quality**. The institutional allowance has its own dashboard — see
 [Simulations and live tracking](forfait/suivi-simulations.md).
 
+In **Billing & eFact**, the amounts follow the **Period** filter; what is left to
+handle (batches to send, to correct, to reconcile, open admission requests)
+counts every period.
+
 ![The Residents & Occupancy dashboard: the figures of the day, then the residents by Katz category and type of stay](../assets/screenshots/rapports/habitants-occupation.webp)
 
 ## Further reading

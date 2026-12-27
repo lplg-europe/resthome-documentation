@@ -13509,6 +13509,7 @@ Un lot rejeté n’est jamais modifié sur place : le corriger produit un **ren
 
 - Le statut affiché sur une ligne est celui du **fil entier** — le dernier renvoi de la chaîne. Un lot rejeté, renvoyé puis payé se lit **Décompté**, parce que c’est là qu’en est réellement la facture.
 - La colonne **Envoi courant** nomme le lot vivant du fil.
+- La colonne **Renvoi** dit ce qu’est devenu le refus : **À renvoyer**, **Renvoi à envoyer** (le renvoi est prêt mais n’est pas encore parti), **Renvoyé** ou **Classé sans suite**.
 - Ouvrir une tête rejetée vous amène sur une bannière — **Renvoi déjà créé** — avec un bouton **Ouvrir le renvoi actif**. Son propre statut, en dessous, est historique : les corrections se font sur le renvoi vivant, pas ici.
 
 « Mes lots ont disparu »
@@ -14546,6 +14547,8 @@ L’application **Tableaux de bord** comporte une section **Maison de repos**, c
 | **Qualité des soins** | Chutes, infections, contentions en vigueur, suivis cliniques ouverts. | Infirmier en chef, responsable médical, administrateurs |
 
 **Qualité des soins** est aussi accessible depuis **Soins → Rapports → Qualité des soins**. Le forfait institutionnel a son propre tableau de bord — voir [Simulations et suivi en cours](https://widecare.eu/documentation/2026/belgique/forfait/suivi-simulations/).
+
+Dans **Facturation & eFact**, les montants suivent le filtre **Période** ; ce qui reste à traiter (envois à envoyer, à corriger, à pointer, demandes d’admission en cours) se compte toutes périodes confondues.
 
 ![Le tableau de bord Habitants & occupation : les chiffres du jour, puis les habitants par catégorie de Katz et par type de séjour](https://widecare.eu/documentation/2026/_images/habitants-occupation.fr.webp)
 

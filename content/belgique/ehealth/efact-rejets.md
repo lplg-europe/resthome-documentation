@@ -76,6 +76,9 @@ paperwork.
   resend in the chain. A batch that was rejected, resent and then paid reads
   **Settled**, because that is where the invoice actually stands.
 - The **Current batch** column names the live batch of the thread.
+- The **Resend** column says what became of the refusal: **To resend**,
+  **Resend to be sent** (the resend is ready but has not left yet), **Resent**
+  or **Waived**.
 - Opening a rejected head lands you on a banner — **Resend already created** —
   with an **Open the live resend** button. Its own status below is historical:
   the corrections belong on the live resend, not here.

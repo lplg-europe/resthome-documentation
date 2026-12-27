@@ -161,7 +161,7 @@ A batch is often one link of a chain: the original, a resend, a correction. The
 **Amounts** group adds up the **whole thread**, so a resend shows what its invoice
 still owes, not only its own slice:
 
-- **Billed (thread)** — what was claimed from the OA for this invoice, counted from
+- **Claimed (thread)** — what was claimed from the OA for this invoice, counted from
   the day it leaves: an envoi still being prepared claims nothing yet;
 - **Paid per statement (thread)** — what the settlements paid;
 - **Reintroduced later (thread)** — the refused services that the envoi of another
@@ -169,27 +169,27 @@ still owes, not only its own slice:
 - **Written off (thread)** — what was given up;
 - **Outstanding (thread)** — what is still expected.
 
-The five add up: billed = paid + reintroduced later + written off + outstanding.
+The five add up: claimed = paid + reintroduced later + written off + outstanding.
 The batch list, the Cockpit and the billing dashboard show the same figures.
 
-![Batch Amounts group with what was billed, paid and still outstanding for the whole thread, and the write-off button](../../assets/screenshots/efact/paiement-fil-montants.webp)
+![Batch Amounts group with what was claimed, paid and still outstanding for the whole thread, and the write-off button](../../assets/screenshots/efact/paiement-fil-montants.webp)
 
 
 Sometimes the balance will never come in because it was **never owed** — days
 billed before a hospitalisation or a leave was recorded, typically. Click **This
 balance is not due — write it off**: the assistant shows what was **Claimed from
-the OA**, what was **Paid per statement** and what is **Still to recover**. Enter the
+the OA**, what was **Paid per statement** and what is left **To correct**. Enter the
 **Amount not due** and a **Reason**, then click **Write off**. Nothing sent to the
 OA is cancelled: the thread simply stops reporting a debt that does not exist, and
 the batch shows the amount **Written off (not due)** with its **Write-off
 reason**.
 
-![Write-off window with what was claimed, collected and still to recover, the amount not due, the reason and Write off](../../assets/screenshots/efact/paiement-classer-solde.webp)
+![Write-off window with what was claimed, paid and left to correct, the amount not due, the reason and Write off](../../assets/screenshots/efact/paiement-classer-solde.webp)
 
 
 A **Status** box shows in a badge what the batch is waiting for: *Awaiting OA
 response*, *Awaiting settlement (920900)*, *Complete* or *Rejected*. When a
-batch is **settled**, the **Close** button lets you file it away for good.
+batch is **settled**, the **Close envoi** button lets you file it away for good.
 
 In the batch list, the **Paid** / **Unpaid** filters and the optional **Payment
 Ref.**, **Payment Date**, **Paid per statement** columns help you take stock month by

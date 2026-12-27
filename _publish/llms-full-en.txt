@@ -19167,6 +19167,9 @@ paperwork.
   resend in the chain. A batch that was rejected, resent and then paid reads
   **Settled**, because that is where the invoice actually stands.
 - The **Current batch** column names the live batch of the thread.
+- The **Resend** column says what became of the refusal: **To resend**,
+  **Resend to be sent** (the resend is ready but has not left yet), **Resent**
+  or **Waived**.
 - Opening a rejected head lands you on a banner — **Resend already created** —
   with an **Open the live resend** button. Its own status below is historical:
   the corrections belong on the live resend, not here.
@@ -20613,6 +20616,10 @@ it concerns:
 **Care Quality** is also reachable from **Nursing Care → Reports → Care
 Quality**. The institutional allowance has its own dashboard — see
 [Simulations and live tracking](https://widecare.eu/documentation/2026/en/belgique/forfait/suivi-simulations/).
+
+In **Billing & eFact**, the amounts follow the **Period** filter; what is left to
+handle (batches to send, to correct, to reconcile, open admission requests)
+counts every period.
 
 ![The Residents & Occupancy dashboard: the figures of the day, then the residents by Katz category and type of stay](https://widecare.eu/documentation/2026/en/_images/habitants-occupation.webp)
 

@@ -580,7 +580,7 @@ Het centrum heeft een eigen tegel op het startscherm, **Dagverzorgingscentrum**.
 | **Rapportage** | **Statistieken van de dagverzorging** en **Bezetting van de plaatsen**. |
 | **Configuratie** | **Erkenning en openingsdagen**, **Sluitingen en feestdagen**. |
 
-**Rapportage** en **Configuratie** zijn zichtbaar voor de verantwoordelijken en voor wie een afgesloten registerdag mag corrigeren. De facturatie en de personeelsnorm blijven in de app **Facturatie**; wanneer het centrum zonder woonzorgcentrum werkt, heet die app **DVC-facturering**.
+**Rapportage** en **Configuratie** zijn zichtbaar voor de verantwoordelijken en voor wie een afgesloten registerdag mag corrigeren. De facturatie en de personeelsnorm blijven in de app **Facturatie**; wanneer het centrum zonder woonzorgcentrum werkt, heet die app **DVC-facturatie**.
 
 ### Wie doet wat
 
@@ -1150,7 +1150,7 @@ Bron: https://widecare.eu/documentation/2026/nl/belgique/centre-de-jour/facturat
 
 Een maand dagverzorging wordt gegenereerd zoals elke andere maand — zie [Een maand factureren, stap voor stap](https://widecare.eu/documentation/2026/nl/facturation/facturer-un-mois/). Wat verschilt, is wat ze telt: de dagen van het **aanwezigheidsregister**, niet de kalender.
 
-Wanneer het dagverzorgingscentrum zonder woonzorgcentrum werkt, heet de facturatieapp **DVC-facturering**, en de facturen worden genummerd in het eigen **CSJ**-dagboek van het centrum.
+Wanneer het dagverzorgingscentrum zonder woonzorgcentrum werkt, heet de facturatieapp **DVC-facturatie**, en de facturen worden genummerd in het eigen **CSJ**-dagboek van het centrum.
 
 ## De kaart van de dagverzorging op het dashboard
 
@@ -1183,7 +1183,7 @@ Een dag die na het genereren van de maand wordt geregistreerd, gecorrigeerd of v
 
 ![De factuurregels van een gebruikster die elke openingsdag komt: vijf forfaitregels, één per week, en dan de dagprijs, de regel van de dagzaal, op 21 aanwezigheidsdagen](https://widecare.eu/documentation/2026/nl/_images/10-lignes-du-mois.nl.webp)
 
-De regels staan op de periode, onder het tabblad **Factureringslijnen**, of op het gelijknamige tabblad van het verblijf. Elke forfaitregel bevat de CSJ-categorie, haar pseudocode en het ziekenfonds als betaler; de regel van de dagprijs vermeldt de dagzaal.
+De regels staan op de periode, onder het tabblad **Facturatielijnen**, of op het gelijknamige tabblad van het verblijf. Elke forfaitregel bevat de CSJ-categorie, haar pseudocode en het ziekenfonds als betaler; de regel van de dagprijs vermeldt de dagzaal.
 
 ## Wanneer er geen forfait verschuldigd is
 
@@ -1234,7 +1234,7 @@ Bron: https://widecare.eu/documentation/2026/nl/belgique/centre-de-jour/norme-pe
 
 Een dagverzorgingscentrum krijgt zijn forfait alleen volledig als het de **personeelsnorm** tewerkstelt. Eén keer per jaar vergelijkt de controle het werkelijk aanwezige personeel met wat de norm vraagt voor het aantal gebruikers, en geeft ze het oordeel voor **het hele facturatiejaar**, van 1 januari tot 31 december.
 
-De controle staat onder **Forfait → Personeelsnorm CSJ**. Als de toepassing Forfait niet geïnstalleerd is, staat ze in de facturatieapp: **DVC-facturering → Personeelsnorm CSJ**, of **MR/MRS/CSJ-facturering → Personeelsnorm CSJ** in een woonzorgcentrum dat ook een dagverzorgingscentrum heeft. Ze is voorbehouden aan de verantwoordelijken.
+De controle staat onder **Forfait → Personeelsnorm CSJ**. Als de toepassing Forfait niet geïnstalleerd is, staat ze in de facturatieapp: **DVC-facturatie → Personeelsnorm CSJ**, of **MR/MRS/CSJ-facturatie → Personeelsnorm CSJ** in een woonzorgcentrum dat ook een dagverzorgingscentrum heeft. Ze is voorbehouden aan de verantwoordelijken.
 
 ## 1. De controle openen
 
@@ -1887,7 +1887,7 @@ Op de residentie (**Assistentiewoningen → Configuratie → Wooneenheden → Re
 
 ## De maand factureren
 
-1. Open de periode van de maand in **Facturatie → Facturering → Periodes → Factureringsperioden**.
+1. Open de periode van de maand in **Facturatie → Facturatie → Periodes → Facturatieperioden**.
 2. Klik op **Genereren**, zoals voor elke maand.
 3. In het tabblad **Bewoners** verschijnen de bewoners van de residentie naast de anderen, met hun **Wooneenheid** en hun **Contract**, en zonder aanwezigheids- of afwezigheidsdagen.
 4. Maak de facturen aan en bevestig ze zoals gewoonlijk.
@@ -3124,7 +3124,7 @@ Elke patiënt heeft een ziekenfonds, een INSZ en een geslacht op zijn fiche nodi
 ## De verstrekkingen aanvragen
 
 1. Open **Praktijk → Factureerbare prestaties** en selecteer de verstrekkingen in derdebetalersregeling.
-2. Klik op **Acties → Aanvragen via eFact**.
+2. Klik op **Acties → Vorderen via eFact**.
 
 WideCare plaatst de verstrekkingen in de zendingen van vandaag, **één per arts en per ziekenfonds**, en opent ze. Een verstrekking die niet aangevraagd kan worden, blijft opzij, met de reden in de discussie van de zending.
 
@@ -3599,7 +3599,7 @@ Bron: https://widecare.eu/documentation/2026/nl/belgique/occupation-mr-mrs/
 
 Een **RVT**-bed wordt alleen als RVT gefinancierd zolang het bezet is, en het woonzorgcentrum is erkend voor een vast aantal van die bedden. Het bezettingsoverzicht beantwoordt de ochtendvraag: waar staat het woonzorgcentrum dit kwartaal ten opzichte van zijn erkende bedden, en wie zou naar RVT kunnen overgaan?
 
-Open **Facturatie → Facturering → Periodes → Bezetting ROB / KV / RVT**. Het overzicht toont **vandaag**; kies een andere datum in het datumveld, en **Vandaag** brengt u terug.
+Open **Facturatie → Facturatie → Periodes → Bezetting ROB / KV / RVT**. Het overzicht toont **vandaag**; kies een andere datum in het datumveld, en **Vandaag** brengt u terug.
 
 ![Het bezettingsbord: de dag, de bewoners die naar RVT kunnen, de Katz-categorieën per sector, en de bezetting van het kwartaal](https://widecare.eu/documentation/2026/nl/_images/tableau.nl.webp)
 
@@ -4145,7 +4145,7 @@ Klik op een kaart om de **kamerfiche** te openen. Bovenaan toont de **statusbalk
 | **Huidige bezetting** | Aantal bezette bedden (berekend). |
 | **Gepland vertrek** | De dag waarop een bed werkelijk vrijkomt, wanneer een vertrek of een kamerwissel gepland is. |
 | **Dagtarief** | Verblijfsprijs, overgenomen van het kamertype. |
-| **Factureringsproduct** | Product gekoppeld aan het kamertype (alleen-lezen; de slimme knop **Product** opent het). |
+| **Facturatieproduct** | Product gekoppeld aan het kamertype (alleen-lezen; de slimme knop **Product** opent het). |
 
 Het dagtarief is niet het zorgforfait
 
@@ -4231,7 +4231,7 @@ Bestaande kamernummers blijven onaangeroerd: hernoem of pas de gegenereerde kame
 De kamerstructuur bereidt u voor in **Rusthuis → Configuratie → Kamers**:
 
 - **Sectoren / Verdiepingen** — de vleugels of verdiepingen van het huis (**Naam**, **Code**, **Kleur**), met hun kamers en het aantal bewoners.
-- **Kamertypes** — elk type (eenpersoons, tweepersoons…) met zijn **Code**, zijn **Factureringsproduct**, zijn **Dagtarief**, zijn **Standaardcapaciteit** en, voor een plaats die alleen overdag gebruikt wordt, **Dagplaats**. Het tarief van een kamer volgt uit haar type: één type per prijs.
+- **Kamertypes** — elk type (eenpersoons, tweepersoons…) met zijn **Code**, zijn **Facturatieproduct**, zijn **Dagtarief**, zijn **Standaardcapaciteit** en, voor een plaats die alleen overdag gebruikt wordt, **Dagplaats**. Het tarief van een kamer volgt uit haar type: één type per prijs.
 - **Kameruitrusting** — de catalogus van uitrustingen (**Naam**, **Categorie**: Comfort, Medisch, Technologie, Buitenruimte, Andere), die u vervolgens op elke kamer aanvinkt.
 
 De standaardcapaciteit van een nieuwe kamer stelt u in bij de instellingen — zie [Configuratie](https://widecare.eu/documentation/2026/nl/configuration/).
@@ -5015,7 +5015,7 @@ Een bewoner met een niet-standaard **Verzekeringsregime** blijft buiten de MDA-l
 
 Controleer vóór het factureren of de bewoner wel verzekerd is:
 
-1. Open de fiche van de bewoner, of de factureringsperiode van de maand.
+1. Open de fiche van de bewoner, of de facturatieperiode van de maand.
 2. Start de MDA-controle (verzekerbaarheid MyCareNet/WalCareNet): **Verzekerbaarheid controleren** in de koptekst van de fiche — zichtbaar zodra het INSZ of de **Ledencode Verzekeringen** is ingevuld — of **Controleer MDA** op de periode, voor alle bewoners tegelijk.
 3. WideCare werkt de **Ziektekostenverzekering** en de **BIM-status** indien nodig automatisch bij.
 
@@ -7684,7 +7684,7 @@ De tabbladen:
 
 - **Informatie** — **Bevat allergenen** (gebruikt door de allergiecontrole), **Indicaties**, **Contra-indicaties**, **Bijwerkingen**, **Bewaarinstructies**;
 - **Officiële documenten** — **SKP-URL** en **URL bijsluiter**;
-- **Facturering** — **Factureerbaar** en **Verkoopprijs**;
+- **Facturatie** — **Factureerbaar** en **Verkoopprijs**;
 - **Notities**.
 
 De slimme knop **Product aanmaken** maakt het voorraadproduct van het geneesmiddel aan, voor een huis dat een voorraad bijhoudt in Voorraad; eenmaal aangemaakt toont hij de hoeveelheid **In voorraad**.
@@ -8106,7 +8106,7 @@ Twee wegen brengen de kosten van geneesmiddelen op de factuur van de bewoner: ee
 
 ### Het geneesmiddel instellen
 
-Open het geneesmiddel in de [catalogus](https://widecare.eu/documentation/2026/nl/medicaments/catalogue/), tabblad **Facturering**:
+Open het geneesmiddel in de [catalogus](https://widecare.eu/documentation/2026/nl/medicaments/catalogue/), tabblad **Facturatie**:
 
 - vink **Factureerbaar** aan — de gegeven dosissen van dit geneesmiddel worden aan de bewoner gefactureerd;
 - vul de **Verkoopprijs** in, de prijs van één dosis.
@@ -10281,7 +10281,7 @@ De app **Facturatie** opent op een dashboard dat de vraag van de dag beantwoordt
 
 In België
 
-De app heet **MR/MRS-facturering**, en het dashboard voegt de kaarten van de ziekenfondsen toe: de eFact-cockpit, wat nog aan de ziekenfondsen te factureren is, de verzekerbaarheidscontroles en de eAgreement-aanvragen. Zie [Een maand factureren in België](https://widecare.eu/documentation/2026/nl/belgique/facturation/).
+De app heet **MR/MRS-facturatie**, en het dashboard voegt de kaarten van de ziekenfondsen toe: de eFact-cockpit, wat nog aan de ziekenfondsen te factureren is, de verzekerbaarheidscontroles en de eAgreement-aanvragen. Zie [Een maand factureren in België](https://widecare.eu/documentation/2026/nl/belgique/facturation/).
 
 ![Het dashboard Facturatie: de knoppen van de maand naast de titel, Nieuw rechts, en de cijfers van de huisvesting, met de te bevestigen en de achterstallige facturen](https://widecare.eu/documentation/2026/nl/_images/tableau-de-bord-hebergement.nl.webp)
 
@@ -10291,7 +10291,7 @@ De app heet **MR/MRS-facturering**, en het dashboard voegt de kaarten van de zie
 - **Afwezigheden** — de lijst van de afwezigheden.
 - **Supplementen bewoners** — de terugkerende supplementen van alle bewoners.
 
-De lijst **Factureringslijnen** staat in het menu: **Facturatie → Facturering → Periodes → Factureringslijnen**.
+De lijst **Facturatielijnen** staat in het menu: **Facturatie → Facturatie → Periodes → Facturatielijnen**.
 
 ## Facturatie van het verblijf
 
@@ -10322,7 +10322,7 @@ De knop links van de titel opent een zijpaneel:
 
 - **De maanden** — de laatste zes facturatieperiodes, met de stap waarop elk ervan wacht. Een klik opent de periode.
 - **Aankomsten en vertrekken deze maand** — wie binnenkwam en wie vertrok, met de datum en de reden. Dit zijn de verblijven die de lijnen van een maand pro rata maken: lees ze vóór het genereren. Een kamerwissel wordt niet vermeld.
-- Snelkoppelingen: **Onbetaalde facturen** (met hun aantal) en, voor beheerders, **Factureringstarieven**, **Supplementtypes** en **Regels voor afwezigheidskorting**.
+- Snelkoppelingen: **Onbetaalde facturen** (met hun aantal) en, voor beheerders, **Facturatietarieven**, **Supplementtypes** en **Regels voor afwezigheidskorting**.
 
 ## Verder lezen
 
@@ -10368,10 +10368,10 @@ Het type kan ook worden gekozen in de [opnamewizard](https://widecare.eu/documen
 De factuur gaat, in deze volgorde, naar:
 
 1. het **Facturatieadres** van het verblijf, wanneer het ingevuld is;
-2. anders de **Contactpersoon voor facturering** van de bewoner — op de contactfiche, tabblad **Facturatie**, groep **Standaard betaler**;
+2. anders de **Contactpersoon voor facturatie** van de bewoner — op de contactfiche, tabblad **Facturatie**, groep **Standaard betaler**;
 3. anders de bewoner.
 
-Het veld **Standaard betaler** ernaast verandert niet wie de factuur ontvangt: vul de **Contactpersoon voor facturering** in.
+Het veld **Standaard betaler** ernaast verandert niet wie de factuur ontvangt: vul de **Contactpersoon voor facturatie** in.
 
 ![Het contact van de bewoner, tabblad Facturatie: het Facturatiecontact en de Standaardbetaler in de groep Standaardbetaler](https://widecare.eu/documentation/2026/nl/_images/type-facture-contact-facturation.nl.webp)
 
@@ -10418,7 +10418,7 @@ Als de facturatieperiode die de datum van de wijziging dekt **afgesloten** is, v
 
 Soms moet één enkele maand anders worden gefactureerd — een familie die één maand na afloop betaalt, bijvoorbeeld — zonder het type van de bewoner te wijzigen.
 
-1. Open de facturatieperiode van de maand (**Facturatie → Facturering → Periodes → Factureringsperioden**).
+1. Open de facturatieperiode van de maand (**Facturatie → Facturatie → Periodes → Facturatieperioden**).
 2. Klik in het tabblad **Bewoners** op de bewoner: zijn detail **Facturatie bewoner** opent.
 3. Kies het **Factuurtype (deze periode)**. Leeg gelaten volgt de maand het verblijf (“Zoals de overeenkomst”).
 4. Sla op.
@@ -10634,7 +10634,7 @@ Bij elke toevoeging toont WideCare een melding met **op welke periode(s)** het s
 
 Een **conventie** bundelt de **terugkerende** supplementen van een bewoner (eenpersoonskamer, tv, telefoon…). Ze leeft op de **bewoner**, niet op het verblijf: ze **overleeft** een kamerwissel of een overdracht tussen sectoren. Elke bewoner heeft **één enkele** conventie, die al zijn terugkerende lijnen bundelt; een tweede beginnen toont een waarschuwing met een link naar de bestaande.
 
-In de app toont het menu **Supplementenconventies** de conventies, één per bewoner, met hun status. Dezelfde lijst opent u via **Facturatie → Facturering → Supplementen → Supplementenconventies**, of via de slimme knop **Supplementen** op de fiche van de bewoner.
+In de app toont het menu **Supplementenconventies** de conventies, één per bewoner, met hun status. Dezelfde lijst opent u via **Facturatie → Facturatie → Supplementen → Supplementenconventies**, of via de slimme knop **Supplementen** op de fiche van de bewoner.
 
 ![Lijst van supplementenconventies: één per bewoner, met de gedekte periode en de status Open of Gesloten](https://widecare.eu/documentation/2026/nl/_images/convention-supplements-liste.png)
 
@@ -10832,7 +10832,7 @@ Wanneer een bewoner afwezig is (hospitalisatie, vakantie, familie-uitstap), beï
 
 Dezelfde lijst is vanop twee plaatsen bereikbaar:
 
-- **Facturatie → Facturering → Bewoners → Afwezigheden**, voor wie factureert;
+- **Facturatie → Facturatie → Bewoners → Afwezigheden**, voor wie factureert;
 - **Rusthuis → Bewoners → Afwezigheden**, voor het personeel op de afdeling wanneer de bewoner vertrekt.
 
 De fiche van de bewoner (slimme knop **Afwezigheden**), het verblijf (tabblad **Afwezigheden**) en de knop **+** van het [facturatiedashboard](https://widecare.eu/documentation/2026/nl/facturation/tableau-de-bord/) openen ze ook.
@@ -10921,7 +10921,7 @@ Bron: https://widecare.eu/documentation/2026/nl/facturation/facturer-un-mois/
 
 # Een maand factureren, stap voor stap
 
-Deze gids begeleidt u **van begin tot eind** door een facturatiemaand: de periode openen, de facturering genereren, de facturen aanmaken en bevestigen, en daarna de maand afsluiten. Volg hem met WideCare ernaast open: elke stap geeft aan **waar u moet klikken**.
+Deze gids begeleidt u **van begin tot eind** door een facturatiemaand: de periode openen, de facturatie genereren, de facturen aanmaken en bevestigen, en daarna de maand afsluiten. Volg hem met WideCare ernaast open: elke stap geeft aan **waar u moet klikken**.
 
 Het idee in twee delen
 
@@ -10943,16 +10943,16 @@ Het aandeel van de zorgverzekeraar is het RIZIV-forfait: tussen **Genereren** en
 ## Stap 1 — De maandperiode openen
 
 1. Open de app **Facturatie**.
-2. Ga naar **Facturering → Periodes → Factureringsperioden**.
+2. Ga naar **Facturatie → Periodes → Facturatieperioden**.
 3. Open de periode van de maand. Om ze aan te maken, klikt u op **Nieuw** in de lijst, of gebruikt u de knop **+** van het [facturatiedashboard](https://widecare.eu/documentation/2026/nl/facturation/tableau-de-bord/) en kiest u **Facturatieperiode**.
 
 De lijst toont voor elke maand een kolom **Te doen**: de stap waarop ze wacht. De maanden die iets nodig hebben, staan in het vet.
 
 Op de periode staat de **status** bovenaan (Concept → Gegenereerd → Gefactureerd → Gesloten). De knop voor de volgende stap is altijd de **meest linkse**, die gemarkeerd is.
 
-## Stap 2 — De factureringslijnen genereren
+## Stap 2 — De facturatielijnen genereren
 
-1. Klik op **Genereren**. Het venster **Facturering genereren** wordt geopend.
+1. Klik op **Genereren**. Het venster **Facturatie genereren** wordt geopend.
 2. Laat **Bewoners** leeg om alle actieve bewoners te factureren (of kies één bewoner voor een specifiek geval), en klik daarna op **Genereren**.
 3. WideCare berekent voor elke bewoner het **verblijf**, de **supplementen** en **supplementenconventies** en de **geneesmiddelen**, past de **afwezigheden** toe en voegt het **zorgforfait** toe waar het landenpakket er een factureert.
 
@@ -10975,7 +10975,7 @@ Voor bewoners die op voorschot worden gefactureerd, wordt het verblijf **een maa
 Lees vóór het factureren na wat er gegenereerd werd:
 
 - het tabblad **Bewoners** — één lijn per bewoner, met zijn factuurtype voor de maand, de kamer, het verblijfstype, aan wie de factuur gaat, de aanwezigheids- en afwezigheidsdagen en de bedragen;
-- het tabblad **Factureringslijnen** — het detail, lijn per lijn, met de betaler;
+- het tabblad **Facturatielijnen** — het detail, lijn per lijn, met de betaler;
 - de slimme knoppen bovenaan — **Afwezigheden** (de afwezigheden die de aanwezigheidsdagen hebben verminderd) en **Niet gefactureerd** (de bewoners die de hele maand afwezig waren en helemaal niet gefactureerd worden);
 - het tabblad **Info** en de berichten die WideCare in de berichtendraad van de periode plaatst.
 
@@ -10987,7 +10987,7 @@ Klik op een bewoner in het tabblad **Bewoners** om zijn detail **Facturatie bewo
 
 - **Bewonersinformatie** — het verblijf, het verblijfstype, de kamer, de **Verblijfsdagen**, **Aanwezigheidsdagen** en **Afwezigheidsdagen**, **Factureren aan**, en het **Factuurtype (deze periode)**;
 - **Totalen** — **Huisvesting**, **Supplementen**, **Bewonersgedeelte** en **Totaal**;
-- het tabblad **Factureringslijnen** — de lijnen van de maand, met een kolom **Ber.** die elke hoeveelheid verklaart;
+- het tabblad **Facturatielijnen** — de lijnen van de maand, met een kolom **Ber.** die elke hoeveelheid verklaart;
 - de slimme knoppen **Lijnen** en **Afwezigheden**.
 
 De lijnen zijn **alleen-lezen**: elke vernieuwing bouwt ze opnieuw op uit de verblijven, de afwezigheden en de supplementen. Om een prijs te wijzigen, past u de supplementenconventie van de bewoner aan (**Onderhandelde prijs**) of voegt u een eenmalig supplement toe.
@@ -11113,7 +11113,7 @@ Open de periode van de maand en klik op **Genereren**. WideCare berekent voor el
 
 Wanneer een bewoner geen actief verblijf heeft voor de maand, toont een venster **Ontbrekend actief verblijf** hem: **Open verblijf** of **Verblijf aanmaken**, en genereer dan opnieuw.
 
-Controleer de tabbladen **Bewoners** en **Factureringslijnen**, en elk bericht dat WideCare in de berichtendraad van de periode plaatst: ze zijn er om vóór het factureren te behandelen, niet erna. Een **gele** lijn is een bewoner van wie het factuurtype voor de maand is gewijzigd: open ze en klik op **Factuurtype toepassen**.
+Controleer de tabbladen **Bewoners** en **Facturatielijnen**, en elk bericht dat WideCare in de berichtendraad van de periode plaatst: ze zijn er om vóór het factureren te behandelen, niet erna. Een **gele** lijn is een bewoner van wie het factuurtype voor de maand is gewijzigd: open ze en klik op **Factuurtype toepassen**.
 
 → [Een maand factureren, stap voor stap](https://widecare.eu/documentation/2026/nl/facturation/facturer-un-mois/)
 
@@ -11254,7 +11254,7 @@ Verkoopprijzen veranderen elk jaar: er wordt een index gepubliceerd met een datu
 
 ## 1. De producten selecteren
 
-1. Open de app **Facturatie** → **Facturering → Supplementen → Producten**.
+1. Open de app **Facturatie** → **Facturatie → Supplementen → Producten**.
 2. Schakel over naar de lijstweergave, met de knop rechtsboven: de producten openen als kaarten, en de kaarten bieden de actie niet aan.
 3. Zoek de te indexeren producten — een deel van hun naam, of hun **Productcategorie** — en vink ze aan. Het vakje bovenaan de kolom vinkt alle getoonde lijnen aan.
 4. Klik op **Acties → Prijzen indexeren**.
@@ -11569,8 +11569,8 @@ In België zijn de sectoren waarvoor een voorziening erkend is het **ROB** (rust
 
 De algemene gids [Een maand factureren, stap voor stap](https://widecare.eu/documentation/2026/nl/facturation/facturer-un-mois/) geeft de volgorde die in alle landen geldt. In België komen er de eHealth-stappen bij:
 
-1. **Open de periode** in **Facturatie → Facturering → Periodes → Factureringsperioden**. Op de 1e van elke maand maakt WideCare de periode van de vorige maand aan als die ontbreekt en geeft het, zolang ze geen eFact-lot heeft, de eHealth-beheerders een taak **eFact: … factureren** op die periode.
-2. **Genereren** — in het venster **Facturering genereren** vullen **MDA-Succes Laden** (en **MDA in Afwachting Laden**) de bewoners vooraf in van wie de verzekerbaarheid al gecontroleerd is, bijvoorbeeld door een MDA-lot dat aan het begin van de maand is uitgevoerd. Het forfait wordt berekend op de aanwezigheidsdagen binnen de **RIZIV-tegemoetkomingsperiode**, met de gefactureerde Katz-categorie. De periode krijgt de status **Gegenereerd**. Een bewoner zonder gevalideerde Katz krijgt geen forfait: zijn regel toont **Geen Katz**, en de chatter vraagt u zijn Katz te valideren; de nog open maanden werken zichzelf bij wanneer **Automatische facturatievernieuwing** aanstaat.
+1. **Open de periode** in **Facturatie → Facturatie → Periodes → Facturatieperioden**. Op de 1e van elke maand maakt WideCare de periode van de vorige maand aan als die ontbreekt en geeft het, zolang ze geen eFact-lot heeft, de eHealth-beheerders een taak **eFact: … factureren** op die periode.
+2. **Genereren** — in het venster **Facturatie genereren** vullen **MDA-Succes Laden** (en **MDA in Afwachting Laden**) de bewoners vooraf in van wie de verzekerbaarheid al gecontroleerd is, bijvoorbeeld door een MDA-lot dat aan het begin van de maand is uitgevoerd. Het forfait wordt berekend op de aanwezigheidsdagen binnen de **RIZIV-tegemoetkomingsperiode**, met de gefactureerde Katz-categorie. De periode krijgt de status **Gegenereerd**. Een bewoner zonder gevalideerde Katz krijgt geen forfait: zijn regel toont **Geen Katz**, en de chatter vraagt u zijn Katz te valideren; de nog open maanden werken zichzelf bij wanneer **Automatische facturatievernieuwing** aanstaat.
 3. **Controleer de verzekerbaarheid** — klik op **Controleer MDA**: één verzoek per bewoner van de periode, verzonden in één lot. De stap is afgerond zodra elke bewoner die aan een ziekenfonds wordt gefactureerd een verzoek heeft — de antwoorden kunnen later komen. Corrigeer de gemelde gevallen (verkeerd ziekenfonds, verlies van verzekerbaarheid); **Mislukte MDA’s opnieuw proberen** verstuurt de verzoeken die op een fout zijn uitgelopen opnieuw. Zie [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/).
 4. **Genereer eFact** — klik in het venster **eFact-zendingen genereren** op **Zendingen genereren**: WideCare bouwt de eFact-**loten** op basis van de ziekenfondsregels van de periode, gegroepeerd **per landsbond** van ziekenfondsen. Een bewoner zonder Katz-evaluatie blokkeert deze stap. Als prestaties gefactureerd worden onder een opname die de verzekeringsinstelling nog niet bevestigd heeft, vraagt het venster **Prestaties met kans op weigering** eerst of u ze wilt tegenhouden of toch aanrekenen. De bewoners die buiten de eFact blijven — geen INSZ, geen ziekenfonds, geen factureerbare dag — worden genoemd met de reden en het bedrag, zodat niemand stilzwijgend verdwijnt.
 5. **Facturen aanmaken** — het bewonersaandeel wordt omgezet in facturen in **concept**; controleer ze en klik daarna op **Bevestigen**. De periode krijgt de status **Gefactureerd**.
@@ -11579,7 +11579,7 @@ De algemene gids [Een maand factureren, stap voor stap](https://widecare.eu/docu
 8. **Periode sluiten** — mogelijk zodra er geen factuur meer in concept staat, elk lot een definitief resultaat heeft bereikt, er geen ziekenfondsregel buiten een lot valt en elke door de verzekeringsinstelling geweigerde prestatie verbeterd is.
 9. **Druk de kostennota’s af** — [Bijlage 12](https://widecare.eu/documentation/2026/nl/belgique/note-de-frais-annexe12/), individuele nota en verzamelnota, zodra de maand gefactureerd is.
 
-De periode wijst zelf de volgende stap aan: de gemarkeerde knop (en de kolom **Te doen** van de lijst **Factureringsperioden**) toont **Verzekerbaarheid controleren (MDA)**, daarna **De eFact-zending genereren**, daarna **De facturen aanmaken**. De volgorde is een advies, geen vergrendeling: **Controleer MDA** en **Genereer eFact** blijven beschikbaar op een periode met status **Gefactureerd**, voor een laat toegevoegde bewoner of een opnieuw opgebouwd lot.
+De periode wijst zelf de volgende stap aan: de gemarkeerde knop (en de kolom **Te doen** van de lijst **Facturatieperioden**) toont **Verzekerbaarheid controleren (MDA)**, daarna **De eFact-zending genereren**, daarna **De facturen aanmaken**. De volgorde is een advies, geen vergrendeling: **Controleer MDA** en **Genereer eFact** blijven beschikbaar op een periode met status **Gefactureerd**, voor een laat toegevoegde bewoner of een opnieuw opgebouwd lot.
 
 De schermen, de controles vóór verzending en de geavanceerde knoppen worden beschreven in [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/); het volledige traject van opname tot betaling staat in [Het facturatietraject](https://widecare.eu/documentation/2026/nl/belgique/parcours-facturation/).
 
@@ -11619,7 +11619,7 @@ De **eFact-cockpit** verzamelt alles wat nog moet gebeuren in stapels: te verzen
 
 ### Eén zending per maand, en de wachtlijst
 
-Een verzekeringsinstelling aanvaardt **één zending per maand** van een woonzorgcentrum. Er bestaat geen apart saldo- of creditnotalot meer: een prestatie die niet met haar maand kan vertrekken — in afwachting van een VI-akkoord of een MDA-antwoord, met de hand verwijderd, geweigerd door de verzekeringsinstelling, of een te verzenden creditnota — wacht in **eHealth → eFact → Te behandelen → Prestaties in wacht**. Zodra de oorzaak behandeld is (**Klaar voor de volgende zending**), rekent de volgende **Genereer eFact** ze aan, met haar eigen prestatiedata. De blauwe banners van de periode (**N verstrekking(en) ingehouden**, **N prestatie(s) uit een eerdere maand**…) tonen wat van de ene maand naar de andere gaat.
+Een verzekeringsinstelling aanvaardt **één zending per maand** van een woonzorgcentrum. Er bestaat geen apart saldo- of creditnotalot meer: een prestatie die niet met haar maand kan vertrekken — in afwachting van een VI-akkoord of een MDA-antwoord, met de hand verwijderd, geweigerd door de verzekeringsinstelling, of een te verzenden creditnota — wacht in **eHealth → eFact → Te behandelen → Prestaties in wacht**. Zodra de oorzaak behandeld is (**Klaar voor de volgende zending**), rekent de volgende **Genereer eFact** ze aan, met haar eigen prestatiedata. De blauwe banners van de periode (**N prestatie(s) ingehouden**, **N prestatie(s) uit een eerdere maand**…) tonen wat van de ene maand naar de andere gaat.
 
 → [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/) · [Afrekeningen en betalingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-paiements/) · [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/)
 
@@ -11695,7 +11695,7 @@ De algemene pagina [Bankafschriften](https://widecare.eu/documentation/2026/nl/f
 
 Een **OCMW** (openbaar centrum voor maatschappelijk welzijn) komt enkel tussen in het **bewonersaandeel** — verblijf en supplementen. Het RIZIV-forfait wordt nooit verdeeld: het gaat via eFact naar het ziekenfonds.
 
-- **Het OCMW betaalt alles** → stel het OCMW in als **Contactpersoon voor facturering** van de bewoner.
+- **Het OCMW betaalt alles** → stel het OCMW in als **Contactpersoon voor facturatie** van de bewoner.
 - **Het OCMW betaalt een deel** → voeg het OCMW als schuldenaar toe in de [gedeelde facturatie](https://widecare.eu/documentation/2026/nl/facturation-partagee/), met zijn percentage, en de andere betalers (bewoner, familie) voor het saldo.
 
 Het registreren van de beslissing en het doorsturen van de factuur worden uitgelegd in [De OCMW-tussenkomst](https://widecare.eu/documentation/2026/nl/belgique/cpas/).
@@ -11863,7 +11863,7 @@ Het bedrag van het **zorgforfait** is **hetzelfde voor alle Katz-categorieën** 
 
 ### Een individuele nota opmaken
 
-1. Open de **facturatieperiode** van de maand (toepassing **Facturatie → Facturering → Periodes → Factureringsperioden**).
+1. Open de **facturatieperiode** van de maand (toepassing **Facturatie → Facturatie → Periodes → Facturatieperioden**).
 2. Open de **facturatiefiche van de betrokken bewoner** (« Facturatie per bewoner »).
 3. Open het **tandwiel**menu naast de naam en kies **Bijlage 12 — Individuele kostennota**.
 4. De PDF wordt gegenereerd op naam van de bewoner en de periode.
@@ -11955,7 +11955,7 @@ Het OCMW komt tussen in het **bewonersaandeel** (kamer + supplementen), niet in 
 Er zijn twee zaken te onderscheiden:
 
 - **Het besluit registreren** — wie het OCMW is, vanaf wanneer, onder welke referentie, voor welke dekking en welk bedrag. Deze gegevens documenteren het dossier en worden **bijgehouden in het auditspoor** (financiële categorie).
-- **De factuur routeren** — beslissen **naar wie** WideCare het bewonersaandeel stuurt: naar de bewoner, zijn familie of het OCMW. Deze routering stuurt u via de **Contactpersoon voor facturering** of de **onderhoudsplichtigen** (zie verder).
+- **De factuur routeren** — beslissen **naar wie** WideCare het bewonersaandeel stuurt: naar de bewoner, zijn familie of het OCMW. Deze routering stuurt u via de **Contactpersoon voor facturatie** of de **onderhoudsplichtigen** (zie verder).
 
 ![Het tabblad Facturatie van het contact van de bewoner: wie de factuur krijgt, het OCMW dat tussenkomt en wat het dekt, en de beslissing met het maandbedrag](https://widecare.eu/documentation/2026/nl/_images/cpas-prise-en-charge.nl.webp)
 
@@ -11998,12 +11998,12 @@ Het OCMW, de dekking en de groep **OCMW-beslissing** verschijnen pas zodra **OCM
 
 Dit is de stap die bepaalt **naar wie** de factuur van het bewonersaandeel gaat.
 
-- **Het OCMW betaalt alles** → vul de **Contactpersoon voor facturering** van de bewoner in (in de groep **Standaardbetaler**) met het contact van het **OCMW**. De maandelijkse factuur van het bewonersaandeel wordt dan **naar het OCMW gestuurd**.
+- **Het OCMW betaalt alles** → vul de **Contactpersoon voor facturatie** van de bewoner in (in de groep **Standaardbetaler**) met het contact van het **OCMW**. De maandelijkse factuur van het bewonersaandeel wordt dan **naar het OCMW gestuurd**.
 - **Het OCMW betaalt een deel** → gebruik de [onderhoudsplichtigen (gedeelde facturatie)](https://widecare.eu/documentation/2026/nl/facturation-partagee/): voeg het OCMW toe als debiteur met zijn **percentage**, en de overige betalers (bewoner, familie) voor het saldo.
 
 De OCMW-velden zijn een registratie, geen verdeelmotor
 
-De velden **OCMW-tussenkomst** en **OCMW-beslissing** documenteren het besluit en zetten de **Standaardbetaler** op OCMW, maar **ze routeren of splitsen de factuur niet**. De bestemmeling van de factuur blijft bepaald door de **Contactpersoon voor facturering** van de bewoner (of het factuurcontact van het verblijf), en de gedeeltelijke verdeling door de **gedeelde facturatie**. Zonder een van deze twee hefbomen blijft het bewonersaandeel naar **de bewoner** gaan.
+De velden **OCMW-tussenkomst** en **OCMW-beslissing** documenteren het besluit en zetten de **Standaardbetaler** op OCMW, maar **ze routeren of splitsen de factuur niet**. De bestemmeling van de factuur blijft bepaald door de **Contactpersoon voor facturatie** van de bewoner (of het factuurcontact van het verblijf), en de gedeeltelijke verdeling door de **gedeelde facturatie**. Zonder een van deze twee hefbomen blijft het bewonersaandeel naar **de bewoner** gaan.
 
 ## Wat WideCare wel — en niet — doet
 
@@ -12011,7 +12011,7 @@ De velden **OCMW-tussenkomst** en **OCMW-beslissing** documenteren het besluit e
 | --- | --- |
 | Het OCMW-besluit bijhouden (financiële audit) | Ja, meteen bij invoer |
 | De **Standaardbetaler** op OCMW zetten wanneer u **OCMW-ondersteund** aanvinkt | Ja |
-| De factuur naar het OCMW sturen | Neen — via de **Contactpersoon voor facturering** |
+| De factuur naar het OCMW sturen | Neen — via de **Contactpersoon voor facturatie** |
 | Het bewonersaandeel verdelen tussen OCMW en familie | Neen — via de [gedeelde facturatie](https://widecare.eu/documentation/2026/nl/facturation-partagee/) |
 | Het **OCMW-maandbedrag** aftrekken van de gefactureerde bedragen | Neen — documentair veld |
 
@@ -12020,7 +12020,7 @@ De velden **OCMW-tussenkomst** en **OCMW-beslissing** documenteren het besluit e
 - De OCMW-tussenkomst betreft het **bewonersaandeel** (kamer + supplementen), niet het **afhankelijkheidsforfait** (ziekenfondsaandeel, via eFact).
 - Maak het OCMW eerst aan in **Facturatie → Configuratie → Betalers → OCMW** en koppel het daarna aan de bewoner op het tabblad **Facturatie** van zijn contact.
 - De dekking is **volledig** of **gedeeltelijk**; het **OCMW-maandbedrag** geldt enkel bij gedeeltelijke dekking.
-- De OCMW-velden **registreren** het besluit; om de factuur te **routeren** gebruikt u de **Contactpersoon voor facturering** (volledige dekking) of de **gedeelde facturatie** (gedeeltelijke dekking).
+- De OCMW-velden **registreren** het besluit; om de factuur te **routeren** gebruikt u de **Contactpersoon voor facturatie** (volledige dekking) of de **gedeelde facturatie** (gedeeltelijke dekking).
 - Het **OCMW-maandbedrag** en de besluitreferentie zijn **eigen aan elk dossier**, volgens de kennisgeving van het OCMW.
 
 ## Een medische kaart MediPrima controleren
@@ -12071,7 +12071,7 @@ WideCare is verbonden met het Belgische e-gezondheidsecosysteem (eHealth, MyCare
 
   Verstuurt het **mutualiteitsaandeel** (bericht 920000) naar de verzekeringsinstellingen en volgt de ontvangstbewijzen en afrekeningen op.
 
-  → [eFact-facturatie in detail](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/) · [De eFact-controles](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/) · [Prestaties in wacht](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/) · [Verwerpingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/) · [Weigeringen uitgelegd door de assistent](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-assistant/) · [Correcties en creditnota’s](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-corrections/) · [Afrekeningen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-paiements/)
+  → [eFact-facturatie in detail](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/) · [De eFact-controles](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/) · [Prestaties in wacht](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/) · [Weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/) · [Weigeringen uitgelegd door de assistent](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-assistant/) · [Correcties en creditnota’s](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-corrections/) · [Afrekeningen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-paiements/)
 - **eAgreement — Akkoorden**
 
   Meldt de VI bij een **opname**, een **einde verblijf** of een **afwezigheid** (Bijlagen 7, 10, 11…).
@@ -12316,7 +12316,7 @@ Zie [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2
 | Situatie | Wat te doen |
 | --- | --- |
 | **No Facet** (platform) | **Retry No-Facet**; blijft het aanhouden, **Contact CIN** |
-| **Weigering van de VI** | **VI contacteren** (reden getoond) |
+| **Weigering VI** | **VI contacteren** (reden getoond) |
 | **Technische fout** | **Contact CIN** |
 | **Bewoner zonder mutualiteit** | Niet blokkerend: de echte VI komt uit het antwoord |
 | **In afwachting (bulk)** | **Antwoorden controleren** of wachten |
@@ -12950,7 +12950,7 @@ Bron: https://widecare.eu/documentation/2026/nl/belgique/ehealth/vacances-collec
 
 Een **collectieve vakantie** is een groepsreis: de zee, de bergen, enkele dagen weg. De ziekenfondsen moeten vooraf verwittigd worden, en elke bewoner heeft recht op een beperkt aantal dagen per jaar. WideCare houdt de reis, de deelnemers en hun quotum bij op één fiche, en noteert wanneer de ziekenfondsen verwittigd werden.
 
-Menu: **Facturatie → Facturering → Bewoners → Collectieve vakanties**.
+Menu: **Facturatie → Facturatie → Bewoners → Collectieve vakanties**.
 
 ## 1. Het verblijf aanmaken
 
@@ -13072,7 +13072,7 @@ Open de periode van de maand. In de status **Concept** telt één knop: **Genere
 
 Een wizard **« Facturatie genereren »** opent.
 
-![Wizard Facturering genereren: te factureren bewoners, knoppen MDA-Succes Laden en MDA in Afwachting Laden, en legende van de MDA-kleuren](https://widecare.eu/documentation/2026/nl/_images/03-generer-wizard.nl.webp)
+![Wizard Facturatie genereren: te factureren bewoners, knoppen MDA-Succes Laden en MDA in Afwachting Laden, en legende van de MDA-kleuren](https://widecare.eu/documentation/2026/nl/_images/03-generer-wizard.nl.webp)
 
 - **Facturatieperiode / data**: herinnering aan de betrokken maand.
 - **Bewoners**: laat **leeg voor alle actieve bewoners** (of richt op één bewoner voor een specifiek geval).
@@ -13082,7 +13082,7 @@ Klik op **Genereren**. De periode wordt **Gegenereerd**: WideCare heeft voor **e
 
 ![Periode in de status Gegenereerd: knoppen Controleer MDA, Facturen aanmaken, Terugzetten naar concept en Genereer eFact, de tellers, en de bewonerstabel met Katz-categorie, RIZIV-deel en bewonersgedeelte](https://widecare.eu/documentation/2026/nl/_images/04-periode-generated.nl.webp)
 
-De knoppen worden nu **Controleer MDA**, **Facturen aanmaken**, **Terugzetten naar concept** (wist de lijnen en de conceptfacturen om alles te herberekenen) en **Genereer eFact**. Banners bovenaan tellen de **ingehouden verstrekkingen** voor een latere zending.
+De knoppen worden nu **Controleer MDA**, **Facturen aanmaken**, **Terugzetten naar concept** (wist de lijnen en de conceptfacturen om alles te herberekenen) en **Genereer eFact**. Banners bovenaan tellen de **ingehouden prestaties** voor een latere zending.
 
 In het tabblad **Bewoners** vindt u regel per regel:
 
@@ -13092,7 +13092,7 @@ In het tabblad **Bewoners** vindt u regel per regel:
 - de **aanwezigheidsdagen** en **afwezigheidsdagen**, en de status van het **MDA-verzoek**;
 - het **RIZIV-aandeel**, het **bewonersaandeel** en het **totaalbedrag**.
 
-De andere tabbladen: **Factureringslijnen** (de details van de regels), **Facturen**, **eHealth** (de uitwisselingen) en **Info**.
+De andere tabbladen: **Facturatielijnen** (de details van de regels), **Facturen**, **eHealth** (de uitwisselingen) en **Info**.
 
 ## 3. De periode en de verzekerbaarheid controleren
 
@@ -13113,7 +13113,7 @@ Behandel elk punt (knop **Klaar** eenmaal geregeld) vóór het factureren.
 
 Blauwe banners bovenaan de periode tonen wat via de eFact-wachtlijst van de ene maand naar de andere gaat. Elke banner heeft een link **Bekijken** naar de betrokken prestaties:
 
-- **N verstrekking(en) ingehouden** — prestaties van deze maand die in een latere zending zullen vertrekken (in afwachting van een VI-akkoord, met de hand verwijderd, of geweigerd en nog niet gecorrigeerd).
+- **N prestatie(s) ingehouden** — prestaties van deze maand die in een latere zending zullen vertrekken (in afwachting van een VI-akkoord, met de hand verwijderd, of geweigerd en nog niet gecorrigeerd).
 - **N prestatie(s) uit een eerdere maand** — prestaties die destijds werden tegengehouden, sindsdien vrijgegeven, en die bij de zending van deze periode komen.
 - **N prestatie(s) klaar** — vrijgegeven prestaties die **Genereer eFact** in de zending van deze maand aanrekent.
 - **N prestatie(s) van deze maand** … **opgevraagd door de zending van een latere periode** — prestaties van deze maand die later vertrokken zijn, met hun eigen prestatiedata.
@@ -13302,7 +13302,7 @@ Voordat een zending vertrekt, controleert WideCare ze op alles wat het kan nagaa
 | **Laatste MDA mislukt — verzekerbaarheid verouderd** *(waarschuwing)* | Wat wordt weergegeven is het overblijfsel van een oudere geslaagde poging. | Regel de oorzaak met het ziekenfonds en voer de MDA opnieuw uit. |
 | **Bewoner hoort bij een andere landsbond** | Het ziekenfonds van de bewoner behoort tot een andere landsbond dan die van het lot. | Controleer het ziekenfonds van de bewoner en voer een echte MDA uit voor de gefactureerde periode; genereer het bericht daarna opnieuw. |
 | **Geen CM-contactpunt (PUC) voor deze bewoner** | CM leidt haar facturen via twee contactpunten (134 FR, 120 NL); dat van de bewoner is niet ingevuld. | Vul **CM-contactpunt (PUC)** in op de bewoner, of de standaardwaarde van de instelling op haar regioprofiel. |
-| **Zelfde verstrekking N keer gefactureerd** | Dezelfde prestatie komt twee keer voor voor dezelfde bewoner en dezelfde dagen. | Genereer het lot opnieuw; verwijder elk met de hand toegevoegd dubbel. |
+| **Zelfde prestatie N keer gefactureerd** | Dezelfde prestatie komt twee keer voor voor dezelfde bewoner en dezelfde dagen. | Genereer het lot opnieuw; verwijder elk met de hand toegevoegd dubbel. |
 | **Corrigerende factuur zonder referentie** | Een creditregel moet de factuur en de zending noemen die ze corrigeert; er wordt niets gevonden. | Genereer het lot opnieuw. Een echte correctie wordt aangemaakt vanuit de zending die de oorspronkelijke factuur droeg. |
 | **Supplementen zonder forfait — niet gefactureerd** *(waarschuwing)* | ET50-supplementen kunnen niet vertrekken zonder het forfait van de bewoner: ze blijven buiten het bestand. | Factureer het forfait van de bewoner voor de periode (controleer zijn ziekenfonds en verblijf) en genereer het bericht daarna opnieuw. |
 | **Geen VI-akkoord van kracht voor de gefactureerde periode** *(waarschuwing)* | De verzekeringsinstelling heeft niets toegekend voor de periode: de gebruikelijke oorzaak van een weigering **300448**. | Laat de akkoordbeslissing registreren, of houd de prestatie tegen. Toch factureren is gerechtvaardigd wanneer het akkoord nog onderweg is. |
@@ -13313,14 +13313,14 @@ Voordat een zending vertrekt, controleert WideCare ze op alles wat het kan nagaa
 | **Opnamedatum onbekend bij het ziekenfonds** *(waarschuwing)* | De aangegeven opnamedatum komt met geen enkele door de VI aanvaarde datum overeen (weigering **200520**). | Verbeter de opnamedatum van het verblijf, of verstuur de opnameaanvraag voor die datum. |
 | **Sector niet erkend voor dit RIZIV-nummer** | De sector van de prestatie (ROB, RVT…) wordt gefactureerd onder een erkenning die hem niet toelaat. | Registreer de sector op de erkenning waarvan het RIZIV-nummer hem toelaat (tabblad **Sectoren**) en genereer de eFact daarna opnieuw. |
 | **Gefactureerd venster in tegenspraak met een geregistreerde afwezigheid** | De regel rekent dagen aan die de geregistreerde afwezigheden uitsluiten (weigeringen **300545 / 302240**). | Genereer de **facturatieperiode** opnieuw: het forfait wordt dan rond de afwezigheid gesplitst. Corrigeer bij een herverzending de geweigerde regel. Is de afwezigheid zelf fout, verbeter die dan eerst. |
-| **Verstrekking niet aan een verblijf gekoppeld** *(waarschuwing)* / **Geen forfaitcode voor deze categorie in haar sector** | Zonder verblijf, of voor een categorie die haar sector niet factureert, zou de zending de pseudocode van een andere sector gebruiken. | Koppel de prestatie aan het verblijf van de bewoner; controleer voor de categorie de evaluatie en het akkoord, en genereer daarna opnieuw. |
+| **Prestatie niet aan een verblijf gekoppeld** *(waarschuwing)* / **Geen forfaitcode voor deze categorie in haar sector** | Zonder verblijf, of voor een categorie die haar sector niet factureert, zou de zending de pseudocode van een andere sector gebruiken. | Koppel de prestatie aan het verblijf van de bewoner; controleer voor de categorie de evaluatie en het akkoord, en genereer daarna opnieuw. |
 | **Creditnota en herfacturatie gescheiden over twee zendingen** / **Herfacturatie zonder haar creditnota** | De twee helften van een correctie moeten samen vertrekken. | Geef beide helften vrij voor dezelfde maand, of haal deze eruit tot haar tegenhanger klaar is. Is bij een herfacturatie de creditnota verdwenen, verwijder dan de regel en maak de creditnota opnieuw vanuit de te corrigeren zending. |
 | **Creditnota’s niet opgenomen in deze zending** *(informatie)* | Sommige creditregels zitten niet in de zending; ze meesturen zou het hele bestand doen weigeren. | Niets, tenzij de opgegeven reden fout is. |
-| **Uit de eFact uitgesloten verstrekkingen** *(informatie)* | Bewust verwijderde prestaties die niet meer aangerekend zullen worden. | Niets, tenzij er een per vergissing werd uitgesloten. |
+| **Uit de eFact uitgesloten prestaties** *(informatie)* | Bewust verwijderde prestaties die niet meer aangerekend zullen worden. | Niets, tenzij er een per vergissing werd uitgesloten. |
 | **Herindiening van onopgeloste weigeringen** | De zending rekent opnieuw prestaties aan waarvan de oorzaak van de weigering niet als opgelost gemarkeerd is. | Verhelp de oorzaak en vink daarna **Oorzaak van de weigering opgelost** aan op de zending. |
 | **Bewoners niet in deze zending** *(waarschuwing)* | Bewoners van de periode worden door een andere zending vastgehouden, bijvoorbeeld een geweigerde zending waarvan werd afgezien. | Open die zending en klik op **Prestaties vrijgeven**. |
 | **Zorgforfait en incontinentiekorting gescheiden** *(waarschuwing)* | Beide moeten samen vertrekken (weigeringen **300458 / 300459**). | Zet de ontbrekende helft terug in de zending, of haal deze eruit. |
-| **Verstrekking zonder eigen pseudocode** | De verstrekking heeft geen eigen facturatiecode om aan te geven. | Vul de facturatiecode van de verstrekking in en genereer het bericht opnieuw. |
+| **Prestatie zonder eigen pseudocode** | De prestatie heeft geen eigen facturatiecode om aan te geven. | Vul de facturatiecode van de prestatie in en genereer het bericht opnieuw. |
 
 De bovenstaande omschrijving is het **Probleem** van de controle; de kolom **Te doen** op het scherm geeft de precieze actie voor uw geval. Is de te corrigeren fiche gekend, dan opent het gereedschapsicoon aan het einde van de regel ze.
 
@@ -13362,7 +13362,7 @@ Er bestaat geen apart saldo- of creditnotalot meer: tegengehouden prestaties, do
 ## Waar u ze vindt
 
 - **eHealth → eFact → Te behandelen → Prestaties in wacht** — de volledige lijst.
-- Op de facturatieperiode, de blauwe banners (**N verstrekking(en) ingehouden**…) en hun link **Bekijken** — zie [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/).
+- Op de facturatieperiode, de blauwe banners (**N prestatie(s) ingehouden**…) en hun link **Bekijken** — zie [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/).
 
 ![Facturatieperiode met haar blauwe banners van de wachtlijst, elk met een link Bekijken](https://widecare.eu/documentation/2026/nl/_images/attente-bandeaux-periode.nl.webp)
 
@@ -13465,7 +13465,7 @@ Een weigering lezen: [eFact-weigeringen](https://widecare.eu/documentation/2026/
 
 ## Van eFact uitgesloten prestaties
 
-Een prestatie die bewust uit een zending werd gehaald, kan als **Uitgesloten van eFact** gemarkeerd worden: **Genereer eFact** rekent ze niet meer aan. De schakelaar staat in de regels van de bewoner op de facturatieperiode. De prestatie herstellen, of de periode volledig opnieuw genereren, maakt hem ongedaan. De controles vóór verzending vermelden deze prestaties onder **Uit de eFact uitgesloten verstrekkingen** (ernst **Informatie**), zodat ze nooit vergeten worden.
+Een prestatie die bewust uit een zending werd gehaald, kan als **Uitgesloten van eFact** gemarkeerd worden: **Genereer eFact** rekent ze niet meer aan. De schakelaar staat in de regels van de bewoner op de facturatieperiode. De prestatie herstellen, of de periode volledig opnieuw genereren, maakt hem ongedaan. De controles vóór verzending vermelden deze prestaties onder **Uit de eFact uitgesloten prestaties** (ernst **Informatie**), zodat ze nooit vergeten worden.
 
 ## Verder lezen
 
@@ -13485,14 +13485,14 @@ Wanneer u de [eFact](https://widecare.eu/documentation/2026/nl/belgique/ehealth/
 
 Twee verdedigingslinies
 
-De meeste oorzaken van weigering worden **door WideCare onderschept vóór de verzending** (automatische controle van de periode, controles bij het genereren). Ze verschijnen dan als een **afwijkingsbericht** dat u moet behandelen, niet als een weigering. De gevallen die er toch door raken, komen daarna terug als een **weigering van de VI**. Deze pagina behandelt beide.
+De meeste oorzaken van weigering worden **door WideCare onderschept vóór de verzending** (automatische controle van de periode, controles bij het genereren). Ze verschijnen dan als een **afwijkingsbericht** dat u moet behandelen, niet als een weigering. De gevallen die er toch door raken, komen daarna terug als een **weigering door de VI**. Deze pagina behandelt beide.
 
 ## De antwoordcyclus, in het kort
 
 Na de verzending van een lot doen de antwoorden van de VI de **status van het lot** evolueren en vullen ze de **bedragen** in (gefactureerd / aanvaard / geweigerd):
 
 1. **Ontvangstbewijs** — de VI bevestigt het bestand ontvangen te hebben en de eerste controle te hebben doorstaan. Niets te doen.
-2. **Afrekening van de VI** — de VI stuurt het resultaat **lijn per lijn** terug: wat **aanvaard** en wat **geweigerd** is. WideCare stemt deze afrekening af en werkt de bedragen van het lot bij.
+2. **Afrekening VI** — de VI stuurt het resultaat **lijn per lijn** terug: wat **aanvaard** en wat **geweigerd** is. WideCare stemt deze afrekening af en werkt de bedragen van het lot bij.
 3. **Aanvaarding en/of weigering** — drie mogelijke uitkomsten:
 
    - **alles aanvaard** → het lot is afgerekend en kan afgesloten worden ;
@@ -13509,6 +13509,7 @@ Een geweigerde zending wordt nooit ter plaatse gewijzigd: ze corrigeren levert e
 
 - De status op een regel is die van de **volledige reeks** — de laatste herverzending in de keten. Een zending die geweigerd, opnieuw verstuurd en daarna betaald werd, leest als **Afgerekend**, want dat is waar de factuur werkelijk staat.
 - De kolom **Huidige zending** benoemt de levende zending van de reeks.
+- De kolom **Herverzending** zegt wat er van de weigering geworden is: **Opnieuw te verzenden**, **Herverzending te verzenden** (de herverzending is klaar maar nog niet vertrokken), **Opnieuw verzonden** of **Zonder gevolg geklasseerd**.
 - Een geweigerde kop openen brengt u op een banner — **Herverzending al aangemaakt** — met een knop **De lopende herverzending openen**. De eigen status eronder is historisch: de correcties horen thuis op de levende herverzending, niet hier.
 
 « Mijn zendingen zijn verdwenen »
@@ -13697,9 +13698,9 @@ De assistent toont de prestaties van de zending, **standaard allemaal aangevinkt
 
 Geweigerde prestaties staan er niet in — het ziekenfonds heeft ze nooit aanvaard, er valt dus niets terug te nemen (zie de correctie hieronder). Reeds gecrediteerde prestaties staan er evenmin in.
 
-**De gecrediteerde verstrekkingen opnieuw factureren** is standaard aangevinkt: vlak na de creditnota worden dezelfde prestaties opnieuw gevorderd, en u past hun bedragen aan op de wachtlijst voordat de zending vertrekt. Vink het alleen uit als de prestatie helemaal niet gefactureerd mag worden.
+**De gecrediteerde prestaties opnieuw factureren** is standaard aangevinkt: vlak na de creditnota worden dezelfde prestaties opnieuw gevorderd, en u past hun bedragen aan op de wachtlijst voordat de zending vertrekt. Vink het alleen uit als de prestatie helemaal niet gefactureerd mag worden.
 
-Klik op **In wachtlijst plaatsen om te crediteren**. De prestaties gaan terug naar de eFact-wachtlijst, gemarkeerd als **Te corrigeren**. De volgende zending naar hun ziekenfonds neemt het paar mee: eerst de creditnota, die annuleert wat het ziekenfonds aanvaard heeft en **naar de oorspronkelijke factuur verwijst**, daarna de gecorrigeerde herfacturatie.
+Klik op **Op de wachtlijst zetten om te crediteren**. De prestaties gaan terug naar de eFact-wachtlijst, gemarkeerd als **Te corrigeren**. De volgende zending naar hun ziekenfonds neemt het paar mee: eerst de creditnota, die annuleert wat het ziekenfonds aanvaard heeft en **naar de oorspronkelijke factuur verwijst**, daarna de gecorrigeerde herfacturatie.
 
 ![Venster Creditnota aanmaken met de prestaties van de zending, De gecrediteerde prestaties opnieuw factureren en Op de wachtlijst zetten om te crediteren](https://widecare.eu/documentation/2026/nl/_images/correction-note-credit.nl.webp)
 
@@ -13814,7 +13815,7 @@ Het tabblad **Lijnen** detailleert, regel per regel: nr., bewoner, gevraagd, aan
 
 De afrekening lezen zoals de VI ze verstuurde
 
-Een knop **Gedecodeerd 920900** (voorbehouden aan eHealth-beheerders) toont het ruwe afrekeningsbestand, zone per zone, om een waarde zo dicht mogelijk bij de bron na te kijken.
+Een knop **920900 gedecodeerd** (voorbehouden aan eHealth-beheerders) toont het ruwe afrekeningsbestand, zone per zone, om een waarde zo dicht mogelijk bij de bron na te kijken.
 
 ## 3. De betaalstatus van een lot
 
@@ -14546,6 +14547,8 @@ De app **Dashboards** heeft een sectie **Woonzorgcentrum**, elk dashboard voor d
 | **Zorgkwaliteit** | Valpartijen, infecties, geldende fixaties, openstaande klinische opvolgingen. | Hoofdverpleegkundige, medisch verantwoordelijke, beheerders |
 
 **Zorgkwaliteit** is ook bereikbaar via **Zorg → Rapporten → Zorgkwaliteit**. Het institutioneel forfait heeft een eigen dashboard — zie [Simulaties en actuele opvolging](https://widecare.eu/documentation/2026/nl/belgique/forfait/suivi-simulations/).
+
+In **Facturatie & eFact** volgen de bedragen de filter **Periode**; wat nog te behandelen is (zendingen te verzenden, te corrigeren of af te punten, lopende opnameaanvragen) wordt over alle periodes samen geteld.
 
 ![Het dashboard Bewoners & bezetting: de cijfers van de dag, dan de bewoners per Katz-categorie en verblijfstype](https://widecare.eu/documentation/2026/nl/_images/habitants-occupation.nl.webp)
 
@@ -17655,11 +17658,11 @@ Als een zending (of een deel ervan) **geweigerd** wordt, zeggen de **code** en d
 
 ### Hoe factureer ik een maand van A tot Z in België?
 
-Open de periode (**Facturatie → Facturering → Periodes → Factureringsperioden**), klik op **Genereren**, daarna op **Controleer MDA**, **Genereer eFact**, **Facturen aanmaken** en **Bevestigen** voor het bewonersaandeel. Verzend de eFact-loten naar de VI’s, haal de antwoorden op en klik ten slotte op **Periode sluiten**. De gemarkeerde knop van de periode toont altijd de volgende stap. WideCare verwerkt het bewonersaandeel (klassieke facturen) en het ziekenfondsaandeel (eFact) parallel op dezelfde periode. → [Een maand factureren in België](https://widecare.eu/documentation/2026/nl/belgique/facturation/)
+Open de periode (**Facturatie → Facturatie → Periodes → Facturatieperioden**), klik op **Genereren**, daarna op **Controleer MDA**, **Genereer eFact**, **Facturen aanmaken** en **Bevestigen** voor het bewonersaandeel. Verzend de eFact-loten naar de VI’s, haal de antwoorden op en klik ten slotte op **Periode sluiten**. De gemarkeerde knop van de periode toont altijd de volgende stap. WideCare verwerkt het bewonersaandeel (klassieke facturen) en het ziekenfondsaandeel (eFact) parallel op dezelfde periode. → [Een maand factureren in België](https://widecare.eu/documentation/2026/nl/belgique/facturation/)
 
 ### Waar zie ik de bezette bedden ten opzichte van mijn erkenningen?
 
-In **Facturatie → Facturering → Periodes → Bezetting ROB / KV / RVT**: één kolom per sector, één rij per Katz-categorie, de erkende en vrije bedden, en de bezetting van het kwartaal. Een banner signaleert de ROB-bewoners van wie de categorie een overgang naar een RVT-bed zou toelaten. → [Bezetting ROB / KV / RVT](https://widecare.eu/documentation/2026/nl/belgique/occupation-mr-mrs/)
+In **Facturatie → Facturatie → Periodes → Bezetting ROB / KV / RVT**: één kolom per sector, één rij per Katz-categorie, de erkende en vrije bedden, en de bezetting van het kwartaal. Een banner signaleert de ROB-bewoners van wie de categorie een overgang naar een RVT-bed zou toelaten. → [Bezetting ROB / KV / RVT](https://widecare.eu/documentation/2026/nl/belgique/occupation-mr-mrs/)
 
 ### Wordt het RIZIV-forfait over de schuldenaars verdeeld?
 
@@ -18048,12 +18051,12 @@ Het Belgische pakket voegt zijn eigen instellingen toe: de RIZIV-nummers en erke
 
 ## Tarieven en forfaits
 
-- **Factureringstarieven**: de gedateerde bedragen die WideCare factureert — de huisvestingsprijs (bewonersgedeelte) en, waar het land er een kent, het zorgforfait betaald door de zorgverzekeraar.
+- **Facturatietarieven**: de gedateerde bedragen die WideCare factureert — de huisvestingsprijs (bewonersgedeelte) en, waar het land er een kent, het zorgforfait betaald door de zorgverzekeraar.
 - **Supplementtypes**: de catalogus van factureerbare prestaties (zie [De supplementen](https://widecare.eu/documentation/2026/nl/facturation/supplements/)).
 - **Regels voor afwezigheidskorting**: de fijnafstelling van de facturatie wanneer een bewoner afwezig is (zie [Afwezigheden en hospitalisaties](https://widecare.eu/documentation/2026/nl/facturation/absences/)).
 - **Prijsindexering**: de jaarlijkse verhoging van de supplementprijzen, vanaf een bepaalde datum (zie [Prijsindexering](https://widecare.eu/documentation/2026/nl/facturation/indexation-des-prix/)).
 
-De tarieven, de supplementtypes en de regels voor afwezigheidskorting staan in de app **Facturatie**, menu **Configuratie**; de indexering start vanuit **Facturering → Supplementen → Producten**.
+De tarieven, de supplementtypes en de regels voor afwezigheidskorting staan in de app **Facturatie**, menu **Configuratie**; de indexering start vanuit **Facturatie → Supplementen → Producten**.
 
 In België
 
@@ -18205,7 +18208,7 @@ U vindt ze onder **Instellingen → Facturatie**, of vanuit de app Facturatie, *
 
 In België
 
-Het tabblad heet **MR/MRS-facturering** en bevat nog andere instellingen: het **RIZIV-journaal**, de **Cc-erkenning** van de instelling voor het comaforfait, en de **Toegewezene Katz-activiteit** die na een lange ziekenhuisopname gebruikt wordt. Het eHealth-certificaat en de eHealth-toegangsgegevens worden elders ingesteld. Zie [Belgische instellingen](https://widecare.eu/documentation/2026/nl/belgique/reglages/) en [eHealth- en eFact-instellingen](https://widecare.eu/documentation/2026/nl/belgique/reglages-ehealth/).
+Het tabblad heet **MR/MRS-facturatie** en bevat nog andere instellingen: het **RIZIV-journaal**, de **Cc-erkenning** van de instelling voor het comaforfait, en de **Toegewezene Katz-activiteit** die na een lange ziekenhuisopname gebruikt wordt. Het eHealth-certificaat en de eHealth-toegangsgegevens worden elders ingesteld. Zie [Belgische instellingen](https://widecare.eu/documentation/2026/nl/belgique/reglages/) en [eHealth- en eFact-instellingen](https://widecare.eu/documentation/2026/nl/belgique/reglages-ehealth/).
 
 ## Facturatieperiodes
 
@@ -18392,7 +18395,7 @@ In een multi-company-opzet heeft **elk bedrijf zijn eigen hoofdmap « Bewoners �
 
 ## Standaardlabels (optioneel)
 
-**Labels** dienen om documenten te categoriseren en terug te vinden. WideCare levert al een lijst met kant-en-klare labels — bijvoorbeeld **Einde verblijf**, **Verblijfsovereenkomst**, **Medisch formulier**, **Facturering**, **AVG-toestemming**. In **Standaardlabels** kiest u degene die **automatisch** op elk gecentraliseerd document worden toegepast.
+**Labels** dienen om documenten te categoriseren en terug te vinden. WideCare levert al een lijst met kant-en-klare labels — bijvoorbeeld **Einde verblijf**, **Verblijfsovereenkomst**, **Medisch formulier**, **Facturatie**, **AVG-toestemming**. In **Standaardlabels** kiest u degene die **automatisch** op elk gecentraliseerd document worden toegepast.
 
 In België
 
@@ -18427,8 +18430,8 @@ Het eHealth-certificaat en de eFact-header worden op een eigen pagina beschreven
 
 Met het Belgische pakket krijgen sommige gemeenschappelijke schermen een andere naam:
 
-- het instellingentabblad **Facturatie** heet **MR/MRS-facturering** — **MR/MRS/CSJ-facturering** wanneer het [dagverzorgingscentrum](https://widecare.eu/documentation/2026/nl/belgique/centre-de-jour/) geïnstalleerd is;
-- het menu **Factureringstarieven** heet **RIZIV-tarieven**;
+- het instellingentabblad **Facturatie** heet **MR/MRS-facturatie** — **MR/MRS/CSJ-facturatie** wanneer het [dagverzorgingscentrum](https://widecare.eu/documentation/2026/nl/belgique/centre-de-jour/) geïnstalleerd is;
+- het menu **Facturatietarieven** heet **RIZIV-tarieven**;
 - het instellingentabblad **Rusthuis** krijgt een blok **Erkenningen**;
 - de facturatieconfiguratie krijgt de menu’s **Mutualiteiten**, **Facturatiecodes** en **OCMW**;
 - er verschijnt een instellingentabblad **eHealth** — zie [eHealth- en eFact-instellingen](https://widecare.eu/documentation/2026/nl/belgique/reglages-ehealth/).
@@ -18461,7 +18464,7 @@ Een vennootschap die een woonzorgcentrum en een dagverzorgingscentrum uitbaat, h
 
 ## Facturatie: dagboek, erkenning en Katz
 
-*Instellingen > MR/MRS-facturering.* Naast de gemeenschappelijke blokken (zie [Facturatie-instellingen](https://widecare.eu/documentation/2026/nl/configuration/reglages-facturation/)) voegt het Belgische pakket vier instellingen toe. Dit tabblad bevat **geen geheime gegevens**: het eHealth-certificaat wordt ingesteld in de [eHealth- en eFact-instellingen](https://widecare.eu/documentation/2026/nl/belgique/reglages-ehealth/).
+*Instellingen > MR/MRS-facturatie.* Naast de gemeenschappelijke blokken (zie [Facturatie-instellingen](https://widecare.eu/documentation/2026/nl/configuration/reglages-facturation/)) voegt het Belgische pakket vier instellingen toe. Dit tabblad bevat **geen geheime gegevens**: het eHealth-certificaat wordt ingesteld in de [eHealth- en eFact-instellingen](https://widecare.eu/documentation/2026/nl/belgique/reglages-ehealth/).
 
 ### RIZIV-journaal
 
@@ -18553,7 +18556,7 @@ Ze zijn over drie plaatsen verspreid:
 
 - het tabblad **Instellingen → eHealth**: de omgeving, de erkenningen, de keuzes voor MDA, eAgreement en eFact, de logboeken en de servicedesk;
 - elke **erkenning** (**eHealth → Configuratie → Algemeen → Erkenningen**): haar RIZIV-nummer, haar **eHealth-certificaat** en haar **Gefedereerde entiteit**;
-- het tabblad **Instellingen → MR/MRS-facturering**: **Rekening C** en de **eFact-header**.
+- het tabblad **Instellingen → MR/MRS-facturatie**: **Rekening C** en de **eFact-header**.
 
 Het tabblad **eHealth** is alleen zichtbaar voor de **eHealth-beheerders**. De meeste waarden worden **één keer** ingesteld, bij de opstart.
 
@@ -18635,7 +18638,7 @@ Hetzelfde blok bevat **eAgreement Light v2**, standaard uitgeschakeld: ingeschak
 
 ## Rekening C (Wallonië)
 
-*Instellingen → MR/MRS-facturering → Rekening C (Wallonië).* Sinds de 6e staatshervorming betaalt het ziekenfonds de forfaits van het Waalse ROB/RVT op een specifieke **financiële rekening C**, aangegeven bij het CIN bij de aansluiting bij eFact.
+*Instellingen → MR/MRS-facturatie → Rekening C (Wallonië).* Sinds de 6e staatshervorming betaalt het ziekenfonds de forfaits van het Waalse ROB/RVT op een specifieke **financiële rekening C**, aangegeven bij het CIN bij de aansluiting bij eFact.
 
 | Instelling | Waarvoor het dient |
 | --- | --- |
@@ -18647,7 +18650,7 @@ Een dagboek waarvan de bankrekening geen IBAN of geen BIC heeft, toont een waars
 
 ## eFact-hoofding
 
-*Instellingen → MR/MRS-facturering → eFact-header.* Wat elk eFact-bestand over uw instelling zegt.
+*Instellingen → MR/MRS-facturatie → eFact-header.* Wat elk eFact-bestand over uw instelling zegt.
 
 | Instelling | Waarvoor het dient | Aanbevolen waarde |
 | --- | --- | --- |
