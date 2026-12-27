@@ -54,10 +54,10 @@ treatment waits for a nurse (see
 
 Each line reads the medicine, the pathology it treats, the dose at the hour of
 each moment, the days, the instructions, the period and what to **Watch** (the
-class of the medicine, a controlled substance, an allergy, another treatment of
-the same class). Choose more columns from the column menu (why it is out of the
-sachets, the dosage, the prescriber, the prescription, the units in the box,
-the stock alert).
+class of the medicine, a controlled substance, a chemical restraint, an
+allergy, another treatment of the same class). Choose more columns from the
+column menu (why it is out of the sachets, the dosage, the prescriber, the
+prescription, the units in the box, the stock alert).
 
 Above the lists:
 

@@ -63,6 +63,9 @@ delegation, the medicines a nurse or a pharmacist prepared (royal decree of
   treatment: a syrup measured, a powder dissolved) — it is a preparation, so a
   nurse's.
 
+WideCare also keeps the treatments of a **chemical restraint** for a nurse or a
+physician: see [Clinical registers](../soins/registres.md).
+
 On the employee's record, **Medication Acts** says which list a care assistant
 follows:
 

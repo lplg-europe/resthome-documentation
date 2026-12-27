@@ -22,6 +22,9 @@ What is the difference between a register and an assessment scale?
 Who can reopen a closed register?
 : A head nurse for restraints, falls and infections, the management for wounds. Continence, procedure and isolation entries have no **Reopen**: open a new one. A register stays open as long as the situation lasts and is closed when it is over.
 
+Does lifting a chemical restraint stop the medicine?
+: No. A banner on the restraint names what is **Still given**, until a nurse or a physician stops the treatment.
+
 Does a register change the care plan by itself?
 : No. **Add to the care plan** proposes a care built from what the register observed; you decide what goes on the plan.
 :::
@@ -79,7 +82,8 @@ are described under [Geriatric assessments](../residents/evaluations.md).
    Other. The managers change this list under **Nursing Care → Configuration →
    General → Restraint Types**.
 2. Write the reasons and the **Danger Assessment**, the **Limbs concerned** and
-   the **Alternative Measures** tried first.
+   the **Alternative Measures** tried first. A chemical restraint shows its
+   treatments instead of the limbs: see below.
 3. Record the **Medical Prescription** — the **Prescribing Physician**, the
    date, the planned duration in days, **When** the restraint applies and how
    often it is checked — and the **Consent**, from the resident, their legal
@@ -98,7 +102,9 @@ done or missed stay on record.
 A restraint decision runs 7 days at most: renew it after re-evaluating. The
 treating physician countersigns it, recorded with **Countersign**; on a **To
 Confirm** restraint this also puts it in force. Changing the resident, the type,
-**When** or the duration erases the countersignature.
+**When** or the duration erases the countersignature. So does a treatment added,
+linked or revised on a chemical restraint, unless the physician who
+countersigned does it.
 :::
 
 **New Evaluation** re-evaluates the measure: maintain, stop or change the
@@ -111,6 +117,35 @@ it to correct it. When a stay ends or the resident dies, the restraint in
 force ends that day.
 
 ![A restraint entry: the buttons New Evaluation, Close / Stop, Add to the care plan and Countersign, then the resident, the type of restraint and the danger assessment](../assets/screenshots/soins/registres-contention-fiche.webp)
+
+### The treatments of a chemical restraint
+
+The medicines of a chemical restraint are listed on it, under **Treatments of
+the Restraint**. They are on the round like any other treatment, but only a
+nurse or a physician gives them, never a care assistant.
+
+Once the restraint is **Active**, a nurse or a physician can:
+
+- click **Add a Treatment**: the [Add a Treatment](../medicaments/traitements.md)
+  window opens for the resident, with the prescribing physician, the reasons and
+  the last day of the restraint already filled in; change them if needed;
+- pick a treatment the resident already takes in **Link a Running Treatment**,
+  then save the restraint.
+
+Each line shows the medicine, the dosage, the moments, the period and the state,
+with the usual icons to revise, suspend or stop the treatment. The broken chain
+unties a treatment **linked by mistake**. Once a dose has been given for the
+restraint, the treatment stays in the register: stop it instead.
+
+![The treatments of a chemical restraint: the Add a Treatment button, the Link a Running Treatment box and the list of the treatments with their icons](../assets/screenshots/soins/registres-contention-traitements.webp)
+
+:::{admonition} Lifting the restraint does not stop the medicine
+:class: warning
+
+**Close / Stop** ends the restraint, not its treatments: some medicines are
+tapered off. A banner names what is **Still given**, until a nurse or a physician
+stops it.
+:::
 
 ### The decision circuit
 

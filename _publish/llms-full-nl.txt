@@ -513,7 +513,7 @@ Vink onder **Rollen** aan wat de persoon doet. Meerdere rollen tellen op.
 | **Onderhoudspersoneel** | Het menu **Huisvesting**: de kamers en hun onderhoud. |
 | **Animatiepersoneel** | Niets meer dan het niveau **Gebruiker**. |
 | **Dienstverlener** | Een kapper, een pedicure… van buiten het huis: registreert de supplementen van zijn eigen prestaties, en niets anders. |
-| **Directie** | Hetzelfde als **Beheerder**, en het **Activiteitenlogboek**. |
+| **Directie** | Hetzelfde als **Beheerder**, met de facturen van de bewoners en het **Activiteitenlogboek**. |
 
 Een rol van het huis aanvinken geeft tegelijk het niveau **Gebruiker**; de **Externe arts** is er geen, en behoudt **Geen toegang**.
 
@@ -3733,7 +3733,7 @@ Wanneer de zorgdossiers geïnstalleerd zijn, verloopt een ziekenhuisverblijf via
 | --- | --- |
 | **Identiteit** | Bewonerscode, geboortedatum en -plaats, geslacht, burgerlijke staat, nationaliteit, **Nummer identiteitskaart** en vervaldatum, talen, religie, telefoon, e-mail, **Behandelend arts** en **Plaatsvervangend arts**; het **Huidig verblijf** (kamer, verblijf, begin van het verblijf, opnamedatums, verblijfstype); de **Contactpersonen** en de **Belangrijkste contacten**. |
 | **Evaluatie** | De geriatrische schalen — zie [Geriatrische evaluaties](https://widecare.eu/documentation/2026/nl/residents/evaluations/). |
-| **Overeenkomsten** | Alle verblijven van de bewoner, de met hem afgesproken **Terugkerende supplementen** (**Supplementen afsluiten** / **Supplementen heropenen**), en zijn privémeubilair — zie [Het privémeubilair van de bewoner](https://widecare.eu/documentation/2026/nl/residents/mobilier/). |
+| **Overeenkomsten** | Alle verblijven van de bewoner, de met hem afgesproken **Terugkerende supplementen** (**Supplementen afsluiten** / **Supplementen heropenen**), zijn privémeubilair en het materiaal dat hij huurt — zie [Het privémeubilair van de bewoner](https://widecare.eu/documentation/2026/nl/residents/mobilier/). |
 | **Documenten** | Alles wat voor de bewoner werd afgedrukt of geopend, op één plaats. |
 | **Notities** | Interne notities. |
 
@@ -4525,7 +4525,7 @@ Veel bewoners komen aan met hun eigen **meubels en spullen**: een zetel, een tel
 
 ![Het tabblad Overeenkomsten van de bewonersfiche: onder de verblijven, de rubriek Meubilair bewoner met een regel per voorwerp, de opmerking en de datum](https://widecare.eu/documentation/2026/nl/_images/mobilier-convention.nl.webp)
 
-De rubriek is verborgen voor iemand die **thuis woont** en alleen overdag komt, tenzij er voor die persoon al een regel werd geregistreerd.
+De rubriek **Gehuurd materiaal** staat er net onder. Elk van beide is verborgen voor iemand die **thuis woont** en alleen overdag komt, tenzij er voor die persoon al een regel in werd geregistreerd.
 
 ## Een voorwerp toevoegen
 
@@ -4557,12 +4557,28 @@ Een regel verwijderen wist hem definitief. **Actief** uitvinken haalt het voorwe
 
 ![De rubriek Meubilair bewoner met de kolom Actief getoond: het voorwerp dat de familie terugnam is uitgevinkt en de regel blijft](https://widecare.eu/documentation/2026/nl/_images/mobilier-actif.nl.webp)
 
-## De inventaris volgt de bewoner
+## Materiaal gehuurd bij een verstrekker
 
-De inventaris hoort bij de **bewoner**, niet bij de kamer of het verblijf:
+Een zuurstofconcentrator, een rolstoel, een antidecubitusmatras: wat de bewoner bij een **externe verstrekker** huurt, staat onder **Gehuurd materiaal**. De verstrekker factureert aan de mutualiteit van de bewoner en het huis factureert niets: de lijst zegt wat in gebruik is en wie u moet bellen.
 
-- bij een **kamerwissel** verandert de lijst niet — niets over te nemen;
-- bij een **overplaatsing** tussen sectoren volgt ze ook de bewoner.
+1. Klik op **Regel toevoegen** onderaan de rubriek.
+2. Vul het **Materiaal** (verplicht) en de **Verstrekker** in.
+3. **Gehuurd op** is de datum van vandaag; pas ze aan indien nodig.
+4. Voeg een **Opmerking** toe indien nuttig — « Voor uitstappen, met twee batterijen ».
+5. Klik op **Opslaan** om de fiche te bewaren.
+
+Gaat het materiaal terug, vul dan **Terug op** in. De regel blijft in de lijst staan, vanaf de volgende dag in het grijs: verwijder hem niet.
+
+![De rubriek Gehuurd materiaal: een rolstoel in gebruik en een matras die al terug is, in het grijs, elk met de verstrekker en de datums](https://widecare.eu/documentation/2026/nl/_images/mobilier-materiel-location.nl.webp)
+
+## De lijsten volgen de bewoner
+
+De meubels en het gehuurde materiaal horen bij de **bewoner**, niet bij de kamer of het verblijf:
+
+- bij een **kamerwissel** veranderen de lijsten niet — niets over te nemen;
+- bij een **overplaatsing** tussen sectoren volgen ze ook de bewoner.
+
+Een verpleegkundige of een zorgkundige die aan een of meer **sectoren** is toegewezen, ziet de meubels en het gehuurde materiaal van de bewoners van de andere sectoren niet.
 
 Zie [Kamerwissel en overdracht](https://widecare.eu/documentation/2026/nl/residents/changement-chambre/).
 
@@ -4571,7 +4587,8 @@ Zie [Kamerwissel en overdracht](https://widecare.eu/documentation/2026/nl/reside
 - De inventaris staat op de bewonersfiche, tabblad **Overeenkomsten**, rubriek **Meubilair bewoner**.
 - Eén regel per voorwerp: **Beschrijving** (verplicht), **Opmerking**, **Datum**.
 - Een teruggenomen voorwerp wordt **gearchiveerd** (Actief uitgevinkt), niet verwijderd.
-- De lijst **volgt de bewoner** van kamer tot kamer.
+- Materiaal dat bij een verstrekker gehuurd is, komt onder **Gehuurd materiaal**; eens terug krijgt het een datum **Terug op**.
+- Beide lijsten **volgen de bewoner** van kamer tot kamer.
 
 ## Verder
 
@@ -6431,7 +6448,7 @@ Een register registreert **gebeurtenissen**. Een **schaal** meet een toestand op
 ## Fixatie
 
 1. Kies het **Type fixatie**: Bedhekken, Bekkengordel, Rolstoelblad, Polsfixatie, Fixatievest, Sonde / Nietje, Chemische fixatie (medicatie), Andere. De verantwoordelijken passen deze lijst aan onder **Zorg → Configuratie → Algemeen → Types fixatie**.
-2. Schrijf de redenen en de **Gevaarbeoordeling**, de **Betrokken ledematen** en de **Alternatieve maatregelen** die eerst geprobeerd werden.
+2. Schrijf de redenen en de **Gevaarbeoordeling**, de **Betrokken ledematen** en de **Alternatieve maatregelen** die eerst geprobeerd werden. Een chemische fixatie toont haar behandelingen in plaats van de ledematen: zie verder.
 3. Registreer het **Medisch voorschrift** — de **Voorschrijvende arts**, de datum, de geplande duur in dagen, **Wanneer** de fixatie geldt en hoe vaak ze gecontroleerd wordt — en de **Toestemming**, van de bewoner, zijn wettelijke vertegenwoordiger of een familielid.
 4. Het tabblad **Logboeken** noteert elke plaatsing, verwijdering en controle, met de huid en het comfort. De [WideCare-app](https://widecare.eu/documentation/2026/nl/soins-mobile/habitants/) schrijft ze vanaf het bed.
 
@@ -6439,13 +6456,30 @@ Zodra de fixatie **Actief** is, stelt **Toevoegen aan het zorgplan** een zorg **
 
 In België
 
-Een beslissing tot fixatie geldt hoogstens 7 dagen: verleng ze na herevaluatie. De behandelend arts ondertekent ze mee, vast te leggen met **Medeondertekenen**; bij een fixatie met status **Te bevestigen** wordt ze daarmee ook van kracht. De bewoner, het type, **Wanneer** of de duur wijzigen wist de medeondertekening.
+Een beslissing tot fixatie geldt hoogstens 7 dagen: verleng ze na herevaluatie. De behandelend arts ondertekent ze mee, vast te leggen met **Medeondertekenen**; bij een fixatie met status **Te bevestigen** wordt ze daarmee ook van kracht. De bewoner, het type, **Wanneer** of de duur wijzigen wist de medeondertekening. Een behandeling toevoegen, koppelen of herzien bij een chemische fixatie doet dat ook, tenzij de arts die medeondertekende het zelf doet.
 
 **Nieuwe evaluatie** herevalueert de maatregel: behouden, stoppen of de modaliteit wijzigen. **Afsluiten / Stoppen** beëindigt ze. Waar de wet de medeondertekening van de arts vereist, legt **Medeondertekenen** die vast (een verpleegkundige of een arts). Filters: **Actief**, **Herevaluatie nodig**, **Beëindigd**.
 
 Een fixatie met de status **Beëindigd** kan niet meer gewijzigd worden: een hoofdverpleegkundige kan ze **Heropenen** om ze te corrigeren. Wanneer een verblijf eindigt of de bewoner overlijdt, eindigt de lopende fixatie die dag.
 
 ![Een fixatie in het register: de knoppen Nieuwe evaluatie, Afsluiten / Stoppen, Toevoegen aan het zorgplan en Medeondertekenen, daarna de bewoner, het type fixatie en de beoordeling van het gevaar](https://widecare.eu/documentation/2026/nl/_images/registres-contention-fiche.nl.webp)
+
+### De behandelingen van een chemische fixatie
+
+De geneesmiddelen van een chemische fixatie staan op de fiche van de fixatie, onder **Behandelingen van de fixatie**. Ze staan in de ronde zoals elke andere behandeling, maar alleen een verpleegkundige of een arts geeft ze, nooit een zorgkundige.
+
+Zodra de fixatie de status **Actief** heeft, kan een verpleegkundige of een arts:
+
+- op **Behandeling toevoegen** klikken: het venster [Behandeling toevoegen](https://widecare.eu/documentation/2026/nl/medicaments/traitements/) opent voor de bewoner, met de voorschrijvende arts, de redenen en de laatste dag van de fixatie al ingevuld; wijzig ze indien nodig;
+- in **Lopende behandeling koppelen** een behandeling kiezen die de bewoner al krijgt, en daarna de fixatie opslaan.
+
+Elke regel toont het geneesmiddel, de dosering, de momenten, de periode en de status, met de gebruikelijke pictogrammen om de behandeling te herzien, te onderbreken of te stoppen. De gebroken ketting maakt een behandeling los die **per vergissing gekoppeld** werd. Zodra er een dosis voor de fixatie werd gegeven, blijft de behandeling in het register: stop ze dan.
+
+![De behandelingen van een chemische fixatie: de knop Behandeling toevoegen, het veld Lopende behandeling koppelen en de lijst van de behandelingen met hun pictogrammen](https://widecare.eu/documentation/2026/nl/_images/registres-contention-traitements.nl.webp)
+
+De fixatie beëindigen stopt het geneesmiddel niet
+
+**Afsluiten / Stoppen** beëindigt de fixatie, niet haar behandelingen: sommige geneesmiddelen worden afgebouwd. Een banner noemt wat **Nog gegeven** wordt, tot een verpleegkundige of een arts het stopt.
 
 ### Het beslissingscircuit
 
@@ -6839,7 +6873,7 @@ Onder **Zorg → Configuratie → Klinische catalogi**: de geneesmiddelencatalog
 
 ## Types fixatie
 
-**Zorg → Configuratie → Algemeen → Types fixatie** (verantwoordelijken): de types die het fixatieregister aanbiedt. Voeg uw eigen types toe aan de lijst. Vink **Medicatie** aan bij een chemische fixatie: de fixatie vraagt dan de **Gekoppelde medicatie** in plaats van de ledematen.
+**Zorg → Configuratie → Algemeen → Types fixatie** (verantwoordelijken): de types die het fixatieregister aanbiedt. Voeg uw eigen types toe aan de lijst. Vink **Medicatie** aan bij een chemische fixatie: de fixatie toont dan haar **Behandelingen van de fixatie** in plaats van de ledematen. Zie [Klinische registers](https://widecare.eu/documentation/2026/nl/soins/registres/).
 
 ## Zorgplansjablonen
 
@@ -7179,7 +7213,7 @@ De fiche van de bewoner, het zorgplan en de werkpost Geneesmiddelen tonen de beh
 - **Indien nodig** — de behandelingen die indien nodig worden gegeven, met waarvoor, het maximum per dag, de uren tussen twee dosissen en wat vandaag werd gegeven;
 - **Gepauzeerd** — de opgeschorte behandelingen, met tot wanneer en waarom.
 
-Elke regel toont het geneesmiddel, de pathologie die het behandelt, de dosis op het uur van elk moment, de dagen, de instructies, de periode en de **Aandachtspunten** (de klasse van het geneesmiddel, een gecontroleerde substantie, een allergie, een andere behandeling van dezelfde klasse). Kies meer kolommen in het kolommenmenu (waarom het buiten de zakjes blijft, de dosering, de voorschrijver, de artsennota, de eenheden in de doos, de voorraadwaarschuwing).
+Elke regel toont het geneesmiddel, de pathologie die het behandelt, de dosis op het uur van elk moment, de dagen, de instructies, de periode en de **Aandachtspunten** (de klasse van het geneesmiddel, een gecontroleerde substantie, een chemische fixatie, een allergie, een andere behandeling van dezelfde klasse). Kies meer kolommen in het kolommenmenu (waarom het buiten de zakjes blijft, de dosering, de voorschrijver, de artsennota, de eenheden in de doos, de voorraadwaarschuwing).
 
 Boven de lijsten:
 
@@ -7812,6 +7846,8 @@ Een geneesmiddel geven is een verpleegkundige handeling (koninklijk besluit van 
 - onder de huid **alleen** voor een geneesmiddel dat in de catalogus is aangevinkt als **SC-injectie toegelaten voor zorgkundigen** (gefractioneerde heparine);
 - **nooit een verdovend middel** (een geneesmiddel gemarkeerd als **Gecontroleerde substantie**);
 - **nooit een dosis die op het moment wordt klaargemaakt** (**Klaargemaakt op het moment** op de behandeling: een afgemeten siroop, een opgelost poeder) — dat is een bereiding, dus een taak voor een verpleegkundige.
+
+WideCare laat ook de behandelingen van een **chemische fixatie** over aan een verpleegkundige of een arts: zie [Klinische registers](https://widecare.eu/documentation/2026/nl/soins/registres/).
 
 Op de fiche van de werknemer geeft **Medicatiehandelingen** aan welke lijst een zorgkundige volgt:
 
@@ -8563,7 +8599,7 @@ Een behandeling die op elk moment van de dag wordt gegeven, heeft een eigen mome
 - het uur, en de dag in het rood wanneer de dosis bij een andere dag hoort (**Gisteren**, een datum);
 - het geneesmiddel en de dosis;
 - het moment van de ronde, de toedieningsweg (oraal, sublinguaal…) en het moment ten opzichte van de maaltijd;
-- **Indien nodig**, **Verdovend middel**, en wat de handeling verandert: niet pletten, in het eten, eerst een glucose…
+- **Indien nodig**, **Verdovend middel**, **Chemische fixatie**, en wat de handeling verandert: niet pletten, in het eten, eerst een glucose…
 - de bijzondere instructies van de behandeling.
 
 Wanneer het huis zijn pillendozen opvolgt, kan een dosis ook **Niet klaargezet**, **Afwijking bij controle** of **Ontbreekt: de apotheek is verwittigd** tonen. Zie [Pillendozen](https://widecare.eu/documentation/2026/nl/soins-mobile/piluliers/).

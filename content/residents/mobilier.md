@@ -6,7 +6,7 @@ sectors: [mr]
 # The resident's private furniture
 
 :::{rh-description}
-Keep the inventory of the furniture and belongings a resident brings into the nursing home with WideCare: one line per item on their record, which follows them from room to room.
+Keep the inventory of the furniture a resident brings into the nursing home with WideCare, and of the equipment they rent from a provider: one line per item on their record, which follows them from room to room.
 :::
 
 :::{rh-faq}
@@ -18,6 +18,12 @@ Does the inventory follow the resident when they change room?
 
 How do I record that the family took a piece of furniture back?
 : Untick its **Active** box instead of deleting the line: it leaves the inventory, and the house keeps the record that it was brought in.
+
+Where do I record the wheelchair or the oxygen a resident rents?
+: In the **Rented Equipment** section, below the furniture: the equipment, the provider, and the days it was rented and returned.
+
+Does the house bill the rented equipment?
+: No. The provider bills the resident's health insurer. WideCare only keeps track of what is in use and whom to call.
 
 Why don't I see the section for some people?
 : Someone who comes for the day and sleeps at home brings no furniture: the section is hidden for them, unless a line was already recorded.
@@ -39,8 +45,9 @@ knows what was brought in and what was taken back.
 
 ![The Stay Agreement tab of the resident’s record: under the stays, the Resident Furniture section with one line per item, its comment and its date](../assets/screenshots/residents/mobilier-convention.webp)
 
-The section is hidden for someone who **lives at home** and only comes by day,
-unless a line was already recorded for them.
+The **Rented Equipment** section comes just below. Each of the two is hidden for
+someone who **lives at home** and only comes by day, unless a line was already
+recorded in it for them.
 
 ## Adding an item
 
@@ -83,12 +90,34 @@ the current inventory while keeping the trace of what the resident had brought.
 
 ![The Resident Furniture section with its Active column shown: the item taken back by the family is unticked and its line stays](../assets/screenshots/residents/mobilier-actif.webp)
 
-## The inventory follows the resident
+## Equipment rented from a provider
 
-The inventory belongs to the **resident**, not to the room or the stay:
+An oxygen concentrator, a wheelchair, an anti-bedsore mattress: what the resident
+rents from an **outside provider** is listed under **Rented Equipment**. The
+provider bills the resident's health insurer and the house bills nothing: the
+list says what is in use, and whom to call.
 
-- on a **room change**, the list does not move — nothing to copy over;
-- on a **transfer** between sectors, it follows the resident too.
+1. Click **Add a line** at the bottom of the section.
+2. Fill in the **Equipment** (required) and its **Provider**.
+3. **Rented On** is today's date; adjust it if needed.
+4. Add a **Comment** if useful — "For outings, with two batteries".
+5. **Save** the record.
+
+When the equipment goes back, fill in **Returned On**. The line stays in the
+list, in grey from the next day on: do not delete it.
+
+![The Rented Equipment section: a wheelchair in use, and a mattress already returned, in grey, each with its provider and its dates](../assets/screenshots/residents/mobilier-materiel-location.webp)
+
+## The lists follow the resident
+
+The furniture and the rented equipment belong to the **resident**, not to the
+room or the stay:
+
+- on a **room change**, the lists do not move — nothing to copy over;
+- on a **transfer** between sectors, they follow the resident too.
+
+A nurse or a care assistant assigned to one or more **sectors** does not see the
+furniture and the rented equipment of the residents of the other sectors.
 
 See [Room change and transfer](changement-chambre.md).
 
@@ -98,7 +127,9 @@ See [Room change and transfer](changement-chambre.md).
   **Resident Furniture** section.
 - One line per item: **Description** (required), **Comment**, **Date**.
 - An item taken back is **archived** (Active unticked), not deleted.
-- The list **follows the resident** from room to room.
+- Equipment rented from a provider goes under **Rented Equipment**; once
+  returned, it gets a **Returned On** date.
+- Both lists **follow the resident** from room to room.
 
 ## Learn more
 

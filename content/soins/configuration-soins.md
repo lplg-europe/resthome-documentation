@@ -90,8 +90,8 @@ critical.
 
 **Nursing Care → Configuration → General → Restraint Types** (managers): the types
 the restraint register offers. Add your own to the list. Tick **Medication** on
-a chemical restraint: the restraint then asks for the **Linked Medication**
-instead of the limbs.
+a chemical restraint: the restraint then shows its **Treatments of the
+Restraint** instead of the limbs. See [Clinical registers](registres.md).
 
 ## Care plan templates
 

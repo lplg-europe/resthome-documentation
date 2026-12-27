@@ -55,8 +55,8 @@ other doses, until they are recorded; each says which dose of the day it is
 - the medication and the dose;
 - the moment of the round, the route (oral, sublingual…) and the moment relative
   to the meal;
-- **If needed**, **Narcotic**, and what changes the act: do not crush, in food,
-  a glucose first…
+- **If needed**, **Narcotic**, **Chemical restraint**, and what changes the act:
+  do not crush, in food, a glucose first…
 - the special instructions of the treatment.
 
 When the house tracks its pillboxes, a dose may also show **Not prepared**,

@@ -88,7 +88,7 @@ hospital**, which comes first in the bar while the resident is away. See
 |---|---|
 | **Identity** | Resident code, date and place of birth, gender, marital status, nationality, **ID Card Number** and expiry, languages, religion, phone, e-mail, **Attending Physician** and **Deputy Physician**; the **Current Stay** (room, stay, stay start, admission dates, stay type); the **Contact Persons** and the **Key Contacts**. |
 | **Evaluation** | The geriatric scales — see [Geriatric assessments](evaluations.md). |
-| **Stay Agreement** | Every stay of the resident, the **Recurring supplements** agreed with them (**Close supplements** / **Reopen supplements**), and their private furniture — see [The resident's private furniture](mobilier.md). |
+| **Stay Agreement** | Every stay of the resident, the **Recurring supplements** agreed with them (**Close supplements** / **Reopen supplements**), their private furniture and the equipment they rent — see [The resident's private furniture](mobilier.md). |
 | **Documents** | Everything printed or opened for the resident, in one place. |
 | **Notes** | Internal notes. |
 

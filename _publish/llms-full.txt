@@ -513,7 +513,7 @@ Sous **Rôles**, cochez ce que fait la personne. Plusieurs rôles s’additionne
 | **Personnel Maintenance** | Le menu **Hébergement** : les chambres et leur entretien. |
 | **Personnel Animation** | Rien de plus que le niveau **Utilisateur**. |
 | **Prestataire** | Un coiffeur, un pédicure… extérieur à la maison : enregistre les suppléments de ses propres prestations, et rien d’autre. |
-| **Direction** | La même chose que le niveau **Administrateur**, et le **Journal d’activité**. |
+| **Direction** | La même chose que le niveau **Administrateur**, avec les factures des habitants et le **Journal d’activité**. |
 
 Cocher un rôle de la maison donne en même temps le niveau **Utilisateur** ; le **Médecin externe** n’en est pas un, et garde **Pas d’accès**.
 
@@ -3733,7 +3733,7 @@ Quand les dossiers de soins sont installés, un séjour à l’hôpital passe pa
 | --- | --- |
 | **Identité** | Code d’habitant, date et lieu de naissance, genre, état civil, nationalité, **Numéro de carte d’identité** et expiration, langues, religion, téléphone, e-mail, **Médecin traitant** et **Médecin remplaçant** ; le **Séjour actuel** (chambre, séjour, début du séjour, dates d’admission, type de séjour) ; les **Personnes de contact** et les **Contacts clés**. |
 | **Évaluation** | Les échelles gériatriques — voir [Évaluations gériatriques](https://widecare.eu/documentation/2026/residents/evaluations/). |
-| **Conventions** | Tous les séjours de l’habitant, les **Suppléments récurrents** convenus avec lui (**Clôturer les suppléments** / **Rouvrir les suppléments**), et son mobilier privé — voir [Le mobilier privé de l’habitant](https://widecare.eu/documentation/2026/residents/mobilier/). |
+| **Conventions** | Tous les séjours de l’habitant, les **Suppléments récurrents** convenus avec lui (**Clôturer les suppléments** / **Rouvrir les suppléments**), son mobilier privé et le matériel qu’il loue — voir [Le mobilier privé de l’habitant](https://widecare.eu/documentation/2026/residents/mobilier/). |
 | **Documents** | Tout ce qui a été imprimé ou ouvert pour l’habitant, en un seul endroit. |
 | **Notes** | Notes internes. |
 
@@ -4525,7 +4525,7 @@ Beaucoup d’habitants arrivent avec leurs propres **meubles et objets** : un fa
 
 ![L’onglet Conventions de la fiche de l’habitant : sous les séjours, la section Mobilier habitant avec une ligne par objet, son commentaire et sa date](https://widecare.eu/documentation/2026/_images/mobilier-convention.fr.webp)
 
-La section est masquée pour une personne qui **vit à domicile** et ne vient qu’en journée, sauf si une ligne a déjà été enregistrée pour elle.
+La section **Matériel en location** vient juste en dessous. Chacune des deux est masquée pour une personne qui **vit à domicile** et ne vient qu’en journée, sauf si une ligne y a déjà été enregistrée pour elle.
 
 ## Ajouter un objet
 
@@ -4557,12 +4557,28 @@ Supprimer une ligne l’efface définitivement. Décocher **Actif** retire l’o
 
 ![La section Mobilier habitant avec sa colonne Actif affichée : l’objet repris par la famille est décoché et sa ligne reste](https://widecare.eu/documentation/2026/_images/mobilier-actif.fr.webp)
 
-## L’inventaire suit l’habitant
+## Le matériel loué chez un prestataire
 
-L’inventaire appartient à l’**habitant**, pas à la chambre ni au séjour :
+Un concentrateur d’oxygène, une chaise roulante, un matelas anti-escarres : ce que l’habitant loue chez un **prestataire externe** se note sous **Matériel en location**. Le prestataire facture la mutuelle de l’habitant et la maison ne facture rien : la liste dit ce qui est utilisé, et qui appeler.
 
-- lors d’un **changement de chambre**, la liste ne bouge pas — rien à recopier ;
-- lors d’un **transfert** entre secteurs, elle suit aussi l’habitant.
+1. Cliquez sur **Ajouter une ligne** au bas de la section.
+2. Remplissez le **Matériel** (obligatoire) et son **Prestataire**.
+3. **Loué le** est la date du jour ; ajustez-la si nécessaire.
+4. Ajoutez un **Commentaire** si utile — « Pour les sorties, avec deux batteries ».
+5. **Enregistrez** la fiche.
+
+Quand le matériel repart, remplissez **Rendu le**. La ligne reste dans la liste, en gris dès le lendemain : ne la supprimez pas.
+
+![La section Matériel en location : une chaise roulante utilisée et un matelas déjà rendu, en gris, chacun avec son prestataire et ses dates](https://widecare.eu/documentation/2026/_images/mobilier-materiel-location.fr.webp)
+
+## Les listes suivent l’habitant
+
+Le mobilier et le matériel en location appartiennent à la fiche de l’**habitant**, pas à la chambre ni au séjour :
+
+- lors d’un **changement de chambre**, les listes ne bougent pas — rien à recopier ;
+- lors d’un **transfert** entre secteurs, elles suivent aussi l’habitant.
+
+Un infirmier ou un aide-soignant affecté à un ou plusieurs **secteurs** ne voit pas le mobilier ni le matériel en location des habitants des autres secteurs.
 
 Voir [Changement de chambre et transfert](https://widecare.eu/documentation/2026/residents/changement-chambre/).
 
@@ -4571,7 +4587,8 @@ Voir [Changement de chambre et transfert](https://widecare.eu/documentation/2026
 - L’inventaire se trouve sur la fiche de l’habitant, onglet **Conventions**, section **Mobilier habitant**.
 - Une ligne par objet : **Description** (obligatoire), **Commentaire**, **Date**.
 - Un objet repris est **archivé** (Actif décoché), pas supprimé.
-- La liste **suit l’habitant** de chambre en chambre.
+- Le matériel loué chez un prestataire va sous **Matériel en location** ; une fois rendu, il reçoit une date **Rendu le**.
+- Les deux listes **suivent l’habitant** de chambre en chambre.
 
 ## Pour aller plus loin
 
@@ -6431,7 +6448,7 @@ Un registre consigne des **événements**. Une **échelle** mesure un état à u
 ## Contention
 
 1. Choisissez le **Type de contention** : Barrières de lit, Ceinture pelvienne, Tablette de fauteuil roulant, Contention au poignet, Contention par gilet, Sonde / Agrafe, Contention chimique (Médicament), Autre. Les responsables modifient cette liste sous **Soins → Configuration → Général → Types de contention**.
-2. Écrivez les motifs et l’**Évaluation du danger**, les **Membres concernés** et les **Mesures alternatives** essayées d’abord.
+2. Écrivez les motifs et l’**Évaluation du danger**, les **Membres concernés** et les **Mesures alternatives** essayées d’abord. Une contention chimique montre ses traitements au lieu des membres : voir plus bas.
 3. Enregistrez la **Prescription médicale** — le **Médecin prescripteur**, la date, la durée prévue en jours, **Quand** la contention s’applique et à quel rythme elle est contrôlée — et le **Consentement**, de l’habitant, de son représentant légal ou d’un membre de la famille.
 4. L’onglet **Journaux** note chaque pose, retrait et contrôle, avec l’état de la peau et le confort. L’[app WideCare](https://widecare.eu/documentation/2026/soins-mobile/habitants/) les écrit depuis le chevet.
 
@@ -6439,13 +6456,30 @@ Une fois la contention à l’état **Actif**, **Ajouter au plan de soins** prop
 
 En Belgique
 
-Une décision de contention vaut 7 jours au maximum : renouvelez-la après réévaluation. Le médecin traitant la contresigne, ce qui s’enregistre avec **Contresigner** ; sur une contention **À confirmer**, cela la met aussi en vigueur. Changer l’habitant, le type, **Quand** ou la durée efface le contreseing.
+Une décision de contention vaut 7 jours au maximum : renouvelez-la après réévaluation. Le médecin traitant la contresigne, ce qui s’enregistre avec **Contresigner** ; sur une contention **À confirmer**, cela la met aussi en vigueur. Changer l’habitant, le type, **Quand** ou la durée efface le contreseing. Un traitement ajouté, lié ou révisé sur une contention chimique l’efface aussi, sauf si c’est le médecin qui a contresigné qui le fait.
 
 **Nouvelle évaluation** réévalue la mesure : maintenir, arrêter ou changer la modalité. **Fermer / Arrêter** y met fin. Là où la loi exige le contreseing du médecin, **Contresigner** l’enregistre (un infirmier ou un médecin). Filtres : **Actif**, **Nécessite une réévaluation**, **Terminé**.
 
 Une contention à l’état **Terminé** ne peut plus être modifiée : un infirmier en chef peut la **Rouvrir** pour la corriger. Quand un séjour se termine ou que l’habitant décède, la contention en cours se termine ce jour-là.
 
 ![Une contention au registre : les boutons Nouvelle évaluation, Fermer / Arrêter, Ajouter au plan de soins et Contresigner, puis l’habitant, le type de contention et l’évaluation du danger](https://widecare.eu/documentation/2026/_images/registres-contention-fiche.fr.webp)
+
+### Les traitements d’une contention chimique
+
+Les médicaments d’une contention chimique figurent sur sa fiche, sous **Traitements de la contention**. Ils sont dans le tour comme tout autre traitement, mais seul un infirmier ou un médecin les donne, jamais un aide-soignant.
+
+Une fois la contention au statut **Actif**, un infirmier ou un médecin peut :
+
+- cliquer sur **Ajouter un traitement** : la fenêtre [Ajouter un traitement](https://widecare.eu/documentation/2026/medicaments/traitements/) s’ouvre pour l’habitant, avec le médecin prescripteur, les motifs et le dernier jour de la contention déjà remplis ; changez-les si nécessaire ;
+- choisir un traitement que l’habitant prend déjà dans **Lier un traitement en cours**, puis enregistrer la contention.
+
+Chaque ligne montre le médicament, la posologie, les moments, la période et l’état, avec les icônes habituelles pour réviser, suspendre ou arrêter le traitement. La chaîne brisée détache un traitement **lié par erreur**. Dès qu’une dose a été donnée pour la contention, le traitement reste au registre : arrêtez-le plutôt.
+
+![Les traitements d’une contention chimique : le bouton Ajouter un traitement, le champ Lier un traitement en cours et la liste des traitements avec leurs icônes](https://widecare.eu/documentation/2026/_images/registres-contention-traitements.fr.webp)
+
+Lever la contention n’arrête pas le médicament
+
+**Fermer / Arrêter** met fin à la contention, pas à ses traitements : certains médicaments se diminuent par paliers. Un bandeau nomme ce qui est **Encore donné**, jusqu’à ce qu’un infirmier ou un médecin l’arrête.
 
 ### Le circuit de décision
 
@@ -6839,7 +6873,7 @@ Sous **Soins → Configuration → Catalogues cliniques** : le catalogue des mé
 
 ## Types de contention
 
-**Soins → Configuration → Général → Types de contention** (responsables) : les types que propose le registre des contentions. Ajoutez les vôtres à la liste. Cochez **Médicament** sur une contention chimique : la contention demande alors le **Médicament lié** au lieu des membres.
+**Soins → Configuration → Général → Types de contention** (responsables) : les types que propose le registre des contentions. Ajoutez les vôtres à la liste. Cochez **Médicament** sur une contention chimique : la contention montre alors ses **Traitements de la contention** au lieu des membres. Voir [Registres cliniques](https://widecare.eu/documentation/2026/soins/registres/).
 
 ## Plans de soins types
 
@@ -7179,7 +7213,7 @@ La fiche de l’habitant, le plan de soins et le poste Médicaments montrent les
 - **Si nécessaire** — les traitements donnés en cas de besoin, avec pour quoi, le maximum par jour, les heures entre deux doses et ce qui a été donné aujourd’hui ;
 - **En pause** — les traitements suspendus, avec jusqu’à quand et pourquoi.
 
-Chaque ligne indique le médicament, la pathologie qu’il traite, la dose à l’heure de chaque moment, les jours, les instructions, la période et les points de **Vigilance** (la classe du médicament, une substance contrôlée, une allergie, un autre traitement de la même classe). Choisissez d’autres colonnes dans le menu des colonnes (pourquoi il est hors sachets, la posologie, le prescripteur, la note médecin, les unités dans la boîte, l’alerte de stock).
+Chaque ligne indique le médicament, la pathologie qu’il traite, la dose à l’heure de chaque moment, les jours, les instructions, la période et les points de **Vigilance** (la classe du médicament, une substance contrôlée, une contention chimique, une allergie, un autre traitement de la même classe). Choisissez d’autres colonnes dans le menu des colonnes (pourquoi il est hors sachets, la posologie, le prescripteur, la note médecin, les unités dans la boîte, l’alerte de stock).
 
 Au-dessus des listes :
 
@@ -7812,6 +7846,8 @@ Donner un médicament est un acte infirmier (arrêté royal du 18 juin 1990). Un
 - sous la peau **uniquement** pour un médicament coché **Injection SC ouverte aux aides-soignants** dans le catalogue (héparine fractionnée) ;
 - **jamais un stupéfiant** (un médicament marqué **Substance contrôlée**) ;
 - **jamais une dose préparée au moment** (**Préparé au moment** sur le traitement : un sirop mesuré, une poudre dissoute) — c’est une préparation, donc l’affaire d’un infirmier.
+
+WideCare réserve aussi les traitements d’une **contention chimique** à un infirmier ou à un médecin : voir [Registres cliniques](https://widecare.eu/documentation/2026/soins/registres/).
 
 Sur la fiche de l’employé, **Actes de médication** indique quelle liste suit un aide-soignant :
 
@@ -8563,7 +8599,7 @@ Un traitement donné à n’importe quel moment de la journée a son propre mome
 - l’heure, et le jour en rouge quand la dose appartient à un autre jour (**Hier**, une date) ;
 - le médicament et la dose ;
 - le moment du tour, la voie (orale, sublinguale…) et le moment par rapport au repas ;
-- **Si nécessaire**, **Stupéfiant**, et ce qui change le geste : ne pas écraser, dans la nourriture, une glycémie d’abord…
+- **Si nécessaire**, **Stupéfiant**, **Contention chimique**, et ce qui change le geste : ne pas écraser, dans la nourriture, une glycémie d’abord…
 - les instructions particulières du traitement.
 
 Quand la maison suit ses piluliers, une dose peut aussi montrer **Pas préparée**, **Écart à la vérification** ou **Il en manque : la pharmacie est prévenue**. Voir [Piluliers](https://widecare.eu/documentation/2026/soins-mobile/piluliers/).

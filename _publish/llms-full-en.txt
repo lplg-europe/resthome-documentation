@@ -617,7 +617,7 @@ Under **Roles**, tick what the person does. Several roles add up.
 | **Maintenance Staff** | The **Accommodation** menu: the rooms and their housekeeping. |
 | **Activities Staff** | No more than the level **User**. |
 | **Service Provider** | An outside hairdresser, pedicurist…: records the supplements of their own services, and nothing else. |
-| **Director** | The same as **Administrator**, and the **Activity Log**. |
+| **Director** | The same as **Administrator**, with the resident invoices and the **Activity Log**. |
 
 Ticking a role of the house gives the level **User** at the same time; the
 **External Physician** is not one, and keeps **No Access**.
@@ -5098,7 +5098,7 @@ hospital**, which comes first in the bar while the resident is away. See
 | --- | --- |
 | **Identity** | Resident code, date and place of birth, gender, marital status, nationality, **ID Card Number** and expiry, languages, religion, phone, e-mail, **Attending Physician** and **Deputy Physician**; the **Current Stay** (room, stay, stay start, admission dates, stay type); the **Contact Persons** and the **Key Contacts**. |
 | **Evaluation** | The geriatric scales — see [Geriatric assessments](https://widecare.eu/documentation/2026/en/residents/evaluations/). |
-| **Stay Agreement** | Every stay of the resident, the **Recurring supplements** agreed with them (**Close supplements** / **Reopen supplements**), and their private furniture — see [The resident’s private furniture](https://widecare.eu/documentation/2026/en/residents/mobilier/). |
+| **Stay Agreement** | Every stay of the resident, the **Recurring supplements** agreed with them (**Close supplements** / **Reopen supplements**), their private furniture and the equipment they rent — see [The resident’s private furniture](https://widecare.eu/documentation/2026/en/residents/mobilier/). |
 | **Documents** | Everything printed or opened for the resident, in one place. |
 | **Notes** | Internal notes. |
 
@@ -6161,8 +6161,9 @@ knows what was brought in and what was taken back.
 
 ![The Stay Agreement tab of the resident’s record: under the stays, the Resident Furniture section with one line per item, its comment and its date](https://widecare.eu/documentation/2026/en/_images/mobilier-convention.webp)
 
-The section is hidden for someone who **lives at home** and only comes by day,
-unless a line was already recorded for them.
+The **Rented Equipment** section comes just below. Each of the two is hidden for
+someone who **lives at home** and only comes by day, unless a line was already
+recorded in it for them.
 
 ## Adding an item
 
@@ -6201,12 +6202,34 @@ the current inventory while keeping the trace of what the resident had brought.
 
 ![The Resident Furniture section with its Active column shown: the item taken back by the family is unticked and its line stays](https://widecare.eu/documentation/2026/en/_images/mobilier-actif.webp)
 
-## The inventory follows the resident
+## Equipment rented from a provider
 
-The inventory belongs to the **resident**, not to the room or the stay:
+An oxygen concentrator, a wheelchair, an anti-bedsore mattress: what the resident
+rents from an **outside provider** is listed under **Rented Equipment**. The
+provider bills the resident’s health insurer and the house bills nothing: the
+list says what is in use, and whom to call.
 
-- on a **room change**, the list does not move — nothing to copy over;
-- on a **transfer** between sectors, it follows the resident too.
+1. Click **Add a line** at the bottom of the section.
+2. Fill in the **Equipment** (required) and its **Provider**.
+3. **Rented On** is today’s date; adjust it if needed.
+4. Add a **Comment** if useful — “For outings, with two batteries”.
+5. **Save** the record.
+
+When the equipment goes back, fill in **Returned On**. The line stays in the
+list, in grey from the next day on: do not delete it.
+
+![The Rented Equipment section: a wheelchair in use, and a mattress already returned, in grey, each with its provider and its dates](https://widecare.eu/documentation/2026/en/_images/mobilier-materiel-location.webp)
+
+## The lists follow the resident
+
+The furniture and the rented equipment belong to the **resident**, not to the
+room or the stay:
+
+- on a **room change**, the lists do not move — nothing to copy over;
+- on a **transfer** between sectors, they follow the resident too.
+
+A nurse or a care assistant assigned to one or more **sectors** does not see the
+furniture and the rented equipment of the residents of the other sectors.
 
 See [Room change and transfer](https://widecare.eu/documentation/2026/en/residents/changement-chambre/).
 
@@ -6216,7 +6239,9 @@ See [Room change and transfer](https://widecare.eu/documentation/2026/en/residen
   **Resident Furniture** section.
 - One line per item: **Description** (required), **Comment**, **Date**.
 - An item taken back is **archived** (Active unticked), not deleted.
-- The list **follows the resident** from room to room.
+- Equipment rented from a provider goes under **Rented Equipment**; once
+  returned, it gets a **Returned On** date.
+- Both lists **follow the resident** from room to room.
 
 ## Learn more
 
@@ -8782,7 +8807,8 @@ are described under [Geriatric assessments](https://widecare.eu/documentation/20
    Other. The managers change this list under **Nursing Care → Configuration →
    General → Restraint Types**.
 2. Write the reasons and the **Danger Assessment**, the **Limbs concerned** and
-   the **Alternative Measures** tried first.
+   the **Alternative Measures** tried first. A chemical restraint shows its
+   treatments instead of the limbs: see below.
 3. Record the **Medical Prescription** — the **Prescribing Physician**, the
    date, the planned duration in days, **When** the restraint applies and how
    often it is checked — and the **Consent**, from the resident, their legal
@@ -8800,7 +8826,9 @@ In Belgium
 A restraint decision runs 7 days at most: renew it after re-evaluating. The
 treating physician countersigns it, recorded with **Countersign**; on a **To
 Confirm** restraint this also puts it in force. Changing the resident, the type,
-**When** or the duration erases the countersignature.
+**When** or the duration erases the countersignature. So does a treatment added,
+linked or revised on a chemical restraint, unless the physician who
+countersigned does it.
 
 **New Evaluation** re-evaluates the measure: maintain, stop or change the
 modality. **Close / Stop** ends it. Where the law requires the physician’s
@@ -8812,6 +8840,33 @@ it to correct it. When a stay ends or the resident dies, the restraint in
 force ends that day.
 
 ![A restraint entry: the buttons New Evaluation, Close / Stop, Add to the care plan and Countersign, then the resident, the type of restraint and the danger assessment](https://widecare.eu/documentation/2026/en/_images/registres-contention-fiche.webp)
+
+### The treatments of a chemical restraint
+
+The medicines of a chemical restraint are listed on it, under **Treatments of
+the Restraint**. They are on the round like any other treatment, but only a
+nurse or a physician gives them, never a care assistant.
+
+Once the restraint is **Active**, a nurse or a physician can:
+
+- click **Add a Treatment**: the [Add a Treatment](https://widecare.eu/documentation/2026/en/medicaments/traitements/)
+  window opens for the resident, with the prescribing physician, the reasons and
+  the last day of the restraint already filled in; change them if needed;
+- pick a treatment the resident already takes in **Link a Running Treatment**,
+  then save the restraint.
+
+Each line shows the medicine, the dosage, the moments, the period and the state,
+with the usual icons to revise, suspend or stop the treatment. The broken chain
+unties a treatment **linked by mistake**. Once a dose has been given for the
+restraint, the treatment stays in the register: stop it instead.
+
+![The treatments of a chemical restraint: the Add a Treatment button, the Link a Running Treatment box and the list of the treatments with their icons](https://widecare.eu/documentation/2026/en/_images/registres-contention-traitements.webp)
+
+Lifting the restraint does not stop the medicine
+
+**Close / Stop** ends the restraint, not its treatments: some medicines are
+tapered off. A banner names what is **Still given**, until a nurse or a physician
+stops it.
 
 ### The decision circuit
 
@@ -9412,8 +9467,8 @@ critical.
 
 **Nursing Care → Configuration → General → Restraint Types** (managers): the types
 the restraint register offers. Add your own to the list. Tick **Medication** on
-a chemical restraint: the restraint then asks for the **Linked Medication**
-instead of the limbs.
+a chemical restraint: the restraint then shows its **Treatments of the
+Restraint** instead of the limbs. See [Clinical registers](https://widecare.eu/documentation/2026/en/soins/registres/).
 
 ## Care plan templates
 
@@ -9914,10 +9969,10 @@ treatment waits for a nurse (see
 
 Each line reads the medicine, the pathology it treats, the dose at the hour of
 each moment, the days, the instructions, the period and what to **Watch** (the
-class of the medicine, a controlled substance, an allergy, another treatment of
-the same class). Choose more columns from the column menu (why it is out of the
-sachets, the dosage, the prescriber, the prescription, the units in the box,
-the stock alert).
+class of the medicine, a controlled substance, a chemical restraint, an
+allergy, another treatment of the same class). Choose more columns from the
+column menu (why it is out of the sachets, the dosage, the prescriber, the
+prescription, the units in the box, the stock alert).
 
 Above the lists:
 
@@ -10956,6 +11011,9 @@ delegation, the medicines a nurse or a pharmacist prepared (royal decree of
 - **never a dose prepared at the moment** (**Prepared at the Moment** on the
   treatment: a syrup measured, a powder dissolved) — it is a preparation, so a
   nurse’s.
+
+WideCare also keeps the treatments of a **chemical restraint** for a nurse or a
+physician: see [Clinical registers](https://widecare.eu/documentation/2026/en/soins/registres/).
 
 On the employee’s record, **Medication Acts** says which list a care assistant
 follows:
@@ -12044,8 +12102,8 @@ other doses, until they are recorded; each says which dose of the day it is
 - the medication and the dose;
 - the moment of the round, the route (oral, sublingual…) and the moment relative
   to the meal;
-- **If needed**, **Narcotic**, and what changes the act: do not crush, in food,
-  a glucose first…
+- **If needed**, **Narcotic**, **Chemical restraint**, and what changes the act:
+  do not crush, in food, a glucose first…
 - the special instructions of the treatment.
 
 When the house tracks its pillboxes, a dose may also show **Not prepared**,
