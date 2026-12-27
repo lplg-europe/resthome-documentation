@@ -27,7 +27,7 @@ it, resident by resident.
 
 ## 1. Ask why lines were rejected
 
-1. Open an eFact screen — the envoi, the batch or the period.
+1. Open an eFact screen — a batch, its lines, a settlement or an acknowledgment.
 2. Open the assistant from the top bar. Under **Check in your data**, click
    **Why did the insurer reject these lines?**, or type the question.
 3. The card lists each resident with the cause read in the database and the

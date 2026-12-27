@@ -27,7 +27,7 @@ lists those problems. The whole month, from the period to the responses, is in
 
 | Problem | Why the insurer would reject it | What to do |
 |---|---|---|
-| **Message not generated** | There is no file to send. | Click **Generate message**. |
+| **A check could not run** | WideCare could not verify this point: nothing says the file would pass. | Report the error shown under **Detail** to your support. The envoi stays blocked until the check runs again. |
 | **Period ≠ billed days** | The billed period spans more days than it bills (reject **302240**). | Regenerate the **billing period**, not the batch — the allowance is then split around the absence. |
 | **Forfait past intervention end** | The line bills beyond the death or departure date. | Regenerate the period, or issue a credit note. |
 | **Future-dated billing** | The last billed day has not elapsed (reject **300610 / 500610**). | Transmit once the month is over (M+1). |

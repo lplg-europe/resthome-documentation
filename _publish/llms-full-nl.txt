@@ -1183,7 +1183,7 @@ Een dag die na het genereren van de maand wordt geregistreerd, gecorrigeerd of v
 
 ![De factuurregels van een gebruikster die elke openingsdag komt: vijf forfaitregels, één per week, en dan de dagprijs, de regel van de dagzaal, op 21 aanwezigheidsdagen](https://widecare.eu/documentation/2026/nl/_images/10-lignes-du-mois.nl.webp)
 
-De regels staan op de periode, onder het tabblad **Facturatieregels**, of op het gelijknamige tabblad van het verblijf. Elke forfaitregel bevat de CSJ-categorie, haar pseudocode en het ziekenfonds als betaler; de regel van de dagprijs vermeldt de dagzaal.
+De regels staan op de periode, onder het tabblad **Factureringslijnen**, of op het gelijknamige tabblad van het verblijf. Elke forfaitregel bevat de CSJ-categorie, haar pseudocode en het ziekenfonds als betaler; de regel van de dagprijs vermeldt de dagzaal.
 
 ## Wanneer er geen forfait verschuldigd is
 
@@ -2759,7 +2759,7 @@ Zie [eHealth-identiteit en aanmelding met eID](https://widecare.eu/documentation
 
 Testmodus
 
-Zolang **Simulatiemodus (ontwikkeling)** aangevinkt is in **Instellingen**, op het tabblad **eHealth**, worden de antwoorden over verzekerbaarheid en GMD gesimuleerd: niets verlaat WideCare. eAttest heeft een eigen testmodus, te herkennen aan een lint **Stub** op het getuigschrift. Laat ze aan tot uw praktijk live gaat.
+Zolang **Simulatiemodus (ontwikkeling)** aangevinkt is in **Instellingen**, op het tabblad **eHealth**, worden de antwoorden over verzekerbaarheid en GMD gesimuleerd: niets verlaat WideCare. eAttest heeft een eigen testmodus, te herkennen aan een lint **Gesimuleerd** op het getuigschrift. Laat ze aan tot uw praktijk live gaat.
 
 ## Wat België toevoegt aan de app Praktijk
 
@@ -2936,7 +2936,7 @@ Op het antwoord opent **Nieuwe controle** de volledige controle:
 - **Bewoner**: de patiënt;
 - **Identificatie**: **NISS**, of **Inschrijvingsnummer + VI-code** voor een patiënt zonder INSZ;
 - **Periode**: kies **Eén datum (aanbevolen voor ziekenhuisopname)** en de **Datum**, vandaag of gisteren. Met **Periode** wordt alleen de eerste dag gevraagd;
-- **Bij het VI op te vragen gegevens**: vink **Ziekenhuisopname**, **Referentieapotheek**, **Globaal Medisch Dossier (GMD)** of **Palliatieve status** aan.
+- **Bij de VI op te vragen gegevens**: vink **Ziekenhuisopname**, **Referentieapotheek**, **Globaal Medisch Dossier (GMD)** of **Palliatieve status** aan.
 
 Klik op **Rekening**. **MDA-aanvraag bekijken** opent de aanvraag die werd aangemaakt.
 
@@ -3052,7 +3052,7 @@ Het tabblad **Antwoord** toont het **Nummer bewijsstuk**, het **Facturatienummer
 
 Testmodus
 
-Zolang eAttest in testmodus werkt, wordt het antwoord gesimuleerd: het getuigschrift toont een lint **Stub** en niets bereikt het ziekenfonds. Vraag de support van WideCare om over te schakelen op echte verzending zodra uw toegang tot de MyCareNet-diensten geregeld is.
+Zolang eAttest in testmodus werkt, wordt het antwoord gesimuleerd: het getuigschrift toont een lint **Gesimuleerd** en niets bereikt het ziekenfonds. Vraag de support van WideCare om over te schakelen op echte verzending zodra uw toegang tot de MyCareNet-diensten geregeld is.
 
 ## Hoe verder
 
@@ -3109,9 +3109,9 @@ Bron: https://widecare.eu/documentation/2026/nl/belgique/medecins/efact-a-l-acte
 
 # eFact per verstrekking
 
-In de **derdebetalersregeling** betaalt de patiënt alleen zijn remgeld en betaalt het ziekenfonds u de rest. WideCare bundelt die verstrekkingen in **eFact-batches** en maakt van elke batch het **bestand 920000**.
+In de **derdebetalersregeling** betaalt de patiënt alleen zijn remgeld en betaalt het ziekenfonds u de rest. WideCare bundelt die verstrekkingen in **eFact-zendingen** en maakt van elke zending het **bestand 920000**.
 
-## Voor de eerste batch
+## Voor de eerste zending
 
 Op uw certificaat (**eHealth → Configuratie → Identiteit en certificaten → Mijn eHealth-identiteit**) bevat de groep **eFact per verstrekking**:
 
@@ -3126,26 +3126,26 @@ Elke patiënt heeft een ziekenfonds, een INSZ en een geslacht op zijn fiche nodi
 1. Open **Praktijk → Factureerbare prestaties** en selecteer de verstrekkingen in derdebetalersregeling.
 2. Klik op **Acties → Aanvragen via eFact**.
 
-WideCare plaatst de verstrekkingen in de batches van vandaag, **één per arts en per ziekenfonds**, en opent ze. Een verstrekking die niet aangevraagd kan worden, blijft opzij, met de reden in de discussie van de batch.
+WideCare plaatst de verstrekkingen in de zendingen van vandaag, **één per arts en per ziekenfonds**, en opent ze. Een verstrekking die niet aangevraagd kan worden, blijft opzij, met de reden in de discussie van de zending.
 
-## De batch
+## De zending
 
-**eHealth → eFact per verstrekking** toont de batches: referentie, verzenddatum, zorgverlener, verzekeringsinstelling, zendingsnummer, aantal verstrekkingen, gevraagd bedrag en status.
+**eHealth → eFact per verstrekking** toont de zendingen: referentie, verzenddatum, zorgverlener, verzekeringsinstelling, zendingsnummer, aantal verstrekkingen, gevraagd bedrag en status.
 
-Een batch toont onder **Zending** het **Certificaat van de zorgverlener**, het **RIZIV-nummer van de derdebetaler**, de **Verzekeringsinstelling** en haar **VI-code**; onder **Bestand** de **Omgeving**, de **Bankrekening**, de **Patiënten**, het bedrag **Gevraagd aan de verzekeringsinstelling** en de **Persoonlijke aandelen**. Het tabblad **Verstrekkingen** toont de verstrekkingen met hun **eFact-factuurnummer**.
+Een zending toont onder **Zending** het **Certificaat van de zorgverlener**, het **RIZIV-nummer van de derdebetaler**, de **Verzekeringsinstelling** en haar **VI-code**; onder **Bestand** de **Omgeving**, de **Bankrekening**, de **Patiënten**, het bedrag **Gevraagd aan de verzekeringsinstelling** en de **Persoonlijke aandelen**. Het tabblad **Verstrekkingen** toont de verstrekkingen met hun **eFact-factuurnummer**.
 
 | Status | Wat het betekent |
 | --- | --- |
-| **Voorlopige versie** | De verstrekkingen zijn gebundeld. |
+| **Concept** | De verstrekkingen zijn gebundeld. |
 | **Aangemaakt** | Het bestand 920000 is aangemaakt. |
 | **Verzonden** | Het bestand is vertrokken. |
-| **Geannuleerd** | De verstrekkingen hebben de batch verlaten en kunnen opnieuw aangevraagd worden. |
+| **Geannuleerd** | De verstrekkingen hebben de zending verlaten en kunnen opnieuw aangevraagd worden. |
 
-1. Klik op **Het bestand aanmaken**. Kan het bestand niet aangemaakt worden, dan somt een melding alle redenen op en blijft de batch een concept: verbeter de verstrekkingen of de patiënt en klik daarna nogmaals op **Het bestand aanmaken**. **Opnieuw aanmaken** maakt een al aangemaakt bestand opnieuw.
+1. Klik op **Het bestand aanmaken**. Kan het bestand niet aangemaakt worden, dan somt een melding alle redenen op en blijft de zending een concept: verbeter de verstrekkingen of de patiënt en klik daarna nogmaals op **Het bestand aanmaken**. **Opnieuw aanmaken** maakt een al aangemaakt bestand opnieuw.
 2. Download het **Bestand 920000**.
 3. Zodra het bestand vertrokken is, klikt u op **Als verzonden markeren**.
 
-**Terugzetten naar voorlopige versie** zet een aangemaakte batch terug naar voorlopige versie; **Annuleren** maakt de verstrekkingen ervan vrij, zolang hij niet verzonden is.
+**Terug naar concept** zet een aangemaakte zending terug naar concept; **Annuleren** maakt de verstrekkingen ervan vrij, zolang hij niet verzonden is.
 
 Verzending en antwoorden
 
@@ -3576,7 +3576,7 @@ Om deze controle elke maand automatisch uit te voeren, schakelt u **Wachtlijstco
 
 De **Startdatum verblijf** in de assistent start de facturatie van de huisvesting. De **Opnamedatum**, vastgelegd bij het starten van het verblijf (**Verblijf starten**), is de datum vanaf wanneer het RIZIV-forfait loopt.
 
-Het starten van het verblijf is ook wat het ziekenfonds op de hoogte brengt: WideCare bereidt het **opname-akkoord** (**Bijlage 7**) voor als eAgreement-aanvraag, zonder dat u iets extra hoeft in te voeren. Daarvoor zijn een geldig **rijksregisternummer**, het **ziekenfonds** en een actief **eHealth-certificaat** nodig; de aanvraag doorloopt daarna **Voorlopige versie → Verzonden → Geaccepteerd** of **Geweigerd**.
+Het starten van het verblijf is ook wat het ziekenfonds op de hoogte brengt: WideCare bereidt het **opname-akkoord** (**Bijlage 7**) voor als eAgreement-aanvraag, zonder dat u iets extra hoeft in te voeren. Daarvoor zijn een geldig **rijksregisternummer**, het **ziekenfonds** en een actief **eHealth-certificaat** nodig; de aanvraag doorloopt daarna **Concept → Verzonden → Aanvaard** of **Geweigerd**.
 
 - Bijlage 7 wordt verzonden zoals ze is, zonder handtekening — zie [Verantwoordelijke zorgverlener en handtekeningen van de bijlagen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement-signature/).
 - Een geweigerde aanvraag toont haar reden op het akkoord — zie [Akkoorden (eAgreement)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement/).
@@ -11572,10 +11572,10 @@ De algemene gids [Een maand factureren, stap voor stap](https://widecare.eu/docu
 1. **Open de periode** in **Facturatie → Facturering → Periodes → Factureringsperioden**. Op de 1e van elke maand maakt WideCare de periode van de vorige maand aan als die ontbreekt en geeft het, zolang ze geen eFact-lot heeft, de eHealth-beheerders een taak **eFact: … factureren** op die periode.
 2. **Genereren** — in het venster **Facturering genereren** vullen **MDA-Succes Laden** (en **MDA in Afwachting Laden**) de bewoners vooraf in van wie de verzekerbaarheid al gecontroleerd is, bijvoorbeeld door een MDA-lot dat aan het begin van de maand is uitgevoerd. Het forfait wordt berekend op de aanwezigheidsdagen binnen de **RIZIV-tegemoetkomingsperiode**, met de gefactureerde Katz-categorie. De periode krijgt de status **Gegenereerd**. Een bewoner zonder gevalideerde Katz krijgt geen forfait: zijn regel toont **Geen Katz**, en de chatter vraagt u zijn Katz te valideren; de nog open maanden werken zichzelf bij wanneer **Automatische facturatievernieuwing** aanstaat.
 3. **Controleer de verzekerbaarheid** — klik op **Controleer MDA**: één verzoek per bewoner van de periode, verzonden in één lot. De stap is afgerond zodra elke bewoner die aan een ziekenfonds wordt gefactureerd een verzoek heeft — de antwoorden kunnen later komen. Corrigeer de gemelde gevallen (verkeerd ziekenfonds, verlies van verzekerbaarheid); **Mislukte MDA’s opnieuw proberen** verstuurt de verzoeken die op een fout zijn uitgelopen opnieuw. Zie [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/).
-4. **Genereer eFact** — klik in het venster **eFact-batches genereren** op **Batches genereren**: WideCare bouwt de eFact-**loten** op basis van de ziekenfondsregels van de periode, gegroepeerd **per landsbond** van ziekenfondsen. Een bewoner zonder Katz-evaluatie blokkeert deze stap. Als prestaties gefactureerd worden onder een opname die de verzekeringsinstelling nog niet bevestigd heeft, vraagt het venster **Prestaties met kans op weigering** eerst of u ze wilt tegenhouden of toch aanrekenen. De bewoners die buiten de eFact blijven — geen INSZ, geen ziekenfonds, geen factureerbare dag — worden genoemd met de reden en het bedrag, zodat niemand stilzwijgend verdwijnt.
+4. **Genereer eFact** — klik in het venster **eFact-zendingen genereren** op **Zendingen genereren**: WideCare bouwt de eFact-**loten** op basis van de ziekenfondsregels van de periode, gegroepeerd **per landsbond** van ziekenfondsen. Een bewoner zonder Katz-evaluatie blokkeert deze stap. Als prestaties gefactureerd worden onder een opname die de verzekeringsinstelling nog niet bevestigd heeft, vraagt het venster **Prestaties met kans op weigering** eerst of u ze wilt tegenhouden of toch aanrekenen. De bewoners die buiten de eFact blijven — geen INSZ, geen ziekenfonds, geen factureerbare dag — worden genoemd met de reden en het bedrag, zodat niemand stilzwijgend verdwijnt.
 5. **Facturen aanmaken** — het bewonersaandeel wordt omgezet in facturen in **concept**; controleer ze en klik daarna op **Bevestigen**. De periode krijgt de status **Gefactureerd**.
 6. **Verzend** — open **eHealth → eFact → Te behandelen → Cockpit** (of de loten) en klik op **Alles verzenden**, of verzend lot per lot. De zendingen gaan via het eHealth-netwerk naar de verzekeringsinstellingen.
-7. **Volg de antwoorden op** — klik op **Antwoorden ophalen** om de ontvangstbevestigingen en afrekeningen binnen te halen. Elk lot doorloopt **Verzonden (platform) → Doorgestuurd naar VI → Ontvangstbevestiging (VI) → Afgerekend**, of **Gedeeltelijke afwijzing** / **Geweigerd**. Een geweigerd lot wordt gecorrigeerd en daarna opnieuw verstuurd met **Opnieuw verzenden**; de prestaties die in een gedeeltelijke afwijzing geweigerd werden, gaan naar de wachtlijst en vertrekken gecorrigeerd met de volgende zending.
+7. **Volg de antwoorden op** — klik op **Antwoorden ophalen** om de ontvangstbevestigingen en afrekeningen binnen te halen. Elk lot doorloopt **Verzonden (platform) → Doorgestuurd naar VI → Ontvangstbevestiging (VI) → Afgerekend**, of **Gedeeltelijke weigering** / **Geweigerd**. Een geweigerd lot wordt gecorrigeerd en daarna opnieuw verstuurd met **Opnieuw verzenden**; de prestaties die in een gedeeltelijke weigering geweigerd werden, gaan naar de wachtlijst en vertrekken gecorrigeerd met de volgende zending.
 8. **Periode sluiten** — mogelijk zodra er geen factuur meer in concept staat, elk lot een definitief resultaat heeft bereikt, er geen ziekenfondsregel buiten een lot valt en elke door de verzekeringsinstelling geweigerde prestatie verbeterd is.
 9. **Druk de kostennota’s af** — [Bijlage 12](https://widecare.eu/documentation/2026/nl/belgique/note-de-frais-annexe12/), individuele nota en verzamelnota, zodra de maand gefactureerd is.
 
@@ -11589,7 +11589,7 @@ De [Checklist einde maand](https://widecare.eu/documentation/2026/nl/facturation
 
 ### Verzekerbaarheid (MDA)
 
-Voer de **groeps-MDA** van de maand uit: die bevestigt wie verzekerd is en vooral **welk ziekenfonds echt antwoordt**. Een bewoner die van ziekenfonds veranderde zonder het u te melden, wordt hier opgemerkt — niet via een eFact-verwerping drie weken later.
+Voer de **groeps-MDA** van de maand uit: die bevestigt wie verzekerd is en vooral **welk ziekenfonds echt antwoordt**. Een bewoner die van ziekenfonds veranderde zonder het u te melden, wordt hier opgemerkt — niet via een eFact-weigering drie weken later.
 
 - Elke bewoner moet de status **Succes** bereiken.
 - Behandel de gevallen **Niet verzekerd**: hun aandeel gaat naar de bewoner, niet naar het ziekenfonds.
@@ -11599,7 +11599,7 @@ Voer de **groeps-MDA** van de maand uit: die bevestigt wie verzekerd is en voora
 
 De nuttigste stap
 
-De meeste eFact-verwerpingen komen van een verkeerd ziekenfonds of een verloren verzekerbaarheid. Door aan het **begin** van de maand een MDA-lot uit te voeren (**eHealth → Verzekerbaarheid → MDA-batches**) en daarna **Controleer MDA** op de gegenereerde periode voor de overige bewoners, valt die hele categorie problemen weg vóór de eFact vertrekt.
+De meeste eFact-weigeringen komen van een verkeerd ziekenfonds of een verloren verzekerbaarheid. Door aan het **begin** van de maand een MDA-lot uit te voeren (**eHealth → Verzekerbaarheid → MDA-batches**) en daarna **Controleer MDA** op de gegenereerde periode voor de overige bewoners, valt die hele categorie problemen weg vóór de eFact vertrekt.
 
 ### Katz-evaluaties
 
@@ -11611,8 +11611,8 @@ De gefactureerde Katz-categorie is het profiel dat met het forfait aan het zieke
 
 **Genereer eFact** maakt één lot per verzekeringsinstelling (per landsbond van ziekenfondsen), meteen na de MDA en vóór de facturen. Controleer ze en verzend ze daarna. Elk lot krijgt vervolgens een **ontvangstbevestiging** en een **afrekening**:
 
-- **geweigerde regels** — zet ze op de wachtlijst (**Geweigerde diensten in wachtlijst plaatsen**), corrigeer ze, en ze vertrekken met de volgende zending;
-- **verworpen lot** — een formaatprobleem, door te geven;
+- **geweigerde regels** — zet ze op de wachtlijst (**Geweigerde prestaties op de wachtlijst zetten**), corrigeer ze, en ze vertrekken met de volgende zending;
+- **geweigerd lot** — een formaatprobleem, door te geven;
 - **afrekening** — controleer het betaalde bedrag ten opzichte van het aanvaarde bedrag.
 
 De **eFact-cockpit** verzamelt alles wat nog moet gebeuren in stapels: te verzenden, in afwachting van de VI, te corrigeren, af te punten, achterstallige betalingen.
@@ -11621,7 +11621,7 @@ De **eFact-cockpit** verzamelt alles wat nog moet gebeuren in stapels: te verzen
 
 Een verzekeringsinstelling aanvaardt **één zending per maand** van een woonzorgcentrum. Er bestaat geen apart saldo- of creditnotalot meer: een prestatie die niet met haar maand kan vertrekken — in afwachting van een VI-akkoord of een MDA-antwoord, met de hand verwijderd, geweigerd door de verzekeringsinstelling, of een te verzenden creditnota — wacht in **eHealth → eFact → Te behandelen → Prestaties in wacht**. Zodra de oorzaak behandeld is (**Klaar voor de volgende zending**), rekent de volgende **Genereer eFact** ze aan, met haar eigen prestatiedata. De blauwe banners van de periode (**N verstrekking(en) ingehouden**, **N prestatie(s) uit een eerdere maand**…) tonen wat van de ene maand naar de andere gaat.
 
-→ [eFact-verwerpingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/) · [Afrekeningen en betalingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-paiements/) · [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/)
+→ [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/) · [Afrekeningen en betalingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-paiements/) · [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/)
 
 ### Wanneer verzenden
 
@@ -11671,14 +11671,14 @@ Anders dan het verblijf wordt het RIZIV-forfait gefactureerd op de **werkelijk g
 
 In de supplementencatalogus (**Supplementen → Configuratie → Catalogus**) bevat het veld **Pseudocode** de **declaratiepseudocode** van een supplement, wanneer het aan de verzekeringsinstelling wordt gedeclareerd.
 
-Afhankelijk van zijn **categorie** wordt een supplement ofwel **gedeclareerd** aan de verzekeringsinstelling in de eFact (record **ET50**), ofwel **enkel op de factuur van de bewoner** gefactureerd. De productcategorie draagt die keuze in **Aangegeven bij het VI (ET50)** — zie [Facturatie-instellingen](https://widecare.eu/documentation/2026/nl/configuration/reglages-facturation/).
+Afhankelijk van zijn **categorie** wordt een supplement ofwel **gedeclareerd** aan de verzekeringsinstelling in de eFact (record **ET50**), ofwel **enkel op de factuur van de bewoner** gefactureerd. De productcategorie draagt die keuze in **Aangegeven bij de VI (ET50)** — zie [Facturatie-instellingen](https://widecare.eu/documentation/2026/nl/configuration/reglages-facturation/).
 
 ## Het facturatiedashboard in België
 
 Het **Facturatie → Dashboard** krijgt twee Belgische kaarten:
 
 - **Woonzorgcentrum** — wat u moet voorbereiden vóór het factureren: **Op te vragen MDA** (bewoners met een ziekenfonds voor wie deze maand niets gevraagd is), **Te evalueren Katz** (geen evaluatie, of herevaluatie verschuldigd), **Te versturen akkoordaanvragen** (concepten die niet naar het ziekenfonds verzonden zijn) en **Opname niet akkoord door de VI** (niet verzonden, in afwachting van het ziekenfonds, geweigerd, of zonder aanvraag). Ze opent ook het [bezettingsoverzicht](https://widecare.eu/documentation/2026/nl/belgique/occupation-mr-mrs/), de MDA-verzoeken en -loten en de eAgreement-aanvragen.
-- **Verzekeringsinstellingen (eFact)** — de eFact-stapels: **Te verzenden**, **In afwachting VI**, **Te corrigeren**, **Af te punten**, **Achterstallige VI-betalingen**, de **Prestaties in wacht**, de **Te corrigeren controles** vóór de verzending, de **Ontvangen afrekeningen** en wat al **Op de bankrekening** staat, met de **eFact-cockpit**.
+- **Verzekeringsinstellingen (eFact)** — de eFact-stapels: **Te verzenden**, **In afwachting van de VI**, **Te corrigeren**, **Af te punten**, **Achterstallige VI-betalingen**, de **Prestaties in wacht**, de **Blokkerende controles** vóór de verzending, de **Ontvangen afrekeningen** en wat al **Op de bankrekening** staat, met de **eFact-cockpit**.
 
 Elk cijfer opent de records die erachter zitten.
 
@@ -12152,7 +12152,7 @@ Bron: https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/
 
 Vóór het factureren moet u zeker zijn dat de bewoner **in orde is qua verzekerbaarheid** en zijn exacte **mutualiteit** kennen. De **MDA** bevraagt voor u **MyCareNet / WalCareNet** en haalt de actuele informatie op voor een bepaalde **periode**. Het is de onmisbare voorwaarde voor de [eFact](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)-verzending.
 
-Menu: **eHealth → Verzekerbaarheid → MDA-aanvragen** (en **MDA-batches**).
+Menu: **eHealth → Verzekerbaarheid → MDA-verzoeken** (en **MDA-batches**).
 
 ![Lijst van MDA-aanvragen: één lijn per aanvraag met de bewoner, de huidige en de antwoordende verzekeringsinstelling, de periode en de status](https://widecare.eu/documentation/2026/nl/_images/20-mda-liste.webp)
 
@@ -12168,7 +12168,7 @@ Menu: **eHealth → Verzekerbaarheid → MDA-aanvragen** (en **MDA-batches**).
 - Het **aansluitingsnummer** bij de mutualiteit.
 - Indien van toepassing: **derdebetaler**, door de VI gemelde **overlijdensdatum**, en naargelang de aanvraag de **referentieapotheek**, het **GMD**, de **palliatieve status** of een **hospitalisatie**.
 
-Wanneer het ziekenfonds een **palliatief statuut** meldt, vinkt WideCare **Palliatieve zorg** aan in het tabblad **Wensen** van de bewoner, met de begindatum, en noteert het dat één keer in de chatter van de bewoner. Het vinkt alleen aan: een statuut dat niet meer gemeld wordt, vinkt het niet uit, en een datum die het team heeft ingevoerd, blijft behouden. Een gesimuleerd antwoord (stub) wordt genegeerd.
+Wanneer het ziekenfonds een **palliatief statuut** meldt, vinkt WideCare **Palliatieve zorg** aan in het tabblad **Wensen** van de bewoner, met de begindatum, en noteert het dat één keer in de chatter van de bewoner. Het vinkt alleen aan: een statuut dat niet meer gemeld wordt, vinkt het niet uit, en een datum die het team heeft ingevoerd, blijft behouden. Een gesimuleerd antwoord wordt genegeerd.
 
 Het geval « niet in orde »
 
@@ -12192,7 +12192,7 @@ De knop **Verzekerbaarheid controleren** is voorbehouden aan de hoofdverpleegkun
 
 1. Klik op de fiche van de bewoner op **Verzekerbaarheid controleren** (zichtbaar zodra het INSZ of de **Ledencode Verzekeringen** ingevuld is). De controle vertrekt meteen, voor de lopende maand, enkel de verzekerbaarheid: er valt niets in te vullen.
 2. Raadpleeg de samenvatting en de verzekerbaarheidsperiodes; **MDA-aanvraag bekijken** opent het volledige verzoek.
-3. Om meer te vragen (ziekenhuisopname, apotheek, GMD, palliatief statuut) of een andere periode, klik op **Nieuwe controle**: het volledige venster **Verzekerbaarheid controleren** opent voor dezelfde bewoner; kies en klik op **Controleren**. Een **MDA-aanvraag** aangemaakt in **eHealth → Verzekerbaarheid → MDA-aanvragen** vertrekt met **Verzenden (synchroon)**.
+3. Om meer te vragen (ziekenhuisopname, apotheek, GMD, palliatief statuut) of een andere periode, klik op **Nieuwe controle**: het volledige venster **Verzekerbaarheid controleren** opent voor dezelfde bewoner; kies en klik op **Controleren**. Een **MDA-aanvraag** aangemaakt in **eHealth → Verzekerbaarheid → MDA-verzoeken** vertrekt met **Verzenden (synchroon)**.
 
 ![Fiche van de bewoner met de knop Verzekerbaarheid controleren en de banner van de verzekerbaarheid](https://widecare.eu/documentation/2026/nl/_images/mda-verifier-assurabilite.nl.webp)
 
@@ -12225,7 +12225,7 @@ Selecteer de bewoners in de bewonerslijst en kies **MDA-verzoeken maken** in het
 Horen de geselecteerde bewoners bij verschillende erkenningen, dan maakt WideCare één lot per erkenning.
 
 - **Onmiddellijke verzending (Sync)**: voor kleine volumes.
-- **Gegroepeerde verzending (Async)**: voor de **grote maandelijkse loten** — de aanvraag vertrekt, en het antwoord haalt u iets later op met **Controleer reacties** (vereist minstens 2 bewoners).
+- **Gegroepeerde verzending (Async)**: voor de **grote maandelijkse loten** — de aanvraag vertrekt, en het antwoord haalt u iets later op met **Antwoorden controleren** (vereist minstens 2 bewoners).
 - **Concepten maken**: bereidt de aanvragen voor zonder ze te verzenden.
 
 Het lot toont **tellers**: Verzekerd, Niet verzekerd, Fouten, In behandeling, en “Gedetecteerde overlijdens”. Vanuit de lijst van de opnames controleert hetzelfde lot de **wachtlijst**: zie [Een bewoner opnemen in België](https://widecare.eu/documentation/2026/nl/belgique/admission/).
@@ -12242,7 +12242,7 @@ Voer **aan het begin van de maand** een groeps-MDA uit: het genereren van de per
 | --- | --- |
 | **Concept** | Nog niet verstuurd |
 | **Verstuurd** | Verzonden (onmiddellijke verzending) |
-| **Gepost (asynchroon)** / **In afwachting van reactie** | Verzonden in een gegroepeerde verzending, antwoord verwacht |
+| **Gepost (asynchroon)** / **In afwachting van antwoord** | Verzonden in een gegroepeerde verzending, antwoord verwacht |
 | **Succes** | Antwoord ontvangen, bewoner verzekerd |
 | **Niet verzekerd** | Antwoord OK, maar bewoner niet gedekt |
 | **No Facet (afgesloten)** | Het platform sloot het verzoek af zonder enig antwoord van een ziekenfonds (opnieuw proberen) |
@@ -12255,12 +12255,12 @@ Voer **aan het begin van de maand** een groeps-MDA uit: het genereren van de per
 | Knop | Effect |
 | --- | --- |
 | **Verzenden (synchroon)** | Onmiddellijke verzending, meteen antwoord |
-| **Controleer reactie** | Haalt het antwoord van een gegroepeerde verzending op |
-| **Opnieuw proberen** | Zet terug naar voorlopige versie en verzendt opnieuw |
+| **Antwoord controleren** | Haalt het antwoord van een gegroepeerde verzending op |
+| **Opnieuw proberen** | Zet terug naar concept en verzendt opnieuw |
 | **VI contacteren** | In de werkbalk van de chatter: opent een vooraf ingevulde e-mail naar het ziekenfonds dat antwoordde |
 | **Contact CIN** | In de werkbalk van de chatter: opent een e-mail naar het intermutualistisch college voor een verzoek dat het platform zonder antwoord liet |
 
-Op een lot bestaan dezelfde acties in gegroepeerde vorm: **Synchronisatie verzenden**, **Asynchroon verzenden**, **Controleer reacties**, **Fouten opnieuw proberen** en **Retry No-Facet**. Alleen in de acceptatieomgeving heeft een eHealth-beheerder ook **Wachtrij leegmaken**, dat een achterstand van verweesde antwoorden wist die elke controle vertraagt.
+Op een lot bestaan dezelfde acties in gegroepeerde vorm: **Synchroon verzenden**, **Asynchroon verzenden**, **Antwoorden controleren**, **Fouten opnieuw proberen** en **Retry No-Facet**. Alleen in de acceptatieomgeving heeft een eHealth-beheerder ook **Wachtrij leegmaken**, dat een achterstand van verweesde antwoorden wist die elke controle vertraagt.
 
 Een verzending zonder zeker antwoord wordt nooit vanzelf opnieuw verzonden
 
@@ -12277,7 +12277,7 @@ Na een geslaagd antwoord wordt de bewonersfiche **automatisch gecorrigeerd**:
 
 ### Op het vlak van identiteit haalt het ziekenfonds het
 
-De geboortedatum en het geslacht worden **overschreven**, niet enkel ingevuld wanneer ze leeg zijn. Dat is bewust: een geboortedatum die niet strookt met het rijksregisternummer doet de **eFact verwerpen**, en een tikfout die bij de opname is ingevoerd zou anders elke controle overleven — waarbij de gebruiker denkt dat de MDA het dossier had gevalideerd. Het ziekenfonds past dezelfde regel toe.
+De geboortedatum en het geslacht worden **overschreven**, niet enkel ingevuld wanneer ze leeg zijn. Dat is bewust: een geboortedatum die niet strookt met het rijksregisternummer doet de VI de **eFact weigeren**, en een tikfout die bij de opname is ingevoerd zou anders elke controle overleven — waarbij de gebruiker denkt dat de MDA het dossier had gevalideerd. Het ziekenfonds past dezelfde regel toe.
 
 Wanneer een bestaande waarde verandert, plaatst WideCare **MDA — identiteit gecorrigeerd** in de draad van de bewoner, met elke wijziging als ~~oud~~ → **nieuw**. Niets verandert stilzwijgend.
 
@@ -12319,7 +12319,7 @@ Zie [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2
 | **Weigering van de VI** | **VI contacteren** (reden getoond) |
 | **Technische fout** | **Contact CIN** |
 | **Bewoner zonder mutualiteit** | Niet blokkerend: de echte VI komt uit het antwoord |
-| **In afwachting (bulk)** | **Controleer reacties** of wachten |
+| **In afwachting (bulk)** | **Antwoorden controleren** of wachten |
 
 ## Verder
 
@@ -12343,7 +12343,7 @@ Start de MDA **aan het begin van de maand**, en in elk geval **vóór u de eFact
 
 ## MDA-situaties → actie
 
-Herinnering van de statussen die WideCare kan tonen: **Voorlopige versie**, **Verstuurd**, **Gepost (asynchroon)**, **In afwachting van reactie**, **Succes**, **Niet verzekerd**, **No Facet (afgesloten)**, **Fout**. Beschikbare acties: **Verzenden (synchroon)**, **Controleer reactie**, **Opnieuw proberen**, en in de werkbalk van de chatter **VI contacteren** en **Contact CIN**.
+Herinnering van de statussen die WideCare kan tonen: **Concept**, **Verstuurd**, **Gepost (asynchroon)**, **In afwachting van antwoord**, **Succes**, **Niet verzekerd**, **No Facet (afgesloten)**, **Fout**. Beschikbare acties: **Verzenden (synchroon)**, **Antwoord controleren**, **Opnieuw proberen**, en in de werkbalk van de chatter **VI contacteren** en **Contact CIN**.
 
 | Situatie | Wat WideCare toont | Waarschijnlijke oorzaak | Actie |
 | --- | --- | --- | --- |
@@ -12378,7 +12378,7 @@ Voor een bijzonder stelsel, bij twijfel over de te factureren instelling, neem c
 - **Individuele controle** (onmiddellijk) voor een specifieke bewoner; **controle per lot** voor een volledige periode — plak indien nodig een kolom namen/INSZ.
 
   - **Onmiddellijke verzending (Sync)** voor **kleine volumes**;
-  - **Groepsverzending (Async)** voor **grote maandelijkse loten**: de aanvraag vertrekt, daarna **haalt u de antwoorden** wat later op met **Controleer reacties** (vereist minstens 2 bewoners).
+  - **Groepsverzending (Async)** voor **grote maandelijkse loten**: de aanvraag vertrekt, daarna **haalt u de antwoorden** wat later op met **Antwoorden controleren** (vereist minstens 2 bewoners).
 - Het lot toont **tellers** (Verzekerd, Niet verzekerd, Fouten, In afwachting, Overlijdens) om in één oogopslag te zien wat nog te behandelen valt.
 - **Wat WideCare bijwerkt** na een geslaagde MDA: het werkelijke **ziekenfonds (VI)**, de **BIM-status**, het **aansluitingsnummer**, de **geboortedatum** en het **geslacht** — altijd overschreven met de waarden van de instelling, elke wijziging gemeld als **MDA — identiteit gecorrigeerd** in de draad van de bewoner — en de **overlijdensdatum** als de instelling die meldt. Een overlijdensdatum die verschilt van de ingevulde wordt niet gewijzigd: WideCare meldt **MDA — overlijdensdatum verschilt** en laat u beslissen. Uitzondering: het ziekenfonds van een **bijzondere regeling** wordt niet overschreven.
 
@@ -12448,7 +12448,7 @@ Elk akkoord doorloopt duidelijke **statussen**:
 1. **Concept** — voorbereid door WideCare, nog niet verstuurd.
 2. **Verzonden (platform)** — ontvangen door het platform, nog zonder bewijs dat het het ziekenfonds heeft bereikt.
 3. **In afwachting van de VI** — het wettelijke ontvangstbewijs van het ziekenfonds is terug; zijn beslissing komt per post, of elektronisch met **eAgreement Light v2**.
-4. **Geaccepteerd** of **Geweigerd** — de beslissing die u registreert op basis van de brief van het ziekenfonds, die welke WideCare registreert op basis van een elektronische beslissing, of een stilzwijgend akkoord na 15 dagen.
+4. **Aanvaard** of **Geweigerd** — de beslissing die u registreert op basis van de brief van het ziekenfonds, die welke WideCare registreert op basis van een elektronische beslissing, of een stilzwijgend akkoord na 15 dagen.
 
 Andere uitkomsten: **Geweigerd** — het ziekenfonds heeft de aanvraag elektronisch teruggestuurd, met een **reden**, om te corrigeren en opnieuw te versturen; **Verzonden** — een einde van verblijf, dat gemeld wordt: het blijft **Verzonden**, en toont met **eAgreement Light v2** of het ziekenfonds ermee akkoord ging; **Geannuleerd**. Zie [Een aanvraag opvolgen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement-suivi/) en [Geweigerd akkoord](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement-refus/).
 
@@ -12583,20 +12583,20 @@ In plaats van **afdrukken, met de hand ondertekenen en dan scannen**, plaatst Wi
 - **Bijlage 11** — de melding van einde verblijf;
 - **Bijlage 14** — in een dagverzorgingscentrum, het opnameformulier, ondertekend met **Bijlage 14 ondertekenen**: zie [Het akkoord voor de dagverzorging](https://widecare.eu/documentation/2026/nl/belgique/centre-de-jour/accord/).
 
-De **Bijlage 7** (opname, heropname) wordt niet ondertekend: **Voorgevulde Annexe 7 genereren** vult ze in en ze wordt verzonden zoals ze is.
+De **Bijlage 7** (opname, heropname) wordt niet ondertekend: **Voorgevulde Bijlage 7 genereren** vult ze in en ze wordt verzonden zoals ze is.
 
-![Een einde verblijf in concept: de knop Annexe 11 ondertekenen, de drie statussen, de reden van het einde, en de bijlage al ingevuld](https://widecare.eu/documentation/2026/nl/_images/annexe11-a-signer.nl.webp)
+![Een einde verblijf in concept: de knop Bijlage 11 ondertekenen, de drie statussen, de reden van het einde, en de bijlage al ingevuld](https://widecare.eu/documentation/2026/nl/_images/annexe11-a-signer.nl.webp)
 
 De werkwijze, op een aanvraag in **Concept**:
 
-1. **Genereer de bijlage** als dat nog niet is gebeurd (Bijlage 10 wordt aangemaakt op basis van de Katz; Bijlage 11 op basis van de aanvraag, met **Voorgevulde Annexe 11 genereren**).
-2. Klik op **Annexe 10 ondertekenen** (of **Annexe 11 ondertekenen**). Deze knoppen verschijnen alleen in Voorlopige versie, wanneer de bijlage bestaat en **nog niet ondertekend** is.
+1. **Genereer de bijlage** als dat nog niet is gebeurd (Bijlage 10 wordt aangemaakt op basis van de Katz; Bijlage 11 op basis van de aanvraag, met **Voorgevulde Bijlage 11 genereren**).
+2. Klik op **Bijlage 10 ondertekenen** (of **Bijlage 11 ondertekenen**). Deze knoppen verschijnen alleen in Concept, wanneer de bijlage bestaat en **nog niet ondertekend** is.
 3. Controleer in het venster dat verschijnt de **Ondertekenaar** (altijd uzelf), uw **rol**, de **datum van ondertekening** en het **voorbeeld** van de handtekening.
 4. Klik op **Ondertekenen en PDF vervangen**. WideCare genereert een propere PDF opnieuw, plaatst de handtekening erop en vinkt de bijlage aan als **ondertekend** (een groene ✓ « Ondertekend » verschijnt naast de bijlage).
 
 Verzenden zonder handtekening: mogelijk, maar op uw verantwoordelijkheid
 
-WideCare **blokkeert de verzending niet** wanneer een bijlage niet ondertekend is — het vraagt om een bevestiging. De paarse knop toont wat er nog te doen is (bijvoorbeeld **Annexe 10 ondertekenen** of **Annexe 11 ondertekenen**), en de grijze knop **Verzoek verzenden** toont *« Deze aanvraag is niet klaar: een bijlage ontbreekt of is niet ondertekend, of de MDA dekt de periode niet. De paarse knop toont wat er nog te doen is. Toch verzenden? »*. Annuleer om eerst te ondertekenen, of bevestig om met een niet-ondertekende bijlage te verzenden. Bevestigen heft de twee andere oorzaken niet op: een **ontbrekende** bijlage, of een verzekerbaarheid die de periode niet dekt, doet de verzending nog altijd weigeren.
+WideCare **blokkeert de verzending niet** wanneer een bijlage niet ondertekend is — het vraagt om een bevestiging. De paarse knop toont wat er nog te doen is (bijvoorbeeld **Bijlage 10 ondertekenen** of **Bijlage 11 ondertekenen**), en de grijze knop **Verzoek verzenden** toont *« Deze aanvraag is niet klaar: een bijlage ontbreekt of is niet ondertekend, of de MDA dekt de periode niet. De paarse knop toont wat er nog te doen is. Toch verzenden? »*. Annuleer om eerst te ondertekenen, of bevestig om met een niet-ondertekende bijlage te verzenden. Bevestigen heft de twee andere oorzaken niet op: een **ontbrekende** bijlage, of een verzekerbaarheid die de periode niet dekt, doet de verzending nog altijd weigeren.
 
 Als u bevestigt, vertrekt de aanvraag met een **niet-ondertekende bijlage** en noteert WideCare een waarschuwing in de draad van de aanvraag: *« Verzonden met een NIET-ONDERTEKENDE bijlage »*. Aangezien het ziekenfonds beslist **op basis van die PDF**, stelt een niet-ondertekende bijlage u bloot aan een weigering — u zou dan moeten ondertekenen en de **volledige** aanvraag opnieuw verzenden.
 
@@ -12604,7 +12604,7 @@ Opnieuw ondertekenen is veilig: WideCare vertrekt telkens van een blanco PDF, zo
 
 Een PDF vervangen wist de handtekening ervan
 
-Een bijlage opnieuw genereren, of een nieuwe PDF over een bestaande uploaden, zet de bijlage terug op **niet ondertekend** — zelfs als het document dat u uploadt al een handgeschreven handtekening draagt. Vink opnieuw **Bijlage ondertekend** aan (Bijlage 11), of onderteken opnieuw met **Annexe 10 ondertekenen** of **Annexe 11 ondertekenen**, anders vraagt de volgende verzending weer om een bevestiging.
+Een bijlage opnieuw genereren, of een nieuwe PDF over een bestaande uploaden, zet de bijlage terug op **niet ondertekend** — zelfs als het document dat u uploadt al een handgeschreven handtekening draagt. Vink opnieuw **Bijlage ondertekend** aan (Bijlage 11), of onderteken opnieuw met **Bijlage 10 ondertekenen** of **Bijlage 11 ondertekenen**, anders vraagt de volgende verzending weer om een bevestiging.
 
 Katz al ondertekend tijdens de evaluatie
 
@@ -12645,7 +12645,7 @@ Is uw gebruiker niet aan een werknemersfiche gekoppeld, dan kan er geen handteke
 - De **verantwoordelijke zorgverlener** is de **Katz-beoordelaar**, niet de verzender; WideCare bepaalt zijn **RIZIV-nummer** in cascade: beoordelaar → hoofdverpleegkundige → coördinerend arts → generiek nummer.
 - Een Katz-**categorie D** vereist een **arts**; configureer een terugval-**coördinerend arts** in de eHealth-instellingen.
 - Het **RIZIV-nummer**, de **rol** en de **Persoonlijke handtekening** staan op de **werknemersfiche** (tabblad *Rusthuis*) — geen gebruikerslicentie nodig voor zorgverleners die af en toe tekenen.
-- **Annexe 10 / 11 ondertekenen** plaatst uw persoonlijke handtekening op de PDF: geen afdrukken / ondertekenen / scannen meer. De **Bijlage 7** wordt zonder handtekening verzonden. Een niet-ondertekende Bijlage 10 of 11 kan na een bevestiging nog verzonden worden, maar stelt u bloot aan een weigering.
+- **Bijlage 10 / 11 ondertekenen** plaatst uw persoonlijke handtekening op de PDF: geen afdrukken / ondertekenen / scannen meer. De **Bijlage 7** wordt zonder handtekening verzonden. Een niet-ondertekende Bijlage 10 of 11 kan na een bevestiging nog verzonden worden, maar stelt u bloot aan een weigering.
 - **Ondertekenregels**: standaard arts OF verpleegkundige; **arts verplicht** in categorie D of bij een snelle herziening (< 6 maanden).
 - U tekent **alleen met uw eigen** handtekening: niemand tekent in naam van een collega.
 
@@ -12681,7 +12681,7 @@ De status van de aanvraag volgt wat werkelijk is teruggekomen, vandaar twee stap
 
 De eerste bevestiging is een **transport**bewijs van de broker — nuttig, maar zonder juridische waarde. De tweede is de **wettelijke** bevestiging: het ondertekende bewijs dat de bestemmeling uw bericht heeft ontvangen. Zij start de klok van het stilzwijgend akkoord.
 
-De knop **Controleer reactie**, beschikbaar zolang de aanvraag op **Verzonden (platform)** of **In afwachting van de VI** staat, vraagt aan het platform of er iets nieuws is aangekomen. Er is geen wachttijd die u moet respecteren: als u te vaak vraagt, antwoordt het platform zelf met een bericht *« gelieve te wachten »* dat WideCare u onverbloemd toont.
+De knop **Antwoord controleren**, beschikbaar zolang de aanvraag op **Verzonden (platform)** of **In afwachting van de VI** staat, vraagt aan het platform of er iets nieuws is aangekomen. Er is geen wachttijd die u moet respecteren: als u te vaak vraagt, antwoordt het platform zelf met een bericht *« gelieve te wachten »* dat WideCare u onverbloemd toont.
 
 Als de ontvangstbevestiging negatief terugkomt
 
@@ -12740,7 +12740,7 @@ Het ziekenfonds kent de forfait toe. Neem over uit de brief:
 
 Bij een heropname is de **Hier besliste opnamedatum** de eerste dag waarop de bewoner opnieuw als aanwezig telt: de dag van terugkeer, of de dag erna wanneer de dag van terugkeer nog als afwezig telt. De Bijlage 7 drukt de terugkeer af zoals hij op de afwezigheid is geregistreerd.
 
-Als de brief een andere opnamedatum toekent dan die welke de aanvraag indiende (haar **Hier besliste opnamedatum**), vink dan **Ik bevestig de nieuwe opnamedatum** aan onder het begin van het akkoord: zonder dat weigert WideCare de beslissing te registreren. De aanvraag toont dan de **Door het VI toegekende opnamedatum**, en de volgende zendingen geven die aan. Bij een opname wordt de opnamedatum van het verblijf de toegekende datum; het begin van het verblijf, de afwezigheden en de al uitgereikte facturen behouden de hunne. Bij een heropname verandert alleen de opname die aan het ziekenfonds wordt aangegeven: de terugkeer die op de afwezigheid is geregistreerd, behoudt zijn datum. De dagen tussen de ingediende datum en een latere toegekende datum zijn niet gedekt: hun forfait blijft buiten de eFact, op de wachtlijst.
+Als de brief een andere opnamedatum toekent dan die welke de aanvraag indiende (haar **Hier besliste opnamedatum**), vink dan **Ik bevestig de nieuwe opnamedatum** aan onder het begin van het akkoord: zonder dat weigert WideCare de beslissing te registreren. De aanvraag toont dan de **Door de VI toegekende opnamedatum**, en de volgende zendingen geven die aan. Bij een opname wordt de opnamedatum van het verblijf de toegekende datum; het begin van het verblijf, de afwezigheden en de al uitgereikte facturen behouden de hunne. Bij een heropname verandert alleen de opname die aan het ziekenfonds wordt aangegeven: de terugkeer die op de afwezigheid is geregistreerd, behoudt zijn datum. De dagen tussen de ingediende datum en een latere toegekende datum zijn niet gedekt: hun forfait blijft buiten de eFact, op de wachtlijst.
 
 ### Weigering
 
@@ -12782,7 +12782,7 @@ Wanneer ze aan staat, leest WideCare de beslissing de volgende keer dat het het 
 | Beslissing | Wat WideCare doet |
 | --- | --- |
 | **Weigering** | De aanvraag gaat naar **Geweigerd**, met de pdf van het ziekenfonds als beslissingsbrief: de reden staat op die pdf. |
-| **Akkoord** | De aanvraag gaat naar **Geaccepteerd** vanaf haar **Hier besliste opnamedatum**, in de gevraagde categorie. Een banner en een taak vragen u de brief over te nemen met **Brief van de VI overnemen**: vul het akkoordnummer, de periode, de categorie en CT1/CT2 in uit de pdf, of uit de brief als het ziekenfonds geen pdf stuurde. |
+| **Akkoord** | De aanvraag gaat naar **Aanvaard** vanaf haar **Hier besliste opnamedatum**, in de gevraagde categorie. Een banner en een taak vragen u de brief over te nemen met **Brief van de VI overnemen**: vul het akkoordnummer, de periode, de categorie en CT1/CT2 in uit de pdf, of uit de brief als het ziekenfonds geen pdf stuurde. |
 | **Einde verblijf** | Het ziekenfonds antwoordt ook op een einde verblijf. De aanvraag blijft op **Verzonden** staan en toont *De VI heeft dit einde verblijf aanvaard*, of *De VI heeft dit einde verblijf geweigerd* met een taak: lees de reden op de pdf en corrigeer het einde verblijf. De facturatie wordt niet aangeraakt. |
 
 ![Een opnameaanvraag die elektronisch aanvaard is: de banner die zegt dat de brief nog over te nemen is, en de knop daarvoor](https://widecare.eu/documentation/2026/nl/_images/accord-a-transcrire.nl.webp)
@@ -12845,7 +12845,7 @@ Een elektronisch « goed ontvangen » betekent **ontvangen**, **niet aanvaard**.
 5. **Ontvangstbewijs.** Het bevestigt de **ontvangst**, niet de aanvaarding.
 6. **Stilzwijgend akkoord.** Als het ziekenfonds zich niet meldt binnen de reglementaire termijn, is het akkoord **stilzwijgend verworven** (stilzwijgen = aanvaard).
 
-De zichtbare statussen: **Voorlopige versie**, **Verzonden (platform)**, **In afwachting van de VI**, daarna **Geaccepteerd** of **Geweigerd**; een elektronische weigering toont **Geweigerd**, met de reden.
+De zichtbare statussen: **Concept**, **Verzonden (platform)**, **In afwachting van de VI**, daarna **Aanvaard** of **Geweigerd**; een elektronische weigering toont **Geweigerd**, met de reden.
 
 ## Goede praktijken (weigering vermijden)
 
@@ -12882,7 +12882,7 @@ U kunt de sector niet wijzigen door het verblijf rechtstreeks te bewerken. Een l
 
 | Veld | Wat te doen |
 | --- | --- |
-| **Bestemmingstype** | De sectoren van de erkenningen van het huis, kortverblijf inbegrepen. Standaard het tegenovergestelde van de huidige sector; vanuit een kortverblijf, het langdurig verblijf van dezelfde sector. |
+| **Type bestemming** | De sectoren van de erkenningen van het huis, kortverblijf inbegrepen. Standaard het tegenovergestelde van de huidige sector; vanuit een kortverblijf, het langdurig verblijf van dezelfde sector. |
 | **Nieuwe kamer** | Standaard de huidige kamer — dezelfde kamer wordt gewoon geherklasseerd. Wijzig ze enkel als de bewoner werkelijk verhuist. In een gedeelde kamer wordt het vrije bed voorgesteld. |
 | **Overdrachtsdatum** | Sluit het lopende verblijf af en start het nieuwe, op dezelfde dag. Ze mag niet in de toekomst liggen: registreer de overplaatsing op de dag zelf. |
 | **Tijdstip van de overplaatsing** | Het moment van de overdracht. Het verschijnt op de bijlage einde verblijf (*« om … uur »*). |
@@ -12908,7 +12908,7 @@ Een verblijf afsluiten en er een openen leiden normaal elk tot hun eigen eAgreem
 
 - een andere sector → kies ze in de assistent;
 - een andere kamer, dezelfde sector → gebruik **Kamer wijzigen**;
-- een **kortverblijf** dat een langdurig verblijf wordt → kies de sector zonder **Kortverblijf** als **Bestemmingstype**: dit is een nieuwe opname, aanvaard in dezelfde kamer.
+- een **kortverblijf** dat een langdurig verblijf wordt → kies de sector zonder **Kortverblijf** als **Type bestemming**: dit is een nieuwe opname, aanvaard in dezelfde kamer.
 
 **RVT onder categorie B.** RVT vereist een Katz-categorie **B of hoger**. Als de laatste gevalideerde evaluatie van de bewoner **O** of **A** is, of als er geen is, stopt de assistent voordat hij iets aanraakt en vraagt hij u ofwel een nieuwe evaluatie te registreren (vink *Met wijziging van Katz-categorie* aan), ofwel ROB als bestemming in te stellen.
 
@@ -13092,11 +13092,11 @@ In het tabblad **Bewoners** vindt u regel per regel:
 - de **aanwezigheidsdagen** en **afwezigheidsdagen**, en de status van het **MDA-verzoek**;
 - het **RIZIV-aandeel**, het **bewonersaandeel** en het **totaalbedrag**.
 
-De andere tabbladen: **Factuurregels** (de details van de regels), **Facturen**, **eHealth** (de uitwisselingen) en **Info**.
+De andere tabbladen: **Factureringslijnen** (de details van de regels), **Facturen**, **eHealth** (de uitwisselingen) en **Info**.
 
 ## 3. De periode en de verzekerbaarheid controleren
 
-Dit is de belangrijkste stap. Bovenaan de periode geven **tellers** de gezondheidstoestand van de maand: **Supplementen**, **Facturen**, **Afwezigheden**, **Niet gefactureerd**, **eFact-batches**, **MDA**, **Akkoorden** en **Katz te doen** (bewoners die aan een ziekenfonds gefactureerd worden zonder enige gevalideerde Katz-evaluatie). Een teller zonder inhoud wordt niet getoond, behalve **MDA** en **Akkoorden**. Een bewoner zonder gevalideerde Katz krijgt geen forfait: zijn lijn toont **Geen Katz**.
+Dit is de belangrijkste stap. Bovenaan de periode geven **tellers** de gezondheidstoestand van de maand: **Supplementen**, **Facturen**, **Afwezigheden**, **Niet gefactureerd**, **eFact-zendingen**, **MDA**, **Akkoorden** en **Katz te doen** (bewoners die aan een ziekenfonds gefactureerd worden zonder enige gevalideerde Katz-evaluatie). Een teller zonder inhoud wordt niet getoond, behalve **MDA** en **Akkoorden**. Een bewoner zonder gevalideerde Katz krijgt geen forfait: zijn lijn toont **Geen Katz**.
 
 De zelfcontrole van WideCare
 
@@ -13126,7 +13126,7 @@ Deze banners zijn informatie, geen taken. Het werk gebeurt op de wachtlijst: zie
 
 ## 4. De eFact genereren (de loten)
 
-Zodra de MDA aangevraagd is, klikt u op **Genereer eFact** en daarna op **Batches genereren** in het venster dat opent. WideCare bouwt de **loten** op basis van de ziekenfondsregels van de periode — niet op basis van de facturen, die nog niet bestaan — één elektronisch bestand per verzekeringsinstelling, en toont vervolgens de lijst **eFact-batches**.
+Zodra de MDA aangevraagd is, klikt u op **Genereer eFact** en daarna op **Zendingen genereren** in het venster dat opent. WideCare bouwt de **loten** op basis van de ziekenfondsregels van de periode — niet op basis van de facturen, die nog niet bestaan — één elektronisch bestand per verzekeringsinstelling, en toont vervolgens de lijst **eFact-zendingen**.
 
 Het genereren wordt geweigerd zolang een bewoner helemaal geen Katz-evaluatie heeft: de melding opent zijn Katz-evaluaties. Het genereren is incrementeel — een tweede uitvoering bundelt alleen de regels die nog niet in een lot zitten; **Genereer eFact** blijft dus beschikbaar op een periode met status **Gefactureerd**. Elke generatie neemt ook de prestaties mee die van de wachtlijst werden vrijgegeven.
 
@@ -13134,7 +13134,7 @@ Het genereren wordt geweigerd zolang een bewoner helemaal geen Katz-evaluatie he
 
 Wanneer prestaties gefactureerd worden onder een opname die de verzekeringsinstelling nog niet bevestigd heeft, stopt het genereren op een venster **Prestaties met kans op weigering** voordat er iets wordt samengesteld. Ze aanrekenen lokt een weigering **300448** uit, die meetelt in het foutenpercentage van 5 % dat de hele zending doet mislukken.
 
-- Elke prestatie wordt vermeld met haar data, haar bedrag, het risico en de status van haar akkoordaanvraag (de pijl opent de aanvraag). Een aanvraag die nog in **voorlopige versie** staat, werd nooit verzonden: op haar antwoord wachten is eindeloos wachten.
+- Elke prestatie wordt vermeld met haar data, haar bedrag, het risico en de status van haar akkoordaanvraag (de pijl opent de aanvraag). Een aanvraag die nog in **concept** staat, werd nooit verzonden: op haar antwoord wachten is eindeloos wachten.
 - Aangevinkt gelaten (**Tegenhouden**) wacht de prestatie op de wachtlijst en vertrekt ze in een latere zending met haar eigen prestatiedata. Uitgevinkt wordt ze nu aangerekend en wordt uw beslissing geregistreerd met uw naam en de datum (filter **Risico aanvaard** op de wachtlijst).
 - **Alles tegenhouden** en **Alles toch aanrekenen** vinken alles in één keer aan of uit.
 - **Bevestigen en genereren** past uw keuzes toe en stelt de loten samen.
@@ -13152,7 +13152,7 @@ Elke lotregel toont:
 - de **VI** en haar **code**;
 - de **referentie** van het lot (bv. `EF/2026/…`) en de facturatie**maand**;
 - de **MDA**-toestand;
-- de **status** van het lot: **Voorlopige versie**, **Klaar**, **Verzonden (platform)** (aan het platform bezorgd, nog niet aan de verzekeringsinstelling), **Doorgestuurd naar VI**, **Ontvangstbevestiging (VI)**, **Gedeeltelijke afwijzing**, **Reliquaat aangemaakt**, **Geweigerd**, **Fout**, **Afgerekend** of **Gesloten**;
+- de **status** van het lot: **Concept**, **Klaar**, **Verzonden (platform)** (aan het platform bezorgd, nog niet aan de verzekeringsinstelling), **Doorgestuurd naar VI**, **Ontvangstbevestiging (VI)**, **Gedeeltelijke weigering**, **Reliquat aangemaakt**, **Geweigerd**, **Fout**, **Afgerekend** of **Gesloten**;
 - de **bedragen**: gefactureerd, aanvaard, geweigerd;
 - bij weigering, de weigerings**code** en **-reden**.
 
@@ -13168,7 +13168,7 @@ U kunt nog **Terugzetten naar concept** zolang u de eFact niet hebt verstuurd, a
 
 Voordat een zending vertrekt, toetst WideCare ze aan alles wat het kan nagaan **zonder het ziekenfonds te bevragen**. Een zending in Concept of Klaar draagt een knop **Controles**: groen **Controles OK**, oranje **Waarschuwingen** wanneer er alleen waarschuwingen overblijven, of rood **Controles** met het aantal gevonden problemen.
 
-Bij het openen verschijnt één regel per probleem, met de betrokken bewoner (of *« (volledige zending) »*), een **Ernst**, de verwerping die het ziekenfonds zou terugsturen, en een kolom **Wat te doen**.
+Bij het openen verschijnt één regel per probleem, met de betrokken bewoner (of *« (volledige zending) »*), een **Ernst**, de weigering die het ziekenfonds zou terugsturen, en een kolom **Wat te doen**.
 
 ![Lijst van de controles vóór verzending van een zending, één probleem per regel, met de ernstbadge en wat er te doen is](https://widecare.eu/documentation/2026/nl/_images/efact-controles-liste.nl.webp)
 
@@ -13181,47 +13181,47 @@ Bij het openen verschijnt één regel per probleem, met de betrokken bewoner (of
 
 Het lot toont ook een **Slaagkans zonder weigering**. Een blokkerende controle zet die op 0. Anders vertrekt ze van hoe uw echte zendingen naar die verzekeringsinstelling verlopen zijn, en daalt ze bij elke waarschuwing; de details eronder tonen elke term.
 
-![eFact-zending klaar met haar knop Controles en haar Kans om zonder verwerping door te gaan](https://widecare.eu/documentation/2026/nl/_images/efact-controles-chance.nl.webp)
+![eFact-zending klaar met haar knop Controles en haar Kans om zonder weigering door te gaan](https://widecare.eu/documentation/2026/nl/_images/efact-controles-chance.nl.webp)
 
 Een geweigerde verzending betekent dat de functie werkt
 
-Als de verzending geweigerd wordt, is dat bewust. Elke transmissie verbruikt een **zendingsnummer**, en een zending die met een gekend gebrek vertrekt, keert terug als verwerping nadat dat nummer voor niets is opgebruikt. Corrigeer de oorzaak, genereer het bericht opnieuw, verzend opnieuw.
+Als de verzending geweigerd wordt, is dat bewust. Elke transmissie verbruikt een **zendingsnummer**, en een zending die met een gekend gebrek vertrekt, keert terug als weigering nadat dat nummer voor niets is opgebruikt. Corrigeer de oorzaak, genereer het bericht opnieuw, verzend opnieuw.
 
 De controles, één voor één, met wat elk van u vraagt, en de handelingen die de prestaties inhouden die het ziekenfonds zou weigeren, staan op een aparte pagina: [De eFact-controles](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/).
 
 ## 7. Verzekerbaarheidsdekking en tegengehouden prestaties
 
-Elke batch draagt een badge **MDA-dekking** — **OK**, **Gedeeltelijk (niet verzekerd)**, **Ontbreekt** of **In behandeling**. De knop **Verzenden** blijft verborgen zolang de dekking niet **OK** is: **Inhouden wat de zending blokkeert** verplaatst wat het ziekenfonds zou weigeren naar de wachtlijst, en de rest vertrekt — zie [De eFact-controles](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/).
+Elke zending draagt een badge **MDA-dekking** — **OK**, **Gedeeltelijk (niet verzekerd)**, **Ontbreekt** of **In behandeling**. De knop **Verzenden** blijft verborgen zolang de dekking niet **OK** is: **Inhouden wat de zending blokkeert** verplaatst wat het ziekenfonds zou weigeren naar de wachtlijst, en de rest vertrekt — zie [De eFact-controles](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/).
 
 ## 8. Verzenden en de antwoorden opvolgen
 
-Zodra een lot **Klaar** is en de controles in orde zijn, klikt u op **Verzenden**. Het venster **Verzenden naar VI** vraagt wanneer:
+Zodra een lot **Klaar** is en de controles in orde zijn, klikt u op **Verzenden**. Het venster **Verzenden** vraagt wanneer:
 
 - **Nu verzenden** — verzendt meteen.
 - **Verzending plannen** — zet het lot in de verzendwachtrij met een tijdstip **Niet verzenden vóór**. Verschillende verzekeringsinstellingen verwerken alleen tijdens de kantooruren: het lot vertrekt dan vanzelf bij de eerste uitvoering van de wachtrij na dat tijdstip (de wachtrij draait om de 2 minuten).
 
-![Venster Verzenden naar de VI met Nu verzenden, De verzending plannen en het uur Niet verzenden vóór](https://widecare.eu/documentation/2026/nl/_images/efact-envoyer-oa.nl.webp)
+![Venster Verzenden met Nu verzenden, De verzending plannen en het uur Niet verzenden vóór](https://widecare.eu/documentation/2026/nl/_images/efact-envoyer-oa.nl.webp)
 
-Een lot in de wachtrij toont **Geplande verzending annuleren** om het uit de wachtrij te halen. De filters **In verzendwachtrij** en **Gepland voor later** van de lijst vinden ze terug. Om meerdere loten tegelijk te verzenden, selecteert u ze in de lijst **eFact-batches** en klikt u op **Genereren + verzenden (batch)**: het bericht van elk lot in voorlopige versie wordt gegenereerd, waarna hetzelfde venster vraagt nu of later. Vanuit de **eFact-cockpit** doet **Alles verzenden** hetzelfde voor elk lot dat nog verzonden moet worden.
+Een lot in de wachtrij toont **Geplande verzending annuleren** om het uit de wachtrij te halen. De filters **In verzendwachtrij** en **Gepland voor later** van de lijst vinden ze terug. Om meerdere loten tegelijk te verzenden, selecteert u ze in de lijst **eFact-zendingen** en klikt u op **Genereren + verzenden (zending)**: het bericht van elk lot in concept wordt gegenereerd, waarna hetzelfde venster vraagt nu of later. Vanuit de **eFact-cockpit** doet **Alles verzenden** hetzelfde voor elk lot dat nog verzonden moet worden.
 
-Op een lot **Voorlopige versie** of **Klaar** synchroniseert **Vernieuwen** (eHealth-beheerders) het opnieuw met de huidige facturatie: bewoners die niet meer bij deze verzekeringsinstelling horen, worden verwijderd, en het lot gaat terug naar voorlopige versie.
+Op een lot **Concept** of **Klaar** synchroniseert **Vernieuwen** (eHealth-beheerders) het opnieuw met de huidige facturatie: bewoners die niet meer bij deze verzekeringsinstelling horen, worden verwijderd, en het lot gaat terug naar concept.
 
 De antwoordcyclus is automatisch:
 
 1. **Verzonden (platform)** — het bestand heeft het MyCareNet- / WalCareNet-platform bereikt, nog niet de verzekeringsinstelling. **Doorgestuurd naar VI** volgt wanneer het platform het heeft afgeleverd.
 2. **Ontvangstbewijs (931000)** — **Ontvangstbevestiging (VI)**: de VI bevestigt het lot te hebben **ontvangen** en de eerste controle te hebben doorstaan. **Dit is normaal: er is niets opnieuw te versturen, wacht op de afrekening** (enkele dagen).
 3. **Kennisgeving met waarschuwingen (920098)** of **globale weigering (920099)** — indien van toepassing: ofwel wordt het lot aanvaard ondanks kleine fouten, ofwel wordt het volledige lot geweigerd (**Geweigerd**, te corrigeren en opnieuw te versturen).
-4. **Afrekening (920900)** — het eindresultaat: **aanvaarde** en/of **geweigerde** bedragen (**Afgerekend** of **Gedeeltelijke afwijzing**). WideCare **stemt** de antwoorden af en werkt elk lot bij (weigeringscode en -reden). **Antwoord verwerken** haalt de antwoorden op verzoek op.
+4. **Afrekening (920900)** — het eindresultaat: **aanvaarde** en/of **geweigerde** bedragen (**Afgerekend** of **Gedeeltelijke weigering**). WideCare **stemt** de antwoorden af en werkt elk lot bij (weigeringscode en -reden). **Antwoord verwerken** haalt de antwoorden op verzoek op.
 
 Geen antwoord na twee weken
 
-Een banner **Antwoord te laat** verschijnt op de batch: neem contact op met de verzekeringsinstelling. Verzend de batch niet opnieuw.
+Een banner **Antwoord te laat** verschijnt op de zending: neem contact op met de verzekeringsinstelling. Verzend de zending niet opnieuw.
 
 Een weigering behandelen
 
-Als het volledige lot **geweigerd** wordt, geven de weigerings**code** en **-reden** aan waarom (verzekerbaarheid, forfait, data…). Corrigeer de oorzaak en klik dan op **Opnieuw verzenden**: dezelfde zending wordt opnieuw gepost, met hetzelfde zendingsnummer. De knop **Opvolgingen** van de batch somt de herzendingen op.
+Als het volledige lot **geweigerd** wordt, geven de weigerings**code** en **-reden** aan waarom (verzekerbaarheid, forfait, data…). Corrigeer de oorzaak en klik dan op **Opnieuw verzenden**: dezelfde zending wordt opnieuw gepost, met hetzelfde zendingsnummer. De knop **Opvolgingen** van de zending somt de herverzendingen op.
 
-Als slechts enkele prestaties geweigerd worden (**Gedeeltelijke afwijzing**), zet WideCare ze zelf op de wachtlijst: corrigeer ze daar, en de volgende zending naar die verzekeringsinstelling rekent ze opnieuw aan. **Geweigerde diensten in wachtlijst plaatsen** sluit de batch af. Details: [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/).
+Als slechts enkele prestaties geweigerd worden (**Gedeeltelijke weigering**), zet WideCare ze zelf op de wachtlijst: corrigeer ze daar, en de volgende zending naar die verzekeringsinstelling rekent ze opnieuw aan. **Geweigerde prestaties op de wachtlijst zetten** sluit de zending af. Details: [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/).
 
 ## 9. De eFact-cockpit
 
@@ -13244,7 +13244,7 @@ In de toepassing **eHealth**:
 - **eFact → Te behandelen → eFact-controle** — alle loten, gegroepeerd per erkenning en per status: in afwachting van een antwoord, achterstallig, opnieuw verzonden, opnieuw gegenereerd maar niet doorgestuurd.
 - **eFact → Te behandelen → Te factureren** — afgerekende loten om te boeken.
 - **eFact → Te behandelen → Prestaties in wacht** — de wachtlijst.
-- **eFact → Zendingen en afrekeningen → eFact-batches**, **eFact-lijnen** en **eFact-afrekeningen**.
+- **eFact → Zendingen en afrekeningen → eFact-zendingen**, **eFact-lijnen** en **eFact-afrekeningen**.
 - **Configuratie → eFact-tools** (eHealth-beheerders): **eFact-decoder** (leest een eFact-bestand zone per zone), **eFact-wachtrij** (de berichten die in de mailbox van de verzekeringsinstellingen wachten) en **eFact-wachtrij herstellen** (leest die mailbox opnieuw zonder er iets uit te halen). **eFact-weigeringscodes**, in hetzelfde menu, toont de weigeringscodes en is doorzoekbaar op code of omschrijving.
 
 ## Vereisten
@@ -13263,7 +13263,7 @@ Te controleren vóór het versturen
 - **Controleer MDA, dan Genereer eFact, dan Facturen aanmaken** — geen derdebetaler zonder geldige verzekerbaarheid.
 - **Eén eFact-lot per landsbond** van mutualiteiten, niet per mutualiteit.
 - De verzendtermijn werd **afgeschaft**, maar verzend zodra de maand gefactureerd is: de betaaltermijn van de verzekeringsinstelling loopt vanaf de verzending.
-- Een **weigering** wordt gecorrigeerd en dan **opnieuw verstuurd** — de knop **Opvolgingen** van de batch somt de herzendingen op.
+- Een **weigering** wordt gecorrigeerd en dan **opnieuw verstuurd** — de knop **Opvolgingen** van de zending somt de herverzendingen op.
 - **Eén zending per maand per verzekeringsinstelling**: wat nu niet kan vertrekken, wacht op **Prestaties in wacht** en vertrekt met de volgende gewone zending.
 
 ## Meer weten
@@ -13282,21 +13282,21 @@ Bron: https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles
 
 # De eFact-controles
 
-Voordat een batch vertrekt, controleert WideCare hem op alles wat het kan nagaan zonder het ziekenfonds te raadplegen: de knop **Controles** van een batch in Concept of Klaar is groen (**Controles OK**), oranje (**Waarschuwingen**) wanneer er alleen waarschuwingen overblijven, of rood met het aantal gevonden problemen. Deze pagina somt die problemen op. De hele maand, van de periode tot de antwoorden, staat in [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/).
+Voordat een zending vertrekt, controleert WideCare ze op alles wat het kan nagaan zonder het ziekenfonds te raadplegen: de knop **Controles** van een zending in Concept of Klaar is groen (**Controles OK**), oranje (**Waarschuwingen**) wanneer er alleen waarschuwingen overblijven, of rood met het aantal gevonden problemen. Deze pagina somt die problemen op. De hele maand, van de periode tot de antwoorden, staat in [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/).
 
 ## Waar de controles naar zoeken
 
-| Probleem | Waarom het ziekenfonds het zou verwerpen | Wat te doen |
+| Probleem | Waarom het ziekenfonds het zou weigeren | Wat te doen |
 | --- | --- | --- |
-| **Bericht niet gegenereerd** | Er is geen bestand om te verzenden. | Klik op **Bericht genereren**. |
-| **Periode ≠ gefactureerde dagen** | De gefactureerde periode beslaat meer dagen dan ze factureert (verwerping **302240**). | Genereer de **facturatieperiode** opnieuw, niet de zending — de forfait wordt dan opgesplitst rond de afwezigheid. |
+| **Een controle kon niet worden uitgevoerd** | WideCare kon dit punt niet nagaan: niets zegt dat het bestand aanvaard zou worden. | Meld de fout onder **Detail** aan uw support. De zending blijft geblokkeerd zolang de controle niet werkt. |
+| **Periode ≠ gefactureerde dagen** | De gefactureerde periode beslaat meer dagen dan ze factureert (weigering **302240**). | Genereer de **facturatieperiode** opnieuw, niet de zending — de forfait wordt dan opgesplitst rond de afwezigheid. |
 | **Forfait na einde tegemoetkoming** | De regel factureert verder dan de overlijdens- of vertrekdatum. | Genereer de periode opnieuw, of maak een creditnota op. |
-| **Facturatie in de toekomst** | De laatste gefactureerde dag is nog niet verstreken (verwerping **300610 / 500610**). | Verzend zodra de maand voorbij is (M+1). |
+| **Facturatie in de toekomst** | De laatste gefactureerde dag is nog niet verstreken (weigering **300610 / 500610**). | Verzend zodra de maand voorbij is (M+1). |
 | **Unie-code in plaats van een ziekenfonds** | Gefactureerd onder een federatiecode; het ziekenfonds verwacht het aangesloten ziekenfonds. | Voer de MDA opnieuw uit, of wijs de bewoner een aangesloten ziekenfonds toe. |
 | **Verzekerbaarheid niet bevestigd** | Geen bruikbare MDA die de gefactureerde periode dekt. | Klik op het lot op **MDA opnieuw**. |
 | **Niet verzekerd volgens de MDA** | Het ziekenfonds antwoordde *« niet verzekerd »* voor de periode. | Gebruik **Niet-verzekerden op de wachtlijst zetten** (zie hieronder). |
-| **CT1/CT2 zou leeg verzonden worden** | De titulariscodes resulteren in nullen (verwerping **202703**). | Voer de MDA opnieuw uit voor de gefactureerde periode en genereer het bericht opnieuw. |
-| **De verzekerbaarheid komt uit een STUB-run** | Een gesimuleerde MDA **verzint** de titulariscodes. | Voer een echte MDA uit en genereer het bericht opnieuw. |
+| **CT1/CT2 zou leeg verzonden worden** | De titulariscodes resulteren in nullen (weigering **202703**). | Voer de MDA opnieuw uit voor de gefactureerde periode en genereer het bericht opnieuw. |
+| **De verzekerbaarheid komt uit een simulatie** | Een gesimuleerde MDA **verzint** de titulariscodes. | Voer een echte MDA uit en genereer het bericht opnieuw. |
 | **Verzekerbaarheid afkomstig uit de testomgeving** | De MDA werd in acceptatie verkregen; testantwoorden bevatten fictieve gegevens. | Voer de MDA opnieuw uit in productie en genereer het bericht daarna opnieuw. |
 | **Het verzekerbaarheidsantwoord is N dagen oud voor een nog lopende periode** *(waarschuwing)* | Vooraf factureren: de titularis kan sindsdien veranderd zijn. | Voer de MDA opnieuw uit vóór de verzending. |
 | **Laatste MDA mislukt — verzekerbaarheid verouderd** *(waarschuwing)* | Wat wordt weergegeven is het overblijfsel van een oudere geslaagde poging. | Regel de oorzaak met het ziekenfonds en voer de MDA opnieuw uit. |
@@ -13305,19 +13305,19 @@ Voordat een batch vertrekt, controleert WideCare hem op alles wat het kan nagaan
 | **Zelfde verstrekking N keer gefactureerd** | Dezelfde prestatie komt twee keer voor voor dezelfde bewoner en dezelfde dagen. | Genereer het lot opnieuw; verwijder elk met de hand toegevoegd dubbel. |
 | **Corrigerende factuur zonder referentie** | Een creditregel moet de factuur en de zending noemen die ze corrigeert; er wordt niets gevonden. | Genereer het lot opnieuw. Een echte correctie wordt aangemaakt vanuit de zending die de oorspronkelijke factuur droeg. |
 | **Supplementen zonder forfait — niet gefactureerd** *(waarschuwing)* | ET50-supplementen kunnen niet vertrekken zonder het forfait van de bewoner: ze blijven buiten het bestand. | Factureer het forfait van de bewoner voor de periode (controleer zijn ziekenfonds en verblijf) en genereer het bericht daarna opnieuw. |
-| **Geen ZF-akkoord van kracht voor de gefactureerde periode** *(waarschuwing)* | De verzekeringsinstelling heeft niets toegekend voor de periode: de gebruikelijke oorzaak van een weigering **300448**. | Laat de akkoordbeslissing registreren, of houd de prestatie tegen. Toch factureren is gerechtvaardigd wanneer het akkoord nog onderweg is. |
-| **Gefactureerde categorie wijkt af van het ZF-akkoord** | Het geldende akkoord kent een andere Katz-categorie toe dan de gefactureerde. | Genereer de eFact opnieuw: die factureert opnieuw aan de toegekende categorie. Vraag alleen een categoriewijziging aan als uw categorie de juiste is. |
+| **Geen VI-akkoord van kracht voor de gefactureerde periode** *(waarschuwing)* | De verzekeringsinstelling heeft niets toegekend voor de periode: de gebruikelijke oorzaak van een weigering **300448**. | Laat de akkoordbeslissing registreren, of houd de prestatie tegen. Toch factureren is gerechtvaardigd wanneer het akkoord nog onderweg is. |
+| **Gefactureerde categorie wijkt af van het VI-akkoord** | Het geldende akkoord kent een andere Katz-categorie toe dan de gefactureerde. | Genereer de eFact opnieuw: die factureert opnieuw aan de toegekende categorie. Vraag alleen een categoriewijziging aan als uw categorie de juiste is. |
 | **De gefactureerde periode begint vóór de aangegeven opname** | Er worden dagen aangerekend vóór de opnamedatum die aan de verzekeringsinstelling werd gemeld. | Controleer het verblijf: de begindatum is misschien fout, of de maand zou niet gefactureerd mogen worden. Genereer daarna de eFact opnieuw. |
-| **Eerste dag niet terugbetaald op dit opnameuur** *(waarschuwing)* | De opname is na 12 uur op de eerste gefactureerde dag (verwerping **300553**). | Controleer het opnameuur op het verblijf. Klopt het, factureer dan vanaf de volgende dag. |
-| **Laatste dag niet terugbetaald op dit vertrekuur** *(waarschuwing)* | Het vertrek is vóór 14 uur op de laatste gefactureerde dag (verwerping **300653**). Zonder genoteerd vertrekuur wordt 12.00 uur verzonden. | Noteer het werkelijke vertrekuur op het verblijf. Is het vóór 14 uur, dan is de laatste gefactureerde dag de dag ervoor. |
-| **Opnamedatum onbekend bij het ziekenfonds** *(waarschuwing)* | De aangegeven opnamedatum komt met geen enkele door de VI aanvaarde datum overeen (verwerping **200520**). | Verbeter de opnamedatum van het verblijf, of verstuur de opnameaanvraag voor die datum. |
+| **Eerste dag niet terugbetaald op dit opnameuur** *(waarschuwing)* | De opname is na 12 uur op de eerste gefactureerde dag (weigering **300553**). | Controleer het opnameuur op het verblijf. Klopt het, factureer dan vanaf de volgende dag. |
+| **Laatste dag niet terugbetaald op dit vertrekuur** *(waarschuwing)* | Het vertrek is vóór 14 uur op de laatste gefactureerde dag (weigering **300653**). Zonder genoteerd vertrekuur wordt 12.00 uur verzonden. | Noteer het werkelijke vertrekuur op het verblijf. Is het vóór 14 uur, dan is de laatste gefactureerde dag de dag ervoor. |
+| **Opnamedatum onbekend bij het ziekenfonds** *(waarschuwing)* | De aangegeven opnamedatum komt met geen enkele door de VI aanvaarde datum overeen (weigering **200520**). | Verbeter de opnamedatum van het verblijf, of verstuur de opnameaanvraag voor die datum. |
 | **Sector niet erkend voor dit RIZIV-nummer** | De sector van de prestatie (ROB, RVT…) wordt gefactureerd onder een erkenning die hem niet toelaat. | Registreer de sector op de erkenning waarvan het RIZIV-nummer hem toelaat (tabblad **Sectoren**) en genereer de eFact daarna opnieuw. |
-| **Gefactureerd venster in tegenspraak met een geregistreerde afwezigheid** | De regel rekent dagen aan die de geregistreerde afwezigheden uitsluiten (weigeringen **300545 / 302240**). | Genereer de **facturatieperiode** opnieuw: het forfait wordt dan rond de afwezigheid gesplitst. Corrigeer bij een herzending de geweigerde regel. Is de afwezigheid zelf fout, verbeter die dan eerst. |
+| **Gefactureerd venster in tegenspraak met een geregistreerde afwezigheid** | De regel rekent dagen aan die de geregistreerde afwezigheden uitsluiten (weigeringen **300545 / 302240**). | Genereer de **facturatieperiode** opnieuw: het forfait wordt dan rond de afwezigheid gesplitst. Corrigeer bij een herverzending de geweigerde regel. Is de afwezigheid zelf fout, verbeter die dan eerst. |
 | **Verstrekking niet aan een verblijf gekoppeld** *(waarschuwing)* / **Geen forfaitcode voor deze categorie in haar sector** | Zonder verblijf, of voor een categorie die haar sector niet factureert, zou de zending de pseudocode van een andere sector gebruiken. | Koppel de prestatie aan het verblijf van de bewoner; controleer voor de categorie de evaluatie en het akkoord, en genereer daarna opnieuw. |
 | **Creditnota en herfacturatie gescheiden over twee zendingen** / **Herfacturatie zonder haar creditnota** | De twee helften van een correctie moeten samen vertrekken. | Geef beide helften vrij voor dezelfde maand, of haal deze eruit tot haar tegenhanger klaar is. Is bij een herfacturatie de creditnota verdwenen, verwijder dan de regel en maak de creditnota opnieuw vanuit de te corrigeren zending. |
 | **Creditnota’s niet opgenomen in deze zending** *(informatie)* | Sommige creditregels zitten niet in de zending; ze meesturen zou het hele bestand doen weigeren. | Niets, tenzij de opgegeven reden fout is. |
 | **Uit de eFact uitgesloten verstrekkingen** *(informatie)* | Bewust verwijderde prestaties die niet meer aangerekend zullen worden. | Niets, tenzij er een per vergissing werd uitgesloten. |
-| **Herindiening van onopgeloste weigeringen** | De batch rekent opnieuw prestaties aan waarvan de oorzaak van de verwerping niet als opgelost gemarkeerd is. | Verhelp de oorzaak en vink daarna **Oorzaak van de verwerping opgelost** aan op de batch. |
+| **Herindiening van onopgeloste weigeringen** | De zending rekent opnieuw prestaties aan waarvan de oorzaak van de weigering niet als opgelost gemarkeerd is. | Verhelp de oorzaak en vink daarna **Oorzaak van de weigering opgelost** aan op de zending. |
 | **Bewoners niet in deze zending** *(waarschuwing)* | Bewoners van de periode worden door een andere zending vastgehouden, bijvoorbeeld een geweigerde zending waarvan werd afgezien. | Open die zending en klik op **Prestaties vrijgeven**. |
 | **Zorgforfait en incontinentiekorting gescheiden** *(waarschuwing)* | Beide moeten samen vertrekken (weigeringen **300458 / 300459**). | Zet de ontbrekende helft terug in de zending, of haal deze eruit. |
 | **Verstrekking zonder eigen pseudocode** | De verstrekking heeft geen eigen facturatiecode om aan te geven. | Vul de facturatiecode van de verstrekking in en genereer het bericht opnieuw. |
@@ -13328,7 +13328,7 @@ De bovenstaande omschrijving is het **Probleem** van de controle; de kolom **Te 
 
 Elke zending draagt een label **MDA-dekking** — **OK**, **Gedeeltelijk (niet verzekerd)**, **Ontbreekt** of **In behandeling** — met het aantal bewoners dat werkelijk verzendbaar is (*« 5/7 verzendbaar »*). Dezelfde indicator staat in het eHealth-tabblad van de periode.
 
-De knop **Verzenden** blijft verborgen zolang de dekking niet **OK** is. Wanneer een deel van de batch de zending blokkeert, hoeft u niet te kiezen tussen iedereen uitstellen en een bestand verzenden dat het ziekenfonds zal terugsturen:
+De knop **Verzenden** blijft verborgen zolang de dekking niet **OK** is. Wanneer een deel van de zending de verzending blokkeert, hoeft u niet te kiezen tussen iedereen uitstellen en een bestand verzenden dat het ziekenfonds zal terugsturen:
 
 - **Inhouden wat de zending blokkeert** — de hoofdknop zodra een prestatie blokkeert. Hij zet elke prestatie die de verzekeringsinstelling zou weigeren (MDA antwoordde *“niet verzekerd”*, of VI-akkoord nog verwacht) op de wachtlijst, elk met de reden die ze zal vrijgeven. De rest van de zending kan dan vertrekken.
 - **Niet-verzekerden op de wachtlijst zetten** — de beperktere handeling: alleen de prestaties waarvoor de MDA *“niet verzekerd”* antwoordde.
@@ -13340,7 +13340,7 @@ De tegengehouden prestaties vertrekken met een latere zending, met hun eigen dat
 
 Loten die vóór de wachtlijst werden tegengehouden
 
-Een lot dat in zijn geheel werd tegengehouden (aangegeven door de banner **Vastgehouden batch**) dateert van vóór de wachtlijst. **Vrijgave vastgehouden** brengt het weer in omloop zodra de dekking **OK** is; de regels van een bewoner van wie het ziekenfonds veranderde, worden naar het lot van de juiste verzekeringsinstelling omgeleid. Nieuwe generaties maken geen tegengehouden loten meer aan.
+Een lot dat in zijn geheel werd tegengehouden (aangegeven door de banner **Vastgehouden zending**) dateert van vóór de wachtlijst. **Zending vrijgeven** brengt het weer in omloop zodra de dekking **OK** is; de regels van een bewoner van wie het ziekenfonds veranderde, worden naar het lot van de juiste verzekeringsinstelling omgeleid. Nieuwe generaties maken geen tegengehouden loten meer aan.
 
 ## Meer weten
 
@@ -13369,7 +13369,7 @@ Er bestaat geen apart saldo- of creditnotalot meer: tegengehouden prestaties, do
 - Op een zending, de knoppen **Ingehouden** en **In wacht**.
 - Op het facturatiedashboard, het cijfer **Prestaties in wacht** van de kaart **Verzekeringsinstellingen (eFact)**.
 
-De lijst is gegroepeerd per erkenning en per status. Rode regels zijn **Te corrigeren**, groene regels **Klaar voor de volgende zending**, grijze regels zijn al opgenomen in een zending of opgegeven.
+De lijst is gegroepeerd per erkenning en per status. Rode regels zijn **Te corrigeren**, groene regels **Klaar voor de volgende zending**, grijze regels zijn al opgenomen in een zending of zonder gevolg geklasseerd.
 
 ![Lijst Prestaties in de wacht gegroepeerd per erkenning en status, met de reden van de wachtstand, de statusbadges en het vinkje dat een prestatie vrijgeeft](https://widecare.eu/documentation/2026/nl/_images/attente-liste.nl.webp)
 
@@ -13382,7 +13382,7 @@ De kolom **Reden van de wachtstand** zegt waarom de prestatie niet met haar maan
 | **In afwachting van het VI-akkoord** | De verzekeringsinstelling heeft de opname nog niet bevestigd. Ze aanrekenen zou een weigering **300448** uitlokken. |
 | **In afwachting van verzekerbaarheid (MDA)** | De verzekeringsinstelling antwoordde *“niet verzekerd”*, of de MDA heeft nog niet geantwoord. |
 | **Uit de zending verwijderd** | Iemand heeft de prestatie met de hand uit een zending gehaald. |
-| **Afgewezen door het VI** | De verzekeringsinstelling heeft de prestatie in haar afrekening geweigerd. |
+| **Geweigerd door de VI** | De verzekeringsinstelling heeft de prestatie in haar afrekening geweigerd. |
 | **Te verzenden creditnota** | De prestatie werd te veel aangerekend: een creditnota (en, indien nodig, de gecorrigeerde herfacturatie) moet in de volgende zending vertrekken. |
 
 De kolom **Detail van de wachtstand** geeft de details: de code en de omschrijving van de weigering, of de reden die werd opgegeven door wie de prestatie verwijderde.
@@ -13395,23 +13395,23 @@ De kolom **Detail van de wachtstand** geeft de details: de code en de omschrijvi
 | **Te corrigeren** | Geweigerd door de verzekeringsinstelling: er moet iets veranderen voordat ze opnieuw vertrekt, anders wordt ze opnieuw geweigerd. |
 | **Klaar voor de volgende zending** | De oorzaak is behandeld. De volgende **Genereer eFact** rekent ze aan. |
 | **Opgenomen in een zending** | Er werd een zending met deze prestatie samengesteld, die ze nog niet heeft afgerekend. |
-| **Opgegeven** | Ze zal nooit worden aangerekend. |
+| **Zonder gevolg geklasseerd** | Ze zal nooit worden aangerekend. |
 
-De filters boven de lijst volgen dezelfde woorden: **Te corrigeren**, **In afwachting van**, **Klaar voor de volgende zending**, **Opgenomen in een zending**, plus **Akkoord in afwachting**, **Afgewezen door het VI**, **Handmatig verwijderd**, **Risico aanvaard** en **Opgegeven**.
+De lijst opent op **Nog in wacht**: alle prestaties die vastgehouden, te corrigeren of klaar zijn, zonder wat al vertrokken of zonder gevolg geklasseerd is. De andere filters gebruiken de woorden van de twee kolommen: de statussen (**Te corrigeren**, **Vastgehouden**, **Klaar voor de volgende zending**, **Opgenomen in een zending**, **Zonder gevolg geklasseerd**) en de redenen (**In afwachting van het VI-akkoord**, **In afwachting van verzekerbaarheid (MDA)**, **Geweigerd door de VI**, **Te verzenden creditnota**, **Uit de zending verwijderd**), plus **Risico aanvaard**.
 
 ## Een prestatie vrijgeven
 
 1. Open de prestatie vanuit **Prestaties in wacht**.
 2. Klik op **Wat ze blokkeert** om de oorzaak te zien: de weigering, het MDA-antwoord of de akkoordaanvraag.
 3. Behandel de oorzaak: laat het akkoord registreren, voer de MDA opnieuw uit of corrigeer de gegevens van de bewoner.
-4. Vul voor een prestatie **Afgewezen door het VI** het blok **Gecorrigeerde vordering** in (**Gecorrigeerde vordering**, **Gecorrigeerde dagen**, **Gecorrigeerd van**, **Gecorrigeerd tot**) wanneer het bedrag of de dagen veranderen.
+4. Vul voor een prestatie **Geweigerd door de VI** het blok **Gecorrigeerde vordering** in (**Gecorrigeerde vordering**, **Gecorrigeerde dagen**, **Gecorrigeerd van**, **Gecorrigeerd tot**) wanneer het bedrag of de dagen veranderen.
 5. Klik op **Klaar voor de volgende zending**. Een creditnota en haar herfacturatie worden samen vrijgegeven.
 
 ![Prestatie geweigerd door de verzekeringsinstelling met Wat haar blokkeert, de reden van de wachtstand, het blok van de verbeterde aanvraag en Klaar voor de volgende zending](https://widecare.eu/documentation/2026/nl/_images/attente-liberer-service.nl.webp)
 
 De volgende **Genereer eFact** neemt de prestatie op in de zending van de maand die gegenereerd wordt, met haar eigen prestatiedata. Op de periode toont de banner **N prestatie(s) uit een eerdere maand** dat ze bij de zending komen.
 
-Om meerdere prestaties tegelijk vrij te geven, selecteert u ze in de lijst en kiest u **Acties → Oorzaak behandeld — factureren in de volgende zending**.
+Om meerdere prestaties tegelijk vrij te geven, selecteert u ze in de lijst en kiest u **Acties → Klaar voor de volgende zending**.
 
 Vanzelf vrijgegeven
 
@@ -13421,7 +13421,7 @@ Prestaties die wachten op een MDA-antwoord of een VI-akkoord wachten niet op u: 
 
 Op elke regel van de lijst:
 
-- **Oorzaak behandeld — factureren in de volgende zending** (vinkje) — zelfde als **Klaar voor de volgende zending**.
+- **Klaar voor de volgende zending** (vinkje) — zelfde als de knop op de fiche.
 - **Opnieuw in wacht zetten** (terugpijl) — neemt een vrijgegeven prestatie terug.
 - **Terug in zijn zending — het verwijderen ongedaan maken** — voor een met de hand verwijderde prestatie, zolang haar zending niet verzonden is.
 - **Open de zending die ze draagt** — voor een prestatie **Opgenomen in een zending**.
@@ -13431,15 +13431,15 @@ Op elke regel van de lijst:
 
 In het menu **Acties**, voor een selectie:
 
-- **Oorzaak behandeld — factureren in de volgende zending**
+- **Klaar voor de volgende zending**
 - **De lijnen tegenhouden**
 - **Herstellen — alsof nooit tegengehouden**
-- **Opgeven — nooit vorderen**
-- **Terug op de wachtlijst zetten** (voor opgegeven prestaties)
+- **Zonder gevolg klasseren — nooit vorderen**
+- **Terug op de wachtlijst zetten** (voor zonder gevolg geklasseerde prestaties)
 
 ## Een prestatie uit een zending halen
 
-Zolang een zending de status **Voorlopige versie** of **Klaar** heeft, kan een eHealth-beheerder er een prestatie uit halen:
+Zolang een zending de status **Concept** of **Klaar** heeft, kan een eHealth-beheerder er een prestatie uit halen:
 
 1. Klik op de regels van de zending op het rode minteken **Uit deze zending halen (wachtstand)**, of selecteer meerdere regels en gebruik **Acties → Uit de zending halen (in wacht)**.
 2. Kies in het venster **Prestaties uit de zending halen** een **Reden** (**In afwachting van een VI-akkoord**, **Gegevens na te kijken vóór aanrekening**, **Mag niet aangerekend worden**, **Andere reden**) en voeg een **Detail** toe voor de volgende persoon.
@@ -13449,17 +13449,17 @@ Zolang een zending de status **Voorlopige versie** of **Klaar** heeft, kan een e
 
 De prestatie komt op de wachtlijst als **Uit de zending verwijderd**. Op de zending toont de knop **Verwijderd** de verwijderde prestaties; elke regel heeft een knop om ze terug in de zending te zetten, en **Acties → Terugzetten in de zending** zet een hele selectie terug. Het bericht van de zending moet daarna opnieuw gegenereerd worden.
 
-## Prestaties opgeven
+## Prestaties zonder gevolg klasseren
 
-Wanneer een prestatie nooit betaald zal worden — de verzekeringsinstelling zal deze dagen nooit toekennen, de termijn is verstreken, of ze is uiteindelijk niet verschuldigd — selecteert u ze op de wachtlijst en kiest u **Acties → Opgeven — nooit vorderen**.
+Wanneer een prestatie nooit betaald zal worden — de verzekeringsinstelling zal deze dagen nooit toekennen, de termijn is verstreken, of ze is uiteindelijk niet verschuldigd — selecteert u ze op de wachtlijst en kiest u **Acties → Zonder gevolg klasseren — nooit vorderen**.
 
-Het venster **Deze prestaties opgeven** toont het opgegeven bedrag en vraagt een **Reden** (**Het VI zal deze dagen nooit toekennen**, **Te laat om te vorderen — termijn verstreken**, **Uiteindelijk niet verschuldigd door het VI**, **Ander**) en een **Detail**. Klik op **Opgeven**.
+Het venster **Deze prestaties zonder gevolg klasseren** toont het zonder gevolg geklasseerde bedrag en vraagt een **Reden** (**De VI zal deze dagen nooit toekennen**, **Te laat om te vorderen — termijn verstreken**, **Uiteindelijk niet verschuldigd door de VI**, **Ander**) en een **Detail**. Klik op **Zonder gevolg klasseren**.
 
-Niets wordt verwijderd: de prestatie blijft onder de filter **Opgegeven**, met de reden, en **Terug op de wachtlijst zetten** maakt de beslissing ongedaan. Een creditnota en haar herfacturatie worden altijd samen opgegeven.
+Niets wordt verwijderd: de prestatie blijft onder de filter **Zonder gevolg geklasseerd**, met de reden, en **Terug op de wachtlijst zetten** maakt de beslissing ongedaan. Een creditnota en haar herfacturatie worden altijd samen zonder gevolg geklasseerd.
 
 ## Prestaties die de verzekeringsinstelling weigerde
 
-Wanneer een afrekening een deel van een zending weigert (status **Gedeeltelijke afwijzing**), zet WideCare de geweigerde prestaties meteen bij aankomst op de lijst als **Te corrigeren**. Op de zending sluit **Geweigerde diensten in wachtlijst plaatsen** ze daarna af, zodra elke prestatie beantwoord is. Corrigeer ze, geef ze vrij, en de volgende zending naar die verzekeringsinstelling rekent ze opnieuw aan als herintroductie die naar de eerste verwijst.
+Wanneer een afrekening een deel van een zending weigert (status **Gedeeltelijke weigering**), zet WideCare de geweigerde prestaties meteen bij aankomst op de lijst als **Te corrigeren**. Op de zending sluit **Geweigerde prestaties op de wachtlijst zetten** ze daarna af, zodra elke prestatie beantwoord is. Corrigeer ze, geef ze vrij, en de volgende zending naar die verzekeringsinstelling rekent ze opnieuw aan als herintroductie die naar de eerste verwijst.
 
 Een weigering lezen: [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/).
 
@@ -13505,23 +13505,23 @@ De verzekeringsinstelling weigert **het volledige lot** (920099) bij een **blokk
 
 ## Een lijst lezen waarin zendingen opnieuw zijn verstuurd
 
-Een verworpen zending wordt nooit ter plaatse gewijzigd: ze corrigeren levert een **hernieuwde verzending** op, een nieuwe zending die het overneemt. Over een maand kan één factuur dus door een **keten** van zendingen worden gedragen. De lijst is gemaakt om u de **draad** te tonen, niet het papierwerk.
+Een geweigerde zending wordt nooit ter plaatse gewijzigd: ze corrigeren levert een **herverzending** op, een nieuwe zending die het overneemt. Over een maand kan één factuur dus door een **keten** van zendingen worden gedragen. De lijst is gemaakt om u de **reeks** te tonen, niet het papierwerk.
 
-- De status op een regel is die van de **volledige draad** — de laatste hernieuwde verzending in de keten. Een zending die verworpen, opnieuw verstuurd en daarna betaald werd, leest als **Afgerekend**, want dat is waar de factuur werkelijk staat.
-- De kolom **Huidige zending** benoemt de levende zending van de draad.
-- Een verworpen kop openen brengt u op een banner — **Herzending al aangemaakt** — met een knop **De lopende herzending openen**. De eigen status eronder is historisch: de correcties horen thuis op de levende hernieuwde verzending, niet hier.
+- De status op een regel is die van de **volledige reeks** — de laatste herverzending in de keten. Een zending die geweigerd, opnieuw verstuurd en daarna betaald werd, leest als **Afgerekend**, want dat is waar de factuur werkelijk staat.
+- De kolom **Huidige zending** benoemt de levende zending van de reeks.
+- Een geweigerde kop openen brengt u op een banner — **Herverzending al aangemaakt** — met een knop **De lopende herverzending openen**. De eigen status eronder is historisch: de correcties horen thuis op de levende herverzending, niet hier.
 
 « Mijn zendingen zijn verdwenen »
 
-De lijst opent op het filter **Actieve reeksen**, dat de reeds vervangen draden inklapt — globaal verworpen en daarna opnieuw ingediend, of opgegeven — zodra een nieuwe zending hetzelfde ziekenfonds voor dezelfde maand dekt. Eén levende regel per ziekenfonds, in plaats van een stapel doodlopende sporen.
+De lijst opent op het filter **Actieve reeksen**, dat de reeds vervangen reeksen inklapt — globaal geweigerd en daarna opnieuw ingediend, of zonder gevolg geklasseerd — zodra een nieuwe zending hetzelfde ziekenfonds voor dezelfde maand dekt. Eén levende regel per ziekenfonds, in plaats van een stapel doodlopende sporen.
 
-Er wordt niets verwijderd. Schakel over naar de filter **Vervangen / geseponeerd** om ze te zien. De lijst groepeert elke keten onder haar oorspronkelijke zending en toont elke herzending er vlak onder; op een zending opent de knop **Opvolgingen** haar herzendingen en correcties.
+Er wordt niets verwijderd. Schakel over naar de filter **Vervangen / zonder gevolg geklasseerd** om ze te zien. De lijst groepeert elke keten onder haar oorspronkelijke zending en toont elke herverzending er vlak onder; op een zending opent de knop **Opvolgingen** haar herverzendingen en correcties.
 
-![Volledig verworpen zending met haar knop Opvolging, die haar herzendingen en verbeteringen opent](https://widecare.eu/documentation/2026/nl/_images/rejet-suivis.nl.webp)
+![Volledig geweigerde zending met haar knop Opvolgingen, die haar herverzendingen en verbeteringen opent](https://widecare.eu/documentation/2026/nl/_images/rejet-suivis.nl.webp)
 
-Om te zien wat geweigerd werd, klikt u op de knop **Lijnen** van de zending en filtert u op **Geweigerd**. Op elke geweigerde lijn zegt het **Afgewezen bedrag** wat de VI niet betaalt, en wijzen de **Afwijzingscode** en de **Reden van afwijzing** in gewone taal de oorzaak aan. Om een code op te zoeken, opent u **eHealth → Configuratie → eFact-tools → eFact-weigeringscodes** (eHealth-beheerders).
+Om te zien wat geweigerd werd, klikt u op de knop **Lijnen** van de zending en filtert u op **Geweigerd**. Op elke geweigerde lijn zegt het **Geweigerd bedrag** wat de VI niet betaalt, en wijzen de **Weigeringscode** en de **Reden van de weigering** in gewone taal de oorzaak aan. Om een code op te zoeken, opent u **eHealth → Configuratie → eFact-tools → eFact-weigeringscodes** (eHealth-beheerders).
 
-![Lijnen van de zending gefilterd op Geweigerd, met het afgewezen bedrag, de afwijzingscode en de reden van elke lijn](https://widecare.eu/documentation/2026/nl/_images/13-efact-lignes-rejetees.nl.webp)
+![Lijnen van de zending gefilterd op Geweigerd, met het geweigerde bedrag, de weigeringscode en de reden van elke lijn](https://widecare.eu/documentation/2026/nl/_images/13-efact-lignes-rejetees.nl.webp)
 
 ## Frequente oorzaken van weigering → actie
 
@@ -13542,15 +13542,15 @@ Om te zien wat geweigerd werd, klikt u op de knop **Lijnen** van de zending en f
 
 Wanneer de afrekening slechts enkele regels weigert, is er **geen tweede bestand**: een ziekenfonds aanvaardt één zending per maand. WideCare zet de geweigerde prestaties terug op de eFact-wachtlijst, **Prestaties in wacht**, zodra de afrekening binnenkomt. Corrigeer ze daar één voor één — met het potlood **Corrigeren & opnieuw factureren** op een geweigerde regel wijzigt u het bedrag of de data, zie [Een zending corrigeren](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-corrections/) — en de volgende zending naar dat ziekenfonds vordert ze opnieuw, met een verwijzing naar de geweigerde factuur. De wachtlijst zelf wordt beschreven in [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/).
 
-Op de zending bevestigt **Geweigerde diensten in wachtlijst plaatsen** de overdracht en sluit het de zending af.
+Op de zending bevestigt **Geweigerde prestaties op de wachtlijst zetten** de overdracht en sluit het de zending af.
 
-![Gedeeltelijk verworpen zending met de knop Geweigerde prestaties op de wachtlijst zetten en het verworpen totaal](https://widecare.eu/documentation/2026/nl/_images/rejet-partiel-liste-attente.nl.webp)
+![Gedeeltelijk geweigerde zending met de knop Geweigerde prestaties op de wachtlijst zetten en het geweigerde totaal](https://widecare.eu/documentation/2026/nl/_images/rejet-partiel-liste-attente.nl.webp)
 
-## Globale weigering: opnieuw verzenden, vrijgeven of seponeren
+## Globale weigering: opnieuw verzenden, vrijgeven of zonder gevolg klasseren
 
 Een volledig geweigerde zending laat u drie wegen, en WideCare houdt ze bij.
 
-![Volledig verworpen zending met de knoppen Opnieuw verzenden, Zonder gevolg afsluiten en De prestaties vrijgeven, en het antwoord 920099](https://widecare.eu/documentation/2026/nl/_images/rejet-global-trois-chemins.nl.webp)
+![Volledig geweigerde zending met de knoppen Opnieuw verzenden, Zonder gevolg afsluiten en De prestaties vrijgeven, en het antwoord 920099](https://widecare.eu/documentation/2026/nl/_images/rejet-global-trois-chemins.nl.webp)
 
 ### Opnieuw verzenden
 
@@ -13566,11 +13566,11 @@ Opnieuw verzenden verstuurt de inhoud van de zending opnieuw
 
 Als de facturatie sinds de verzending **gecorrigeerd** werd — een verblijf afgesloten, een overlijden begrensd, regels opnieuw gegenereerd — zou opnieuw verzenden de bedragen van *vóór* de correctie versturen. WideCare detecteert dat en biedt **Nu opnieuw genereren** aan, dat de zending opnieuw opbouwt uit de huidige facturatie.
 
-Vink « Oorzaak van de verwerping opgelost » aan vóór de verzending
+Vink « Oorzaak van de weigering opgelost » aan vóór de verzending
 
-Ongewijzigde regels opnieuw naar een ongewijzigd ziekenfonds sturen, levert dezelfde weigering op en verbruikt een verzendingsnummer. De controles vóór verzending van een herzending tonen daarom **Herindiening van onopgeloste weigeringen** en **blokkeren de verzending** tot u **Oorzaak van de verwerping opgelost** op de zending aanvinkt — zodra vaststaat dat de oorzaak verholpen is, aan uw kant of aan die van het ziekenfonds. Als de weigering alleen over het bedrag ging en elke geweigerde regel nu een ander bedrag draagt, informeert de controle u alleen.
+Ongewijzigde regels opnieuw naar een ongewijzigd ziekenfonds sturen, levert dezelfde weigering op en verbruikt een verzendingsnummer. De controles vóór verzending van een herverzending tonen daarom **Herindiening van onopgeloste weigeringen** en **blokkeren de verzending** tot u **Oorzaak van de weigering opgelost** op de zending aanvinkt — zodra vaststaat dat de oorzaak verholpen is, aan uw kant of aan die van het ziekenfonds. Als de weigering alleen over het bedrag ging en elke geweigerde regel nu een ander bedrag draagt, informeert de controle u alleen.
 
-![Herzending geblokkeerd door de controle op een onopgeloste verwerping, met de link naar de verworpen zending en het vakje Oorzaak van de verwerping opgelost](https://widecare.eu/documentation/2026/nl/_images/rejet-renvoi-cause-resolue.nl.webp)
+![Herverzending geblokkeerd door de controle op een onopgeloste weigering, met de link naar de geweigerde zending en het vakje Oorzaak van de weigering opgelost](https://widecare.eu/documentation/2026/nl/_images/rejet-renvoi-cause-resolue.nl.webp)
 
 ### Prestaties vrijgeven
 
@@ -13578,7 +13578,7 @@ Op een zending **Geweigerd** of in **Fout** **zonder aanvaard bedrag** geeft **P
 
 ### Seponeren
 
-Soms is de verwerping terecht en valt er niets te corrigeren. **Seponeren** legt die beslissing vast: het lot **wordt niet opnieuw verzonden**, de verwerping van de instelling blijft, en het lot verlaat de werklijst « Opnieuw te verzenden ».
+Soms is de weigering terecht en valt er niets te corrigeren. **Zonder gevolg klasseren** legt die beslissing vast: het lot **wordt niet opnieuw verzonden**, de weigering van de instelling blijft, en het lot verlaat de werklijst « Opnieuw te verzenden ».
 
 Het is **omkeerbaar**: een lot waarvan werd afgezien, kan op elk moment terug op de werklijst worden gezet. Zowel de afstand als de annulatie ervan worden in het logboek van het lot genoteerd, zodat de beslissing traceerbaar blijft.
 
@@ -13590,7 +13590,7 @@ Het is geen manier om de lijst op te ruimen. Afzien betekent het verlies van het
 
 Het principe: **u duwt een geweigerd lot niet zomaar opnieuw door — u corrigeert de oorzaak bij de bron, en verstuurt dan opnieuw.**
 
-- **Lus corrigeren → opnieuw verzenden.** Nadat u de oorzaak behandeld hebt (MDA, ziekenfonds, Katz, afwezigheid, data…), verzendt u een globale weigering opnieuw, of laat u de wachtlijst de geweigerde prestaties van een gedeeltelijke weigering meenemen. **Opvolgingen** op de zending toont haar herzendingen, zodat dezelfde zending nooit twee keer vertrekt.
+- **Lus corrigeren → opnieuw verzenden.** Nadat u de oorzaak behandeld hebt (MDA, ziekenfonds, Katz, afwezigheid, data…), verzendt u een globale weigering opnieuw, of laat u de wachtlijst de geweigerde prestaties van een gedeeltelijke weigering meenemen. **Opvolgingen** op de zending toont haar herverzendingen, zodat dezelfde zending nooit twee keer vertrekt.
 - **Creditnota.** Telkens u **meer dan verschuldigd gefactureerd** hebt — een vertrek of overlijden tijdens een reeds gefactureerde maand, een te veel aangegeven forfait — corrigeert u de kant van de bewoner en klikt u, als het aandeel van het ziekenfonds geraakt wordt, op **Creditnota maken** op de betrokken zending. De creditnota vertrekt in de **volgende eFact-zending** naar dat ziekenfonds — zie [Een zending corrigeren](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-corrections/).
 
 ## De antwoorden die u kunt tegenkomen
@@ -13609,7 +13609,7 @@ Afhankelijk van het bericht van de VI kunt u, in de statussen of het logboek van
 
 - **Voorkomen is beter dan genezen**: behandel de berichten van de **automatische controle** en start **Controleer MDA** vóór **Genereer eFact** — zo vermijdt u de meeste weigeringen.
 - Een **gedeeltelijke weigering** wordt **regel per regel** op de wachtlijst gecorrigeerd; een **globale weigering** wordt **opnieuw verzonden**, onder hetzelfde verzendingsnummer.
-- Een **overfacturatie** (vertrek, overlijden, te veel aangegeven forfait) wordt gecorrigeerd met een **creditnota**, niet met een gewone herzending.
+- Een **overfacturatie** (vertrek, overlijden, te veel aangegeven forfait) wordt gecorrigeerd met een **creditnota**, niet met een gewone herverzending.
 
 ## Verder
 
@@ -13630,7 +13630,7 @@ Als het ziekenfonds regels van een eFact-zending weigert, zegt de weigeringscode
 
 ## 1. Vragen waarom regels geweigerd werden
 
-1. Open een eFact-scherm — de zending, de batch of de periode.
+1. Open een eFact-scherm — een zending, haar lijnen, een afrekening of een ontvangstbevestiging.
 2. Open de assistent vanuit de bovenbalk. Onder **Controleren in uw gegevens**, klik op **Waarom weigerde het ziekenfonds deze lijnen?**, of typ de vraag.
 3. De kaart somt elke bewoner op met de oorzaak die in de databank gelezen werd en de knop die het verbetert.
 
@@ -13688,7 +13688,7 @@ Typische gevallen: een bewoner is midden in de maand overleden of vertrokken en 
 
 ### Vanuit de zending
 
-Klik op de zending op **Creditnota maken**. De knop wordt aangeboden vanaf **Verzonden (platform)**: **Doorgestuurd naar VI**, **Ontvangstbevestiging (VI)**, **Gedeeltelijke afwijzing**, **Reliquaat aangemaakt**, **Afgerekend** en **Afgesloten**. Het ziekenfonds heeft de vordering zodra het bestand vertrekt: u hoeft niet op de afrekening te wachten.
+Klik op de zending op **Creditnota maken**. De knop wordt aangeboden vanaf **Verzonden (platform)**: **Doorgestuurd naar VI**, **Ontvangstbevestiging (VI)**, **Gedeeltelijke weigering**, **Reliquat aangemaakt**, **Afgerekend** en **Afgesloten**. Het ziekenfonds heeft de vordering zodra het bestand vertrekt: u hoeft niet op de afrekening te wachten.
 
 De assistent toont de prestaties van de zending, **standaard allemaal aangevinkt**:
 
@@ -13720,7 +13720,7 @@ Het ziekenfonds weigert een zending met een totaal van nul of minder. Een credit
 Wanneer een afrekening een deel van een zending weigert, wordt de rest betaald en vragen alleen de geweigerde regels aandacht. Op een geweigerde regel opent het potlood **Corrigeren & opnieuw factureren** (eHealth-beheerders) de assistent **Corrigeren & opnieuw factureren**, die het volgende toont:
 
 - het **oorspronkelijk gefactureerde** bedrag;
-- de **verwerping** van het ziekenfonds — code en reden, zoals teruggestuurd;
+- de **weigering** van het ziekenfonds — code en reden, zoals teruggestuurd;
 - de gecorrigeerde **Begindatum**, **Einddatum** en het aantal dagen;
 - het te vorderen **Gecorrigeerd bedrag**, vooraf ingevuld met het oorspronkelijke.
 
@@ -13731,17 +13731,17 @@ Vul de juiste waarden in, voeg een korte notitie toe over wat u gecorrigeerd heb
 WideCare doet dan het volgende:
 
 - **laat de oorspronkelijke regel geweigerd** — dat is het antwoord van het ziekenfonds en het mag niet herschreven worden;
-- vordert het gecorrigeerde bedrag opnieuw als **herindiening** met een verwijzing naar de geweigerde factuur: in de **volgende zending naar dit ziekenfonds** als een regel geweigerd werd, of in de **herzending** als het hele bestand geweigerd werd.
+- vordert het gecorrigeerde bedrag opnieuw als **herindiening** met een verwijzing naar de geweigerde factuur: in de **volgende zending naar dit ziekenfonds** als een regel geweigerd werd, of in de **herverzending** als het hele bestand geweigerd werd.
 
 Er is geen afzonderlijke reliquaatzending te genereren: de volgende gewone zending neemt de correctie mee, en haar [controles vóór verzending](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-controles/) gelden zoals gewoonlijk.
 
 Corrigeer eerst de oorzaak, daarna het bedrag
 
-Dezelfde regel opnieuw factureren met een ander bedrag lost geen verwerping op waarvan de oorzaak de verzekerbaarheid, de data of de categorie was. Lees de reden van de verwerping: als die naar het dossier van de bewoner wijst, corrigeer dat dan eerst — anders komt ook de correctie geweigerd terug.
+Dezelfde regel opnieuw factureren met een ander bedrag lost geen weigering op waarvan de oorzaak de verzekerbaarheid, de data of de categorie was. Lees de reden van de weigering: als die naar het dossier van de bewoner wijst, corrigeer dat dan eerst — anders komt ook de correctie geweigerd terug.
 
 ## Meer lezen
 
-- [Verwerpingen en hoe ze te corrigeren](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/) — een afrekening lezen, de verwerpingscodes.
+- [Weigeringen en hoe ze te corrigeren](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/) — een afrekening lezen, de weigeringscodes.
 - [Afrekeningen en betalingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-paiements/) — wat het ziekenfonds werkelijk heeft betaald.
 - [Prestaties in wacht (eFact-wachtlijst)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-attente/) — wat met de volgende zending vertrekt.
 - [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/) — de volledige cyclus.
@@ -13760,7 +13760,7 @@ U vindt alles in de app **eHealth → eFact**:
 
 - de **Cockpit** — uw stuurbord « wat nu te doen »;
 - **eFact-afrekeningen** — de lijst met ontvangen **afrekeningen**;
-- **eFact-batches** — elk lot en de groep **Betaling** van het tabblad **Info**.
+- **eFact-zendingen** — elk lot en de groep **Betaling** van het tabblad **Info**.
 
 Ontvangstbewijs ≠ afrekening
 
@@ -13784,10 +13784,10 @@ Wanneer een afrekening van de VI terugkomt (via de automatische ophaling of de k
 1. ze maakt een **afrekening (Settlement)** aan, gekoppeld aan het lot;
 2. ze **koppelt elke regel** van de afrekening terug aan de gefactureerde regel van de juiste bewoner (op NISS en bedrag);
 3. ze markeert elke regel **aanvaard** of **geweigerd**; een aanvaard forfait wordt niet herhaald in de afrekening, dus **elke niet-vermelde regel geldt als aanvaard** (AViQ-regel);
-4. het **werkt de status van de zending bij**: **Afgerekend** (alles aanvaard), **Geweigerd** (alles geweigerd) of **Gedeeltelijke afwijzing** (een mengeling, of een gedeeltelijke afrekening in afwachting van de rest);
+4. het **werkt de status van de zending bij**: **Afgerekend** (alles aanvaard), **Geweigerd** (alles geweigerd) of **Gedeeltelijke weigering** (een mengeling, of een gedeeltelijke afrekening in afwachting van de rest);
 5. als er regels geweigerd worden, **zet het de geweigerde prestaties terug op de eFact-wachtlijst**, **Prestaties in wacht**. Er wordt geen tweede bestand opgebouwd, want een ziekenfonds aanvaardt één zending per maand: u corrigeert de prestaties daar en de volgende zending naar dat ziekenfonds vordert ze opnieuw — zie [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/) en [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/).
 
-Op een zending in **Gedeeltelijke afwijzing** bevestigt **Geweigerde diensten in wachtlijst plaatsen** de overdracht en **sluit** de zending af: ze toont dan **Afgerekend**, terwijl haar geweigerd bedrag en haar afrekening bewaard blijven. De knop weigert zolang er regels nog op een afrekening wachten — sommige ziekenfondsen rekenen één zending in meerdere delen af.
+Op een zending in **Gedeeltelijke weigering** bevestigt **Geweigerde prestaties op de wachtlijst zetten** de overdracht en **sluit** de zending af: ze toont dan **Afgerekend**, terwijl haar geweigerd bedrag en haar afrekening bewaard blijven. De knop weigert zolang er regels nog op een afrekening wachten — sommige ziekenfondsen rekenen één zending in meerdere delen af.
 
 In Rekening C markeert WideCare het lot automatisch als **Betaald** zodra de afrekening een **echte betalingsreferentie** en een **positief aanvaard bedrag** draagt. Een volledig geweigerde afrekening (0 € aanvaard) draagt wel een referentie maar betaalt niets — ze wordt dus **niet** als betaald gemarkeerd.
 
@@ -13795,9 +13795,9 @@ In Rekening C markeert WideCare het lot automatisch als **Betaald** zodra de afr
 
 Menu **eHealth → eFact → Zendingen en afrekeningen → eFact-afrekeningen**. Dit is de lijst van alle ontvangen **afrekeningen (920900)**, één per betaling.
 
-De lijst toont: de **referentie**, het betrokken **lot**, de **ontvangstdatum**, het **Totaal geaccepteerd**, het **Totaal afgewezen**, het **Totaal betaald** en de **betalingsreferentie**, plus een **statusbadge**.
+De lijst toont: de **referentie**, de betrokken **zending**, de **ontvangstdatum**, het **Totaal aanvaard**, het **Totaal geweigerd**, het bedrag **Betaald volgens afrekening** en de **betalingsreferentie**, plus een **statusbadge**.
 
-![Lijst van eFact-afrekeningen: één lijn per afrekening met het lot, de ontvangstdatum, de aanvaarde, verworpen en betaalde bedragen, de betalingsreferentie en de statusbadge](https://widecare.eu/documentation/2026/nl/_images/10-efact-decomptes.webp)
+![Lijst van eFact-afrekeningen: één lijn per afrekening met het lot, de ontvangstdatum, de aanvaarde, geweigerde en betaalde bedragen, de betalingsreferentie en de statusbadge](https://widecare.eu/documentation/2026/nl/_images/10-efact-decomptes.webp)
 
 Open een afrekening voor het detail. Het scherm is **alleen-lezen** (er wordt niets manueel ingevoerd) en doorloopt drie statussen:
 
@@ -13805,12 +13805,12 @@ Open een afrekening voor het detail. Het scherm is **alleen-lezen** (er wordt ni
 | --- | --- |
 | **Ontvangen** | De afrekening is net binnen. |
 | **Verwerkt** | Haar regels zijn over het lot verdeeld. WideCare doet deze stap **automatisch** bij ontvangst. |
-| **Verzoend** (afgepunt) | U hebt **bevestigd** dat het geld effectief ontvangen is. |
+| **Afgepunt** | U hebt **bevestigd** dat het geld effectief ontvangen is. |
 
 - De knop **Proces** (verwerken) verschijnt enkel als een afrekening in *Ontvangen* is blijven staan zonder verwerking — klik om ze te verdelen.
-- De knop **Mark verzoend** bevestigt de ontvangst van de betaling zodra die op uw rekeninguittreksel gecontroleerd is. Hij wijzigt alleen de staat van de afrekening: de zending verlaat de stapel **Af te punten** van de Cockpit wanneer ze **Betaald** is (zie hieronder).
+- De knop **Als afgepunt markeren** bevestigt de ontvangst van de betaling zodra die op uw rekeninguittreksel gecontroleerd is. Hij wijzigt alleen de staat van de afrekening: de zending verlaat de stapel **Af te punten** van de Cockpit wanneer ze **Betaald** is (zie hieronder).
 
-Het tabblad **Lijnen** detailleert, regel per regel: nr., bewoner, gevraagd, aanvaard, geweigerd bedrag, het vinkje **Geaccepteerd**, en — bij weigering — de **code** en de **weigeringsreden**. Geweigerde regels springen in het rood eruit.
+Het tabblad **Lijnen** detailleert, regel per regel: nr., bewoner, gevraagd, aanvaard, geweigerd bedrag, het vinkje **Aanvaard**, en — bij weigering — de **code** en de **weigeringsreden**. Geweigerde regels springen in het rood eruit.
 
 De afrekening lezen zoals de VI ze verstuurde
 
@@ -13823,7 +13823,7 @@ Op een lot ([eFact-loten](https://widecare.eu/documentation/2026/nl/belgique/ehe
 - **Betaald** — het vinkje wordt groen wanneer het lot betaald is;
 - **Betalingsreferentie** — de referentie van de VI;
 - **Betalingsdatum** — de datum (vaak leeg in Rekening C, zie hoger);
-- **Totaal betaald** — het betaalde bedrag.
+- **Betaald volgens afrekening** — het betaalde bedrag, zoals de afrekening het vermeldt.
 
 Manueel als betaald markeren
 
@@ -13831,27 +13831,31 @@ Sommige VI’s betalen zonder bruikbare betalingsreferentie in de afrekening. Ee
 
 ### Wat de volledige factuur nog verschuldigd is
 
-Een zending is vaak één schakel van een keten: het origineel, een herzending, een correctie. De groep **Bedragen** telt de **hele keten** op, zodat een herzending toont wat haar factuur nog verschuldigd is, niet alleen haar eigen deel:
+Een zending is vaak één schakel van een keten: het origineel, een herverzending, een correctie. De groep **Bedragen** telt de **hele keten** op, zodat een herverzending toont wat haar factuur nog verschuldigd is, niet alleen haar eigen deel:
 
-- **Gefactureerd (thread)** — wat voor deze factuur bij het VI gevorderd werd;
-- **Geïnd (thread)** — wat de afrekeningen betaald hebben;
-- **Openstaand (keten)** — wat nog verwacht wordt.
+- **Gefactureerd (reeks)** — wat voor deze factuur bij de VI gevorderd werd, geteld vanaf de dag dat ze vertrekt: een zending in voorbereiding vordert nog niets;
+- **Betaald volgens afrekening (reeks)** — wat de afrekeningen betaald hebben;
+- **Later heringediend (reeks)** — de geweigerde prestaties die de zending van een andere maand voortaan vordert: daar zijn ze verschuldigd;
+- **Zonder gevolg geklasseerd (reeks)** — wat zonder gevolg werd geklasseerd;
+- **Nog verschuldigd (reeks)** — wat nog verwacht wordt.
 
-![Groep Bedragen van een zending met Gefactureerd (keten), Ontvangen (keten), Openstaand (keten) en de knop om het saldo af te sluiten](https://widecare.eu/documentation/2026/nl/_images/paiement-fil-montants.nl.webp)
+De vijf kloppen samen: gefactureerd = betaald + later heringediend + zonder gevolg geklasseerd + nog verschuldigd. De lijst van de zendingen, de Cockpit en het facturatiedashboard tonen dezelfde bedragen.
 
-Soms komt het saldo nooit binnen omdat het **nooit verschuldigd** was — typisch dagen die gefactureerd werden voordat een ziekenhuisopname of een verlof werd ingevoerd. Klik op **Dit saldo is niet verschuldigd — boek het af**: de assistent toont wat **Gevorderd bij het VI** werd, wat **Geïnd** werd en wat **Nog terug te vorderen** is. Vul het **Niet-verschuldigd bedrag** en een **Reden** in, en klik dan op **Afboeken**. Niets van wat naar het VI verzonden werd, wordt geannuleerd: de keten meldt gewoon geen schuld meer die niet bestaat, en de zending toont het bedrag **Afgeboekt (niet verschuldigd)** met de **Reden van afboeking**.
+![Groep Bedragen van een zending met wat gefactureerd en betaald werd en wat nog verschuldigd is voor de hele reeks, en de knop om het saldo te klasseren](https://widecare.eu/documentation/2026/nl/_images/paiement-fil-montants.nl.webp)
+
+Soms komt het saldo nooit binnen omdat het **nooit verschuldigd** was — typisch dagen die gefactureerd werden voordat een ziekenhuisopname of een verlof werd ingevoerd. Klik op **Dit saldo is niet verschuldigd — zonder gevolg klasseren**: de assistent toont wat **Gevorderd bij de VI** werd, wat **Betaald volgens afrekening** is en wat **Nog terug te vorderen** is. Vul het **Niet-verschuldigd bedrag** en een **Reden** in, en klik dan op **Zonder gevolg klasseren**. Niets van wat naar de VI verzonden werd, wordt geannuleerd: de reeks meldt gewoon geen schuld meer die niet bestaat, en de zending toont het bedrag **Zonder gevolg geklasseerd (niet verschuldigd)** met de **Reden van de klassering zonder gevolg**.
 
 ![Venster Zonder gevolg afsluiten met wat gevorderd, ontvangen en nog te recupereren is, het niet verschuldigde bedrag, de reden en Zonder gevolg afsluiten](https://widecare.eu/documentation/2026/nl/_images/paiement-classer-solde.nl.webp)
 
 Een kader **Status** toont in één badge waarop het lot wacht: *In afwachting van VI-antwoord*, *In afwachting van afrekening (920900)*, *Voltooid* of *Geweigerd*. Wanneer een lot **Afgerekend** is, laat de knop **Sluiten** toe het definitief te klasseren.
 
-In de lotenlijst helpen de filters **Betaald** / **Onbetaald** en de optionele kolommen **Betalingsref.**, **Betalingsdatum**, **Bedrag betaald** om maand per maand de balans op te maken.
+In de lijst van de zendingen helpen de filters **Betaald** / **Onbetaald** en de optionele kolommen **Betalingsref.**, **Betalingsdatum**, **Betaald volgens afrekening** om maand per maand de balans op te maken.
 
 ## 4. De zending boekhoudkundig verwerken
 
 Een vordering in derdebetalersregeling loopt over het gezondheidsnetwerk en **boekt niets in uw boeken**. Zonder een bewuste stap zou de volledige inkomstenstroom van de ziekenfondsen onzichtbaar blijven voor de boekhouding.
 
-Op een zending **Afgerekend** of **Afgesloten** — en op het aanvaarde deel van een zending in **Gedeeltelijke afwijzing** of **Reliquaat aangemaakt** — boekt **Boekhoudkundig document aanmaken** ze als klantfactuur aan het ziekenfonds, in het RIZIV-journaal. De prestaties van de zending worden overgenomen **gegroepeerd per bewoner**, elk met haar eigen opbrengstrekening.
+Op een zending **Afgerekend** of **Afgesloten** — en op het aanvaarde deel van een zending in **Gedeeltelijke weigering** of **Reliquat aangemaakt** — boekt **Boekhoudkundig document aanmaken** ze als klantfactuur aan het ziekenfonds, in het RIZIV-journaal. De prestaties van de zending worden overgenomen **gegroepeerd per bewoner**, elk met haar eigen opbrengstrekening.
 
 Pas nadat het ziekenfonds heeft afgerekend
 
@@ -13870,20 +13874,22 @@ Een zending die al een levend boekhoudkundig document draagt, kan niet opnieuw w
 Menu **eHealth → eFact → Te behandelen → Cockpit** (ook bereikbaar vanuit een periode of een dashboardkaart). De Cockpit ordent al het werk in **actiestapels**, elk met een bedrag, een teller en haar knoppen:
 
 - **Te verzenden** — **Alles verzenden** (eHealth-beheerders) bouwt het bestand van elke nog te verzenden zending en verstuurt ze; een zending waarvan de controles vóór verzending falen, blijft achter, en het verslag zegt hoeveel;
-- **In afwachting VI** — **Antwoorden ophalen** en, als er antwoorden te laat zijn, **Achterstallige tonen**;
+- **In afwachting van de VI** — **Antwoorden ophalen** en, als er antwoorden te laat zijn, **Achterstallige tonen**;
 - **Te corrigeren** — de zendingen die gecorrigeerd en opnieuw verzonden moeten worden;
 - **Af te punten** en **Achterstallige VI-betalingen** — zie hieronder;
 - **Ontvangen afrekeningen** — het geïnde geld: **Afrekeningen bekijken** opent de afrekeningen, **Waar is het geld** de tabellen per periode en per VI.
 
-Boven de stapels openen knoppen de **Verworpen lijnen**, de zendingen **In wacht (MDA)**, de **Verzendfouten**, de **Stub-verzendingen** (gesimuleerde zendingen, als die er zijn), de **Prestaties in wacht** en de **VI-ophalingen**.
+Boven de stapels openen knoppen de **Geweigerde lijnen**, de zendingen **In wacht (MDA)**, de **Verzendfouten**, de **Gesimuleerde verzendingen** (gesimuleerde zendingen, als die er zijn), de **Prestaties in wacht** en de **VI-ophalingen**.
+
+De filters van de zendingenlijst dragen de naam van de stapels en tonen dezelfde zendingen.
 
 Drie stapels beantwoorden de betalingsvraag rechtstreeks.
 
-![eFact-cockpit met zijn knoppen bovenaan en zijn actiestapels, met Alles verzenden, Afrekeningen bekijken en de verwerpingen per oorzaak](https://widecare.eu/documentation/2026/nl/_images/paiement-cockpit.nl.webp)
+![eFact-cockpit met zijn knoppen bovenaan en zijn actiestapels, met Alles verzenden, Afrekeningen bekijken en de weigeringen per oorzaak](https://widecare.eu/documentation/2026/nl/_images/paiement-cockpit.nl.webp)
 
-- **Af te punten** — de zendingen met een **aanvaard bedrag** waarvan het vakje **Betaald** nog niet aangevinkt is (afgerekend, afgesloten, of het aanvaarde deel van een gedeeltelijke weigering) en waarvan de betalingstermijn van de VI niet verstreken is: daarna gaan ze naar **Achterstallige VI-betalingen**. Het verwachte totaalbedrag wordt getoond; de knop **Betalingen afpunten** opent de lijst. Een zending verlaat deze stapel wanneer ze **Betaald** wordt: vanzelf wanneer de afrekening een echte betalingsreferentie en een positief bedrag draagt, anders met **Betaald markeren**.
-- **Achterstallige VI-betalingen** — de zendingen die **aanvaard maar nog steeds onbetaald** zijn en waarvan de **VI-betaaltermijn verstreken** is. Zie het aanmanen hieronder.
-- **Verworpen lijnen** — de **werklijst** van geweigerde regels die nog opnieuw verzonden moeten worden (bewoner + code + bedrag), filterbaar op oorzaak, VI en maand.
+- **Af te punten** — de zendingen die de VI **aanvaard** heeft en waarvan het vakje **Betaald** nog niet aangevinkt is. Een gedeeltelijk geweigerde zending komt hier zodra het geweigerde deel opnieuw verzonden of zonder gevolg geklasseerd is. Wanneer er betalingen te laat zijn, zegt de kaart hoeveel. Het verwachte totaalbedrag wordt getoond; de knop **Betalingen afpunten** opent de lijst. Een zending verlaat deze stapel wanneer ze **Betaald** wordt: vanzelf wanneer de afrekening een echte betalingsreferentie en een positief bedrag draagt, anders met **Betaald markeren**.
+- **Achterstallige VI-betalingen** — onder de nog onbetaalde zendingen, die waarvan de **VI-betaaltermijn verstreken** is, met het aan te manen bedrag. Zie het aanmanen hieronder.
+- **Geweigerde lijnen** — de **werklijst** van geweigerde regels die nog opnieuw verzonden moeten worden (bewoner + code + bedrag), filterbaar op oorzaak, VI en maand.
 
 Twee bakens vervolledigen het beeld:
 
@@ -13898,7 +13904,7 @@ Als zendingen blijven hangen, bevraagt de knop **Antwoorden ophalen** het VI-pla
 
 De stapel **Achterstallige VI-betalingen** lijst de zendingen op die door de VI **aanvaard** maar na de VI-betaaltermijn **niet betaald** zijn. De knop **Opvolging (per VI)** opent die loten **gegroepeerd per verzekeringsinstelling**: u ziet meteen **wie u moet aanmanen** en **voor welk bedrag** (het aanvaarde totaal wordt per VI opgeteld).
 
-Om het VI te schrijven, opent u de zending en klikt u op **VI contacteren** in de berichtenbalk onderaan het formulier, naast **Notitie loggen**: dat bereidt een e-mail voor aan de juiste facturatiecorrespondent.
+Om de VI te schrijven, opent u de zending en klikt u op **VI contacteren** in de berichtenbalk onderaan het formulier, naast **Notitie loggen**: dat bereidt een e-mail voor aan de juiste facturatiecorrespondent.
 
 ## 7. Verwijlintresten (moratoire intresten)
 
@@ -13908,7 +13914,7 @@ Een te laat betaalde zending kan recht geven op **nalatigheidsintresten**. WideC
 - de VI moet betalen **tegen het einde van de 2e maand na de indiening**: dat is de **Betalingstermijn VI**;
 - na die datum lopen de intresten, berekend als: **aanvaard bedrag × jaarlijkse wettelijke rentevoet × dagen vertraging / 365**.
 
-Op het lot verschijnt, zodra de termijn verstreken is en het lot nog onbetaald, een groep **Verwijlinterest (VI)** met de **termijn**, de **dagen vertraging** en de **verschuldigde intrest**. De lotenlijst biedt de filter **Betaling VI te laat** en een kolom **Betaaldeadline VI** (rood indien verstreken).
+Op de zending verschijnt, zodra de termijn verstreken is en de zending nog onbetaald, een groep **Verwijlinterest (VI)** met de **termijn**, de **dagen vertraging** en de **verschuldigde intrest**. De lijst van de zendingen biedt de filter **Achterstallige VI-betalingen** en een kolom **Betaaldeadline VI** (rood indien verstreken).
 
 De wettelijke rentevoet invullen
 
@@ -13919,9 +13925,9 @@ De berekening blijft op **0 zolang de wettelijke rentevoet niet ingevoerd is**. 
 - Het **ontvangstbewijs (931000)** betaalt niets; enkel de **afrekening (920900)** zegt wat effectief betaald wordt.
 - WideCare **punt de afrekening automatisch af**: regels toegewezen, status van de zending bijgewerkt, geweigerde prestaties terug op de wachtlijst.
 - In **Rekening C** markeert een afrekening met echte betalingsreferentie het lot automatisch als **Betaald** (de betaaldatum kan leeg blijven).
-- Een afrekening **afpunten** (**Mark verzoend**) betekent het ontvangen geld bevestigen; de stapel **Af te punten** van de Cockpit volgt het vakje **Betaald** van de zending, en de **aan te manen VI’s** staan ernaast.
-- Een saldo dat nooit verschuldigd was, wordt afgesloten met **Dit saldo is niet verschuldigd — boek het af**.
-- **Nalatigheidsintresten** worden pas berekend nadat u de **wettelijke rentevoet** in de eHealth-instellingen hebt ingevuld.
+- Een afrekening **afpunten** (**Als afgepunt markeren**) betekent het ontvangen geld bevestigen; de stapel **Af te punten** van de Cockpit volgt het vakje **Betaald** van de zending, en de **aan te manen VI’s** staan ernaast.
+- Een saldo dat nooit verschuldigd was, wordt afgesloten met **Dit saldo is niet verschuldigd — zonder gevolg klasseren**.
+- **Verwijlinteresten** worden pas berekend nadat u de **wettelijke rentevoet** in de eHealth-instellingen hebt ingevuld.
 
 ## Meer weten
 
@@ -14484,7 +14490,7 @@ Alles wordt gelezen op het **uur van de controle**. De personeelslijst wordt opg
 - **Opname** en **Heropname**;
 - **Interne overdracht** (met de verlaten sector, **Sector van herkomst**);
 - **Definitief vertrek** (met de **Reden van vertrek** en de dag waarop de kamer werd vrijgemaakt);
-- **Vertrek in afwezigheid** en **Terugkeer uit afwezigheid** (met het **Type afwezigheid** en de bestemming).
+- **Vertrek in afwezigheid** en **Terugkeer uit afwezigheid** (met het **Afwezigheidstype** en de bestemming).
 
 Elke regel toont de datum en het uur, de bewoner, de kamer, de sector en de Katz-categorie die op die dag gold. De filters **Opnames**, **Interne overdrachten**, **Definitieve vertrekken**, **Afwezigheden** en **Datum** beperken de lijst; de draaitabelweergave telt de bewegingen per type en per sector, per maand als u groepeert op **Maand**.
 
@@ -17489,7 +17495,7 @@ Deze pagina bundelt de korte antwoorden op de vragen die alleen in **België** r
 
 ### Wat toont het dashboard in België?
 
-Het **Facturatie → Dashboard** krijgt twee Belgische kaarten. **Woonzorgcentrum** telt wat u moet voorbereiden vóór het factureren: **Op te vragen MDA**, **Te evalueren Katz**, **Te versturen akkoordaanvragen** en **Opname niet akkoord door de VI**. **Verzekeringsinstellingen (eFact)** toont de eFact-stapels: **Te verzenden**, **In afwachting VI**, **Te corrigeren**, **Af te punten**, **Achterstallige VI-betalingen**… Klik op een cijfer om de records te openen die erachter zitten. → [Een maand factureren in België](https://widecare.eu/documentation/2026/nl/belgique/facturation/)
+Het **Facturatie → Dashboard** krijgt twee Belgische kaarten. **Woonzorgcentrum** telt wat u moet voorbereiden vóór het factureren: **Op te vragen MDA**, **Te evalueren Katz**, **Te versturen akkoordaanvragen** en **Opname niet akkoord door de VI**. **Verzekeringsinstellingen (eFact)** toont de eFact-stapels: **Te verzenden**, **In afwachting van de VI**, **Te corrigeren**, **Af te punten**, **Achterstallige VI-betalingen**… Klik op een cijfer om de records te openen die erachter zitten. → [Een maand factureren in België](https://widecare.eu/documentation/2026/nl/belgique/facturation/)
 
 ### Waar stel ik de Belgische kamers en tarieven in?
 
@@ -17549,11 +17555,11 @@ De **MDA** controleert of een bewoner **in orde is met de verzekerbaarheid** en 
 
 ### Hoe controleer ik de MDA-verzekerbaarheid van een bewoner?
 
-Maak een **MDA-aanvraag** aan (menu **eHealth → Verzekerbaarheid → MDA-aanvragen**) met de bewoner, het vooraf ingevulde INSZ en de periode (standaard de lopende maand), en klik op **Verzenden (synchroon)**: de verzending gebeurt onmiddellijk en het antwoord komt meteen terug. Raadpleeg vervolgens de samenvatting en de verzekerbaarheidsperiodes. → [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/)
+Maak een **MDA-aanvraag** aan (menu **eHealth → Verzekerbaarheid → MDA-verzoeken**) met de bewoner, het vooraf ingevulde INSZ en de periode (standaard de lopende maand), en klik op **Verzenden (synchroon)**: de verzending gebeurt onmiddellijk en het antwoord komt meteen terug. Raadpleeg vervolgens de samenvatting en de verzekerbaarheidsperiodes. → [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/)
 
 ### Hoe controleer ik meerdere bewoners tegelijk?
 
-Start de controle **per lot**: selecteer de bewoners (u kunt een **kolom plakken** met namen/INSZ), de periode, en verzend het volledige lot. Gebruik **Synchronisatie verzenden** voor kleine volumes, of **Asynchroon verzenden** voor grote maandelijkse loten — het antwoord haalt u daarna op met **Controleer reacties** (vereist minstens 2 bewoners). → [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/)
+Start de controle **per lot**: selecteer de bewoners (u kunt een **kolom plakken** met namen/INSZ), de periode, en verzend het volledige lot. Gebruik **Synchroon verzenden** voor kleine volumes, of **Asynchroon verzenden** voor grote maandelijkse loten — het antwoord haalt u daarna op met **Antwoorden controleren** (vereist minstens 2 bewoners). → [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/)
 
 ### Wanneer moet ik de MDA doen?
 
@@ -17573,7 +17579,7 @@ Een verzoek dat het platform zonder enig antwoord heeft afgesloten, toont **No F
 
 ### Wat gebeurt er als een bewoner zijn verzekerbaarheid verliest en daarna terugkrijgt?
 
-WideCare vergelijkt met de vorige controle en toont het resultaat in het tabblad **eHealth** van de facturatieperiode. Een bewoner die **niet meer verzekerbaar** is, wordt daar vermeld; op de eFact-zending verplaatst **Niet-verzekerden op de wachtlijst zetten** zijn prestaties naar de eFact-wachtlijst. Zodra de bewoner **opnieuw verzekerbaar** is, geeft de volgende **Genereer eFact** die prestaties vrij en vertrekken ze met de volgende zending naar het VI. Er is geen aparte actie uit te voeren. → [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/)
+WideCare vergelijkt met de vorige controle en toont het resultaat in het tabblad **eHealth** van de facturatieperiode. Een bewoner die **niet meer verzekerbaar** is, wordt daar vermeld; op de eFact-zending verplaatst **Niet-verzekerden op de wachtlijst zetten** zijn prestaties naar de eFact-wachtlijst. Zodra de bewoner **opnieuw verzekerbaar** is, geeft de volgende **Genereer eFact** die prestaties vrij en vertrekken ze met de volgende zending naar de VI. Er is geen aparte actie uit te voeren. → [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/)
 
 ---
 
@@ -17593,7 +17599,7 @@ Een verblijf starten → **Opname-akkoord (Bijlage 7)**; een afwezigheid / zieke
 
 ### Wat zijn de statussen van een akkoord, en wat te doen bij een weigering?
 
-Een akkoord doorloopt **Voorlopige versie** (voorbereid, niet verzonden), **Verzonden (platform)**, **In afwachting van de VI**, daarna **Geaccepteerd** of **Geweigerd** — de beslissing die op basis van de brief van het ziekenfonds wordt geregistreerd, of elektronisch gelezen met **eAgreement Light v2**. Een elektronische weigering (**Geweigerd**, met een reden) moet u corrigeren en opnieuw verzenden. Bij een weigering toont WideCare de **reden in klare taal, in het Frans en het Nederlands**, rechtstreeks op het akkoord — zo weet u wat u moet corrigeren (vaak INSZ, ziekenfonds of datums) vóór u opnieuw verzendt. → [Akkoord geweigerd (eAgreement) — oorzaken en oplossingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement-refus/)
+Een akkoord doorloopt **Concept** (voorbereid, niet verzonden), **Verzonden (platform)**, **In afwachting van de VI**, daarna **Aanvaard** of **Geweigerd** — de beslissing die op basis van de brief van het ziekenfonds wordt geregistreerd, of elektronisch gelezen met **eAgreement Light v2**. Een elektronische weigering (**Geweigerd**, met een reden) moet u corrigeren en opnieuw verzenden. Bij een weigering toont WideCare de **reden in klare taal, in het Frans en het Nederlands**, rechtstreeks op het akkoord — zo weet u wat u moet corrigeren (vaak INSZ, ziekenfonds of datums) vóór u opnieuw verzendt. → [Akkoord geweigerd (eAgreement) — oorzaken en oplossingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement-refus/)
 
 ### Kan ik een beweging registreren zonder INSZ?
 
@@ -17617,7 +17623,7 @@ Van de tellers bovenaan de periode zijn **MDA** en **Katz te doen** Belgisch: be
 
 ### Hoe genereer ik de eFact-loten?
 
-Zodra de periode de status **Gegenereerd** heeft en de MDA aangevraagd is, klikt u op **Genereer eFact** — vóór **Facturen aanmaken**; de loten worden opgebouwd op basis van de ziekenfondsregels van de periode, niet op basis van de facturen. WideCare stelt de **loten** samen — één elektronisch bestand per verzekeringsinstelling — en toont daarna de lijst **eFact-batches** (VI, referentie, maand, status, gefactureerde/aanvaarde/geweigerde bedragen, en code + reden bij weigering). → [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
+Zodra de periode de status **Gegenereerd** heeft en de MDA aangevraagd is, klikt u op **Genereer eFact** — vóór **Facturen aanmaken**; de loten worden opgebouwd op basis van de ziekenfondsregels van de periode, niet op basis van de facturen. WideCare stelt de **loten** samen — één elektronisch bestand per verzekeringsinstelling — en toont daarna de lijst **eFact-zendingen** (VI, referentie, maand, status, gefactureerde/aanvaarde/geweigerde bedragen, en code + reden bij weigering). → [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
 
 ### Wat is een lot per unie?
 
@@ -17625,7 +17631,7 @@ De verzendingen worden gegroepeerd **per unie** (de grote VI-families), niet per
 
 ### Hoe verzend ik een eFact-periode en volg ik de antwoorden op?
 
-Open **eHealth → eFact → Te behandelen → Cockpit** (of de loten) en klik op **Alles verzenden** (of lot per lot); de verzendingen vertrekken via eHealth naar de ziekenfondsen. Klik daarna op **Antwoorden ophalen**: elk lot gaat van **Verzonden (platform)** naar **Ontvangstbevestiging (VI)**, daarna **Afgerekend** — of **Gedeeltelijke afwijzing** / **Geweigerd** —, waarbij WideCare de aanvaarde/geweigerde bedragen automatisch afstemt. → [Een maand factureren in België](https://widecare.eu/documentation/2026/nl/belgique/facturation/) · [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
+Open **eHealth → eFact → Te behandelen → Cockpit** (of de loten) en klik op **Alles verzenden** (of lot per lot); de verzendingen vertrekken via eHealth naar de ziekenfondsen. Klik daarna op **Antwoorden ophalen**: elk lot gaat van **Verzonden (platform)** naar **Ontvangstbevestiging (VI)**, daarna **Afgerekend** — of **Gedeeltelijke weigering** / **Geweigerd** —, waarbij WideCare de aanvaarde/geweigerde bedragen automatisch afstemt. → [Een maand factureren in België](https://widecare.eu/documentation/2026/nl/belgique/facturation/) · [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
 
 ### Ik ontvang een ontvangstbewijs (931000) na de verzending, moet ik wachten?
 
@@ -17772,7 +17778,7 @@ De Belgische **elektronische identiteitskaart**. Gelezen met een kaartlezer vult
 
 ## eFact
 
-**Elektronische** verzending van het **ziekenfondsaandeel** (het RIZIV-forfait) naar de ziekenfondsen via het eHealth- / MyCareNet-netwerk, met opvolging van ontvangstbevestigingen, afrekeningen, aanvaardingen en verwerpingen. Zie: [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
+**Elektronische** verzending van het **ziekenfondsaandeel** (het RIZIV-forfait) naar de ziekenfondsen via het eHealth- / MyCareNet-netwerk, met opvolging van ontvangstbevestigingen, afrekeningen, aanvaardingen en weigeringen. Zie: [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
 
 ## eFact-lot
 
@@ -17780,7 +17786,7 @@ Een **elektronisch bestand** dat de forfaits van één eFact-verzending groepeer
 
 ## Cockpit eFact
 
-**Opvolgingsweergave** van de elektronische facturatie: de status van alle loten en verzendingen in één oogopslag (verzonden, aanvaard, verworpen, in behandeling). Zie: [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
+**Opvolgingsweergave** van de elektronische facturatie: de status van alle loten en verzendingen in één oogopslag (verzonden, aanvaard, geweigerd, in behandeling). Zie: [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
 
 ## eHealth
 
@@ -18508,10 +18514,10 @@ Wanneer een eFact wordt samengesteld voor een jaar dat nog geen tarief heeft, st
 *Facturatie → Configuratie → Tarieven en regels → Facturatiecodes.* De **pseudocodes** waarmee het ziekenfonds wordt gefactureerd. Elke code draagt zijn **Pseudocode**, zijn **Categorie** en, voor het dagforfait:
 
 - **Gefedereerde entiteit**: wie de code publiceert — Wallonië (AViQ), Brussel (Iriscare)… Elke entiteit heeft een eigen reeks voor dezelfde Katz-categorieën;
-- **Katz-categorie** en **Sector**: een bewoner Katz B in een MR wordt gefactureerd met de MR-code, nooit met die van de MRS — het ziekenfonds verwerpt een pseudocode die niet overeenkomt met de erkende sector;
+- **Katz-categorie** en **Sector**: een bewoner Katz B in een MR wordt gefactureerd met de MR-code, nooit met die van de MRS — het ziekenfonds weigert een pseudocode die niet overeenkomt met de erkende sector;
 - **Gedeeltelijke tegemoetkoming (IP)**: de variant waarbij de patiënt een deel van het forfait draagt.
 
-Een supplement dat aan het ziekenfonds wordt gemeld, draagt zijn **Pseudocode** op het product, en zijn productcategorie is **Aangegeven bij het VI (ET50)** (zie [Supplementen toepassen](https://widecare.eu/documentation/2026/nl/facturation/application-supplements/)).
+Een supplement dat aan het ziekenfonds wordt gemeld, draagt zijn **Pseudocode** op het product, en zijn productcategorie is **Aangegeven bij de VI (ET50)** (zie [Supplementen toepassen](https://widecare.eu/documentation/2026/nl/facturation/application-supplements/)).
 
 ## Ziekenfondsen en OCMW’s
 
@@ -18603,8 +18609,8 @@ Zie [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/
 
 | Instelling | Waarvoor het dient | Aanbevolen waarde |
 | --- | --- | --- |
-| **NIHII van de zorgverlener** | Het NIHII-11 van de zorgverlener die de MDA-verzoeken indient, vereist door WalCareNet / MyCareNet. | Het RIZIV-nummer van een zorgverlener van uw instelling. |
-| **E-mail voor no-facet-melding** | Het adres dat wordt gebruikt om aan het intermutualistisch college een MDA-verzoek te melden dat het platform zonder enig antwoord van een ziekenfonds heeft afgesloten. | Laat het standaardadres staan. |
+| **RIZIV-nummer van de zorgverlener** | Het NIHII-11 van de zorgverlener die de MDA-verzoeken indient, vereist door WalCareNet / MyCareNet. | Het RIZIV-nummer van een zorgverlener van uw instelling. |
+| **E-mail voor No-Facet-melding** | Het adres dat wordt gebruikt om aan het intermutualistisch college een MDA-verzoek te melden dat het platform zonder enig antwoord van een ziekenfonds heeft afgesloten. | Laat het standaardadres staan. |
 
 ## eAgreement Light
 
@@ -18633,11 +18639,11 @@ Hetzelfde blok bevat **eAgreement Light v2**, standaard uitgeschakeld: ingeschak
 
 | Instelling | Waarvoor het dient |
 | --- | --- |
-| **Bankdagboek Rekening C** | Het bankdagboek van die rekening. Het **IBAN** en de **BIC** die in het eFact-bestand worden geschreven, komen van de bankrekening ervan; ze worden, alleen-lezen, onder het veld getoond. |
+| **Compte C-bankdagboek** | Het bankdagboek van die rekening. Het **IBAN** en de **BIC** die in het eFact-bestand worden geschreven, komen van de bankrekening ervan; ze worden, alleen-lezen, onder het veld getoond. |
 
-Anders verwerpt WalCareNet het bestand
+Anders weigert WalCareNet het bestand
 
-Een dagboek waarvan de bankrekening geen IBAN of geen BIC heeft, toont een waarschuwing onder het veld. Vul ze in op de bankrekening (en de BIC op de bank ervan): anders **verwerpt** WalCareNet **het lot** met **104511** (IBAN) of **105311** (BIC). Zie [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/).
+Een dagboek waarvan de bankrekening geen IBAN of geen BIC heeft, toont een waarschuwing onder het veld. Vul ze in op de bankrekening (en de BIC op de bank ervan): anders **weigert** WalCareNet **het lot** met **104511** (IBAN) of **105311** (BIC). Zie [eFact-weigeringen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/).
 
 ## eFact-hoofding
 
@@ -18657,7 +18663,7 @@ Een erkenning kan het dagboek van Rekening C en de contactpersoon op haar eigen 
 - [Verzekerbaarheid (MDA)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/mda/)
 - [Akkoorden (eAgreement)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/eagreement/)
 - [Elektronische facturatie (eFact)](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact/)
-- [eFact-verwerpingen — oorzaken en oplossingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/)
+- [eFact-weigeringen — oorzaken en oplossingen](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-rejets/)
 
 
 ---

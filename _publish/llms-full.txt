@@ -2759,7 +2759,7 @@ Voir [Identité eHealth et connexion eID](https://widecare.eu/documentation/2026
 
 Mode de test
 
-Tant que **Mode simulation (développement)** est coché dans **Paramètres**, onglet **eHealth**, les réponses d’assurabilité et du DMG sont simulées : rien ne sort de WideCare. L’eAttest a son propre mode de test, signalé par un bandeau **Stub** sur l’attestation. Gardez-les actifs jusqu’à la mise en production de votre cabinet.
+Tant que **Mode simulation (développement)** est coché dans **Paramètres**, onglet **eHealth**, les réponses d’assurabilité et du DMG sont simulées : rien ne sort de WideCare. L’eAttest a son propre mode de test, signalé par un bandeau **Simulé** sur l’attestation. Gardez-les actifs jusqu’à la mise en production de votre cabinet.
 
 ## Ce que la Belgique ajoute à l’application Cabinet
 
@@ -3052,7 +3052,7 @@ L’onglet **Réponse** affiche le **Numéro de justificatif**, le **Numéro de 
 
 Mode de test
 
-Tant que l’eAttest fonctionne en mode de test, la réponse est simulée : l’attestation affiche un bandeau **Stub** et rien n’arrive à la mutualité. Demandez au support WideCare de passer à l’envoi réel une fois votre accès aux services MyCareNet en place.
+Tant que l’eAttest fonctionne en mode de test, la réponse est simulée : l’attestation affiche un bandeau **Simulé** et rien n’arrive à la mutualité. Demandez au support WideCare de passer à l’envoi réel une fois votre accès aux services MyCareNet en place.
 
 ## Pour continuer
 
@@ -3539,7 +3539,7 @@ Plutôt que de la saisir, cliquez sur **Lire la carte eID** dans l’en-tête de
 Le bloc mutuelle du dossier porte les champs belges :
 
 - **Mutuelle**, **régime d’assurance**, **code d’affiliation**, **CT1**, **CT2**, **statut BIM** ;
-- **Contrôle MDA** : **Vérification MDA requise**, **dernière MDA**, **État MDA**, **Assuré**, **dernier contrôle**.
+- **Vérification MDA** : **Vérification MDA requise**, **dernière MDA**, **État MDA**, **Assuré**, **dernier contrôle**.
 
 Le bouton **Vérifier assurabilité** envoie une [demande MDA](https://widecare.eu/documentation/2026/belgique/ehealth/mda/) et remplit tout seul la mutuelle, le statut BIM et les codes CT1/CT2.
 
@@ -11619,7 +11619,7 @@ Le **cockpit eFact** rassemble tout ce qui reste à faire en piles : à envoyer
 
 ### Un envoi par mois, et la liste d’attente
 
-Un organisme assureur accepte **un envoi par mois** d’une maison de repos. Il n’y a plus de lot séparé de reliquat ou de note de crédit : une prestation qui ne peut pas partir avec son mois — en attente d’un accord de l’OA ou d’une réponse MDA, retirée à la main, refusée par l’organisme assureur, ou une note de crédit à envoyer — attend dans **eHealth → eFact → À traiter → Prestations en attente**. Une fois sa cause traitée (**Prêt pour l’envoi suivant**), le prochain **Générer eFact** la réclame, avec ses propres dates de prestation. Les bandeaux bleus de la période (**N prestation(s) retenue(s)**, **N prestation(s) d’un mois antérieur**…) montrent ce qui passe d’un mois à l’autre.
+Un organisme assureur accepte **un envoi par mois** d’une maison de repos. Il n’y a plus de lot séparé de reliquat ou de note de crédit : une prestation qui ne peut pas partir avec son mois — en attente d’un accord de l’OA ou d’une réponse MDA, retirée à la main, refusée par l’organisme assureur, ou une note de crédit à envoyer — attend dans **eHealth → eFact → À traiter → Prestations en attente**. Une fois sa cause traitée (**Prête pour l’envoi suivant**), le prochain **Générer eFact** la réclame, avec ses propres dates de prestation. Les bandeaux bleus de la période (**N prestation(s) retenue(s)**, **N prestation(s) d’un mois antérieur**…) montrent ce qui passe d’un mois à l’autre.
 
 → [Rejets eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-rejets/) · [Décomptes et paiements](https://widecare.eu/documentation/2026/belgique/ehealth/efact-paiements/) · [Prestations en attente (liste d’attente eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact-attente/)
 
@@ -11678,7 +11678,7 @@ Selon sa **catégorie**, un supplément est soit **déclaré** à l’organisme 
 Le **Facturation → Tableau de bord** gagne deux cartes belges :
 
 - **Maison de repos** — ce qu’il faut préparer avant de facturer : **MDA à demander** (habitants avec une mutuelle et rien demandé ce mois-ci), **Katz à évaluer** (pas d’évaluation, ou réévaluation due), **Demandes d’accord à envoyer** (brouillons non envoyés à la mutuelle) et **Admission pas accordée par l’OA** (non envoyée, en attente de la mutuelle, refusée, ou sans demande). Elle ouvre aussi le [tableau d’occupation](https://widecare.eu/documentation/2026/belgique/occupation-mr-mrs/), les requêtes et lots MDA et les demandes eAgreement.
-- **Organismes assureurs (eFact)** — les piles eFact : **À envoyer**, **En attente OA**, **À corriger**, **À pointer**, **Paiements OA en retard**, les **Prestations en attente**, les **Contrôles à corriger** avant l’envoi, les **Décomptes reçus** et ce qui est déjà **Sur le compte bancaire**, avec le **Cockpit eFact**.
+- **Organismes assureurs (eFact)** — les piles eFact : **À envoyer**, **En attente OA**, **À corriger**, **À pointer**, **Paiements OA en retard**, les **Prestations en attente**, les **Contrôles bloquants** avant l’envoi, les **Décomptes reçus** et ce qui est déjà **Sur le compte bancaire**, avec le **Cockpit eFact**.
 
 Chaque chiffre ouvre les enregistrements qui se trouvent derrière.
 
@@ -12168,7 +12168,7 @@ Menu : **eHealth → Assurabilité → Requêtes MDA** (et **Lots MDA**).
 - Le **numéro d’affiliation** à la mutuelle.
 - Le cas échéant : **tiers payant**, **date de décès** signalée par l’OA, et selon la demande, la **pharmacie de référence**, le **DMG**, le **statut palliatif** ou une **hospitalisation**.
 
-Quand la mutuelle signale un **statut palliatif**, WideCare coche **Soins palliatifs** dans l’onglet **Volontés** de l’habitant, avec sa date de début, et le note une fois dans le fil de l’habitant. Il ne fait jamais que cocher : un statut qui n’est plus signalé ne la décoche pas, et une date saisie par l’équipe est conservée. Une réponse simulée (stub) est ignorée.
+Quand la mutuelle signale un **statut palliatif**, WideCare coche **Soins palliatifs** dans l’onglet **Volontés** de l’habitant, avec sa date de début, et le note une fois dans le fil de l’habitant. Il ne fait jamais que cocher : un statut qui n’est plus signalé ne la décoche pas, et une date saisie par l’équipe est conservée. Une réponse simulée est ignorée.
 
 Le cas « pas en ordre »
 
@@ -12725,7 +12725,7 @@ En centre de soins de jour, le contrôle quotidien enregistre de lui-même l’a
 
 ## Enregistrer la décision de l’organisme assureur
 
-Quand le courrier arrive — ou quand l’échéance tacite est dépassée — ouvrez la demande et cliquez sur **Décision papier reçue de l’OA**. Le bouton est disponible tant que la réponse de l’organisme assureur est attendue (**Envoyé (plateforme)** ou **En attente de l’OA**), et sur un accord tacite, pour le remplacer par le courrier qui suit.
+Quand le courrier arrive — ou quand l’échéance tacite est dépassée — ouvrez la demande et cliquez sur **Décision papier reçue**. Le bouton est disponible tant que la réponse de l’organisme assureur est attendue (**Envoyé (plateforme)** ou **En attente de l’OA**), et sur un accord tacite, pour le remplacer par le courrier qui suit.
 
 Trois issues possibles :
 
@@ -13195,12 +13195,12 @@ Chaque lot porte un badge **Couverture MDA** — **OK**, **Partiel (non assurés
 
 ## 8. Envoyer et suivre les réponses
 
-Une fois un lot **Prêt** et ses contrôles propres, cliquez sur **Envoyer**. La fenêtre **Envoyer à l’OA** demande quand :
+Une fois un lot **Prêt** et ses contrôles propres, cliquez sur **Envoyer**. La fenêtre **Envoyer** demande quand :
 
 - **Envoyer maintenant** — transmet tout de suite.
 - **Programmer l’envoi** — place le lot dans la file d’envoi avec une heure **Ne pas envoyer avant**. Plusieurs organismes assureurs ne traitent qu’aux heures de bureau : le lot part alors seul au premier passage de la file après cette heure (la file tourne toutes les 2 minutes).
 
-![Fenêtre Envoyer à l'OA avec Envoyer maintenant, Planifier l'envoi et l'heure Ne pas envoyer avant](https://widecare.eu/documentation/2026/_images/efact-envoyer-oa.fr.webp)
+![Fenêtre Envoyer avec Envoyer maintenant, Planifier l'envoi et l'heure Ne pas envoyer avant](https://widecare.eu/documentation/2026/_images/efact-envoyer-oa.fr.webp)
 
 Un lot en file affiche **Annuler l’envoi programmé** pour le retirer de la file. Les filtres **En file d’envoi** et **Programmés pour plus tard** de la liste les retrouvent. Pour envoyer plusieurs lots d’un coup, sélectionnez-les dans la liste **Envois eFact** et cliquez sur **Générer + envoyer (groupé)** : le message de chaque lot en brouillon est généré, puis la même fenêtre demande maintenant ou plus tard. Depuis le **Cockpit eFact**, **Tout envoyer** fait de même pour chaque lot encore à envoyer.
 
@@ -13232,7 +13232,7 @@ Depuis une période ou une carte du tableau de bord, le **Cockpit eFact** offre 
 Lorsqu’un habitant **part** ou **décède** au cours d’un mois déjà facturé, une partie de l’hébergement ou du forfait a été **surfacturée**. WideCare le détecte et le liste dans le bandeau **Corrections en attente** de la période :
 
 - côté habitant, **Actualiser** crée le document correctif ;
-- côté mutuelle, un gestionnaire eHealth clique sur **Préparer les notes de crédit dues**. Les notes de crédit (avec leur refacturation corrigée) vont sur la liste d’attente : vérifiez les montants, cliquez sur **Prêt pour l’envoi suivant**, et elles partent avec le prochain envoi ordinaire. Il n’y a pas de lot correctif séparé.
+- côté mutuelle, un gestionnaire eHealth clique sur **Préparer les notes de crédit dues**. Les notes de crédit (avec leur refacturation corrigée) vont sur la liste d’attente : vérifiez les montants, cliquez sur **Prête pour l’envoi suivant**, et elles partent avec le prochain envoi ordinaire. Il n’y a pas de lot correctif séparé.
 
 Détails : [Corriger un envoi déjà décompté](https://widecare.eu/documentation/2026/belgique/ehealth/efact-corrections/) et [Prestations en attente (liste d’attente eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact-attente/).
 
@@ -13288,7 +13288,7 @@ Avant qu’un lot parte, WideCare l’inspecte contre tout ce qu’il peut véri
 
 | Problème | Pourquoi l’organisme assureur le rejetterait | Que faire |
 | --- | --- | --- |
-| **Message non généré** | Il n’y a pas de fichier à envoyer. | Cliquez **Générer le message**. |
+| **Un contrôle n’a pas pu s’exécuter** | WideCare n’a pas pu vérifier ce point : rien ne dit que le fichier passerait. | Signalez à votre support l’erreur affichée sous **Détail**. L’envoi reste bloqué tant que le contrôle ne fonctionne pas. |
 | **Période ≠ jours facturés** | La période facturée couvre plus de jours qu’elle n’en facture (rejet **302240**). | Régénérez la **période de facturation**, pas le lot — le forfait est alors découpé autour de l’absence. |
 | **Forfait au-delà de la fin d’intervention** | La ligne facture au-delà de la date de décès ou de départ. | Régénérez la période, ou émettez une note de crédit. |
 | **Facturation dans le futur** | Le dernier jour facturé n’est pas encore écoulé (rejet **300610 / 500610**). | Transmettez une fois le mois écoulé (M+1). |
@@ -13296,7 +13296,7 @@ Avant qu’un lot parte, WideCare l’inspecte contre tout ce qu’il peut véri
 | **Assurabilité non confirmée** | Aucun MDA exploitable ne couvre la période facturée. | Cliquez sur **Refaire la MDA** sur le lot. |
 | **Non assuré selon la MDA** | L’organisme assureur a répondu *« non assuré »* pour la période. | Utilisez **Mettre les non assurés sur la liste d’attente** (voir plus bas). |
 | **Le CT1/CT2 partirait vide** | Les codes titulaire se résolvent en zéros (rejet **202703**). | Relancez le MDA pour la période facturée, puis régénérez le message. |
-| **L’assurabilité provient d’un run STUB** | Un MDA simulé **fabrique** les codes titulaire. | Lancez un vrai MDA, puis régénérez le message. |
+| **L’assurabilité vient d’une simulation** | Un MDA simulé **fabrique** les codes titulaire. | Lancez un vrai MDA, puis régénérez le message. |
 | **Assurabilité issue de l’environnement de test** | La MDA a été obtenue en acceptation ; les réponses de test portent des données fictives. | Relancez la MDA en production, puis régénérez le message. |
 | **La réponse d’assurabilité date de N jours pour une période encore en cours** *(avertissement)* | Facturation anticipée : la titularité peut avoir changé depuis. | Relancez la MDA avant l’envoi. |
 | **La dernière MDA a échoué — assurabilité périmée** *(avertissement)* | Ce qui s’affiche est le reliquat d’un succès plus ancien. | Réglez la cause avec l’organisme assureur, puis relancez le MDA. |
@@ -13340,7 +13340,7 @@ Les prestations retenues partent avec un envoi ultérieur, avec leurs propres da
 
 Les lots retenus d’avant la liste d’attente
 
-Un lot retenu en entier (état signalé par le bandeau **Envoi retenu**) date d’avant la liste d’attente. **Débloquer le batch** le remet en circulation une fois la couverture **OK** ; les lignes d’un habitant dont la mutuelle a changé sont réacheminées vers le lot du bon organisme assureur. Les nouvelles générations ne créent plus de lots retenus.
+Un lot retenu en entier (état signalé par le bandeau **Envoi retenu**) date d’avant la liste d’attente. **Débloquer l’envoi** le remet en circulation une fois la couverture **OK** ; les lignes d’un habitant dont la mutuelle a changé sont réacheminées vers le lot du bon organisme assureur. Les nouvelles générations ne créent plus de lots retenus.
 
 ## Pour aller plus loin
 
@@ -13369,7 +13369,7 @@ Il n’y a plus de lot séparé de reliquat ou de note de crédit : les prestat
 - Sur un envoi, les boutons **Retenues** et **En attente**.
 - Sur le tableau de bord de la facturation, le chiffre **Prestations en attente** de la carte **Organismes assureurs (eFact)**.
 
-La liste est groupée par agrément et par statut. Les lignes rouges sont **À corriger**, les lignes vertes **Prêt pour l’envoi suivant**, les lignes grises sont déjà reprises sur un envoi ou abandonnées.
+La liste est groupée par agrément et par statut. Les lignes rouges sont **À corriger**, les lignes vertes **Prête pour l’envoi suivant**, les lignes grises sont déjà reprises sur un envoi ou classées sans suite.
 
 ![Liste Prestations en attente groupée par agrément et par statut, avec le motif de mise en attente, les badges de statut et la coche qui libère une prestation](https://widecare.eu/documentation/2026/_images/attente-liste.fr.webp)
 
@@ -13393,11 +13393,11 @@ La colonne **Détail de la mise en attente** donne le détail : le code et le l
 | --- | --- |
 | **Retenu** | Attend que sa cause soit traitée. |
 | **À corriger** | Refusée par l’organisme assureur : quelque chose doit changer avant qu’elle reparte, sinon elle serait refusée à nouveau. |
-| **Prêt pour l’envoi suivant** | La cause est traitée. Le prochain **Générer eFact** la réclame. |
+| **Prête pour l’envoi suivant** | La cause est traitée. Le prochain **Générer eFact** la réclame. |
 | **Repris sur un envoi** | Un envoi a été constitué avec elle et ne l’a pas encore décomptée. |
-| **Abandonnée** | Elle ne sera jamais réclamée. |
+| **Classée sans suite** | Elle ne sera jamais réclamée. |
 
-Les filtres au-dessus de la liste reprennent les mêmes mots : **À corriger**, **En attente de**, **Prêt pour l’envoi suivant**, **Repris sur un envoi**, ainsi que **Accord en attente**, **Rejeté par l’OA**, **Retiré manuellement**, **Risque assumé** et **Abandonnée**.
+La liste s’ouvre sur **Encore en attente** : toutes les prestations retenues, à corriger ou prêtes, sans celles qui sont déjà parties ou classées sans suite. Les autres filtres reprennent les mots des deux colonnes : les statuts (**À corriger**, **Retenu**, **Prête pour l’envoi suivant**, **Repris sur un envoi**, **Classée sans suite**) et les motifs (**En attente de l’accord de l’OA**, **En attente d’assurabilité (MDA)**, **Rejeté par l’OA**, **Note de crédit à envoyer**, **Retiré de l’envoi**), plus **Risque assumé**.
 
 ## Libérer une prestation
 
@@ -13405,13 +13405,13 @@ Les filtres au-dessus de la liste reprennent les mêmes mots : **À corriger**,
 2. Cliquez sur **Ce qui la bloque** pour voir la cause : le rejet, la réponse MDA ou la demande d’accord.
 3. Traitez la cause : faites enregistrer l’accord, relancez la MDA ou corrigez les données de l’habitant.
 4. Pour une prestation **Rejeté par l’OA**, complétez le bloc **Créance corrigée** (**Créance corrigée**, **Journées corrigées**, **Début corrigé**, **Fin corrigée**) quand le montant ou les jours changent.
-5. Cliquez sur **Prêt pour l’envoi suivant**. Une note de crédit et sa refacturation sont libérées ensemble.
+5. Cliquez sur **Prête pour l’envoi suivant**. Une note de crédit et sa refacturation sont libérées ensemble.
 
 ![Prestation refusée par l'organisme assureur avec Ce qui la bloque, son motif de mise en attente, le bloc de la demande corrigée et Prêt pour l'envoi suivant](https://widecare.eu/documentation/2026/_images/attente-liberer-service.fr.webp)
 
 Le prochain **Générer eFact** place la prestation dans l’envoi du mois généré, avec ses propres dates de prestation. Sur la période, le bandeau **N prestation(s) d’un mois antérieur** montre qu’elles rejoignent l’envoi.
 
-Pour libérer plusieurs prestations d’un coup, sélectionnez-les dans la liste, puis **Actions → Cause traitée — à facturer dans l’envoi suivant**.
+Pour libérer plusieurs prestations d’un coup, sélectionnez-les dans la liste, puis **Actions → Prête pour l’envoi suivant**.
 
 Libérées d’elles-mêmes
 
@@ -13421,7 +13421,7 @@ Les prestations retenues pour une réponse MDA ou un accord de l’OA ne vous at
 
 Sur chaque ligne de la liste :
 
-- **Cause traitée — à facturer dans l’envoi suivant** (coche) — identique à **Prêt pour l’envoi suivant**.
+- **Prête pour l’envoi suivant** (coche) — identique au bouton de la fiche.
 - **Remettre en attente** (flèche de retour) — reprend une prestation libérée.
 - **Remettre dans son envoi — annuler le retrait** — pour une prestation retirée à la main, tant que son envoi n’est pas parti.
 - **Ouvrir l’envoi qui la porte** — pour une prestation **Repris sur un envoi**.
@@ -13431,11 +13431,11 @@ Sur chaque ligne de la liste :
 
 Dans le menu **Actions**, pour une sélection :
 
-- **Cause traitée — à facturer dans l’envoi suivant**
+- **Prête pour l’envoi suivant**
 - **Retenir les lignes**
 - **Restaurer — comme si jamais retenue**
-- **Abandonner — ne jamais réclamer**
-- **Remettre dans la liste d’attente** (pour les prestations abandonnées)
+- **Classer sans suite — ne jamais réclamer**
+- **Remettre dans la liste d’attente** (pour les prestations classées sans suite)
 
 ## Sortir une prestation d’un envoi
 
@@ -13449,13 +13449,13 @@ Tant qu’un envoi est à l’état **Brouillon** ou **Prêt**, un gestionnaire 
 
 La prestation arrive sur la liste d’attente comme **Retiré de l’envoi**. Sur l’envoi, le bouton **Retirées** liste les prestations sorties ; chaque ligne a un bouton pour la remettre dans l’envoi, et **Actions → Restaurer dans l’envoi** remet toute une sélection. Le message de l’envoi doit ensuite être généré à nouveau.
 
-## Abandonner des prestations
+## Classer des prestations sans suite
 
-Quand une prestation ne sera jamais payée — l’organisme assureur n’accordera jamais ces journées, le délai est dépassé, ou elle n’est finalement pas due — sélectionnez-la sur la liste d’attente, puis **Actions → Abandonner — ne jamais réclamer**.
+Quand une prestation ne sera jamais payée — l’organisme assureur n’accordera jamais ces journées, le délai est dépassé, ou elle n’est finalement pas due — sélectionnez-la sur la liste d’attente, puis **Actions → Classer sans suite — ne jamais réclamer**.
 
-La fenêtre **Abandonner ces prestations** affiche le montant abandonné et demande une **Raison** (**L’OA n’accordera jamais ces journées**, **Trop tard pour réclamer — délai dépassé**, **Finalement pas dû par l’OA**, **Autre**) et un **Détail**. Cliquez sur **Abandonner**.
+La fenêtre **Classer ces prestations sans suite** affiche le montant classé sans suite et demande une **Raison** (**L’OA n’accordera jamais ces journées**, **Trop tard pour réclamer — délai dépassé**, **Finalement pas dû par l’OA**, **Autre**) et un **Détail**. Cliquez sur **Classer sans suite**.
 
-Rien n’est supprimé : la prestation reste sous le filtre **Abandonnée**, avec le motif, et **Remettre dans la liste d’attente** annule la décision. Une note de crédit et sa refacturation sont toujours abandonnées ensemble.
+Rien n’est supprimé : la prestation reste sous le filtre **Classée sans suite**, avec le motif, et **Remettre dans la liste d’attente** annule la décision. Une note de crédit et sa refacturation sont toujours classées sans suite ensemble.
 
 ## Les prestations refusées par l’organisme assureur
 
@@ -13509,17 +13509,17 @@ Un lot rejeté n’est jamais modifié sur place : le corriger produit un **ren
 
 - Le statut affiché sur une ligne est celui du **fil entier** — le dernier renvoi de la chaîne. Un lot rejeté, renvoyé puis payé se lit **Décompté**, parce que c’est là qu’en est réellement la facture.
 - La colonne **Envoi courant** nomme le lot vivant du fil.
-- Ouvrir une tête rejetée vous amène sur une bannière — **Renvoi déjà créé** — avec un bouton **Ouvrir le renvoi actif en cours**. Son propre statut, en dessous, est historique : les corrections se font sur le renvoi vivant, pas ici.
+- Ouvrir une tête rejetée vous amène sur une bannière — **Renvoi déjà créé** — avec un bouton **Ouvrir le renvoi actif**. Son propre statut, en dessous, est historique : les corrections se font sur le renvoi vivant, pas ici.
 
 « Mes lots ont disparu »
 
-La liste s’ouvre sur le filtre **Fils actifs**, qui replie les fils déjà remplacés — rejetés globalement puis resoumis, ou abandonnés — dès qu’un nouvel envoi couvre le même organisme assureur pour le même mois. Une ligne vivante par organisme assureur, au lieu d’un empilement d’impasses.
+La liste s’ouvre sur le filtre **Fils actifs**, qui replie les fils déjà remplacés — rejetés globalement puis resoumis, ou classés sans suite — dès qu’un nouvel envoi couvre le même organisme assureur pour le même mois. Une ligne vivante par organisme assureur, au lieu d’un empilement d’impasses.
 
 Rien n’est supprimé. Passez au filtre **Remplacés / classés sans suite** pour les voir. La liste regroupe chaque fil sous son envoi d’origine et montre chaque renvoi juste en dessous ; sur un envoi, le bouton **Suivis** ouvre ses renvois et ses corrections.
 
 ![Envoi rejeté en bloc avec son bouton Suivis, qui ouvre ses renvois et ses corrections](https://widecare.eu/documentation/2026/_images/rejet-suivis.fr.webp)
 
-Pour voir ce qui a été refusé, cliquez sur le bouton **Lignes** de l’envoi et filtrez sur **Rejeté**. Sur chaque ligne refusée, le **Montant refusé** dit ce que l’OA ne paie pas, et le **Code de rejet** avec son **Motif rejet** en clair désignent la cause. Pour chercher un code, ouvrez **eHealth → Configuration → Outils eFact → Codes de rejet eFact** (gestionnaires eHealth).
+Pour voir ce qui a été refusé, cliquez sur le bouton **Lignes** de l’envoi et filtrez sur **Rejeté**. Sur chaque ligne refusée, le **Montant rejeté** dit ce que l’OA ne paie pas, et le **Code de rejet** avec son **Motif de rejet** en clair désignent la cause. Pour chercher un code, ouvrez **eHealth → Configuration → Outils eFact → Codes de rejet eFact** (gestionnaires eHealth).
 
 ![Lignes de l'envoi filtrées sur Rejeté, avec le montant refusé, le code de rejet et le motif de chaque ligne](https://widecare.eu/documentation/2026/_images/13-efact-lignes-rejetees.fr.webp)
 
@@ -13630,7 +13630,7 @@ Quand la mutuelle refuse des lignes d’un envoi eFact, le code de refus seul di
 
 ## 1. Demander pourquoi des lignes ont été refusées
 
-1. Ouvrez un écran eFact — l’envoi, le lot ou la période.
+1. Ouvrez un écran eFact — un envoi, ses lignes, un décompte ou un accusé.
 2. Ouvrez l’assistant depuis la barre du haut. Sous **Vérifier dans vos données**, cliquez sur **Pourquoi la mutuelle a-t-elle refusé ces lignes ?**, ou tapez la question.
 3. La carte liste chaque habitant avec la cause lue dans la base et le bouton qui corrige.
 
@@ -13795,7 +13795,7 @@ En Compte C, dès que le décompte porte une **référence de paiement réelle**
 
 Menu **eHealth → eFact → Envois et décomptes → Décomptes eFact**. C’est la liste de tous les **décomptes (920900)** reçus, un par paiement.
 
-La liste affiche : la **référence**, le **lot** concerné, la **date de réception**, le **Total accepté**, le **Total rejeté**, le **Total payé** et la **référence de paiement**, plus un badge de **statut**.
+La liste affiche : la **référence**, l’**envoi** concerné, la **date de réception**, le **Total accepté**, le **Total rejeté**, le montant **Payé selon décompte** et la **référence de paiement**, plus un badge de **statut**.
 
 ![Liste des décomptes eFact : une ligne par décompte avec le lot, la date de réception, les montants accepté, rejeté et payé, la référence de paiement et le badge d'état](https://widecare.eu/documentation/2026/_images/10-efact-decomptes.webp)
 
@@ -13808,7 +13808,7 @@ Ouvrez un décompte pour le détail. L’écran est en **lecture seule** (rien n
 | **Réconcilié** (pointé) | Vous avez **confirmé** que l’argent a bien été reçu. |
 
 - Le bouton **Traiter** n’apparaît que si un décompte est resté en *Reçu* sans traitement — cliquez pour le ventiler.
-- Le bouton **Marquer comme réconcilié** confirme la réception du paiement une fois vérifié sur votre extrait bancaire. Il ne change que l’état du décompte : l’envoi sort de la pile **À pointer** du Cockpit quand il est **Payé** (voir plus bas).
+- Le bouton **Marquer comme pointé** confirme la réception du paiement une fois vérifié sur votre extrait bancaire. Il ne change que l’état du décompte : l’envoi sort de la pile **À pointer** du Cockpit quand il est **Payé** (voir plus bas).
 
 L’onglet **Lignes** détaille, ligne par ligne : n°, habitant, montant réclamé, accepté, rejeté, la case **Accepté**, et — en cas de refus — le **code** et le **motif de rejet**. Les lignes rejetées ressortent en rouge.
 
@@ -13823,7 +13823,7 @@ Sur un lot ([Envois eFact](https://widecare.eu/documentation/2026/belgique/eheal
 - **Payé** — la coche passe au vert quand le lot est payé ;
 - **Référence de paiement** — la référence donnée par l’OA ;
 - **Date paiement** — la date (souvent vide en Compte C, voir plus haut) ;
-- **Total payé** — le montant payé.
+- **Payé selon décompte** — le montant payé, tel que le décompte l’indique.
 
 Marquer payé manuellement
 
@@ -13833,19 +13833,23 @@ Certains OA paient sans référence de paiement exploitable dans le décompte. U
 
 Un envoi n’est souvent qu’un maillon d’une chaîne : l’original, un renvoi, une correction. Le groupe **Montants** additionne **tout le fil**, pour qu’un renvoi montre ce que sa facture doit encore, pas seulement sa propre part :
 
-- **Facturé (fil)** — ce qui a été réclamé à l’OA pour cette facture ;
-- **Encaissé (fil)** — ce que les décomptes ont payé ;
+- **Facturé (fil)** — ce qui a été réclamé à l’OA pour cette facture, compté à partir du jour où elle part : un envoi encore en préparation ne réclame rien ;
+- **Payé selon décompte (fil)** — ce que les décomptes ont payé ;
+- **Réintroduit plus tard (fil)** — les prestations refusées que l’envoi d’un autre mois réclame désormais : c’est là qu’elles sont dues ;
+- **Classé sans suite (fil)** — ce à quoi vous avez renoncé ;
 - **Restant dû (fil)** — ce qui est encore attendu.
 
-![Groupe Montants d'un envoi avec Facturé (fil), Encaissé (fil), Restant dû (fil) et le bouton pour classer le solde](https://widecare.eu/documentation/2026/_images/paiement-fil-montants.fr.webp)
+Les cinq se recoupent : facturé = payé + réintroduit plus tard + classé sans suite + restant dû. La liste des envois, le Cockpit et le tableau de bord de facturation montrent les mêmes montants.
 
-Parfois le solde ne rentrera jamais parce qu’il n’a **jamais été dû** — typiquement, des jours facturés avant qu’une hospitalisation ou un congé soit encodé. Cliquez sur **Ce solde n’est pas dû — le classer sans suite** : l’assistant montre ce qui a été **Réclamé à l’OA**, ce qui a été **Encaissé** et ce qui reste **Encore à récupérer**. Saisissez le **Montant non dû** et un **Motif**, puis cliquez sur **Classer sans suite**. Rien de ce qui a été envoyé à l’OA n’est annulé : le fil cesse simplement d’annoncer une dette qui n’existe pas, et l’envoi affiche le montant **Classé sans suite (non dû)** avec son **Motif du classement**.
+![Groupe Montants d'un envoi avec ce qui a été facturé, payé et ce qui reste dû pour tout le fil, et le bouton pour classer le solde](https://widecare.eu/documentation/2026/_images/paiement-fil-montants.fr.webp)
+
+Parfois le solde ne rentrera jamais parce qu’il n’a **jamais été dû** — typiquement, des jours facturés avant qu’une hospitalisation ou un congé soit encodé. Cliquez sur **Ce solde n’est pas dû — le classer sans suite** : l’assistant montre ce qui a été **Réclamé à l’OA**, ce qui est **Payé selon décompte** et ce qui reste **Encore à récupérer**. Saisissez le **Montant non dû** et une **Raison**, puis cliquez sur **Classer sans suite**. Rien de ce qui a été envoyé à l’OA n’est annulé : le fil cesse simplement d’annoncer une dette qui n’existe pas, et l’envoi affiche le montant **Classé sans suite (non dû)** avec son **Motif du classement sans suite**.
 
 ![Fenêtre Classer sans suite avec ce qui a été réclamé, encaissé et reste à récupérer, le montant non dû, le motif et Classer sans suite](https://widecare.eu/documentation/2026/_images/paiement-classer-solde.fr.webp)
 
 Un encart **Statut** indique en un badge ce que le lot attend : *En attente de la réponse OA*, *En attente du décompte (920900)*, *Terminé* ou *Rejeté*. Quand un lot est **Décompté**, le bouton **Fermer** permet de le classer définitivement.
 
-Dans la liste des lots, les filtres **Payé** / **Impayé** et les colonnes optionnelles **Réf paiement**, **Date paiement**, **Montant payé** aident à faire le point mois par mois.
+Dans la liste des envois, les filtres **Payé** / **Impayé** et les colonnes optionnelles **Réf paiement**, **Date paiement**, **Payé selon décompte** aident à faire le point mois par mois.
 
 ## 4. Comptabiliser l’envoi
 
@@ -13875,14 +13879,16 @@ Menu **eHealth → eFact → À traiter → Cockpit** (aussi accessible depuis u
 - **À pointer** et **Paiements OA en retard** — voir plus bas ;
 - **Décomptes reçus** — l’argent encaissé : **Voir les décomptes** ouvre les décomptes, **Où est l’argent** les tableaux par période et par OA.
 
-Au-dessus des piles, des boutons ouvrent les **Lignes rejetées**, les envois **En attente (MDA)**, les **Erreurs d’envoi**, les **Envois stub** (envois simulés, quand il y en a), les **Prestations en attente** et les **Récupérations OA**.
+Au-dessus des piles, des boutons ouvrent les **Lignes rejetées**, les envois **En attente (MDA)**, les **Erreurs d’envoi**, les **Envois simulés** (envois simulés, quand il y en a), les **Prestations en attente** et les **Récupérations OA**.
+
+Les filtres de la liste des envois portent le nom des piles et montrent les mêmes envois.
 
 Trois piles répondent directement à la question du paiement.
 
 ![Cockpit eFact avec ses boutons du haut et ses piles d'actions, avec Tout envoyer, Voir les décomptes et les rejets par cause](https://widecare.eu/documentation/2026/_images/paiement-cockpit.fr.webp)
 
-- **À pointer** — les envois avec un **montant accepté** dont la case **Payé** n’est pas encore cochée (décomptés, clôturés, ou la partie acceptée d’un rejet partiel) et dont l’échéance de paiement de l’OA n’est pas dépassée : au-delà, ils passent dans **Paiements OA en retard**. Le montant total attendu est affiché ; le bouton **Pointer les paiements** ouvre la liste. Un envoi quitte cette pile quand il devient **Payé** : de lui-même quand le décompte porte une vraie référence de paiement et un montant positif, sinon avec **Marquer payé**.
-- **Paiements OA en retard** — les envois **acceptés mais toujours impayés** dont l’**échéance de paiement OA est dépassée**. Voir la relance ci-dessous.
+- **À pointer** — les envois **acceptés** par l’OA dont la case **Payé** n’est pas encore cochée. Un envoi refusé en partie arrive ici une fois sa partie refusée renvoyée ou classée sans suite. Quand des paiements sont en retard, la carte dit combien. Le montant total attendu est affiché ; le bouton **Pointer les paiements** ouvre la liste. Un envoi quitte cette pile quand il devient **Payé** : de lui-même quand le décompte porte une vraie référence de paiement et un montant positif, sinon avec **Marquer payé**.
+- **Paiements OA en retard** — parmi les envois encore impayés, ceux dont l’**échéance de paiement OA est dépassée**, avec le montant à relancer. Voir la relance ci-dessous.
 - **Lignes rejetées** — la **liste de travail** des lignes rejetées encore à renvoyer (habitant + code + montant), filtrable par cause, OA et mois.
 
 Deux repères complètent le tableau :
@@ -13908,7 +13914,7 @@ Un envoi payé trop tard peut donner droit à des **intérêts de retard**. Wide
 - l’OA doit payer **pour la fin du 2e mois suivant l’introduction** : c’est l’**Échéance de paiement OA** ;
 - passé cette date, les intérêts courent, calculés ainsi : **montant accepté × taux légal annuel × jours de retard / 365**.
 
-Sur le lot, dès que l’échéance est dépassée et le lot toujours impayé, un groupe **Intérêts de retard (OA)** apparaît avec l’**échéance**, les **jours de retard** et l’**intérêt dû**. La liste des lots propose le filtre **Paiement OA en retard** et une colonne **Échéance paiement OA** (en rouge si dépassée).
+Sur l’envoi, dès que l’échéance est dépassée et l’envoi toujours impayé, un groupe **Intérêts de retard (OA)** apparaît avec l’**échéance**, les **jours de retard** et l’**intérêt dû**. La liste des envois propose le filtre **Paiements OA en retard** et une colonne **Échéance paiement OA** (en rouge si dépassée).
 
 Renseigner le taux légal
 
@@ -13919,7 +13925,7 @@ Le calcul reste à **0 tant que le taux légal n’est pas saisi**. Indiquez le 
 - L’**accusé (931000)** ne paie rien ; seul le **décompte (920900)** dit ce qui est réellement payé.
 - WideCare **rapproche le décompte automatiquement** : lignes ventilées, statut de l’envoi mis à jour, prestations refusées remises sur la liste d’attente.
 - En **Compte C**, un décompte avec référence de paiement réelle marque le lot **Payé** automatiquement (la date de paiement peut rester vide).
-- **Rapprocher** un décompte (**Marquer comme réconcilié**), c’est confirmer l’argent reçu ; la pile **À pointer** du Cockpit suit la case **Payé** de l’envoi, et les **OA à relancer** se trouvent à côté.
+- **Rapprocher** un décompte (**Marquer comme pointé**), c’est confirmer l’argent reçu ; la pile **À pointer** du Cockpit suit la case **Payé** de l’envoi, et les **OA à relancer** se trouvent à côté.
 - Un solde qui n’a jamais été dû se clôture avec **Ce solde n’est pas dû — le classer sans suite**.
 - Les **intérêts de retard** ne se calculent qu’après avoir renseigné le **taux légal** dans les réglages eHealth.
 

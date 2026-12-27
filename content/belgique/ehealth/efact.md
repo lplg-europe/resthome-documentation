@@ -334,8 +334,8 @@ would reject to the waiting list, and the rest leaves — see
 
 ## 8. Send and follow the responses
 
-Once a batch is **Ready** and its checks are clean, click **Send**. The **Send
-to OA** window asks when:
+Once a batch is **Ready** and its checks are clean, click **Send**. The **Send**
+window asks when:
 
 - **Send now** — transmits at once.
 - **Schedule the send** — puts the batch in the send queue with a **Do not send
@@ -343,7 +343,7 @@ to OA** window asks when:
   then leaves on its own at the first run of the queue after that time (the
   queue runs every 2 minutes).
 
-![Send to OA window with Send now, Schedule the send and the Do not send before time](../../assets/screenshots/efact/efact-envoyer-oa.webp)
+![Send window with Send now, Schedule the send and the Do not send before time](../../assets/screenshots/efact/efact-envoyer-oa.webp)
 
 A queued batch shows **Cancel scheduled send** to take it out of the queue. The
 list's filters **In send queue** and **Scheduled for later** find them. To send

@@ -79,10 +79,12 @@ the reason given by whoever removed the service.
 | **Carried on an envoi** | An envoi was built with it and has not settled it yet. |
 | **Abandoned** | It will never be claimed. |
 
-The filters above the list follow the same words: **To correct**,
-**Awaiting**, **Ready for the next envoi**, **Carried on an envoi**, plus
-**Agreement pending**, **Rejected by the OA**, **Removed by hand**, **Risk
-accepted** and **Abandoned**.
+The list opens on **Still waiting**: every service that is held, to correct or
+ready, and nothing that already left or was abandoned. The other filters use the
+words of the two columns: the statuses (**To correct**, **Held**, **Ready for the
+next envoi**, **Carried on an envoi**, **Abandoned**) and the reasons (**Awaiting
+the OA agreement**, **Awaiting insurability (MDA)**, **Rejected by the OA**,
+**Credit note to send**, **Removed from the envoi**), plus **Risk accepted**.
 
 ## Release a service
 
@@ -105,7 +107,7 @@ generated, with its own service dates. On the period, the banner **N service(s)
 from an earlier month** shows them joining the envoi.
 
 To release several services at once, select them in the list, then **Actions →
-Cause dealt with — bill it in the next envoi**.
+Ready for the next envoi**.
 
 :::{admonition} Released on their own
 :class: tip
@@ -119,8 +121,7 @@ insurability or agreement is now confirmed.
 
 On each row of the list:
 
-- **Cause dealt with — bill it in the next envoi** (tick) — same as **Ready for
-  the next envoi**.
+- **Ready for the next envoi** (tick) — same as the button of the form.
 - **Put back on hold** (back arrow) — takes a released service back.
 - **Back into its envoi — undo the removal** — for a service removed by hand,
   as long as its envoi has not been sent.
@@ -132,7 +133,7 @@ On each row of the list:
 
 In the **Actions** menu, for a selection:
 
-- **Cause dealt with — bill it in the next envoi**
+- **Ready for the next envoi**
 - **Hold back the lines**
 - **Restore — as if never held**
 - **Abandon — never claim these**

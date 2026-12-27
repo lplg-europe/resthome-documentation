@@ -64,8 +64,8 @@ msgstr ""
 "Het werkelijke ziekenfonds, de RVV-status, het aansluitingsnummer, en de "
 "overlijdensdatum als het ziekenfonds die meldt. De geboortedatum en het "
 "geslacht worden overschreven door de waarden van het ziekenfonds — een "
-"geboortedatum die niet strookt met het rijksregisternummer doet de eFact "
-"verwerpen — en elke wijziging wordt vermeld in de draad van de bewoner."
+"geboortedatum die niet strookt met het rijksregisternummer doet de VI de "
+"eFact weigeren — en elke wijziging wordt vermeld in de draad van de bewoner."
 
 #: ../../content/belgique/ehealth/mda.md:19
 msgid "Why can't I edit a resident's date of birth any more?"
@@ -117,7 +117,7 @@ msgstr ""
 #: ../../content/belgique/ehealth/mda.md:32
 msgid "Menu: **eHealth → Insurability → MDA Requests** (and **MDA Batches**)."
 msgstr ""
-"Menu: **eHealth → Verzekerbaarheid → MDA-aanvragen** (en **MDA-batches**)."
+"Menu: **eHealth → Verzekerbaarheid → MDA-verzoeken** (en **MDA-batches**)."
 
 #: ../../content/belgique/ehealth/mda.md:34
 msgid ""
@@ -211,9 +211,9 @@ msgstr ""
 "Wanneer het ziekenfonds een **palliatief statuut** meldt, vinkt WideCare "
 "**Palliatieve zorg** aan in het tabblad **Wensen** van de bewoner, met de "
 "begindatum, en noteert het dat één keer in de chatter van de bewoner. Het "
-"vinkt alleen aan: een statuut dat niet meer gemeld wordt, vinkt het niet "
-"uit, en een datum die het team heeft ingevoerd, blijft behouden. Een "
-"gesimuleerd antwoord (stub) wordt genegeerd."
+"vinkt alleen aan: een statuut dat niet meer gemeld wordt, vinkt het niet uit,"
+" en een datum die het team heeft ingevoerd, blijft behouden. Een gesimuleerd "
+"antwoord wordt genegeerd."
 
 #: ../../content/belgique/ehealth/mda.md:57
 msgid "The \"not in order\" case"
@@ -315,9 +315,9 @@ msgid ""
 msgstr ""
 "Om meer te vragen (ziekenhuisopname, apotheek, GMD, palliatief statuut) of "
 "een andere periode, klik op **Nieuwe controle**: het volledige venster "
-"**Verzekerbaarheid controleren** opent voor dezelfde bewoner; kies en klik "
-"op **Controleren**. Een **MDA-aanvraag** aangemaakt in **eHealth → "
-"Verzekerbaarheid → MDA-aanvragen** vertrekt met **Verzenden (synchroon)**."
+"**Verzekerbaarheid controleren** opent voor dezelfde bewoner; kies en klik op"
+" **Controleren**. Een **MDA-aanvraag** aangemaakt in **eHealth → "
+"Verzekerbaarheid → MDA-verzoeken** vertrekt met **Verzenden (synchroon)**."
 
 #: ../../content/belgique/ehealth/mda.md:99
 msgid ""
@@ -501,8 +501,8 @@ msgid ""
 "(requires at least 2 residents)."
 msgstr ""
 "**Gegroepeerde verzending (Async)**: voor de **grote maandelijkse loten** — "
-"de aanvraag vertrekt, en het antwoord haalt u iets later op met **Controleer"
-" reacties** (vereist minstens 2 bewoners)."
+"de aanvraag vertrekt, en het antwoord haalt u iets later op met **Antwoorden "
+"controleren** (vereist minstens 2 bewoners)."
 
 #: ../../content/belgique/ehealth/mda.md:152
 msgid "**Create Drafts**: prepares the requests without sending them."
@@ -587,7 +587,7 @@ msgstr "Verzonden (onmiddellijke verzending)"
 
 #: ../../content/belgique/ehealth/mda.md:160
 msgid "**Posted (Async)** / **Awaiting Response**"
-msgstr "**Gepost (asynchroon)** / **In afwachting van reactie**"
+msgstr "**Gepost (asynchroon)** / **In afwachting van antwoord**"
 
 #: ../../content/belgique/ehealth/mda.md:160
 msgid "Transmitted in a grouped send, response awaited"
@@ -666,7 +666,7 @@ msgstr "Onmiddellijke verzending, meteen antwoord"
 
 #: ../../content/belgique/ehealth/mda.md:160
 msgid "**Check Response**"
-msgstr "**Controleer reactie**"
+msgstr "**Antwoord controleren**"
 
 #: ../../content/belgique/ehealth/mda.md:160
 msgid "Retrieves the response of a grouped send"
@@ -678,7 +678,7 @@ msgstr "**Opnieuw proberen**"
 
 #: ../../content/belgique/ehealth/mda.md:160
 msgid "Resets to draft and resends"
-msgstr "Zet terug naar voorlopige versie en verzendt opnieuw"
+msgstr "Zet terug naar concept en verzendt opnieuw"
 
 #: ../../content/belgique/ehealth/mda.md:160
 msgid "**Contact OA**"
@@ -708,12 +708,12 @@ msgstr ""
 #: ../../content/belgique/ehealth/mda.md:194
 msgid ""
 "On a batch, the same actions exist in grouped form: **Send Sync**, **Send "
-"Async**, **Check Responses**, **Retry Errors** and **Retry No-Facet**. In "
-"the acceptance environment only, an eHealth manager also has **Drain "
-"queue**, which clears a backlog of orphan responses that slows every check."
+"Async**, **Check Responses**, **Retry Errors** and **Retry No-Facet**. In the"
+" acceptance environment only, an eHealth manager also has **Drain queue**, "
+"which clears a backlog of orphan responses that slows every check."
 msgstr ""
-"Op een lot bestaan dezelfde acties in gegroepeerde vorm: **Synchronisatie "
-"verzenden**, **Asynchroon verzenden**, **Controleer reacties**, **Fouten "
+"Op een lot bestaan dezelfde acties in gegroepeerde vorm: **Synchroon "
+"verzenden**, **Asynchroon verzenden**, **Antwoorden controleren**, **Fouten "
 "opnieuw proberen** en **Retry No-Facet**. Alleen in de acceptatieomgeving "
 "heeft een eHealth-beheerder ook **Wachtrij leegmaken**, dat een achterstand "
 "van verweesde antwoorden wist die elke controle vertraagt."
@@ -783,12 +783,12 @@ msgid ""
 "every check — the operator believing the MDA had validated the file. The "
 "insurer applies the same rule."
 msgstr ""
-"De geboortedatum en het geslacht worden **overschreven**, niet enkel "
-"ingevuld wanneer ze leeg zijn. Dat is bewust: een geboortedatum die niet "
-"strookt met het rijksregisternummer doet de **eFact verwerpen**, en een "
-"tikfout die bij de opname is ingevoerd zou anders elke controle overleven — "
-"waarbij de gebruiker denkt dat de MDA het dossier had gevalideerd. Het "
-"ziekenfonds past dezelfde regel toe."
+"De geboortedatum en het geslacht worden **overschreven**, niet enkel ingevuld"
+" wanneer ze leeg zijn. Dat is bewust: een geboortedatum die niet strookt met "
+"het rijksregisternummer doet de VI de **eFact weigeren**, en een tikfout die "
+"bij de opname is ingevoerd zou anders elke controle overleven — waarbij de "
+"gebruiker denkt dat de MDA het dossier had gevalideerd. Het ziekenfonds past "
+"dezelfde regel toe."
 
 #: ../../content/belgique/ehealth/mda.md:225
 msgid ""
@@ -971,7 +971,7 @@ msgstr "**In afwachting (bulk)**"
 
 #: ../../content/belgique/ehealth/mda.md:256
 msgid "**Check responses** or wait"
-msgstr "**Controleer reacties** of wachten"
+msgstr "**Antwoorden controleren** of wachten"
 
 #: ../../content/belgique/ehealth/mda.md:292
 msgid "Learn more"
@@ -1001,17 +1001,17 @@ msgstr "[Facturatie-overzicht](../../facturation/index.md)"
 
 #~ msgid ""
 #~ "**Not insured → insured**: a notification appears on the period, and the "
-#~ "**Reinstatement** action lets you move the lines that had been billed to the"
-#~ " resident over to the OA."
+#~ "**Reinstatement** action lets you move the lines that had been billed to the "
+#~ "resident over to the OA."
 #~ msgstr ""
 #~ "**Niet verzekerd → verzekerd**: een melding verschijnt op de periode, en de "
 #~ "actie **Herintegratie** laat toe de regels die aan de bewoner werden "
 #~ "gefactureerd naar de VI over te hevelen."
 
 #~ msgid ""
-#~ "**Insured → not insured**: WideCare flags that the resident is \"no longer "
-#~ "in order\" — their dependency fee (forfait) is excluded from OA billing for "
-#~ "the period and billed to the resident until they are reinstated."
+#~ "**Insured → not insured**: WideCare flags that the resident is \"no longer in"
+#~ " order\" — their dependency fee (forfait) is excluded from OA billing for the"
+#~ " period and billed to the resident until they are reinstated."
 #~ msgstr ""
 #~ "**Verzekerd → niet verzekerd**: WideCare signaleert dat de bewoner « niet "
 #~ "meer in orde » is — zijn forfait wordt uit de VI-facturatie van de periode "
@@ -1022,8 +1022,8 @@ msgstr "[Facturatie-overzicht](../../facturation/index.md)"
 #~ "(on a request: **Send (Sync)**). Sending is **immediate** and the response "
 #~ "comes back right away."
 #~ msgstr ""
-#~ "Controleer in het venster **Verzekerbaarheid controleren** de periode en "
-#~ "klik op **Controleren** (op een verzoek: **Verzenden (synchroon)**). De "
+#~ "Controleer in het venster **Verzekerbaarheid controleren** de periode en klik"
+#~ " op **Controleren** (op een verzoek: **Verzenden (synchroon)**). De "
 #~ "verzending is **onmiddellijk** en het antwoord komt meteen terug."
 
 #~ msgid "See [Electronic invoicing (eFact)](efact.md) for the waiting list."

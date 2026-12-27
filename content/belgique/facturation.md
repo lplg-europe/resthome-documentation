@@ -300,7 +300,7 @@ The **Billing → Dashboard** gains two Belgian cards:
   eAgreement requests.
 - **Insurer billing (eFact)** — the eFact stacks: **To send**, **Awaiting OA**,
   **To correct**, **To reconcile**, **OA payments overdue**, the **Services on
-  hold**, the **Checks to fix** before sending, the **Settlements received**
+  hold**, the **Blocking checks** before sending, the **Settlements received**
   and what is already **On the bank account**, with the **eFact cockpit**.
 
 Each figure opens the records behind it.

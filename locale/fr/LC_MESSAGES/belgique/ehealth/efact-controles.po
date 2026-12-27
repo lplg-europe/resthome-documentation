@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WideCare\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 16:34+0100\n"
+"POT-Creation-Date: 2026-12-27 09:25+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: fr <LL@li.org>\n"
@@ -95,16 +95,21 @@ msgid "What to do"
 msgstr "Que faire"
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
-msgid "**Message not generated**"
-msgstr "**Message non généré**"
+msgid "**A check could not run**"
+msgstr "**Un contrôle n'a pas pu s'exécuter**"
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
-msgid "There is no file to send."
-msgstr "Il n'y a pas de fichier à envoyer."
+msgid "WideCare could not verify this point: nothing says the file would pass."
+msgstr ""
+"WideCare n'a pas pu vérifier ce point : rien ne dit que le fichier passerait."
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
-msgid "Click **Generate message**."
-msgstr "Cliquez **Générer le message**."
+msgid ""
+"Report the error shown under **Detail** to your support. The envoi stays "
+"blocked until the check runs again."
+msgstr ""
+"Signalez à votre support l'erreur affichée sous **Détail**. L'envoi reste "
+"bloqué tant que le contrôle ne fonctionne pas."
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
 msgid "**Period ≠ billed days**"
@@ -202,7 +207,7 @@ msgstr "Relancez le MDA pour la période facturée, puis régénérez le message
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
 msgid "**Insurability comes from a STUB run**"
-msgstr "**L'assurabilité provient d'un run STUB**"
+msgstr "**L'assurabilité vient d'une simulation**"
 
 #: ../../content/belgique/ehealth/efact-controles.md:12
 msgid "A simulated MDA **fabricates** the titularity codes."
@@ -741,17 +746,17 @@ msgstr "Les lots retenus d'avant la liste d'attente"
 
 #: ../../content/belgique/ehealth/efact-controles.md:99
 msgid ""
-"A batch held as a whole (state shown by the **Held batch** banner) dates "
-"from before the waiting list. **Release Held** puts it back into circulation"
-" once coverage is **OK**; the lines of a resident whose fund changed are "
-"rerouted to the batch of the right insurer. New generations no longer create"
-" held batches."
+"A batch held as a whole (state shown by the **Held batch** banner) dates from"
+" before the waiting list. **Release Held** puts it back into circulation once"
+" coverage is **OK**; the lines of a resident whose fund changed are rerouted "
+"to the batch of the right insurer. New generations no longer create held "
+"batches."
 msgstr ""
 "Un lot retenu en entier (état signalé par le bandeau **Envoi retenu**) date "
-"d'avant la liste d'attente. **Débloquer le batch** le remet en circulation "
-"une fois la couverture **OK** ; les lignes d'un habitant dont la mutuelle a "
-"changé sont réacheminées vers le lot du bon organisme assureur. Les "
-"nouvelles générations ne créent plus de lots retenus."
+"d'avant la liste d'attente. **Débloquer l'envoi** le remet en circulation une"
+" fois la couverture **OK** ; les lignes d'un habitant dont la mutuelle a "
+"changé sont réacheminées vers le lot du bon organisme assureur. Les nouvelles"
+" générations ne créent plus de lots retenus."
 
 #: ../../content/belgique/ehealth/efact-controles.md:106
 msgid "Going further"
@@ -776,12 +781,21 @@ msgstr "[Rejets eFact](efact-rejets.md)"
 #~ "Correct the line (pencil, pre-filled from the absence) or fix the absence, "
 #~ "then regenerate the message."
 #~ msgstr ""
-#~ "Corrigez la ligne (crayon, prérempli depuis l'absence) ou corrigez "
-#~ "l'absence, puis régénérez le message."
+#~ "Corrigez la ligne (crayon, prérempli depuis l'absence) ou corrigez l'absence,"
+#~ " puis régénérez le message."
 
 #~ msgid ""
 #~ "Release both halves for the same month, or take this one out until its "
 #~ "partner is ready."
 #~ msgstr ""
-#~ "Libérez les deux moitiés pour le même mois, ou sortez celle-ci jusqu'à ce "
-#~ "que l'autre soit prête."
+#~ "Libérez les deux moitiés pour le même mois, ou sortez celle-ci jusqu'à ce que"
+#~ " l'autre soit prête."
+
+#~ msgid "**Message not generated**"
+#~ msgstr "**Message non généré**"
+
+#~ msgid "There is no file to send."
+#~ msgstr "Il n'y a pas de fichier à envoyer."
+
+#~ msgid "Click **Generate message**."
+#~ msgstr "Cliquez **Générer le message**."

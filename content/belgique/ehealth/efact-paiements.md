@@ -104,8 +104,8 @@ Menu **eHealth → eFact → Batches and Settlements → eFact Settlements**. Th
 **settlements (920900)** received, one per payment.
 
 The list shows: the **reference**, the **batch** concerned, the **receipt
-date**, the **Accepted** / **Rejected** / **Paid** amounts and the **payment
-reference**, plus a **status** badge.
+date**, the **Total Accepted**, the **Total Rejected**, the amount **Paid per
+statement** and the **payment reference**, plus a **status** badge.
 
 ![eFact settlements list: one row per settlement with the batch, receipt date, accepted, rejected and paid amounts, payment reference and status badge](../../assets/screenshots/ehealth/10-efact-decomptes.webp)
 
@@ -144,7 +144,7 @@ On a batch ([eFact batches](efact.md)), once the batch has been sent, the
 - **Paid** — the checkbox turns green when the batch is paid;
 - **Payment Reference** — the OA's payment reference;
 - **Payment Date** — the date (often empty under Account C, see above);
-- **Total Paid** — the amount paid.
+- **Paid per statement** — the amount paid, as the settlement gives it.
 
 :::{admonition} Marking paid manually
 :class: info
@@ -161,17 +161,24 @@ A batch is often one link of a chain: the original, a resend, a correction. The
 **Amounts** group adds up the **whole thread**, so a resend shows what its invoice
 still owes, not only its own slice:
 
-- **Billed (thread)** — what was claimed from the OA for this invoice;
-- **Collected (thread)** — what the settlements paid;
+- **Billed (thread)** — what was claimed from the OA for this invoice, counted from
+  the day it leaves: an envoi still being prepared claims nothing yet;
+- **Paid per statement (thread)** — what the settlements paid;
+- **Reintroduced later (thread)** — the refused services that the envoi of another
+  month claims from now on: they are due there;
+- **Written off (thread)** — what was given up;
 - **Outstanding (thread)** — what is still expected.
 
-![Batch Amounts group with Billed (thread), Collected (thread), Outstanding (thread) and the write-off button](../../assets/screenshots/efact/paiement-fil-montants.webp)
+The five add up: billed = paid + reintroduced later + written off + outstanding.
+The batch list, the Cockpit and the billing dashboard show the same figures.
+
+![Batch Amounts group with what was billed, paid and still outstanding for the whole thread, and the write-off button](../../assets/screenshots/efact/paiement-fil-montants.webp)
 
 
 Sometimes the balance will never come in because it was **never owed** — days
 billed before a hospitalisation or a leave was recorded, typically. Click **This
 balance is not due — write it off**: the assistant shows what was **Claimed from
-the OA**, what was **Collected** and what is **Still to recover**. Enter the
+the OA**, what was **Paid per statement** and what is **Still to recover**. Enter the
 **Amount not due** and a **Reason**, then click **Write off**. Nothing sent to the
 OA is cancelled: the thread simply stops reporting a debt that does not exist, and
 the batch shows the amount **Written off (not due)** with its **Write-off
@@ -185,7 +192,7 @@ response*, *Awaiting settlement (920900)*, *Complete* or *Rejected*. When a
 batch is **settled**, the **Close** button lets you file it away for good.
 
 In the batch list, the **Paid** / **Unpaid** filters and the optional **Payment
-Ref.**, **Payment Date**, **Amount Paid** columns help you take stock month by
+Ref.**, **Payment Date**, **Paid per statement** columns help you take stock month by
 month.
 
 ## 4. Booking the sending in the accounts
@@ -247,20 +254,22 @@ Above the stacks, buttons open the **Rejected lines**, the sendings **Held
 (MDA)**, the **Send errors**, the **Stub sends** (simulated sendings, when there
 are any), the **Services on hold** and the **OA retrievals**.
 
+The filters of the batch list carry the names of the stacks and show the same
+batches.
+
 Three stacks answer the payment question directly.
 
 ![eFact Cockpit with its top buttons and the action stacks, with Send all, View settlements and the rejects by cause](../../assets/screenshots/efact/paiement-cockpit.webp)
 
-- **To reconcile** — the batches with an **accepted amount** whose **Paid** box
-  is not ticked yet (settled, closed, or the accepted part of a partial reject)
-  and whose OA payment deadline has not passed: beyond it, they move to **OA
-  payments overdue**.
+- **To reconcile** — the batches **accepted** by the OA whose **Paid** box is not
+  ticked yet. A batch refused in part comes here once its refused part is resent
+  or written off. When some payments are late, the card says how many.
   The total expected amount is shown; the **Reconcile payments** button opens the
   list. A batch leaves this stack when it becomes **Paid**: on its own when the
   settlement carries a real payment reference and a positive amount, otherwise
   with **Mark paid**.
-- **OA payments overdue** — the batches **accepted but still unpaid** whose
-  **OA payment deadline has passed**. See chasing below.
+- **OA payments overdue** — among the batches still unpaid, those whose **OA
+  payment deadline has passed**, with the amount to chase. See chasing below.
 - **Rejected lines** — the **worklist** of rejected lines still to be resent
   (resident + code + amount), filterable by cause, OA and month.
 
@@ -305,8 +314,8 @@ applies the regional rule:
 
 On the batch, as soon as the deadline has passed and the batch is still unpaid,
 a **Late-payment interest (OA)** group appears with the **deadline**, the **days
-late** and the **interest due**. The batch list offers the **OA Payment
-Overdue** filter and an **OA Pay Deadline** column (in red if passed).
+late** and the **interest due**. The batch list offers the **OA payments
+overdue** filter and an **OA Pay Deadline** column (in red if passed).
 
 :::{admonition} Enter the legal rate
 :class: warning
