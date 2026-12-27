@@ -84,7 +84,7 @@ Under **Roles**, tick what the person does. Several roles add up.
 | **Maintenance Staff** | The **Accommodation** menu: the rooms and their housekeeping. |
 | **Activities Staff** | No more than the level **User**. |
 | **Service Provider** | An outside hairdresser, pedicurist…: records the supplements of their own services, and nothing else. |
-| **Director** | The same as **Administrator**, and the **Activity Log**. |
+| **Director** | The same as **Administrator**, with the resident invoices and the **Activity Log**. |
 
 Ticking a role of the house gives the level **User** at the same time; the
 **External Physician** is not one, and keeps **No Access**.
