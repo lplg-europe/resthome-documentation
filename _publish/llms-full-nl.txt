@@ -13103,7 +13103,7 @@ De zelfcontrole van WideCare
 Na de generatie doorloopt WideCare de periode en **signaleert het anomalieën** in de discussiedraad. Elk bericht beschrijft het probleem **en** de te ondernemen actie. De meest frequente gevallen:
 
 - **Kamer vrijgekomen maar nog gefactureerd** (overfacturatie) — een bewoner heeft zijn kamer tijdens de maand verlaten, maar het verblijf wordt nog gefactureerd. → Maak een **creditnota** op of sluit het verblijf af.
-- **Te veel aangegeven VI-forfait** — het einde van de RIZIV-tegemoetkoming (of een overlijden) gaat het einde van de periode vooraf, maar het forfait werd verder aangegeven. → Crediteer de te veel aangegeven dagen (zie “Creditnota’s en regularisaties” hieronder).
+- **Te veel aangerekend VI-forfait** — het einde van de RIZIV-tegemoetkoming (of een overlijden) gaat het einde van de periode vooraf, maar het forfait werd verder aangerekend. → Crediteer de te veel aangerekende dagen (zie “Creditnota’s en regularisaties” hieronder).
 - **Overlijden — verblijf nog gefactureerd** — de bewoner is overleden maar de kamer is nog niet vrijgekomen (« Verblijf afsluiten »).
 - **Lopende afwezigheden** — niet-afgesloten afwezigheden beïnvloeden het forfait.
 
@@ -13530,7 +13530,7 @@ Om te zien wat geweigerd werd, klikt u op de knop **Lijnen** van de zending en f
 | --- | --- | --- |
 | **Verzekerbaarheid (MDA) niet geldig of ontbrekend** | Teller **MDA** niet groen ; lot tegengehouden bij verzending ; of weigering van de VI voor verzekerbaarheid | Start **Controleer MDA**, verkrijg de status **Succes** voor elke bewoner, en **genereer** de eFact opnieuw. De MDA moet gevalideerd zijn **vóór** het genereren van de eFact. |
 | **Verkeerd of ontbrekend ziekenfonds** | Het forfait gaat naar de verkeerde VI (weigering) of verschijnt niet in het lot | Vul het **ziekenfonds** in / corrigeer het op de fiche van de bewoner, en **genereer opnieuw**. Controleer dat elke bewoner die in derdebetaler wordt gefactureerd een ziekenfonds heeft. |
-| **Forfait gedeclareerd na het einde van de tussenkomst** | Automatische controle: **« forfait VI overgedeclareerd »** ; de VI weigert de teveel gedeclareerde dagen | Maak een **creditnota** voor de te veel aangegeven dagen als ze aanvaard werden, of **corrigeer** de geweigerde regel (zie [Een zending corrigeren](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-corrections/)). |
+| **Forfait gedeclareerd na het einde van de tussenkomst** | Automatische controle: **« forfait VI overgedeclareerd »** ; de VI weigert de teveel gedeclareerde dagen | Maak een **creditnota** voor de te veel aangerekende dagen als ze aanvaard werden, of **corrigeer** de geweigerde regel (zie [Een zending corrigeren](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-corrections/)). |
 | **Kamer vrijgekomen / overlijden — verblijf nog gefactureerd** | Automatische controle: **overfacturatie** ; weigering van de onterechte dagen | **Verblijf afsluiten** op de juiste datum + **creditnota**. |
 | **Niet-afgesloten afwezigheid** | Teller **Afwezigheden** actief ; forfaitdagen vervalst | Sluit de afwezigheden van de periode af en controleer de dagen opnieuw. |
 | **Ontbrekende Katz-categorie** | De teller **Katz te doen**; de regel van de bewoner toont **Geen Katz** en krijgt geen forfait | Vul de **Katz-evaluatie** in en valideer ze, en **genereer** daarna **opnieuw**. Een oudere gevalideerde evaluatie blijft geldig voor de facturatie. |
@@ -13592,7 +13592,7 @@ Het is geen manier om de lijst op te ruimen. Afzien betekent het verlies van het
 Het principe: **u duwt een geweigerd lot niet zomaar opnieuw door — u corrigeert de oorzaak bij de bron, en verstuurt dan opnieuw.**
 
 - **Lus corrigeren → opnieuw verzenden.** Nadat u de oorzaak behandeld hebt (MDA, ziekenfonds, Katz, afwezigheid, data…), verzendt u een globale weigering opnieuw, of laat u de wachtlijst de geweigerde prestaties van een gedeeltelijke weigering meenemen. **Opvolgingen** op de zending toont haar herverzendingen, zodat dezelfde zending nooit twee keer vertrekt.
-- **Creditnota.** Telkens u **meer dan verschuldigd gefactureerd** hebt — een vertrek of overlijden tijdens een reeds gefactureerde maand, een te veel aangegeven forfait — corrigeert u de kant van de bewoner en klikt u, als het aandeel van het ziekenfonds geraakt wordt, op **Creditnota maken** op de betrokken zending. De creditnota vertrekt in de **volgende eFact-zending** naar dat ziekenfonds — zie [Een zending corrigeren](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-corrections/).
+- **Creditnota.** Telkens u **meer dan verschuldigd gefactureerd** hebt — een vertrek of overlijden tijdens een reeds gefactureerde maand, een te veel aangerekend forfait — corrigeert u de kant van de bewoner en klikt u, als het aandeel van het ziekenfonds geraakt wordt, op **Creditnota maken** op de betrokken zending. De creditnota vertrekt in de **volgende eFact-zending** naar dat ziekenfonds — zie [Een zending corrigeren](https://widecare.eu/documentation/2026/nl/belgique/ehealth/efact-corrections/).
 
 ## De antwoorden die u kunt tegenkomen
 
@@ -13610,7 +13610,7 @@ Afhankelijk van het bericht van de VI kunt u, in de statussen of het logboek van
 
 - **Voorkomen is beter dan genezen**: behandel de berichten van de **automatische controle** en start **Controleer MDA** vóór **Genereer eFact** — zo vermijdt u de meeste weigeringen.
 - Een **gedeeltelijke weigering** wordt **regel per regel** op de wachtlijst gecorrigeerd; een **globale weigering** wordt **opnieuw verzonden**, onder hetzelfde verzendingsnummer.
-- Een **overfacturatie** (vertrek, overlijden, te veel aangegeven forfait) wordt gecorrigeerd met een **creditnota**, niet met een gewone herverzending.
+- Een **overfacturatie** (vertrek, overlijden, te veel aangerekend forfait) wordt gecorrigeerd met een **creditnota**, niet met een gewone herverzending.
 
 ## Verder
 

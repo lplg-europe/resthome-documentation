@@ -13103,7 +13103,7 @@ L’autocontrôle de WideCare
 Après la génération, WideCare parcourt la période et **signale les anomalies** dans le fil de discussion. Chaque message décrit le problème **et** l’action à mener. Les cas les plus fréquents :
 
 - **Chambre libérée mais toujours facturée** (surfacturation) — un habitant a quitté sa chambre en cours de mois, mais l’hébergement est toujours facturé. → Émettez une **note de crédit** ou clôturez l’hébergement.
-- **Forfait OA surdéclaré** — la fin de l’intervention INAMI (ou un décès) précède la fin de la période, mais le forfait a été déclaré au-delà. → Créditez les jours surdéclarés (voir « Notes de crédit et régularisations » plus bas).
+- **Forfait OA facturé en trop** — la fin de l’intervention INAMI (ou un décès) précède la fin de la période, mais le forfait a été facturé au-delà. → Créditez les jours facturés en trop (voir « Notes de crédit et régularisations » plus bas).
 - **Décès — hébergement toujours facturé** — l’habitant est décédé mais la chambre n’a pas encore été libérée (« Clôturer l’hébergement »).
 - **Absences en cours** — des absences non clôturées influencent le forfait.
 
@@ -13530,7 +13530,7 @@ Pour voir ce qui a été refusé, cliquez sur le bouton **Lignes** de l’envoi 
 | --- | --- | --- |
 | **Assurabilité (MDA) non valide ou manquante** | Compteur **MDA** pas au vert ; lot retenu à l’envoi ; ou rejet de l’OA pour assurabilité | Lancer **Vérifier MDA**, obtenir le statut **Succès** pour chaque habitant, puis **régénérer** l’eFact. Le MDA doit être validé **avant** de générer l’eFact. |
 | **Mutuelle erronée ou absente** | Le forfait part au mauvais OA (rejet) ou n’apparaît pas dans le lot | Renseigner/corriger la **mutuelle** sur la fiche de l’habitant, puis **régénérer**. Vérifier que chaque habitant facturé en tiers payant a bien une mutuelle. |
-| **Forfait déclaré au-delà de la fin d’intervention** | Auto-contrôle : **« forfait OA sur-déclaré »** ; l’OA refuse les jours en trop | Émettez une **note de crédit** pour les jours surdéclarés s’ils ont été acceptés, ou **corrigez** la ligne refusée (voir [Corriger un envoi](https://widecare.eu/documentation/2026/belgique/ehealth/efact-corrections/)). |
+| **Forfait déclaré au-delà de la fin d’intervention** | Auto-contrôle : **« forfait OA sur-déclaré »** ; l’OA refuse les jours en trop | Émettez une **note de crédit** pour les jours facturés en trop s’ils ont été acceptés, ou **corrigez** la ligne refusée (voir [Corriger un envoi](https://widecare.eu/documentation/2026/belgique/ehealth/efact-corrections/)). |
 | **Chambre libérée / décès — hébergement encore facturé** | Auto-contrôle : **surfacturation** ; refus des jours indus | **Clôturer l’hébergement** à la bonne date + **note de crédit**. |
 | **Absence non clôturée** | Compteur **Absences** actif ; jours de forfait faussés | Clôturer les absences de la période, puis re-contrôler. |
 | **Catégorie Katz manquante** | Le compteur **Katz à faire** ; la ligne de l’habitant affiche **Pas de Katz** et ne reçoit aucun forfait | Complétez et validez l’**évaluation Katz**, puis **régénérez**. Une évaluation validée plus ancienne reste valable pour la facturation. |
@@ -13592,7 +13592,7 @@ Ce n’est pas une façon de faire le ménage dans la liste. Renoncer, c’est a
 Le principe : **on ne repousse pas un lot rejeté tel quel — on corrige la cause à la source, puis on renvoie.**
 
 - **Boucle corriger → renvoyer.** Après avoir traité la cause (MDA, mutuelle, Katz, absence, dates…), retransmettez un rejet global, ou laissez la liste d’attente emporter les prestations refusées d’un rejet partiel. **Suivis** sur l’envoi liste ses renvois, pour que le même envoi ne parte jamais deux fois.
-- **Note de crédit.** Chaque fois que vous avez **facturé plus que dû** — un départ ou un décès pendant un mois déjà facturé, un forfait surdéclaré — corrigez le côté habitant et, si la part mutuelle est touchée, cliquez sur **Créer la note de crédit** sur l’envoi concerné. La note de crédit part dans le **prochain envoi eFact** vers cet organisme assureur — voir [Corriger un envoi](https://widecare.eu/documentation/2026/belgique/ehealth/efact-corrections/).
+- **Note de crédit.** Chaque fois que vous avez **facturé plus que dû** — un départ ou un décès pendant un mois déjà facturé, un forfait facturé en trop — corrigez le côté habitant et, si la part mutuelle est touchée, cliquez sur **Créer la note de crédit** sur l’envoi concerné. La note de crédit part dans le **prochain envoi eFact** vers cet organisme assureur — voir [Corriger un envoi](https://widecare.eu/documentation/2026/belgique/ehealth/efact-corrections/).
 
 ## Les réponses que vous pouvez croiser
 
@@ -13610,7 +13610,7 @@ Selon le message renvoyé par l’OA, vous pouvez apercevoir, dans les statuts o
 
 - **Prévenez plutôt que guérir** : traitez les messages d’**auto-contrôle** et lancez **Vérifier MDA** avant **Générer eFact** — la plupart des rejets sont ainsi évités.
 - Un **rejet partiel** se corrige **ligne par ligne** sur la liste d’attente ; un **rejet global** est **retransmis**, sous le même numéro d’envoi.
-- Une **surfacturation** (départ, décès, forfait surdéclaré) se corrige par une **note de crédit**, pas par un simple renvoi.
+- Une **surfacturation** (départ, décès, forfait facturé en trop) se corrige par une **note de crédit**, pas par un simple renvoi.
 
 ## Pour aller plus loin
 
