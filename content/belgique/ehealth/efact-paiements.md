@@ -89,9 +89,9 @@ input from you:
 
 On a **Partial Reject** batch, **Put refused services on the waiting list**
 confirms the hand-over and **closes** the batch: it then reads **Settled**, while
-its refused amount and its settlement stay on file. The button refuses while some
-lines still await a settlement — some insurers settle one sending in several
-parts.
+its refused amount and its settlement stay on file. The button appears once every
+line has its answer: some insurers settle one sending in several parts, and until
+then **Process Response** fetches the next one.
 
 Under Account C, as soon as the settlement carries a **real payment reference**
 and a **positive accepted amount**, the batch is marked **Paid** automatically.

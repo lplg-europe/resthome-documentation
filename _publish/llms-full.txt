@@ -11611,7 +11611,7 @@ La catégorie Katz facturée est le profil déclaré à la mutuelle avec le forf
 
 **Générer eFact** constitue un lot par organisme assureur (par union de mutualités), juste après le MDA et avant les factures. Contrôlez-les, puis envoyez-les. Chaque lot passe ensuite par un **accusé de réception** et un **décompte** :
 
-- **lignes rejetées** — mettez-les sur la liste d’attente (**Mettre les services refusés en attente**), corrigez-les, et elles partent avec le prochain envoi ;
+- **lignes rejetées** — mettez-les sur la liste d’attente (**Mettre les lignes refusées en attente**), corrigez-les, et elles partent avec le prochain envoi ;
 - **lot rejeté** — un problème de format, à faire remonter ;
 - **décompte** — vérifiez le montant payé au regard du montant accepté.
 
@@ -12306,7 +12306,7 @@ Pour les habitants sous **régime particulier** (INIG, CEE, Fedasil, étranger, 
 
 WideCare compare avec la vérification précédente et affiche le résultat dans l’onglet **eHealth** de la période de facturation, sous **Bilan MDA** :
 
-- **Assuré → non assuré** : WideCare publie une note sur la période de facturation et liste l’habitant sous **Plus en ordre d’assurabilité**. Sur l’envoi eFact, **Mettre les non assurés sur la liste d’attente** (ou **Mettre en attente ce qui bloque l’envoi**) déplace ses prestations sur la liste d’attente eFact, avec le motif **En attente d’assurabilité (MDA)** ; l’envoi peut alors partir sans elles.
+- **Assuré → non assuré** : WideCare publie une note sur la période de facturation et liste l’habitant sous **Plus en ordre d’assurabilité**. Sur l’envoi eFact, **Mettre les non assurés en attente** (ou **Mettre en attente ce qui bloque l’envoi**) déplace ses prestations sur la liste d’attente eFact, avec le motif **En attente d’assurabilité (MDA)** ; l’envoi peut alors partir sans elles.
 - **Non assuré → assuré** : l’habitant est listé sous **Redevenus en ordre**. Au prochain **Générer eFact**, les prestations retenues pour l’assurabilité sont libérées et partent avec l’envoi suivant vers la mutuelle, à leurs propres dates. Il n’y a pas d’action séparée à lancer.
 
 Voir [Prestations en attente (liste d’attente eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact-attente/).
@@ -13135,11 +13135,11 @@ La génération est refusée tant qu’un habitant n’a aucune évaluation Katz
 Quand des prestations sont facturées sous une admission que l’organisme assureur n’a pas encore confirmée, la génération s’arrête sur une fenêtre **Prestations à risque de refus** avant de rien constituer. Les réclamer expose à un rejet **300448**, qui compte dans le taux d’erreur de 5 % qui fait couler tout l’envoi.
 
 - Chaque prestation est listée avec ses dates, son montant, le risque et le statut de sa demande d’accord (la flèche ouvre la demande). Une demande encore en **brouillon** n’a jamais été envoyée : attendre sa réponse, c’est attendre indéfiniment.
-- Laissée cochée (**Retenir**), la prestation attend sur la liste d’attente et part dans un envoi ultérieur avec ses propres dates de prestation. Décochée, elle est réclamée tout de suite et votre décision est enregistrée avec votre nom et la date (filtre **Risque assumé** sur la liste d’attente).
-- **Tout retenir** et **Tout réclamer quand même** cochent ou décochent tout d’un coup.
+- Laissée cochée (**Mettre en attente**), la prestation attend sur la liste d’attente et part dans un envoi ultérieur avec ses propres dates de prestation. Décochée, elle est réclamée tout de suite et votre décision est enregistrée avec votre nom et la date (filtre **Risque assumé** sur la liste d’attente).
+- **Tout mettre en attente** et **Tout réclamer quand même** cochent ou décochent tout d’un coup.
 - **Confirmer et générer** applique vos choix et constitue les lots.
 
-![Fenêtre Prestations à risque de refus avec les interrupteurs Retenir, l'état de la demande d'accord, Tout retenir et Confirmer et générer](https://widecare.eu/documentation/2026/_images/efact-prestations-risque-refus.fr.webp)
+![Fenêtre Prestations à risque de refus avec les interrupteurs Mettre en attente, l'état de la demande d'accord, Tout mettre en attente et Confirmer et générer](https://widecare.eu/documentation/2026/_images/efact-prestations-risque-refus.fr.webp)
 
 Les habitants dont l’assurabilité (MDA) n’est pas confirmée sont retenus d’office à la génération (**En attente d’assurabilité (MDA)**), puis libérés lors d’une génération ultérieure une fois que la MDA confirme la couverture.
 
@@ -13221,7 +13221,7 @@ Traiter un rejet
 
 Si l’ensemble du lot est **rejeté**, le **code** et le **motif** de rejet vous indiquent pourquoi (assurabilité, forfait, dates…). Corrigez la cause, puis **Retransmettre** : le même envoi est reposté, avec le même numéro d’envoi. Le bouton **Suivis** du lot liste ses retransmissions.
 
-Si seules certaines prestations sont refusées (**Rejet partiel**), WideCare les met de lui-même sur la liste d’attente : corrigez-les là, et le prochain envoi vers cet organisme assureur les réclame à nouveau. **Mettre les services refusés en attente** clôture le lot. Détails : [Rejets eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-rejets/).
+Si seules certaines prestations sont refusées (**Rejet partiel**), WideCare les met de lui-même sur la liste d’attente : corrigez-les là, et le prochain envoi vers cet organisme assureur les réclame à nouveau. **Mettre les lignes refusées en attente** clôture le lot. Détails : [Rejets eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-rejets/).
 
 ## 9. Le cockpit eFact
 
@@ -13294,7 +13294,7 @@ Avant qu’un lot parte, WideCare l’inspecte contre tout ce qu’il peut véri
 | **Facturation dans le futur** | Le dernier jour facturé n’est pas encore écoulé (rejet **300610 / 500610**). | Transmettez une fois le mois écoulé (M+1). |
 | **Code union au lieu d’une mutualité** | Facturé sous un code de fédération ; l’organisme assureur attend la mutuelle membre. | Relancez le MDA, ou assignez une mutuelle membre à l’habitant. |
 | **Assurabilité non confirmée** | Aucun MDA exploitable ne couvre la période facturée. | Cliquez sur **Refaire la MDA** sur le lot. |
-| **Non assuré selon la MDA** | L’organisme assureur a répondu *« non assuré »* pour la période. | Utilisez **Mettre les non assurés sur la liste d’attente** (voir plus bas). |
+| **Non assuré selon la MDA** | L’organisme assureur a répondu *« non assuré »* pour la période. | Utilisez **Mettre les non assurés en attente** (voir plus bas). |
 | **Le CT1/CT2 partirait vide** | Les codes titulaire se résolvent en zéros (rejet **202703**). | Relancez le MDA pour la période facturée, puis régénérez le message. |
 | **L’assurabilité vient d’une simulation** | Un MDA simulé **fabrique** les codes titulaire. | Lancez un vrai MDA, puis régénérez le message. |
 | **Assurabilité issue de l’environnement de test** | La MDA a été obtenue en acceptation ; les réponses de test portent des données fictives. | Relancez la MDA en production, puis régénérez le message. |
@@ -13331,10 +13331,10 @@ Chaque lot porte une pastille **Couverture MDA** — **OK**, **Partiel (non assu
 Le bouton **Envoyer** reste masqué tant que la couverture n’est pas **OK**. Quand une partie du lot bloque l’envoi, vous n’avez pas à choisir entre retarder tout le monde et envoyer un fichier que la mutuelle renverra :
 
 - **Mettre en attente ce qui bloque l’envoi** — le bouton principal dès qu’une prestation bloque. Il place sur la liste d’attente chaque prestation que l’organisme assureur rejetterait (MDA ayant répondu *« non assuré »*, ou accord de l’OA toujours attendu), chacune avec le motif qui la libérera. Le reste de l’envoi peut alors partir.
-- **Mettre les non assurés sur la liste d’attente** — le geste plus étroit : seulement les prestations pour lesquelles la MDA a répondu *« non assuré »*.
+- **Mettre les non assurés en attente** — le geste plus étroit : seulement les prestations pour lesquelles la MDA a répondu *« non assuré »*.
 - **Refaire la MDA** (gestionnaires eHealth) — interroge à nouveau les organismes assureurs pour les habitants qui en ont besoin. Les demandes sont mises en file et envoyées une à une : un bandeau **Rafraîchissement de l’assurabilité en cours** compte les habitants encore en file. Cliquez sur **Actualiser** pour le mettre à jour, puis régénérez le message une fois la file vide.
 
-![Envoi eFact brouillon bloqué par un habitant non assuré, avec les boutons Retenir ce qui bloque l'envoi et Mettre les non-assurés en liste d'attente](https://widecare.eu/documentation/2026/_images/efact-retenir-bloquant.fr.webp)
+![Envoi eFact brouillon bloqué par un habitant non assuré, avec les boutons Mettre en attente ce qui bloque l'envoi et Mettre les non assurés en attente](https://widecare.eu/documentation/2026/_images/efact-retenir-bloquant.fr.webp)
 
 Les prestations retenues partent avec un envoi ultérieur, avec leurs propres dates, une fois que l’organisme assureur a répondu — voir [Prestations en attente (liste d’attente eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact-attente/).
 
@@ -13432,7 +13432,7 @@ Sur chaque ligne de la liste :
 Dans le menu **Actions**, pour une sélection :
 
 - **Prête pour l’envoi suivant**
-- **Retenir les lignes**
+- **Mettre les lignes en attente**
 - **Restaurer — comme si jamais retenue**
 - **Classer sans suite — ne jamais réclamer**
 - **Remettre dans la liste d’attente** (pour les prestations classées sans suite)
@@ -13441,7 +13441,7 @@ Dans le menu **Actions**, pour une sélection :
 
 Tant qu’un envoi est à l’état **Brouillon** ou **Prêt**, un gestionnaire eHealth peut en sortir une prestation :
 
-1. Sur les lignes de l’envoi, cliquez sur le moins rouge **Retirer de cet envoi (mise en attente)**, ou sélectionnez plusieurs lignes et utilisez **Actions → Sortir de l’envoi (mise en attente)**.
+1. Sur les lignes de l’envoi, cliquez sur le moins rouge **Sortir et mettre en attente**, ou sélectionnez plusieurs lignes et utilisez **Actions → Sortir et mettre en attente**.
 2. Dans la fenêtre **Sortir des prestations de l’envoi**, choisissez une **Raison** (**En attente d’un accord OA**, **Données à vérifier avant de réclamer**, **Ne doit pas être réclamée**, **Autre motif**) et ajoutez un **Détail** pour la personne suivante.
 3. Cliquez sur **Sortir et mettre en attente**.
 
@@ -13459,7 +13459,7 @@ Rien n’est supprimé : la prestation reste sous le filtre **Classée sans sui
 
 ## Les prestations refusées par l’organisme assureur
 
-Quand un décompte refuse une partie d’un envoi (état **Rejet partiel**), WideCare met les prestations refusées sur la liste comme **À corriger** dès son arrivée. Sur l’envoi, **Mettre les services refusés en attente** le clôture ensuite, une fois que chaque prestation a reçu sa réponse. Corrigez-les, libérez-les, et le prochain envoi vers cet organisme assureur les réclame à nouveau comme réintroduction faisant référence au premier.
+Quand un décompte refuse une partie d’un envoi (état **Rejet partiel**), WideCare met les prestations refusées sur la liste comme **À corriger** dès son arrivée. Sur l’envoi, **Mettre les lignes refusées en attente** le clôture ensuite, une fois que chaque prestation a reçu sa réponse. Corrigez-les, libérez-les, et le prochain envoi vers cet organisme assureur les réclame à nouveau comme réintroduction faisant référence au premier.
 
 Pour lire un rejet : [Rejets eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-rejets/).
 
@@ -13543,7 +13543,7 @@ Pour voir ce qui a été refusé, cliquez sur le bouton **Lignes** de l’envoi 
 
 Quand le décompte ne refuse que certaines lignes, il n’y a **pas de second fichier** : un organisme assureur accepte un envoi par mois. WideCare remet les prestations refusées sur la liste d’attente eFact, **Prestations en attente**, dès l’arrivée du décompte. Corrigez-les là une à une — le crayon **Corriger & refacturer** sur une ligne refusée permet d’en changer le montant ou les dates, voir [Corriger un envoi](https://widecare.eu/documentation/2026/belgique/ehealth/efact-corrections/) — et l’envoi suivant vers cet organisme assureur les réclame à nouveau, en renvoyant à la facture refusée. La liste d’attente elle-même est décrite dans [Facturation électronique (eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact/).
 
-Sur l’envoi, **Mettre les services refusés en attente** confirme la remise et clôture l’envoi.
+Sur l’envoi, **Mettre les lignes refusées en attente** confirme la remise et clôture l’envoi.
 
 ![Envoi rejeté en partie avec le bouton Mettre les prestations refusées en liste d'attente et le total rejeté](https://widecare.eu/documentation/2026/_images/rejet-partiel-liste-attente.fr.webp)
 
@@ -13788,7 +13788,7 @@ Quand un décompte revient de l’OA (via la récupération automatique ou le bo
 4. il **met à jour le statut de l’envoi** : **Décompté** (tout accepté), **Rejeté** (tout rejeté) ou **Rejet partiel** (un mélange, ou un décompte partiel en attente du reste) ;
 5. si des lignes sont refusées, il **remet les prestations refusées sur la liste d’attente eFact**, **Prestations en attente**. Aucun second fichier n’est construit, puisqu’un organisme assureur accepte un envoi par mois : vous corrigez les prestations là et l’envoi suivant vers cet organisme les réclame à nouveau — voir [Rejets eFact](https://widecare.eu/documentation/2026/belgique/ehealth/efact-rejets/) et [Facturation électronique (eFact)](https://widecare.eu/documentation/2026/belgique/ehealth/efact/).
 
-Sur un envoi en **Rejet partiel**, **Mettre les services refusés en attente** confirme la remise et **clôture** l’envoi : il affiche alors **Décompté**, tandis que son montant refusé et son décompte restent au dossier. Le bouton refuse tant que des lignes attendent encore un décompte — certains organismes assureurs décomptent un envoi en plusieurs fois.
+Sur un envoi en **Rejet partiel**, **Mettre les lignes refusées en attente** confirme la remise et **clôture** l’envoi : il affiche alors **Décompté**, tandis que son montant refusé et son décompte restent au dossier. Le bouton apparaît quand chaque ligne a sa réponse : certains organismes assureurs décomptent un envoi en plusieurs fois, et d’ici là **Traiter la réponse** va chercher le décompte suivant.
 
 En Compte C, dès que le décompte porte une **référence de paiement réelle** et un **montant accepté positif**, le lot est marqué **Payé** automatiquement. Un décompte entièrement rejeté (0 € accepté) porte une référence mais ne paie rien — il n’est donc **pas** marqué payé.
 
@@ -13834,21 +13834,21 @@ Certains OA paient sans référence de paiement exploitable dans le décompte. U
 
 Un envoi n’est souvent qu’un maillon d’une chaîne : l’original, un renvoi, une correction. Le groupe **Montants** additionne **tout le fil**, pour qu’un renvoi montre ce que sa facture doit encore, pas seulement sa propre part :
 
-- **Facturé (fil)** — ce qui a été réclamé à l’OA pour cette facture, compté à partir du jour où elle part : un envoi encore en préparation ne réclame rien ;
+- **Réclamé (fil)** — ce qui a été réclamé à l’OA pour cette facture, compté à partir du jour où elle part : un envoi encore en préparation ne réclame rien ;
 - **Payé selon décompte (fil)** — ce que les décomptes ont payé ;
 - **Réintroduit plus tard (fil)** — les prestations refusées que l’envoi d’un autre mois réclame désormais : c’est là qu’elles sont dues ;
 - **Classé sans suite (fil)** — ce à quoi vous avez renoncé ;
 - **Restant dû (fil)** — ce qui est encore attendu.
 
-Les cinq se recoupent : facturé = payé + réintroduit plus tard + classé sans suite + restant dû. La liste des envois, le Cockpit et le tableau de bord de facturation montrent les mêmes montants.
+Les cinq se recoupent : réclamé = payé + réintroduit plus tard + classé sans suite + restant dû. La liste des envois, le Cockpit et le tableau de bord de facturation montrent les mêmes montants.
 
-![Groupe Montants d'un envoi avec ce qui a été facturé, payé et ce qui reste dû pour tout le fil, et le bouton pour classer le solde](https://widecare.eu/documentation/2026/_images/paiement-fil-montants.fr.webp)
+![Groupe Montants d'un envoi avec ce qui a été réclamé, payé et ce qui reste dû pour tout le fil, et le bouton pour classer le solde](https://widecare.eu/documentation/2026/_images/paiement-fil-montants.fr.webp)
 
-Parfois le solde ne rentrera jamais parce qu’il n’a **jamais été dû** — typiquement, des jours facturés avant qu’une hospitalisation ou un congé soit encodé. Cliquez sur **Ce solde n’est pas dû — le classer sans suite** : l’assistant montre ce qui a été **Réclamé à l’OA**, ce qui est **Payé selon décompte** et ce qui reste **Encore à récupérer**. Saisissez le **Montant non dû** et une **Raison**, puis cliquez sur **Classer sans suite**. Rien de ce qui a été envoyé à l’OA n’est annulé : le fil cesse simplement d’annoncer une dette qui n’existe pas, et l’envoi affiche le montant **Classé sans suite (non dû)** avec son **Motif du classement sans suite**.
+Parfois le solde ne rentrera jamais parce qu’il n’a **jamais été dû** — typiquement, des jours facturés avant qu’une hospitalisation ou un congé soit encodé. Cliquez sur **Ce solde n’est pas dû — le classer sans suite** : l’assistant montre ce qui a été **Réclamé à l’OA**, ce qui est **Payé selon décompte** et ce qui reste **À corriger**. Saisissez le **Montant non dû** et une **Raison**, puis cliquez sur **Classer sans suite**. Rien de ce qui a été envoyé à l’OA n’est annulé : le fil cesse simplement d’annoncer une dette qui n’existe pas, et l’envoi affiche le montant **Classé sans suite (non dû)** avec son **Motif du classement sans suite**.
 
-![Fenêtre Classer sans suite avec ce qui a été réclamé, encaissé et reste à récupérer, le montant non dû, le motif et Classer sans suite](https://widecare.eu/documentation/2026/_images/paiement-classer-solde.fr.webp)
+![Fenêtre Classer sans suite avec ce qui a été réclamé, payé et reste à corriger, le montant non dû, le motif et Classer sans suite](https://widecare.eu/documentation/2026/_images/paiement-classer-solde.fr.webp)
 
-Un encart **Statut** indique en un badge ce que le lot attend : *En attente de la réponse OA*, *En attente du décompte (920900)*, *Terminé* ou *Rejeté*. Quand un lot est **Décompté**, le bouton **Fermer** permet de le classer définitivement.
+Un encart **Statut** indique en un badge ce que le lot attend : *En attente de la réponse OA*, *En attente du décompte (920900)*, *Terminé* ou *Rejeté*. Quand un lot est **Décompté**, le bouton **Clôturer l’envoi** permet de le classer définitivement.
 
 Dans la liste des envois, les filtres **Payé** / **Impayé** et les colonnes optionnelles **Réf paiement**, **Date paiement**, **Payé selon décompte** aident à faire le point mois par mois.
 
@@ -17582,7 +17582,7 @@ Une requête que la plateforme a clôturée sans aucune réponse affiche **No Fa
 
 ### Que se passe-t-il quand un habitant perd, puis retrouve, son assurabilité ?
 
-WideCare compare avec la vérification précédente et affiche le résultat dans l’onglet **eHealth** de la période de facturation. Un habitant **plus en ordre d’assurabilité** y est listé ; sur l’envoi eFact, **Mettre les non assurés sur la liste d’attente** déplace ses prestations sur la liste d’attente eFact. Dès que l’habitant est **redevenu en ordre**, le prochain **Générer eFact** libère ces prestations et elles partent avec l’envoi suivant vers l’OA. Il n’y a pas d’action séparée à lancer. → [Assurabilité (MDA)](https://widecare.eu/documentation/2026/belgique/ehealth/mda/)
+WideCare compare avec la vérification précédente et affiche le résultat dans l’onglet **eHealth** de la période de facturation. Un habitant **plus en ordre d’assurabilité** y est listé ; sur l’envoi eFact, **Mettre les non assurés en attente** déplace ses prestations sur la liste d’attente eFact. Dès que l’habitant est **redevenu en ordre**, le prochain **Générer eFact** libère ces prestations et elles partent avec l’envoi suivant vers l’OA. Il n’y a pas d’action séparée à lancer. → [Assurabilité (MDA)](https://widecare.eu/documentation/2026/belgique/ehealth/mda/)
 
 ---
 
