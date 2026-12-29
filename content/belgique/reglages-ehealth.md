@@ -145,10 +145,10 @@ deadlines and decision](ehealth/eagreement-suivi.md).
 
 ## Communication logs
 
-**Log Retention** sets how many days the eHealth communication and audit logs
-are kept; older logs are purged every month. The default, **3653 days** (10
-years), follows the Belgian tax rule for invoicing records: these logs carry the
-proof of each eFact sending.
+**Log Retention** sets how many days the eHealth exchanges are kept; older ones
+are deleted every month. **3653 days** (10 years) is the default and the
+minimum: Belgian tax law keeps invoicing records that long, and these exchanges
+carry the proof of each eFact sending.
 
 ## Software Service Desk
 
